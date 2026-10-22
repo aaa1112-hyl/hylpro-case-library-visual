@@ -1,0 +1,640 @@
+{
+  "status": "passed",
+  "checked_at_utc": "2026-10-22T12:21:42.806531+00:00",
+  "dependencies": "Python standard library only",
+  "scope": {
+    "expected_cases": 7,
+    "expected_case_paragraphs": 28,
+    "expected_case_tags": 21,
+    "expected_selected_images": 39,
+    "html_pages_checked": 9
+  },
+  "limitations": [
+    "Static integrity audit; visual layout and browser behavior require separate acceptance.",
+    "Non-generated provenance is validated against adopted local records, not inferred from image pixels.",
+    "Remote source links are preserved but not fetched by this local-only audit."
+  ],
+  "checks_executed": {
+    "ai_disclosure": 8,
+    "anchors": 59,
+    "asset_hashes": 39,
+    "asset_source_records": 78,
+    "case_sources": 84,
+    "case_title": 8,
+    "copy_headings": 32,
+    "exact_paragraphs": 8,
+    "exact_tags": 8,
+    "gallery_count": 8,
+    "gallery_image_hashes": 46,
+    "gallery_image_paths": 39,
+    "home_case_navigation": 1,
+    "home_case_tags": 7,
+    "home_case_titles": 7,
+    "home_cover_hashes": 7,
+    "image_attribution": 102,
+    "image_captions": 46,
+    "image_format": 7,
+    "image_nature": 46,
+    "image_source_links": 10,
+    "image_source_number": 46,
+    "local_references": 153,
+    "no_external_runtime": 83,
+    "no_network_code": 18,
+    "no_placeholders": 9,
+    "non_generated_assets": 78,
+    "only_selected_images": 8,
+    "page_exists": 9,
+    "source_contract": 6,
+    "standalone_images": 7,
+    "unique_ids": 9
+  },
+  "failure_count": 0,
+  "failures": [],
+  "assets": [
+    {
+      "asset": "assets/taoxichuan/figure-3.webp",
+      "sha256": "7a81b939482da50fed04bed02ca648da94682194fb67977a37515d3480a00f57",
+      "matches_manifest": true,
+      "kind": "项目实景",
+      "generated": false
+    },
+    {
+      "asset": "assets/taoxichuan/figure-4.webp",
+      "sha256": "deeb1fb2116e226eb2595871942eba023814c679fd082af1017c35cd8304708e",
+      "matches_manifest": true,
+      "kind": "项目实景",
+      "generated": false
+    },
+    {
+      "asset": "assets/taoxichuan/figure-2.webp",
+      "sha256": "b736b1efd20b94efcd006d715184b260bebcb510d31246f17951e16d6e5ba332",
+      "matches_manifest": true,
+      "kind": "项目实景",
+      "generated": false
+    },
+    {
+      "asset": "assets/taoxichuan/figure-6.webp",
+      "sha256": "4193386e0448a2074855dfee7adb59a6d3013887cc7969ebe96035c221fa88ca",
+      "matches_manifest": true,
+      "kind": "项目实景",
+      "generated": false
+    },
+    {
+      "asset": "assets/taoxichuan/figure-5.webp",
+      "sha256": "d17fb2581062735798a9cc97c7e4a665d3272a2ac835a4ec640cc9d64be2c07e",
+      "matches_manifest": true,
+      "kind": "项目实景",
+      "generated": false
+    },
+    {
+      "asset": "assets/taoxichuan/figure-7.webp",
+      "sha256": "3fa1ea6622f71287d422107923ddc4cbe315ff27a3ce4c80874faf63f6a7764c",
+      "matches_manifest": true,
+      "kind": "公开档案实景 / 历史记录",
+      "generated": false
+    },
+    {
+      "asset": "assets/taoxichuan/figure-1.webp",
+      "sha256": "2900866f9a28a1302eb498662550efa2428d5d206875aafc0aaf4f8b9138b72b",
+      "matches_manifest": true,
+      "kind": "历史图像",
+      "generated": false
+    },
+    {
+      "asset": "assets/kendall/figure-1.webp",
+      "sha256": "0a1ef9cc368e5676f70609080fa59dec4884205196a33890dd0b303305db676d",
+      "matches_manifest": true,
+      "kind": "项目实景",
+      "generated": false
+    },
+    {
+      "asset": "assets/kendall/figure-4.webp",
+      "sha256": "249e5b11a5700d8c56842b789694c0afbba866206a00a5a71983c7c303983554",
+      "matches_manifest": true,
+      "kind": "项目实景",
+      "generated": false
+    },
+    {
+      "asset": "assets/kendall/figure-7.webp",
+      "sha256": "511413cf6cf528b9ca228bd4854f0ef4500c9614c466e99222697ea54ca95393",
+      "matches_manifest": true,
+      "kind": "公开档案实景 / 历史记录",
+      "generated": false
+    },
+    {
+      "asset": "assets/kendall/figure-2.webp",
+      "sha256": "96a0358b7f090f2473e813e69b8e0c7b4a6702351faf06eb3640b4feb10aa315",
+      "matches_manifest": true,
+      "kind": "研究图解",
+      "generated": false
+    },
+    {
+      "asset": "assets/kendall/figure-3.webp",
+      "sha256": "3b810067d026ece61e32440642729c0236ae93c1671acd97eea5462745572362",
+      "matches_manifest": true,
+      "kind": "研究图解",
+      "generated": false
+    },
+    {
+      "asset": "assets/kendall/figure-5.webp",
+      "sha256": "0bafc67aa7da3c81a9895d1db503d98ce1f9f5eecadb3defc6eb82b81c43de82",
+      "matches_manifest": true,
+      "kind": "研究图解",
+      "generated": false
+    },
+    {
+      "asset": "assets/kendall/figure-6.webp",
+      "sha256": "1a0dd5b16a63ddf3a5e2b695dac690ba900a8729876b816dd2a563a9343b584c",
+      "matches_manifest": true,
+      "kind": "历史图像",
+      "generated": false
+    },
+    {
+      "asset": "assets/htce/figure-1.webp",
+      "sha256": "db3e881a3e53ef87e7320a40ad550b490c47c1572b66ddbe5f1a7021e7876b7b",
+      "matches_manifest": true,
+      "kind": "项目实景",
+      "generated": false
+    },
+    {
+      "asset": "assets/htce/figure-2.webp",
+      "sha256": "3131f58a6229e529f00cf061f184b7a1993cf8d977eee000e4a12bdbef9fd8e0",
+      "matches_manifest": true,
+      "kind": "项目实景",
+      "generated": false
+    },
+    {
+      "asset": "assets/htce/figure-3.webp",
+      "sha256": "9010c2641cf6038986857aa8485d9bba6add5035e879e00d9330ac5ef696165c",
+      "matches_manifest": true,
+      "kind": "项目实景",
+      "generated": false
+    },
+    {
+      "asset": "assets/htce/figure-4.webp",
+      "sha256": "787c15364fcd8fa5d2d3e3f74c5d90f5b216920a0de729aac5d5301dc6ca7c17",
+      "matches_manifest": true,
+      "kind": "项目实景",
+      "generated": false
+    },
+    {
+      "asset": "assets/htce/figure-5.webp",
+      "sha256": "858f0c8356290053dd9a01c2dcb6d39425f3d4d891cbbac4c220056c5590eb48",
+      "matches_manifest": true,
+      "kind": "项目实景",
+      "generated": false
+    },
+    {
+      "asset": "assets/htce/figure-6.webp",
+      "sha256": "71fbb7df3ca758304e30a3fc2db62e71837b35ab3d812e6b2ab4cd2324bfe5f5",
+      "matches_manifest": true,
+      "kind": "项目实景",
+      "generated": false
+    },
+    {
+      "asset": "assets/htce/figure-7.webp",
+      "sha256": "1c8fd87511f5cbac2df49137b1db9e8a3f050970b29479ce9d72c36ff8566638",
+      "matches_manifest": true,
+      "kind": "公开档案实景 / 历史记录",
+      "generated": false
+    },
+    {
+      "asset": "assets/one-north/figure-3.webp",
+      "sha256": "35170c86f5e13e374da82135b6e196cff34fe05b77a7cabbac7edf523c23f405",
+      "matches_manifest": true,
+      "kind": "项目实景",
+      "generated": false
+    },
+    {
+      "asset": "assets/one-north/figure-4.webp",
+      "sha256": "2ad19b147492ae17a37c7b6248703c15a3a4a9897d76ade0a24fb4326f454c65",
+      "matches_manifest": true,
+      "kind": "项目实景",
+      "generated": false
+    },
+    {
+      "asset": "assets/one-north/figure-5.webp",
+      "sha256": "86e55481aad7845af21a81104afc9eb3415543ddf45a08a894cc8607d23c8e42",
+      "matches_manifest": true,
+      "kind": "项目实景",
+      "generated": false
+    },
+    {
+      "asset": "assets/one-north/figure-7.webp",
+      "sha256": "89bb13fa946608135b73e34c8b512721a0f5b07b471d3d4de78b3d32564580d3",
+      "matches_manifest": true,
+      "kind": "公开档案实景 / 历史记录",
+      "generated": false
+    },
+    {
+      "asset": "assets/one-north/figure-1.webp",
+      "sha256": "5291df9715fa13c254cb23be5dc3c1b6ad9950001ab70b70df4c90a54a9052ba",
+      "matches_manifest": true,
+      "kind": "规划示意",
+      "generated": false
+    },
+    {
+      "asset": "assets/one-north/figure-2.webp",
+      "sha256": "149190084fd7a9d17938c540e016d26b674de596769583c8ae1498225d0e24ab",
+      "matches_manifest": true,
+      "kind": "规划图",
+      "generated": false
+    },
+    {
+      "asset": "assets/one-north/figure-6.webp",
+      "sha256": "952a47e69488d05b46ffbb5cfb8a14f6a697857ea791511c506a34f3143ce814",
+      "matches_manifest": true,
+      "kind": "资料图像",
+      "generated": false
+    },
+    {
+      "asset": "assets/caojing/figure-1.webp",
+      "sha256": "6a33d83623b95b8f4cc97255eff673888e852b562ff306b32a44843d666197d3",
+      "matches_manifest": true,
+      "kind": "项目实景",
+      "generated": false
+    },
+    {
+      "asset": "assets/caojing/figure-3.webp",
+      "sha256": "c3a5b9260d62dc42c483f06bf1b3461adc0add46f583042820692eeb23a72000",
+      "matches_manifest": true,
+      "kind": "项目实景",
+      "generated": false
+    },
+    {
+      "asset": "assets/caojing/figure-4.webp",
+      "sha256": "3571110afe67e7dd167fb054e5351c80c7986c9f67498c35c1f9ce91ef7c1771",
+      "matches_manifest": true,
+      "kind": "项目实景",
+      "generated": false
+    },
+    {
+      "asset": "assets/caojing/figure-5.webp",
+      "sha256": "b5e966fbb0f04b232c1a374d3ec3e547a359ac53d0147aeb0f6037ce16fda9c2",
+      "matches_manifest": true,
+      "kind": "项目实景",
+      "generated": false
+    },
+    {
+      "asset": "assets/caojing/figure-2.webp",
+      "sha256": "efbe118a867b90bef7b97a797f9f31e333d408c96ae1b41f6363f6651c368c21",
+      "matches_manifest": true,
+      "kind": "导览图",
+      "generated": false
+    },
+    {
+      "asset": "assets/xinfeng/figure-3.webp",
+      "sha256": "71317f5f54e23b5d5282c8518e19c8a7e5b5d3a761a4a9c2ebbf7a1ad5ccde4b",
+      "matches_manifest": true,
+      "kind": "项目实景",
+      "generated": false
+    },
+    {
+      "asset": "assets/xinfeng/figure-2.webp",
+      "sha256": "a31342bf4d30b56a13fb4804d94437f90a8980718ea55a8049116e4def352b84",
+      "matches_manifest": true,
+      "kind": "项目实景",
+      "generated": false
+    },
+    {
+      "asset": "assets/xinfeng/figure-1.webp",
+      "sha256": "7dbc8cf19dff76eab4bcf7f6bc363eb36e76c95752be99344dc626ab5c4f4374",
+      "matches_manifest": true,
+      "kind": "项目实景",
+      "generated": false
+    },
+    {
+      "asset": "assets/jianghai/figure-1.webp",
+      "sha256": "29a945b785a2c206e44b8939af0bbf893ec15d1470f82b85186a8ea6284282d8",
+      "matches_manifest": true,
+      "kind": "项目实景",
+      "generated": false
+    },
+    {
+      "asset": "assets/jianghai/figure-2.webp",
+      "sha256": "1a5652b84a895bed7636d3805b573fcbe88366368b8a7598f3e6fe651a3842ec",
+      "matches_manifest": true,
+      "kind": "项目实景",
+      "generated": false
+    },
+    {
+      "asset": "assets/jianghai/figure-3.webp",
+      "sha256": "8d020efc0754a96c6eb7aa76d6dfc3ac5fa0e99c75f5ce238cf7a585a06d909c",
+      "matches_manifest": true,
+      "kind": "项目实景",
+      "generated": false
+    }
+  ],
+  "pages": [
+    {
+      "page": "cases/taoxichuan.html",
+      "case_id": "taoxichuan",
+      "paragraph_count": 4,
+      "tag_count": 3,
+      "gallery_count": 7,
+      "standalone": false,
+      "images": [
+        {
+          "asset": "assets/taoxichuan/figure-3.webp",
+          "sha256": "7a81b939482da50fed04bed02ca648da94682194fb67977a37515d3480a00f57",
+          "matches_source": true
+        },
+        {
+          "asset": "assets/taoxichuan/figure-4.webp",
+          "sha256": "deeb1fb2116e226eb2595871942eba023814c679fd082af1017c35cd8304708e",
+          "matches_source": true
+        },
+        {
+          "asset": "assets/taoxichuan/figure-2.webp",
+          "sha256": "b736b1efd20b94efcd006d715184b260bebcb510d31246f17951e16d6e5ba332",
+          "matches_source": true
+        },
+        {
+          "asset": "assets/taoxichuan/figure-6.webp",
+          "sha256": "4193386e0448a2074855dfee7adb59a6d3013887cc7969ebe96035c221fa88ca",
+          "matches_source": true
+        },
+        {
+          "asset": "assets/taoxichuan/figure-5.webp",
+          "sha256": "d17fb2581062735798a9cc97c7e4a665d3272a2ac835a4ec640cc9d64be2c07e",
+          "matches_source": true
+        },
+        {
+          "asset": "assets/taoxichuan/figure-7.webp",
+          "sha256": "3fa1ea6622f71287d422107923ddc4cbe315ff27a3ce4c80874faf63f6a7764c",
+          "matches_source": true
+        },
+        {
+          "asset": "assets/taoxichuan/figure-1.webp",
+          "sha256": "2900866f9a28a1302eb498662550efa2428d5d206875aafc0aaf4f8b9138b72b",
+          "matches_source": true
+        }
+      ]
+    },
+    {
+      "page": "cases/kendall.html",
+      "case_id": "kendall",
+      "paragraph_count": 4,
+      "tag_count": 3,
+      "gallery_count": 7,
+      "standalone": false,
+      "images": [
+        {
+          "asset": "assets/kendall/figure-1.webp",
+          "sha256": "0a1ef9cc368e5676f70609080fa59dec4884205196a33890dd0b303305db676d",
+          "matches_source": true
+        },
+        {
+          "asset": "assets/kendall/figure-4.webp",
+          "sha256": "249e5b11a5700d8c56842b789694c0afbba866206a00a5a71983c7c303983554",
+          "matches_source": true
+        },
+        {
+          "asset": "assets/kendall/figure-7.webp",
+          "sha256": "511413cf6cf528b9ca228bd4854f0ef4500c9614c466e99222697ea54ca95393",
+          "matches_source": true
+        },
+        {
+          "asset": "assets/kendall/figure-2.webp",
+          "sha256": "96a0358b7f090f2473e813e69b8e0c7b4a6702351faf06eb3640b4feb10aa315",
+          "matches_source": true
+        },
+        {
+          "asset": "assets/kendall/figure-3.webp",
+          "sha256": "3b810067d026ece61e32440642729c0236ae93c1671acd97eea5462745572362",
+          "matches_source": true
+        },
+        {
+          "asset": "assets/kendall/figure-5.webp",
+          "sha256": "0bafc67aa7da3c81a9895d1db503d98ce1f9f5eecadb3defc6eb82b81c43de82",
+          "matches_source": true
+        },
+        {
+          "asset": "assets/kendall/figure-6.webp",
+          "sha256": "1a0dd5b16a63ddf3a5e2b695dac690ba900a8729876b816dd2a563a9343b584c",
+          "matches_source": true
+        }
+      ]
+    },
+    {
+      "page": "cases/htce.html",
+      "case_id": "htce",
+      "paragraph_count": 4,
+      "tag_count": 3,
+      "gallery_count": 7,
+      "standalone": false,
+      "images": [
+        {
+          "asset": "assets/htce/figure-1.webp",
+          "sha256": "db3e881a3e53ef87e7320a40ad550b490c47c1572b66ddbe5f1a7021e7876b7b",
+          "matches_source": true
+        },
+        {
+          "asset": "assets/htce/figure-2.webp",
+          "sha256": "3131f58a6229e529f00cf061f184b7a1993cf8d977eee000e4a12bdbef9fd8e0",
+          "matches_source": true
+        },
+        {
+          "asset": "assets/htce/figure-3.webp",
+          "sha256": "9010c2641cf6038986857aa8485d9bba6add5035e879e00d9330ac5ef696165c",
+          "matches_source": true
+        },
+        {
+          "asset": "assets/htce/figure-4.webp",
+          "sha256": "787c15364fcd8fa5d2d3e3f74c5d90f5b216920a0de729aac5d5301dc6ca7c17",
+          "matches_source": true
+        },
+        {
+          "asset": "assets/htce/figure-5.webp",
+          "sha256": "858f0c8356290053dd9a01c2dcb6d39425f3d4d891cbbac4c220056c5590eb48",
+          "matches_source": true
+        },
+        {
+          "asset": "assets/htce/figure-6.webp",
+          "sha256": "71fbb7df3ca758304e30a3fc2db62e71837b35ab3d812e6b2ab4cd2324bfe5f5",
+          "matches_source": true
+        },
+        {
+          "asset": "assets/htce/figure-7.webp",
+          "sha256": "1c8fd87511f5cbac2df49137b1db9e8a3f050970b29479ce9d72c36ff8566638",
+          "matches_source": true
+        }
+      ]
+    },
+    {
+      "page": "cases/one-north.html",
+      "case_id": "one-north",
+      "paragraph_count": 4,
+      "tag_count": 3,
+      "gallery_count": 7,
+      "standalone": false,
+      "images": [
+        {
+          "asset": "assets/one-north/figure-3.webp",
+          "sha256": "35170c86f5e13e374da82135b6e196cff34fe05b77a7cabbac7edf523c23f405",
+          "matches_source": true
+        },
+        {
+          "asset": "assets/one-north/figure-4.webp",
+          "sha256": "2ad19b147492ae17a37c7b6248703c15a3a4a9897d76ade0a24fb4326f454c65",
+          "matches_source": true
+        },
+        {
+          "asset": "assets/one-north/figure-5.webp",
+          "sha256": "86e55481aad7845af21a81104afc9eb3415543ddf45a08a894cc8607d23c8e42",
+          "matches_source": true
+        },
+        {
+          "asset": "assets/one-north/figure-7.webp",
+          "sha256": "89bb13fa946608135b73e34c8b512721a0f5b07b471d3d4de78b3d32564580d3",
+          "matches_source": true
+        },
+        {
+          "asset": "assets/one-north/figure-1.webp",
+          "sha256": "5291df9715fa13c254cb23be5dc3c1b6ad9950001ab70b70df4c90a54a9052ba",
+          "matches_source": true
+        },
+        {
+          "asset": "assets/one-north/figure-2.webp",
+          "sha256": "149190084fd7a9d17938c540e016d26b674de596769583c8ae1498225d0e24ab",
+          "matches_source": true
+        },
+        {
+          "asset": "assets/one-north/figure-6.webp",
+          "sha256": "952a47e69488d05b46ffbb5cfb8a14f6a697857ea791511c506a34f3143ce814",
+          "matches_source": true
+        }
+      ]
+    },
+    {
+      "page": "cases/caojing.html",
+      "case_id": "caojing",
+      "paragraph_count": 4,
+      "tag_count": 3,
+      "gallery_count": 5,
+      "standalone": false,
+      "images": [
+        {
+          "asset": "assets/caojing/figure-1.webp",
+          "sha256": "6a33d83623b95b8f4cc97255eff673888e852b562ff306b32a44843d666197d3",
+          "matches_source": true
+        },
+        {
+          "asset": "assets/caojing/figure-3.webp",
+          "sha256": "c3a5b9260d62dc42c483f06bf1b3461adc0add46f583042820692eeb23a72000",
+          "matches_source": true
+        },
+        {
+          "asset": "assets/caojing/figure-4.webp",
+          "sha256": "3571110afe67e7dd167fb054e5351c80c7986c9f67498c35c1f9ce91ef7c1771",
+          "matches_source": true
+        },
+        {
+          "asset": "assets/caojing/figure-5.webp",
+          "sha256": "b5e966fbb0f04b232c1a374d3ec3e547a359ac53d0147aeb0f6037ce16fda9c2",
+          "matches_source": true
+        },
+        {
+          "asset": "assets/caojing/figure-2.webp",
+          "sha256": "efbe118a867b90bef7b97a797f9f31e333d408c96ae1b41f6363f6651c368c21",
+          "matches_source": true
+        }
+      ]
+    },
+    {
+      "page": "cases/xinfeng.html",
+      "case_id": "xinfeng",
+      "paragraph_count": 4,
+      "tag_count": 3,
+      "gallery_count": 3,
+      "standalone": false,
+      "images": [
+        {
+          "asset": "assets/xinfeng/figure-3.webp",
+          "sha256": "71317f5f54e23b5d5282c8518e19c8a7e5b5d3a761a4a9c2ebbf7a1ad5ccde4b",
+          "matches_source": true
+        },
+        {
+          "asset": "assets/xinfeng/figure-2.webp",
+          "sha256": "a31342bf4d30b56a13fb4804d94437f90a8980718ea55a8049116e4def352b84",
+          "matches_source": true
+        },
+        {
+          "asset": "assets/xinfeng/figure-1.webp",
+          "sha256": "7dbc8cf19dff76eab4bcf7f6bc363eb36e76c95752be99344dc626ab5c4f4374",
+          "matches_source": true
+        }
+      ]
+    },
+    {
+      "page": "cases/jianghai.html",
+      "case_id": "jianghai",
+      "paragraph_count": 4,
+      "tag_count": 3,
+      "gallery_count": 3,
+      "standalone": false,
+      "images": [
+        {
+          "asset": "assets/jianghai/figure-1.webp",
+          "sha256": "29a945b785a2c206e44b8939af0bbf893ec15d1470f82b85186a8ea6284282d8",
+          "matches_source": true
+        },
+        {
+          "asset": "assets/jianghai/figure-2.webp",
+          "sha256": "1a5652b84a895bed7636d3805b573fcbe88366368b8a7598f3e6fe651a3842ec",
+          "matches_source": true
+        },
+        {
+          "asset": "assets/jianghai/figure-3.webp",
+          "sha256": "8d020efc0754a96c6eb7aa76d6dfc3ac5fa0e99c75f5ce238cf7a585a06d909c",
+          "matches_source": true
+        }
+      ]
+    },
+    {
+      "page": "deliverables/taoxichuan-case-demo.html",
+      "case_id": "taoxichuan",
+      "paragraph_count": 4,
+      "tag_count": 3,
+      "gallery_count": 7,
+      "standalone": true,
+      "images": [
+        {
+          "asset": "assets/taoxichuan/figure-3.webp",
+          "sha256": "7a81b939482da50fed04bed02ca648da94682194fb67977a37515d3480a00f57",
+          "matches_source": true
+        },
+        {
+          "asset": "assets/taoxichuan/figure-4.webp",
+          "sha256": "deeb1fb2116e226eb2595871942eba023814c679fd082af1017c35cd8304708e",
+          "matches_source": true
+        },
+        {
+          "asset": "assets/taoxichuan/figure-2.webp",
+          "sha256": "b736b1efd20b94efcd006d715184b260bebcb510d31246f17951e16d6e5ba332",
+          "matches_source": true
+        },
+        {
+          "asset": "assets/taoxichuan/figure-6.webp",
+          "sha256": "4193386e0448a2074855dfee7adb59a6d3013887cc7969ebe96035c221fa88ca",
+          "matches_source": true
+        },
+        {
+          "asset": "assets/taoxichuan/figure-5.webp",
+          "sha256": "d17fb2581062735798a9cc97c7e4a665d3272a2ac835a4ec640cc9d64be2c07e",
+          "matches_source": true
+        },
+        {
+          "asset": "assets/taoxichuan/figure-7.webp",
+          "sha256": "3fa1ea6622f71287d422107923ddc4cbe315ff27a3ce4c80874faf63f6a7764c",
+          "matches_source": true
+        },
+        {
+          "asset": "assets/taoxichuan/figure-1.webp",
+          "sha256": "2900866f9a28a1302eb498662550efa2428d5d206875aafc0aaf4f8b9138b72b",
+          "matches_source": true
+        }
+      ]
+    }
+  ]
+}

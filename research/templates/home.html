@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23111'/%3E%3Ctext x='32' y='43' text-anchor='middle' font-family='Arial' font-size='36' fill='white'%3EH%3C/text%3E%3C/svg%3E">
+<meta name="description" content="HYL 城乡案例库：浏览城市与乡村项目的空间、运营和实践方法。">
+<title>城乡案例库 · HYL</title>
+<style>{{CSS}}</style>
+</head>
+<body id="top">
+<a class="skip" href="#projects">跳到项目列表</a>
+<header class="site-header wrap"><a class="brand" href="index.html" aria-label="HYL 案例库首页"><strong>HYL</strong><span>案例库</span></a><a class="header-link" href="#projects">浏览项目 <span aria-hidden="true">↘</span></a></header>
+<main class="wrap">
+  <section class="intro" aria-labelledby="title"><h1 id="title">城乡案例库</h1><p class="intro-copy">从空间到运营，寻找可借鉴的实践。</p></section>
+  <section id="projects" aria-label="案例项目" tabindex="-1">
+    <div class="toolbar">
+      <div class="filters" role="group" aria-label="按城乡类型筛选"><button type="button" data-filter="all" aria-pressed="true">全部 <span>{{COUNT}}</span></button><button type="button" data-filter="城市" aria-pressed="false">城市 <span>{{CITY_COUNT}}</span></button><button type="button" data-filter="乡村" aria-pressed="false">乡村 <span>{{RURAL_COUNT}}</span></button></div>
+      <div class="tools"><label class="search"><svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 4.5 4.5"/></svg><input type="search" id="search" autocomplete="off" placeholder="搜索项目、地点或标签" aria-label="搜索项目、地点或标签"></label><div class="view-switch" role="group" aria-label="项目排布方式"><button type="button" data-view="gallery" aria-pressed="true">图集</button><button type="button" data-view="mosaic" aria-pressed="false">拼贴</button></div></div>
+    </div>
+    <p class="result-count" id="result-count" role="status" aria-live="polite">{{COUNT}} 个项目</p>
+    <div class="case-grid" id="case-grid" data-view="gallery">{{CARDS}}</div>
+    <div class="empty" id="empty" hidden><h2>没有找到相符的项目</h2><p>换一个地点或特色标签试试。</p><button type="button" id="reset">查看全部项目</button></div>
+  </section>
+  <footer class="site-footer"><p>HYL 案例库 <span>·</span> {{COUNT}} 个项目 / {{PHOTO_COUNT}} 张资料图像</p><a href="#top">回到顶部 ↑</a><p class="source-note">图片性质、来源及许可见各项目页。</p></footer>
+</main>
+<script>{{JS}}</script>
+</body>
+</html>

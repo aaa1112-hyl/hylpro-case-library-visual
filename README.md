@@ -1,63 +1,53 @@
-# HYL 案例库 · 图阵版
+# HYL 案例库 · 深色图阵版
 
-独立维护的案例库视觉改版项目。原始案例资料来自 [aaa1112-hyl/hylpro-case-library](https://github.com/aaa1112-hyl/hylpro-case-library)。
+七个真实项目的独立案例库：深色入口、白色文字、圆角项目卡片，以及直角无边框的完整矩形项目图阵。原始资料来自私有仓库 `aaa1112-hyl/hylpro-case-library`；本仓库独立维护，不修改原库。
 
-本仓库用于保存本轮全部实质成果，并作为后续修改入口。当前完成 **7 个项目的文字与标签，以及陶溪川项目页样例**。
+## 查看页面
 
-## 本地维护入口
+- [案例库入口](index.html)：Hugo Gallery 三列结构，城乡筛选、项目/地点/标签搜索、图集/拼贴排布切换。
+- [陶溪川项目页](cases/taoxichuan.html)：完整矩形图阵、图片放大与来源、四段既定正文、深色特色卡片。
+- [陶溪川独立 HTML 样例](deliverables/taoxichuan-case-demo.html)：图片与样式内嵌，可单独下载离线查看。
+- [七案文字与标签](docs/project-copy.md)、[素材署名](docs/asset-credits.md)。
+- [设计参考提取与 Open Lovable 仓库](docs/design-reference-extraction.md)。
+- [当前进度与验证记录](docs/progress.md)。
 
-正式本地仓库：`C:\Users\HYL\Documents\Codex\Projects\019-城乡案例库\hylpro-case-library-visual`。
+GitHub 的代码页面不直接运行 HTML。完整站点可在下载仓库后打开 `index.html`；页面和图片均为本地资源，无需安装前端依赖。
 
-GitHub 私有仓库：[aaa1112-hyl/hylpro-case-library-visual](https://github.com/aaa1112-hyl/hylpro-case-library-visual)，主分支为 `main`。
+## 已选设计
 
-后续先在此本地仓库修改，完成与改动相称的检查，再提交并推送到 GitHub。上传源码不等于部署网站。
+| 层次 | 参考 | 落实方式 |
+| --- | --- | --- |
+| 入口 | Hugo Gallery | 桌面三列，圆角矩形图像，名称与标签常显，深色白字 |
+| 单页图库 | nanogallery2 Mosaic | 主图位于左上，完整矩形，直角、无边框、零间距；3/5/7 图版式 |
+| 卡片 | MosaicFolio | `#1c1c1c` 深灰底、`#f5f5f5` 文字、14px 圆角，大小卡片组合 |
 
-当前聊天的 `C:\Users\HYL\Documents\ChatGPT\案例库` 是指向上述正式仓库的目录联接，访问的是同一套文件。原临时工作目录 `C:\workspace\hylpro-case-library-visual` 已迁出；最初接收的 `Codextasktest` 成果目录仍保留，不作为日常编辑入口。
+本站以原生 HTML/CSS Grid/JavaScript 实现参考中的设计方式，不同时运行三套框架。公开参考源码的取样、固定 commit、许可与 SHA256 保存在 `research/reference-sources/`。Open Lovable 仅完成查找和资料下载，未安装或运行。
 
-## 直接查看
+## 内容与维护
 
-- [七案文字与标签](docs/project-copy.md)：GitHub 页面和手机上均可阅读的 Markdown。
-- [样式参考与推荐](docs/reference-research.md)：官方预览图、来源链接和采用建议。
-- [当前进度与下一步](docs/progress.md)。
-- [陶溪川 HTML 样页](index.html)：下载文件后用浏览器打开；图片已内嵌。GitHub 的代码页不会直接运行 HTML。
-- [完整参考报告 HTML](deliverables/case-library-reference-and-copy-20261022.html)：保留本轮选型报告与七案初稿的原始交付版本。
+七案共 28 段正文、21 个特色标签，沿用用户暂定稿。本轮使用 39 张原库图像，包括实景、历史记录和图纸；未选择 AI 意向图，原始快照里的 AI 标记保持不变。各图保留来源、作者、许可和转换说明。
 
-## 已完成与待完成
+正式本地仓库：`C:/Users/HYL/Documents/Codex/Projects/019-城乡案例库/hylpro-case-library-visual`。
 
-| 工作 | 状态 |
+当前聊天目录 `C:/Users/HYL/Documents/ChatGPT/案例库` 通过目录联接访问同一仓库。先本地修改和验证，再提交并推送 [GitHub 私有仓库](https://github.com/aaa1112-hyl/hylpro-case-library-visual)。源码推送不等于网站部署，本轮不改变在线站点或访问权限。
+
+| 修改入口 | 用途 |
 | --- | --- |
-| 7 案文案，28 段，21 个特色标签 | 暂定稿完成 |
-| 现成前端方案与官方参考图 | 已整理 |
-| 陶溪川矩形图阵项目页 | 已制作；7 张实景/历史图，标签、说明、放大查看 |
-| 九宫格首页与另外 6 个项目页 | 待制作 |
-| 手机/桌面浏览器完整验收 | 待完成 |
-| 可访问网站部署 | 尚未完成 |
-
-## 文件与修改入口
-
-| 路径 | 用途 |
-| --- | --- |
-| `research/case-copy-draft.json` | 七案正文与标签的编辑源 |
-| `research/source-cases.json` | 原库本轮读取的资料快照；保留来源索引 |
-| `research/case-copy-structured.json` | 带项目资料、来源和字数的导出数据 |
-| `research/build_demo.py` | 样页 HTML/CSS/JavaScript 模板与生成逻辑 |
-| `research/build_report.py` | 选型报告生成源码 |
-| `assets/taoxichuan/` | 样页使用的 7 张原库图片 |
-| `deliverables/` | 完整 HTML 交付文件及官方参考截图 |
-| `docs/` | 可在 GitHub 直接阅读的说明、文案、进度和署名 |
+| `research/case-copy-draft.json` | 七案正文与标签的唯一编辑源 |
+| `research/source-cases.json` | 原库资料快照及来源索引 |
+| `research/build_demo.py`、`research/templates/project.*` | 七案详情与独立样例 |
+| `research/build_home.py`、`research/templates/home.*` | 首页、筛选、搜索与卡片排布 |
+| `research/build_docs.py` | 同步可读文案与素材署名 |
+| `research/selected-assets.json` | 39 张选图与原文件校验摘要 |
+| `research/check_site.py` | 原文、图片、链接与运行依赖检查 |
 
 ## 本地生成
 
-需要 Python 3。生成过程只使用标准库，无需下载依赖：
+只需 Python 3，生成无需第三方依赖：
 
 ```sh
 python scripts/build.py
+python research/check_site.py
 ```
 
-生成 `index.html`、`deliverables/taoxichuan-case-demo.html`、选型报告及结构化导出。修改样页时优先编辑 `research/build_demo.py`；修改文字时优先编辑 `research/case-copy-draft.json`，再同步生成结果及可读文档。
-
-## 后续协作
-
-用户后续提出修改意见时，以本仓库最新版本为准进行修改和提交。原案例库保留为资料来源。默认保持私有，不自行修改仓库访问权限。网站部署单独记录，不把源码上传等同于网站已经上线。
-
-图片作者、来源和许可见 [素材署名](docs/asset-credits.md)。
+`deliverables/case-library-reference-and-copy-20261022.html` 保留最初选型报告，其推荐和待实施叙述属于当时记录；本轮最终选择与状态以本 README 和 `docs/progress.md` 为准。

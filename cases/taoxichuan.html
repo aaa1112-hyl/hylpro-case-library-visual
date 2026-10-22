@@ -1,0 +1,244 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%231c1c1c'/%3E%3Ctext x='16' y='23' text-anchor='middle' font-family='Arial' font-size='23' fill='%23f5f5f5'%3EH%3C/text%3E%3C/svg%3E">
+<meta name="description" content="陶溪川｜HYL 案例库">
+<title>陶溪川 · HYL 案例库</title>
+<style>/* Independent native CSS interpretation of nanogallery2 mosaic geometry and
+   MosaicFolio's content cards; no third-party runtime or source is included. */
+:root{color-scheme:dark;--paper:#111111;--card:#1c1c1c;--ink:#f5f5f5;--muted:#b2b2b2;--quiet:#858585;--line:#333333;--gap:0px}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:100px}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;-webkit-font-smoothing:antialiased}
+button,a,summary{-webkit-tap-highlight-color:transparent;touch-action:manipulation}
+button{font:inherit}a{color:inherit;text-decoration:none}
+a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid #fff;outline-offset:5px}
+::selection{color:#111;background:#e1e1e1}
+.wrap{width:calc(100% - 96px);max-width:1440px;margin-inline:auto}
+.skip-link{position:fixed;left:24px;top:-80px;z-index:100;background:#f5f5f5;color:#111;padding:12px 18px;border-radius:8px}.skip-link:focus{top:16px}
+.topbar{position:sticky;top:0;z-index:10;background:rgba(17,17,17,.96);border-bottom:1px solid #292929}
+.topbar-inner{min-height:82px;display:flex;align-items:center;justify-content:space-between;gap:24px}
+.brand{font-size:19px;font-weight:600;letter-spacing:.025em;white-space:nowrap}
+.topnav{display:flex;align-items:center;gap:30px;font-size:13px;color:var(--muted)}.topnav a:hover{color:var(--ink)}.topnav .back-link{color:var(--ink)}.back-link span{margin-left:7px}
+.intro{padding:44px 0 32px}.intro-meta{display:flex;justify-content:space-between;gap:20px;color:var(--muted);font-size:12px;line-height:1.6;letter-spacing:.035em;margin-bottom:24px}.meta-separator{padding:0 10px;color:var(--quiet)}
+.intro-main{display:flex;align-items:flex-end;justify-content:space-between;gap:28px}.name{min-width:0}h1{margin:0;font-size:clamp(34px,3.7vw,58px);line-height:1.25;font-weight:550;letter-spacing:-.025em;text-wrap:balance}.english{margin:13px 0 0;font-size:11px;line-height:1.5;letter-spacing:.14em;color:var(--quiet)}
+.tag-row{display:flex;flex-wrap:wrap;gap:8px;justify-content:flex-end;max-width:570px;padding-bottom:3px}.tag{display:flex;gap:12px;align-items:center;white-space:nowrap;background:var(--card);border-radius:14px;padding:12px 15px;font-size:12px;line-height:1.5;transition:background .2s}.tag:hover{background:#333}.tag span{color:var(--muted)}
+.mosaic{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));grid-template-rows:repeat(4,minmax(0,1fr));width:100%;aspect-ratio:1.9;gap:var(--gap);border:0;border-radius:0;overflow:hidden;background:#222}
+.mosaic-7{grid-template-areas:"a a a a b b" "a a a a b b" "a a a a c d" "e e f f g d"}
+.mosaic-5{grid-template-areas:"a a a a b b" "a a a a b b" "a a a a c c" "d d e e c c"}
+.mosaic-3{grid-template-areas:"a a a a b b" "a a a a b b" "a a a a c c" "a a a a c c"}
+.photo-1{grid-area:a}.photo-2{grid-area:b}.photo-3{grid-area:c}.photo-4{grid-area:d}.photo-5{grid-area:e}.photo-6{grid-area:f}.photo-7{grid-area:g}
+.photo{position:relative;min-width:0;min-height:0;margin:0;padding:0;border:0!important;border-radius:0!important;overflow:hidden;display:block;cursor:zoom-in;background:#242424;color:#fff;text-align:left}
+.photo img{display:block;width:100%;height:100%;object-fit:cover;transition:transform .4s ease}.photo.is-drawing img{object-fit:contain;background:#e8e8e8}.photo:hover img{transform:scale(1.025)}.photo.is-drawing:hover img{transform:none}.photo:focus-visible{outline:3px solid #fff;outline-offset:-3px;z-index:1}
+.photo-shade{position:absolute;inset:0;background:linear-gradient(transparent 65%,rgba(0,0,0,.56));pointer-events:none}.photo-label{position:absolute;left:14px;right:10px;bottom:14px;display:flex;align-items:center;gap:9px;font-size:10px;line-height:1.5;text-shadow:0 1px 5px #000}.photo-number{font-variant-numeric:tabular-nums;letter-spacing:.08em}.photo-nature{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.photo-1 .photo-label{left:24px;bottom:23px;font-size:12px}.photo-expand{position:absolute;top:12px;right:16px;line-height:1;font-size:22px;text-shadow:0 1px 5px #000;opacity:0;transition:opacity .2s}.photo:hover .photo-expand,.photo:focus-visible .photo-expand{opacity:1}
+.gallery-foot{padding:16px 0 24px;display:flex;justify-content:space-between;gap:20px;font-size:11px;color:var(--muted);line-height:1.5;border-bottom:1px solid var(--line)}.gallery-foot span span{margin-left:7px}
+.notes{padding:48px 0 40px}.overview{display:grid;grid-template-columns:1fr 2.2fr;gap:60px;align-items:start;margin-bottom:36px}.overview h2{margin:0;font-size:25px;font-weight:500;line-height:1.6;letter-spacing:-.01em}.case-paragraph{margin:0;font-size:15px;font-weight:400;line-height:2.05;color:#d1d1d1;overflow-wrap:break-word;text-align:justify}
+.features{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}.feature{background:var(--card);border:0;border-radius:14px;padding:27px 28px 31px;min-width:0;scroll-margin-top:110px;transition:background .2s}.feature-number{display:block;color:var(--quiet);font-size:12px;letter-spacing:.08em;font-variant-numeric:tabular-nums;margin-bottom:40px}.feature h3{margin:0 0 18px;font-size:22px;font-weight:500;line-height:1.5;letter-spacing:-.02em}.feature .case-paragraph{font-size:14px;line-height:2}.feature:target{background:#292929}.feature:focus-visible{outline:2px solid #fff;outline-offset:4px}
+.reference{padding-bottom:22px}.source-panel{border-top:1px solid var(--line);color:var(--muted);font-size:12px;line-height:1.85}.source-panel:last-child{border-bottom:1px solid var(--line)}.source-panel summary{list-style:none;display:flex;align-items:center;justify-content:space-between;gap:20px;cursor:pointer;color:#d2d2d2;padding:20px 0;user-select:none}.source-panel summary::-webkit-details-marker{display:none}.source-panel summary:after{content:"+";font-size:20px;line-height:1}.source-panel[open] summary:after{content:"−"}.source-content{padding:9px 0 27px}.source-content h2{font-size:14px;color:var(--ink);font-weight:500;margin:30px 0 13px}.source-content a,.viewer-bottom a{text-decoration:underline;text-decoration-color:#777;text-underline-offset:3px;overflow-wrap:anywhere}.source-content a:hover,.viewer-bottom a:hover{color:#fff}.facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px 32px;margin:0}.facts dt{color:var(--quiet);font-size:11px;margin-bottom:5px}.facts dd{margin:0;color:#d1d1d1;font-size:13px}.source-list{padding-left:22px;margin:0;max-width:1050px}.source-list li{padding-left:5px;margin:12px 0}.source-list li::marker{color:var(--quiet)}.source-list p{margin:3px 0 0;color:var(--quiet)}.image-source-list{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px 40px}.source-caption{display:flex;gap:13px;margin:0 0 10px;color:#d1d1d1}.source-caption span{color:var(--quiet);font-size:11px;flex-shrink:0}.image-metadata{margin:0;font-size:11px;line-height:1.85}.image-metadata div{display:grid;grid-template-columns:80px minmax(0,1fr);gap:12px}.image-metadata dt{color:var(--quiet)}.image-metadata dd{margin:0;overflow-wrap:anywhere}
+.project-nav{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;padding:22px 0 43px}.project-nav a{display:flex;flex-direction:column;align-items:flex-start;gap:10px;padding:21px 24px;border-radius:14px;background:var(--card);transition:background .2s}.project-nav a:hover{background:#292929}.project-nav a:last-child{align-items:flex-end;text-align:right}.nav-direction{font-size:11px;color:var(--quiet)}.nav-project-name{font-size:17px;line-height:1.5}.bottom{display:flex;justify-content:space-between;gap:20px;padding:24px 0 33px;border-top:1px solid var(--line);color:var(--quiet);font-size:11px;line-height:1.5}
+dialog{width:min(96vw,1600px);max-height:96dvh;padding:0;border:0;border-radius:0;background:#161616;color:var(--ink);overflow:auto;box-shadow:0 25px 100px #0008}dialog::backdrop{background:rgba(0,0,0,.94)}.viewer-top{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:12px 20px;color:var(--muted);font-size:12px;font-variant-numeric:tabular-nums;letter-spacing:.08em}.viewer-close{width:42px;height:42px;padding:0;border:0;border-radius:50%;font-size:28px;background:#292929;color:var(--ink);cursor:pointer}.viewer-stage{height:66dvh;max-height:900px;min-height:220px;position:relative;padding:0 64px;touch-action:pan-y pinch-zoom}.viewer-stage img{display:block;width:100%;height:100%;object-fit:contain;user-select:none;-webkit-user-drag:none}.viewer-arrow{position:absolute;top:50%;transform:translateY(-50%);width:44px;height:52px;padding:0;border:0;border-radius:8px;color:var(--ink);background:#292929;font-size:34px;cursor:pointer}.viewer-arrow:hover,.viewer-close:hover{background:#444}.viewer-prev{left:10px}.viewer-next{right:10px}.viewer-bottom{padding:20px 24px 24px;max-width:1200px}.viewer-bottom>p{margin:0 0 12px;font-size:14px;line-height:1.8}.viewer-bottom .image-metadata{color:var(--muted)}.viewer-bottom .viewer-hint{font-size:10px;color:var(--quiet);margin:12px 0 0}.no-js{font-size:12px;color:var(--muted)}
+@media(max-width:1180px){.intro-main{display:block}.tag-row{margin-top:22px;justify-content:flex-start;max-width:none}.overview{grid-template-columns:1fr 2fr;gap:36px}.feature{padding:24px 23px 28px}.feature h3{font-size:20px}.feature-number{margin-bottom:28px}.mosaic{aspect-ratio:1.75}}
+@media(max-width:800px){.wrap{width:calc(100% - 36px)}.topbar-inner{min-height:68px}.brand{font-size:16px}.topnav{gap:18px;font-size:12px}.topnav a:first-child{display:none}.intro{padding:31px 0 25px}.intro-meta{font-size:10px;margin-bottom:19px;gap:12px}.meta-separator{padding:0 5px}h1{font-size:clamp(30px,6.3vw,44px);letter-spacing:-.035em}.english{margin-top:11px;font-size:9px;letter-spacing:.12em}.tag-row{gap:6px;margin-top:21px}.tag{font-size:11px;padding:10px 12px;gap:8px;border-radius:12px}.mosaic{aspect-ratio:1.6}.photo-label{left:10px;bottom:10px;font-size:9px;gap:6px}.photo-1 .photo-label{left:16px;bottom:16px;font-size:11px}.photo-expand{display:none}.notes{padding:34px 0 30px}.overview{display:block;margin-bottom:26px}.overview h2{font-size:23px;margin-bottom:16px}.case-paragraph{font-size:14px}.features{grid-template-columns:1fr;gap:12px}.feature{padding:24px;border-radius:14px}.feature-number{margin-bottom:18px}.feature h3{font-size:21px;margin-bottom:13px}.feature .case-paragraph{font-size:14px}.facts{grid-template-columns:repeat(2,minmax(0,1fr));gap:23px}.image-source-list{grid-template-columns:1fr}.source-panel summary{padding:18px 0}.project-nav{gap:12px;padding:17px 0 30px}.project-nav a{padding:19px 18px}.nav-project-name{font-size:14px}.bottom{padding:22px 0 28px}.viewer-stage{height:60dvh;padding:0 8px}.viewer-arrow{top:auto;bottom:0;transform:none;width:40px;height:44px;opacity:.9;font-size:28px}.viewer-prev{left:14px}.viewer-next{right:14px}.viewer-bottom{padding:19px 16px 22px}.viewer-bottom>p{font-size:12px}.viewer-top{padding:10px 14px}.viewer-close{width:36px;height:36px}.viewer-bottom .viewer-hint{display:none}}
+@media(max-width:560px){.topnav a:nth-child(2){display:none}.topnav{font-size:11px}.intro-meta>span:last-child{text-align:right}.mosaic{grid-template-columns:repeat(4,minmax(0,1fr));grid-template-rows:repeat(6,minmax(0,1fr));aspect-ratio:4/6}.mosaic-7{grid-template-areas:"a a a a" "a a a a" "b b c c" "b b d d" "e e f f" "e e g g"}.mosaic-5{grid-template-rows:repeat(5,minmax(0,1fr));aspect-ratio:4/5;grid-template-areas:"a a a a" "a a a a" "b b c c" "d d e e" "d d e e"}.mosaic-3{grid-template-rows:repeat(3,minmax(0,1fr));aspect-ratio:4/3;grid-template-areas:"a a a a" "a a a a" "b b c c"}.photo-label{font-size:8px}.gallery-foot{font-size:10px;padding:13px 0 20px}.feature{padding:23px 22px 26px}.source-content{padding-top:5px}.image-metadata div{grid-template-columns:70px minmax(0,1fr);gap:8px}.viewer-stage{height:52dvh}.nav-project-name{font-size:13px}.project-nav a{padding:18px 15px}.nav-direction{font-size:10px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important}}
+@media print{body{background:#fff;color:#111}.topbar{position:static}.wrap{width:100%}.topnav,.tag-row,.gallery-foot,.reference,.project-nav,.bottom,dialog{display:none}.intro{padding-top:20px}.mosaic{aspect-ratio:1.9;print-color-adjust:exact}.photo{print-color-adjust:exact}.case-paragraph{color:#222}.feature{background:#eee;print-color-adjust:exact;break-inside:avoid}.features{gap:16px}.feature h3{color:#111}.overview{gap:30px}.feature-number,.english,.intro-meta{color:#555}}
+</style>
+</head>
+<body id="top" data-case="taoxichuan">
+<a class="skip-link" href="#notes">跳到项目内容</a>
+<header class="topbar"><div class="wrap topbar-inner">
+  <a class="brand" href="../index.html">HYL 案例库</a>
+  <nav class="topnav" aria-label="页面导航"><a href="#gallery">项目图集</a><a href="#notes">项目内容</a><a class="back-link" href="../index.html">返回案例库 <span aria-hidden="true">↗</span></a></nav>
+</div></header>
+<main class="wrap">
+  <section class="intro" aria-labelledby="project-title">
+    <div class="intro-meta"><span>01 / 07 <span class="meta-separator">·</span> 工业遗存</span><span>中国 · 江西景德镇</span></div>
+    <div class="intro-main"><div class="name"><h1 id="project-title">陶溪川</h1><p class="english">TAOXICHUAN</p></div><div class="tag-row" aria-label="项目特色标签"><a class="tag" href="#feature-1">工业遗产再用<span aria-hidden="true">↗</span></a><a class="tag" href="#feature-2">创作者孵化<span aria-hidden="true">↗</span></a><a class="tag" href="#feature-3">公共文化叙事<span aria-hidden="true">↗</span></a></div></div>
+  </section>
+  <section id="gallery" aria-label="陶溪川项目图集">
+    <div class="mosaic mosaic-7"><button type="button" class="photo photo-1"
+  data-index="0" data-nature="项目实景" data-source-number="3"
+  aria-label="放大图片 1：烟囱与旧厂房延续街区识别度。">
+  <img src="../assets/taoxichuan/figure-3.webp" alt="烟囱与旧厂房延续街区识别度。" width="1080" height="720" fetchpriority="high" decoding="async">
+  <span class="photo-shade" aria-hidden="true"></span>
+  <span class="photo-label"><span class="photo-number">01</span><span class="photo-nature">项目实景</span></span>
+  <span class="photo-expand" aria-hidden="true">↗</span>
+  <template class="photo-credit"><dl class="image-metadata"><div><dt>图像性质</dt><dd>项目实景</dd></div><div><dt>来源</dt><dd>用户提供资料</dd></div><div><dt>作者 / 署名</dt><dd>原资料未注明</dd></div><div><dt>许可</dt><dd>原资料未注明</dd></div></dl></template>
+</button>
+<button type="button" class="photo photo-2"
+  data-index="1" data-nature="项目实景" data-source-number="4"
+  aria-label="放大图片 2：户外活动与市集把创作交易带入公共空间。">
+  <img src="../assets/taoxichuan/figure-4.webp" alt="户外活动与市集把创作交易带入公共空间。" width="1080" height="720" loading="lazy" decoding="async">
+  <span class="photo-shade" aria-hidden="true"></span>
+  <span class="photo-label"><span class="photo-number">02</span><span class="photo-nature">项目实景</span></span>
+  <span class="photo-expand" aria-hidden="true">↗</span>
+  <template class="photo-credit"><dl class="image-metadata"><div><dt>图像性质</dt><dd>项目实景</dd></div><div><dt>来源</dt><dd>用户提供资料</dd></div><div><dt>作者 / 署名</dt><dd>原资料未注明</dd></div><div><dt>许可</dt><dd>原资料未注明</dd></div></dl></template>
+</button>
+<button type="button" class="photo photo-3"
+  data-index="2" data-nature="项目实景" data-source-number="2"
+  aria-label="放大图片 3：厂房内部结构与空间尺度，为新功能提供适配条件。">
+  <img src="../assets/taoxichuan/figure-2.webp" alt="厂房内部结构与空间尺度，为新功能提供适配条件。" width="840" height="585" loading="lazy" decoding="async">
+  <span class="photo-shade" aria-hidden="true"></span>
+  <span class="photo-label"><span class="photo-number">03</span><span class="photo-nature">项目实景</span></span>
+  <span class="photo-expand" aria-hidden="true">↗</span>
+  <template class="photo-credit"><dl class="image-metadata"><div><dt>图像性质</dt><dd>项目实景</dd></div><div><dt>来源</dt><dd>用户提供资料</dd></div><div><dt>作者 / 署名</dt><dd>原资料未注明</dd></div><div><dt>许可</dt><dd>原资料未注明</dd></div></dl></template>
+</button>
+<button type="button" class="photo photo-4"
+  data-index="3" data-nature="项目实景" data-source-number="6"
+  aria-label="放大图片 4：厂房界面、步行空间与小尺度经营共同构成街区日常。">
+  <img src="../assets/taoxichuan/figure-6.webp" alt="厂房界面、步行空间与小尺度经营共同构成街区日常。" width="640" height="853" loading="lazy" decoding="async">
+  <span class="photo-shade" aria-hidden="true"></span>
+  <span class="photo-label"><span class="photo-number">04</span><span class="photo-nature">项目实景</span></span>
+  <span class="photo-expand" aria-hidden="true">↗</span>
+  <template class="photo-credit"><dl class="image-metadata"><div><dt>图像性质</dt><dd>项目实景</dd></div><div><dt>来源</dt><dd>用户提供资料</dd></div><div><dt>作者 / 署名</dt><dd>原资料未注明</dd></div><div><dt>许可</dt><dd>原资料未注明</dd></div></dl></template>
+</button>
+<button type="button" class="photo photo-5"
+  data-index="4" data-nature="项目实景" data-source-number="5"
+  aria-label="放大图片 5：夜间市集呈现街区的另一种使用节奏。">
+  <img src="../assets/taoxichuan/figure-5.webp" alt="夜间市集呈现街区的另一种使用节奏。" width="1080" height="720" loading="lazy" decoding="async">
+  <span class="photo-shade" aria-hidden="true"></span>
+  <span class="photo-label"><span class="photo-number">05</span><span class="photo-nature">项目实景</span></span>
+  <span class="photo-expand" aria-hidden="true">↗</span>
+  <template class="photo-credit"><dl class="image-metadata"><div><dt>图像性质</dt><dd>项目实景</dd></div><div><dt>来源</dt><dd>用户提供资料</dd></div><div><dt>作者 / 署名</dt><dd>原资料未注明</dd></div><div><dt>许可</dt><dd>原资料未注明</dd></div></dl></template>
+</button>
+<button type="button" class="photo photo-6"
+  data-index="5" data-nature="公开档案实景 / 历史记录" data-source-number="7"
+  aria-label="放大图片 6：2024年的陶溪川：水面、烟囱与厂房共同构成工业遗存的空间层次。">
+  <img src="../assets/taoxichuan/figure-7.webp" alt="2024年的陶溪川：水面、烟囱与厂房共同构成工业遗存的空间层次。" width="4032" height="3024" loading="lazy" decoding="async">
+  <span class="photo-shade" aria-hidden="true"></span>
+  <span class="photo-label"><span class="photo-number">06</span><span class="photo-nature">公开档案实景 / 历史记录</span></span>
+  <span class="photo-expand" aria-hidden="true">↗</span>
+  <template class="photo-credit"><dl class="image-metadata"><div><dt>图像性质</dt><dd>公开档案实景 / 历史记录</dd></div><div><dt>来源</dt><dd><a href="https://commons.wikimedia.org/wiki/File:Taoxichuan_20241019.jpg" target="_blank" rel="noopener noreferrer">来自于公开平台</a></dd></div><div><dt>作者 / 署名</dt><dd>Simon Wade</dd></div><div><dt>许可</dt><dd><a href="https://creativecommons.org/licenses/by-sa/4.0" target="_blank" rel="noopener noreferrer">CC BY-SA 4.0</a></dd></div><div><dt>处理说明</dt><dd>等比缩小并转为WebP；保留内容，无生成补绘。</dd></div></dl></template>
+</button>
+<button type="button" class="photo photo-7"
+  data-index="6" data-nature="历史图像" data-source-number="1"
+  aria-label="放大图片 7：原厂区的存量环境，提示更新面对的真实起点。">
+  <img src="../assets/taoxichuan/figure-1.webp" alt="原厂区的存量环境，提示更新面对的真实起点。" width="1080" height="689" loading="lazy" decoding="async">
+  <span class="photo-shade" aria-hidden="true"></span>
+  <span class="photo-label"><span class="photo-number">07</span><span class="photo-nature">历史图像</span></span>
+  <span class="photo-expand" aria-hidden="true">↗</span>
+  <template class="photo-credit"><dl class="image-metadata"><div><dt>图像性质</dt><dd>历史图像</dd></div><div><dt>来源</dt><dd>用户提供资料</dd></div><div><dt>作者 / 署名</dt><dd>原资料未注明</dd></div><div><dt>许可</dt><dd>原资料未注明</dd></div></dl></template>
+</button></div>
+    <div class="gallery-foot"><span>07 张图像</span><span>点击查看完整图片 <span aria-hidden="true">↗</span></span></div>
+  </section>
+  <noscript><p class="no-js">如需放大图片，请启用浏览器 JavaScript。</p></noscript>
+  <section class="notes" id="notes" aria-labelledby="notes-title">
+    <div class="overview"><h2 id="notes-title">项目概况与背景</h2><p class="case-paragraph">陶溪川位于江西景德镇，以原宇宙瓷厂等工业遗存为基础，自2016年开始运营并持续分期更新。项目面对陶瓷产业转型留下的厂房与设施，将遗产保护、陶瓷创作、展览市集和城市生活结合。它的核心价值，是让旧厂区继续承载与陶瓷有关的生产和交流，为产业型街区更新提供观察样本。</p></div>
+    <div class="features"><article class="feature" id="feature-1" tabindex="-1">
+  <span class="feature-number">01</span>
+  <h3>工业遗产再用</h3>
+  <p class="case-paragraph">项目保留锯齿形厂房、烟囱、窑炉等生产遗存，利用原有跨度、高度和材料质感承接展陈与公共活动，使新用途与旧空间形成可辨识的关系。可借鉴的是先梳理生产流程和重要构件，再确定适宜植入的功能；保护的对象应包括空间尺度与工艺线索，不能只剩下作为商业背景的红砖外观。</p>
+</article><article class="feature" id="feature-2" tabindex="-1">
+  <span class="feature-number">02</span>
+  <h3>创作者孵化</h3>
+  <p class="case-paragraph">陶溪川通过市集、长期展销、线上渠道及智造工坊等载体，为创作者提供不同阶段的工作和市场接触机会，并配套入驻、退出与日常管理。可借鉴的是围绕制作、展示、交易和成长配置服务，降低个体独立经营的门槛。各载体提供多种发展选择，但不宜把它们写成人人必然经历的固定晋级链。</p>
+</article><article class="feature" id="feature-3" tabindex="-1">
+  <span class="feature-number">03</span>
+  <h3>公共文化叙事</h3>
+  <p class="case-paragraph">工业遗产展示把制瓷工具、生产流程与工人口述材料联系起来，使公众能够从建筑和设备读到地方产业与劳动记忆。可借鉴的是把文化解释嵌入具体空间：入口讲厂区背景，设备旁讲工序，展馆呈现人物故事。这样既形成由浅入深的阅读路径，也让工业遗产的独特性超出拍照景观和怀旧装饰。</p>
+</article></div>
+  </section>
+  <section class="reference" aria-label="项目资料与来源">
+    <details class="source-panel"><summary>项目事实与资料来源</summary><div class="source-content"><dl class="facts"><div><dt>项目类型</dt><dd>工业遗存更新 / 文创街区</dd></div><div><dt>所在地区</dt><dd>景德镇市珠山区</dd></div><div><dt>启动运营</dt><dd>2016 年，持续分期更新</dd></div><div><dt>核心资源</dt><dd>宇宙瓷厂等陶瓷工业遗存</dd></div><div><dt>实施协作</dt><dd>陶文旅体系与多支设计团队</dd></div><div><dt>研究尺度</dt><dd>街区与产业生态</dd></div></dl><h2>案例资料</h2><ol class="source-list"><li>用户材料：陶溪川工业遗存活化<p>多篇资料汇编，已按建筑、运营和分析内容重新组织。</p></li><li><a href="https://tucsu.tsinghua.edu.cn/info/1042/2130.htm" target="_blank" rel="noopener noreferrer">清华大学：张杰谈遗产保护传承引领城市更新</a><p>2023-11-09；设计者关于既有建筑再利用、空间和协作机制的论述。</p></li><li><a href="https://paper.people.com.cn/rmrb/images/2022-11/30/17/rmrb2022113017.pdf" target="_blank" rel="noopener noreferrer">人民日报：陶溪川的更新与陶瓷文化</a><p>2022-11-30；核对原宇宙瓷厂和 2016 年运营时点。</p></li><li><a href="https://jdz.gov.cn/zjcd/mljdz/sj/t932854.shtml" target="_blank" rel="noopener noreferrer">景德镇市政府：工业遗产的文旅新路</a><p>2023-11-24；旧厂房、隧道窑及工业记忆展示。</p></li><li><a href="https://chinajob.mohrss.gov.cn/h5/c/2022-10-25/363065.shtml" target="_blank" rel="noopener noreferrer">中国就业培训技术指导中心：陶溪川大学生创业孵化基地</a><p>2022-10-25；基地启用、运营载体与管理机制；不据累计服务数推算成功率。</p></li><li><a href="https://davidchipperfield.com/projects/cultural-district-jingdezhen" target="_blank" rel="noopener noreferrer">David Chipperfield Architects：Cultural District Jingdezhen</a><p>设计机构项目说明；二期空间组织及2021年完成的剧院、酒店；其他规划设施单独识别。</p></li></ol></div></details>
+    <details class="source-panel"><summary>逐图来源与许可</summary><div class="source-content"><p>本页未使用 AI 生成图像，图像性质以逐图标注为准。</p><ol class="image-source-list"><li id="image-source-1"><p class="source-caption"><span>01</span>烟囱与旧厂房延续街区识别度。</p><dl class="image-metadata"><div><dt>图像性质</dt><dd>项目实景</dd></div><div><dt>来源</dt><dd>用户提供资料</dd></div><div><dt>作者 / 署名</dt><dd>原资料未注明</dd></div><div><dt>许可</dt><dd>原资料未注明</dd></div></dl></li>
+<li id="image-source-2"><p class="source-caption"><span>02</span>户外活动与市集把创作交易带入公共空间。</p><dl class="image-metadata"><div><dt>图像性质</dt><dd>项目实景</dd></div><div><dt>来源</dt><dd>用户提供资料</dd></div><div><dt>作者 / 署名</dt><dd>原资料未注明</dd></div><div><dt>许可</dt><dd>原资料未注明</dd></div></dl></li>
+<li id="image-source-3"><p class="source-caption"><span>03</span>厂房内部结构与空间尺度，为新功能提供适配条件。</p><dl class="image-metadata"><div><dt>图像性质</dt><dd>项目实景</dd></div><div><dt>来源</dt><dd>用户提供资料</dd></div><div><dt>作者 / 署名</dt><dd>原资料未注明</dd></div><div><dt>许可</dt><dd>原资料未注明</dd></div></dl></li>
+<li id="image-source-4"><p class="source-caption"><span>04</span>厂房界面、步行空间与小尺度经营共同构成街区日常。</p><dl class="image-metadata"><div><dt>图像性质</dt><dd>项目实景</dd></div><div><dt>来源</dt><dd>用户提供资料</dd></div><div><dt>作者 / 署名</dt><dd>原资料未注明</dd></div><div><dt>许可</dt><dd>原资料未注明</dd></div></dl></li>
+<li id="image-source-5"><p class="source-caption"><span>05</span>夜间市集呈现街区的另一种使用节奏。</p><dl class="image-metadata"><div><dt>图像性质</dt><dd>项目实景</dd></div><div><dt>来源</dt><dd>用户提供资料</dd></div><div><dt>作者 / 署名</dt><dd>原资料未注明</dd></div><div><dt>许可</dt><dd>原资料未注明</dd></div></dl></li>
+<li id="image-source-6"><p class="source-caption"><span>06</span>2024年的陶溪川：水面、烟囱与厂房共同构成工业遗存的空间层次。</p><dl class="image-metadata"><div><dt>图像性质</dt><dd>公开档案实景 / 历史记录</dd></div><div><dt>来源</dt><dd><a href="https://commons.wikimedia.org/wiki/File:Taoxichuan_20241019.jpg" target="_blank" rel="noopener noreferrer">来自于公开平台</a></dd></div><div><dt>作者 / 署名</dt><dd>Simon Wade</dd></div><div><dt>许可</dt><dd><a href="https://creativecommons.org/licenses/by-sa/4.0" target="_blank" rel="noopener noreferrer">CC BY-SA 4.0</a></dd></div><div><dt>处理说明</dt><dd>等比缩小并转为WebP；保留内容，无生成补绘。</dd></div></dl></li>
+<li id="image-source-7"><p class="source-caption"><span>07</span>原厂区的存量环境，提示更新面对的真实起点。</p><dl class="image-metadata"><div><dt>图像性质</dt><dd>历史图像</dd></div><div><dt>来源</dt><dd>用户提供资料</dd></div><div><dt>作者 / 署名</dt><dd>原资料未注明</dd></div><div><dt>许可</dt><dd>原资料未注明</dd></div></dl></li></ol></div></details>
+  </section>
+  <nav class="project-nav" aria-label="上一项目和下一项目"><a href="jianghai.html"><span class="nav-direction">← 上一项目</span><span class="nav-project-name">南桥江海村</span></a><a href="kendall.html"><span class="nav-direction">下一项目 →</span><span class="nav-project-name">肯德尔创新区</span></a></nav>
+  <footer class="bottom"><a href="../index.html">HYL 案例库</a><a href="#top">回到顶部 ↑</a></footer>
+</main>
+<dialog id="viewer" aria-label="项目图片查看器" aria-describedby="viewer-caption">
+  <div class="viewer-top"><span id="viewer-count">01 / 07</span><button type="button" id="close-viewer" class="viewer-close" aria-label="关闭图片查看器" autofocus>×</button></div>
+  <div class="viewer-stage"><img id="viewer-image" alt=""><button type="button" id="prev-photo" class="viewer-arrow viewer-prev" aria-label="上一张图片">‹</button><button type="button" id="next-photo" class="viewer-arrow viewer-next" aria-label="下一张图片">›</button></div>
+  <div class="viewer-bottom"><p id="viewer-caption" aria-live="polite"></p><div id="viewer-credit"></div><p class="viewer-hint">← → 切换图片 · Esc 关闭</p></div>
+</dialog>
+<script>(() => {
+  'use strict';
+  const photos = [...document.querySelectorAll('.photo')];
+  const dialog = document.querySelector('#viewer');
+  const image = document.querySelector('#viewer-image');
+  const caption = document.querySelector('#viewer-caption');
+  const credit = document.querySelector('#viewer-credit');
+  const counter = document.querySelector('#viewer-count');
+  const stage = document.querySelector('.viewer-stage');
+  let current = 0;
+  let trigger = null;
+  let previousOverflow = '';
+  let touchStart = null;
+
+  function show(index) {
+    current = (index + photos.length) % photos.length;
+    const photo = photos[current];
+    const source = photo.querySelector('img');
+    image.src = source.src;
+    image.alt = source.alt;
+    caption.textContent = source.alt;
+    counter.textContent = `${String(current + 1).padStart(2, '0')} / ${String(photos.length).padStart(2, '0')}`;
+    credit.replaceChildren(photo.querySelector('.photo-credit').content.cloneNode(true));
+  }
+
+  function close() {
+    if (dialog.open) dialog.close();
+  }
+
+  photos.forEach((photo, index) => {
+    photo.addEventListener('click', () => {
+      trigger = photo;
+      show(index);
+      previousOverflow = document.body.style.overflow;
+      dialog.showModal();
+      document.body.style.overflow = 'hidden';
+      document.querySelector('#close-viewer').focus();
+    });
+  });
+  document.querySelector('#close-viewer').addEventListener('click', close);
+  document.querySelector('#prev-photo').addEventListener('click', () => show(current - 1));
+  document.querySelector('#next-photo').addEventListener('click', () => show(current + 1));
+  dialog.addEventListener('close', () => {
+    document.body.style.overflow = previousOverflow;
+    touchStart = null;
+    trigger?.focus({preventScroll: true});
+  });
+  dialog.addEventListener('click', event => {
+    if (event.target !== dialog) return;
+    const box = dialog.getBoundingClientRect();
+    if (event.clientX < box.left || event.clientX > box.right || event.clientY < box.top || event.clientY > box.bottom) close();
+  });
+  dialog.addEventListener('keydown', event => {
+    if (event.key === 'ArrowLeft' || event.key === 'ArrowRight') {
+      event.preventDefault();
+      show(current + (event.key === 'ArrowLeft' ? -1 : 1));
+    }
+    // Native dialog supplies Esc, focus trapping and inert background content.
+  });
+  stage.addEventListener('touchstart', event => {
+    touchStart = event.touches.length === 1
+      ? {x: event.touches[0].clientX, y: event.touches[0].clientY}
+      : null;
+  }, {passive: true});
+  stage.addEventListener('touchend', event => {
+    if (!touchStart || event.changedTouches.length !== 1 || event.touches.length) return;
+    const touch = event.changedTouches[0];
+    const dx = touch.clientX - touchStart.x;
+    const dy = touch.clientY - touchStart.y;
+    if (Math.abs(dx) > 55 && Math.abs(dx) > Math.abs(dy) * 1.3) show(current + (dx < 0 ? 1 : -1));
+    touchStart = null;
+  }, {passive: true});
+  stage.addEventListener('touchcancel', () => { touchStart = null; }, {passive: true});
+  document.querySelectorAll('.tag').forEach(tag => {
+    tag.addEventListener('click', () => {
+      const target = document.getElementById(tag.hash.slice(1));
+      if (target) target.focus({preventScroll: true});
+    });
+  });
+})();
+</script>
+</body>
+</html>
