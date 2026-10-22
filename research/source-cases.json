@@ -1,0 +1,3509 @@
+[
+  {
+    "id": "taoxichuan",
+    "name": "陶溪川",
+    "en": "TAOXICHUAN",
+    "category": "城市",
+    "location": "中国 · 江西景德镇",
+    "theme": "工业遗存",
+    "tags": [
+      "工业遗存",
+      "产业培育",
+      "公共空间"
+    ],
+    "title": "让老瓷厂，继续生产创造力。",
+    "summary": "保留工业空间的真实尺度，以创作、展览、市集和生活配套延续陶瓷产业。",
+    "facts": [
+      [
+        "项目类型",
+        "工业遗存更新 / 文创街区"
+      ],
+      [
+        "所在地区",
+        "景德镇市珠山区"
+      ],
+      [
+        "启动运营",
+        "2016 年，持续分期更新"
+      ],
+      [
+        "核心资源",
+        "宇宙瓷厂等陶瓷工业遗存"
+      ],
+      [
+        "实施协作",
+        "陶文旅体系与多支设计团队"
+      ],
+      [
+        "研究尺度",
+        "街区与产业生态"
+      ]
+    ],
+    "intro": "陶溪川面对的是工业遗存与陶瓷产业如何继续发生关系。厂房、窑炉、烟囱和道路肌理保留了工业生产留下的空间尺度；创作、展览、市集与公共活动则赋予这些空间新的使用方式。理解这一案例，应同时看建筑如何被再利用，也看创作者和公众如何重新进入这片厂区。",
+    "background": "原有工厂在产业转型后留下成片建筑和设施。若仅保留立面、改造成同质化商业，工业遗产容易失去与陶瓷生产的联系。更新面对的核心问题，是在保留真实场所的同时，为创作者提供可进入、可成长、可持续使用的空间。",
+    "strategies": [
+      {
+        "title": "保留尺度，而不只保留表皮",
+        "text": "旧厂房的大跨度、高空间和材料肌理成为展陈、工作室与公共活动的载体。窑砖等旧材料被再利用，新建筑与老建筑形成可辨识的对话。",
+        "source": 2
+      },
+      {
+        "title": "把生产与公共生活接起来",
+        "text": "市集、展览、教育和开放空间引入公众，工作室承接日常创作。步行空间与广场组织不同人群的交汇，避免把街区变成只有购物一条动线的场所。",
+        "source": 1
+      },
+      {
+        "title": "让空间随成长阶段转换",
+        "text": "材料中可以看到市集、工作室和其他创作载体面向不同使用情境。它们共同构成从短期展示交易到较长期创作经营的多层空间供给；不同载体之间是否存在固定的晋级关系，应以具体运营规则为准。",
+        "source": 1
+      }
+    ],
+    "operations": "陶溪川在 2016 年开始运营，其后持续推进不同片区与建筑的保护更新。设计者的公开论述强调，规划、设计、建造与运营并非一次完成，而是在共同价值取向下动态协调。这里的“完成”，更接近一种长期更新能力的建立。[2][3]",
+    "evidence": "空间改造、创作载体和运营安排有材料依据。创作者成长、游客消费与创作安静度之间的关系，需要分阶段观察；客流、创客数量和营收也应保留各自统计时点。",
+    "lessons": [
+      {
+        "title": "先确认产业，再安排空间",
+        "text": "有真实的陶瓷技能、供应链和创业需求，工作室与市场才有持续使用者。可借鉴的是降低生产门槛的组织方式，而不是复制红砖、烟囱和市集的外观。",
+        "source": 1
+      },
+      {
+        "title": "把孵化写进运营规则",
+        "text": "从试卖、驻留到独立经营，为不同成熟度的创作者提供不同空间；同时让成长后的品牌有退出与扩展路径，避免低成本空间被长期占满。",
+        "source": 1
+      },
+      {
+        "title": "为生产留出安静与时间",
+        "text": "开放街区并不意味着所有空间都要面对游客。公共动线、深处工作室、活动时段和长期租赁应协同设计。",
+        "source": 1
+      }
+    ],
+    "limits": "这种模式更适合仍有专业技能、创作者群体和产业链基础的地区。工业遗产本身并不会自动产生创意产业；若缺少持续使用者、运营组织和长期投入，更新容易停留在消费场景营造。",
+    "flow": [
+      "工业遗存再利用",
+      "多层创作空间供给",
+      "展示交易与公共活动",
+      "持续使用与运营协调"
+    ],
+    "gallery": [
+      {
+        "file": "image2.png",
+        "caption": "原厂区的存量环境，提示更新面对的真实起点。",
+        "kind": "历史图像",
+        "originLabel": "用户提供资料",
+        "asset": "assets/taoxichuan/figure-1.webp",
+        "size": [
+          1080,
+          689
+        ]
+      },
+      {
+        "file": "image13.png",
+        "caption": "厂房内部结构与空间尺度，为新功能提供适配条件。",
+        "kind": "项目实景",
+        "originLabel": "用户提供资料",
+        "asset": "assets/taoxichuan/figure-2.webp",
+        "size": [
+          840,
+          585
+        ]
+      },
+      {
+        "file": "image17.jpeg",
+        "caption": "烟囱与旧厂房延续街区识别度。",
+        "kind": "项目实景",
+        "originLabel": "用户提供资料",
+        "asset": "assets/taoxichuan/figure-3.webp",
+        "size": [
+          1080,
+          720
+        ]
+      },
+      {
+        "file": "image26.jpeg",
+        "caption": "户外活动与市集把创作交易带入公共空间。",
+        "kind": "项目实景",
+        "originLabel": "用户提供资料",
+        "asset": "assets/taoxichuan/figure-4.webp",
+        "size": [
+          1080,
+          720
+        ]
+      },
+      {
+        "file": "image30.jpeg",
+        "caption": "夜间市集呈现街区的另一种使用节奏。",
+        "kind": "项目实景",
+        "originLabel": "用户提供资料",
+        "asset": "assets/taoxichuan/figure-5.webp",
+        "size": [
+          1080,
+          720
+        ]
+      },
+      {
+        "file": "image24.jpeg",
+        "caption": "厂房界面、步行空间与小尺度经营共同构成街区日常。",
+        "kind": "项目实景",
+        "originLabel": "用户提供资料",
+        "asset": "assets/taoxichuan/figure-6.webp",
+        "size": [
+          640,
+          853
+        ]
+      },
+      {
+        "file": "taoxichuan-01.jpg",
+        "caption": "2024年的陶溪川：水面、烟囱与厂房共同构成工业遗存的空间层次。",
+        "kind": "公开档案实景 / 历史记录",
+        "credit": "Simon Wade",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Taoxichuan_20241019.jpg",
+        "sourceNativeSize": [
+          4032,
+          3024
+        ],
+        "modification": "等比缩小并转为WebP；保留内容，无生成补绘。",
+        "originLabel": "来自于公开平台",
+        "asset": "assets/taoxichuan/figure-7.webp",
+        "size": [
+          4032,
+          3024
+        ]
+      },
+      {
+        "file": "taoxichuan-02.jpg",
+        "caption": "保留标语的烟囱细部，摄于2024年；用于阅读历史构件，不代表当前活动安排。",
+        "kind": "公开档案实景 / 历史记录",
+        "credit": "Simon Wade",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Taoxichuan_chimney_20241019_1.jpg",
+        "sourceNativeSize": [
+          4284,
+          5712
+        ],
+        "modification": "等比缩小并转为WebP；保留内容，无生成补绘。",
+        "originLabel": "来自于公开平台",
+        "asset": "assets/taoxichuan/figure-8.webp",
+        "size": [
+          1920,
+          2560
+        ]
+      },
+      {
+        "file": "taoxichuan-03.jpg",
+        "caption": "2024年厂房入口与砖墙记录，保留历史材料及建筑尺度。",
+        "kind": "公开档案实景 / 历史记录",
+        "credit": "Simon Wade",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Taoxichuan_factory_20241019.jpg",
+        "sourceNativeSize": [
+          5712,
+          4284
+        ],
+        "modification": "等比缩小并转为WebP；保留内容，无生成补绘。",
+        "originLabel": "来自于公开平台",
+        "asset": "assets/taoxichuan/figure-9.webp",
+        "size": [
+          5712,
+          4284
+        ]
+      },
+      {
+        "file": "taoxichuan-taoxichuan-03.jpg",
+        "caption": "烟囱、步行路径与新旧建筑交接（2024年档案）",
+        "kind": "公开影像档案",
+        "originLabel": "来自于公开平台",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Taoxichuan_chimney_20241019_2.jpg",
+        "credit": "Simon Wade",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sourceNativeSize": [
+          4284,
+          5712
+        ],
+        "modification": "按收录图等比转换为WebP；未裁切。",
+        "study": 1,
+        "asset": "assets/taoxichuan/figure-10.webp",
+        "size": [
+          1920,
+          2560
+        ]
+      },
+      {
+        "file": "taoxichuan-taoxichuan-04.jpg",
+        "caption": "厂房入口与砖墙细部（2024年档案）",
+        "kind": "公开影像档案",
+        "originLabel": "来自于公开平台",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Taoxichuan_factory.jpg",
+        "credit": "Simon Wade",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sourceNativeSize": [
+          4284,
+          5712
+        ],
+        "modification": "按收录图等比转换为WebP；未裁切。",
+        "asset": "assets/taoxichuan/figure-11.webp",
+        "size": [
+          1920,
+          2560
+        ]
+      },
+      {
+        "file": "taoxichuan-studio.png",
+        "caption": "工业厂房中的陶艺生产与教学空间；为主题解读而创作，不代表该项目实际空间",
+        "kind": "AI空间意向",
+        "originLabel": "意向图",
+        "generated": true,
+        "credit": "本项目 imagegen 生成",
+        "license": "本项目生成资产",
+        "study": 2,
+        "asset": "assets/taoxichuan/figure-12.webp",
+        "size": [
+          1672,
+          941
+        ]
+      },
+      {
+        "file": "taoxichuan-heritage.png",
+        "caption": "窑炉遗存与展览参观路径的组合；为主题解读而创作，不代表该项目实际空间",
+        "kind": "AI空间意向",
+        "originLabel": "意向图",
+        "generated": true,
+        "credit": "本项目 imagegen 生成",
+        "license": "本项目生成资产",
+        "study": 3,
+        "asset": "assets/taoxichuan/figure-13.webp",
+        "size": [
+          1672,
+          941
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "用户材料：陶溪川工业遗存活化",
+        "url": "",
+        "note": "多篇资料汇编，已按建筑、运营和分析内容重新组织。",
+        "id": "taoxichuan-source-1"
+      },
+      {
+        "title": "清华大学：张杰谈遗产保护传承引领城市更新",
+        "url": "https://tucsu.tsinghua.edu.cn/info/1042/2130.htm",
+        "note": "2023-11-09；设计者关于既有建筑再利用、空间和协作机制的论述。",
+        "id": "taoxichuan-source-2"
+      },
+      {
+        "title": "人民日报：陶溪川的更新与陶瓷文化",
+        "url": "https://paper.people.com.cn/rmrb/images/2022-11/30/17/rmrb2022113017.pdf",
+        "note": "2022-11-30；核对原宇宙瓷厂和 2016 年运营时点。",
+        "id": "taoxichuan-source-3"
+      },
+      {
+        "id": 4,
+        "title": "景德镇市政府：工业遗产的文旅新路",
+        "url": "https://jdz.gov.cn/zjcd/mljdz/sj/t932854.shtml",
+        "note": "2023-11-24；旧厂房、隧道窑及工业记忆展示。"
+      },
+      {
+        "id": 5,
+        "title": "中国就业培训技术指导中心：陶溪川大学生创业孵化基地",
+        "url": "https://chinajob.mohrss.gov.cn/h5/c/2022-10-25/363065.shtml",
+        "note": "2022-10-25；基地启用、运营载体与管理机制；不据累计服务数推算成功率。"
+      },
+      {
+        "id": 6,
+        "title": "David Chipperfield Architects：Cultural District Jingdezhen",
+        "url": "https://davidchipperfield.com/projects/cultural-district-jingdezhen",
+        "note": "设计机构项目说明；二期空间组织及2021年完成的剧院、酒店；其他规划设施单独识别。"
+      }
+    ],
+    "updated": "2026-09-27",
+    "heroKind": "概念示意，非项目原始效果图",
+    "deepDive": [
+      {
+        "title": "从陶瓷生产线，读懂遗产的价值",
+        "paragraphs": [
+          {
+            "text": "陶溪川一期以原宇宙瓷厂为基础。景德镇市政府在2023年的介绍中提到，园区保留了锯齿形厂房、烟囱、窑炉及墙面标语；陶溪川美术馆所在空间还保留了长约81米的隧道窑。这些构件并非彼此孤立的装饰，它们曾经共同服务于生产。理解项目，首先应把厂房、运输路径和设备放回制瓷过程，而不是只辨认红砖立面是否漂亮。[4]",
+            "kind": "资料解读"
+          },
+          {
+            "text": "从更新方法看，工业遗产的价值至少有三个层次：建筑的跨度、采光和尺度，为展览与公共活动提供条件；窑炉、烟囱与设备，解释原有工艺；劳动者的经历，则把物质遗存连接到地方社会。三者同时存在，公众才能理解这个地方为什么与普通商业街不同。新项目可以借鉴这种阅读方式，但不能只购买几件旧机器，便把没有生产联系的空间包装成工业遗产。",
+            "kind": "案例分析"
+          },
+          {
+            "text": "因此，前期调查值得形成两张相互对应的图：一张记录历史生产流程及重要节点，另一张记录现有结构、消防、设备和可进入范围。需要保留的对象，应同时考虑其历史意义和使用条件。对于难以承担新荷载、必须封闭保护的设施，可以通过视线、展陈或导览让人理解，而不必强行改成可经营面积。保护对象被看见，与保护对象被占用，是两种不同的设计选择。",
+            "kind": "案例分析"
+          }
+        ]
+      },
+      {
+        "title": "让创作者留下来，需要生产与销售两端",
+        "paragraphs": [
+          {
+            "text": "中国就业培训技术指导中心2022年介绍的陶溪川大学生创业孵化基地，启用于2016年，由景德镇陶邑文化发展有限公司运营。公开材料列出市集、邑空间商城、线上商城、直播基地和智造工坊等载体，同时提到入驻、退出、日常管理和晋升机制。它提供的是一套持续管理的创业支持，而不仅是免费摆摊的场地。[5]",
+            "kind": "资料解读"
+          },
+          {
+            "text": "这条证据补充了对一期运营的理解：陶瓷创作需要工作空间，也需要试探市场的机会。市集能让创作者观察顾客反应，长期展示空间能容纳相对稳定的产品，线上渠道则延长了接触消费者的时间。不过，存在多个载体与管理制度，并不等于所有摊主都会按同一顺序晋级，更不能据此推定创业成功率。比较研究应把“有哪些服务”与“哪些人因此获得成长”分开核对。",
+            "kind": "案例分析"
+          },
+          {
+            "text": "对其他产业更新项目，更可操作的借鉴是绘制创作者的一次完整工作流程：在哪里获得材料、制作样品、使用设备、存放产品、接待客户和完成发货；哪一步必须由个人承担，哪一步适合共享。若只解决展销，制作环节被不断推往更远的地方，街区可能逐渐保留消费形象而失去生产联系。反之，只有工作室而缺少市场接触，也未必能支持长期经营。",
+            "kind": "案例分析"
+          }
+        ]
+      },
+      {
+        "title": "把公共记忆做成可以阅读的内容",
+        "paragraphs": [
+          {
+            "text": "市政府的同一份2023年资料还介绍了工业遗产博物馆对制瓷工具、生产流程和工人口述材料的展示。与单纯陈列建筑照片相比，这些内容为公众提供了理解旧厂的入口：曾经在这里工作的人、具体工序以及厂区与城市生活的关系，都可以成为空间叙事的一部分。这里的历史展示和当下的创作活动，共同构成了项目的文化内容。[4]",
+            "kind": "资料解读"
+          },
+          {
+            "text": "从策展角度看，历史信息不必全部放进一个独立展厅。进入街区时，可以先认识厂区整体；靠近设备时，再解释其功能；走进展馆后，进一步阅读技术和人物故事。这样由浅入深的层次，既照顾偶然经过的游客，也容纳愿意深入了解的人。重要的是为每一层内容选择合适的媒介，而不是把长篇说明全部印在墙面上，让公共空间变成难以阅读的资料堆。",
+            "kind": "案例分析"
+          },
+          {
+            "text": "可迁移的工作方法，是在设计阶段同步编制“空间—内容—维护责任”清单。某段墙面为什么保留，谁能确认其历史；某件工具是否允许触摸，谁负责修复；某个展陈多久更新，由谁审核。这样，文化表达才不依赖开业时的一次布展。劳动者和地方居民也不应只作为故事中的人物出现，他们提供的记忆应被准确记录、说明出处，并与项目后续的解释体系保持联系。",
+            "kind": "案例分析"
+          }
+        ]
+      },
+      {
+        "title": "二期扩展，增加的是另一组城市功能",
+        "paragraphs": [
+          {
+            "text": "David Chipperfield Architects的项目介绍明确区分了先期更新和其参与的东侧文化片区：二期将既有工业建筑与新的文化设施结合，以南北向步行轴及平行街道组织场地；剧院和酒店于2021年完成。音乐学院在该项目页面中仍以规划内容描述，不能与已完成设施合并计算。这一阶段使陶溪川从厂区活化，进一步进入文化设施与城市片区的组织问题。[6]",
+            "kind": "资料解读"
+          },
+          {
+            "text": "两个阶段的差异值得保留。一期主要讨论如何让旧厂房继续被使用，二期则要回答较大体量的新功能怎样进入既有城市：观众从哪里到达，散场人流如何疏解，酒店后勤是否干扰步行空间，日常居民能否在没有演出时使用公共区域。新增标志性建筑只是其中一环。若把项目概括成“旧厂房加剧院”，反而会忽略公共路径和分期建设在整体组织中的作用。",
+            "kind": "案例分析"
+          },
+          {
+            "text": "对类似项目，扩建应从既有运营中识别缺口，而不宜把更大体量本身当成进步。需要先判断原有活动是否受到空间限制，新增功能能否形成错时使用，维护成本是否与稳定需求匹配。可以先建设连接路径和必要的公共设施，再根据实际使用推进后续建筑。这样的分期思路，比一次性复制全部文化业态更适合资源条件不同的地方。",
+            "kind": "案例分析"
+          }
+        ]
+      },
+      {
+        "title": "游客、创作者与居民，使用的是同一片街区",
+        "paragraphs": [
+          {
+            "text": "陶溪川的多种功能意味着不同人群的时间表并不相同。游客可能在周末和节庆集中到访，创作者需要日常工作，商业经营依赖配送、仓储与清洁，周边居民则在意通行便利和环境秩序。这是根据功能组合提出的使用分析，并非对现场冲突频次的统计。项目是否宜人，往往取决于这些日常关系是否被妥善安排，而不只取决于活动高峰时的人气。",
+            "kind": "案例分析"
+          },
+          {
+            "text": "设计上可以把人流密集的展销界面与相对安静的创作空间分层组织，提前安排装卸时段、垃圾暂存和设备维护通道；对必须穿越公共区域的后勤，明确路线与时间。经营上则需要区分临时活动许可、长期入驻和公共空间使用，避免市集摊位无限扩张，挤占消防、休息和无障碍通道。这些并非要求陶溪川已经采用了某一套具体规则，而是由其空间组合推导出的运营检查项。",
+            "kind": "案例分析"
+          },
+          {
+            "text": "用于实地调研时，可以选择工作日早晨、周末下午和晚间三个时段，重复走同一路线，记录哪些空间有人停留、哪些位置承担配送、哪些入口关闭。相同空间在不同时段的差异，比单次航拍更能说明运营状态。还可以分别访谈短期摊主、长期入驻者和附近居民，检查三类人的体验是否一致，避免把游客的满意直接当成创作者和居民的满意。",
+            "kind": "案例分析"
+          }
+        ]
+      },
+      {
+        "title": "从活动热度，进一步观察产业延续",
+        "paragraphs": [
+          {
+            "text": "公开宣传往往容易呈现客流、活动数量和聚集人数，但这些数字各自回答不同问题。客流描述到访规模，摊主数量描述参与规模，企业留存与经营改善才接近产业持续性。陶溪川拥有创业服务和文化展示等多重功能，因此评估时应采用并列的观察维度，而不是用一个总人次代表全部成效。本案例不据公开热度推算租金收益、企业利润或居民收入。",
+            "kind": "案例分析"
+          },
+          {
+            "text": "对于创业支持，可以记录服务覆盖了哪些阶段、共享设备是否可用、入驻者是否持续经营；对于遗产保护，可以检查重要构件的维护状态、历史信息是否准确；对于城市公共性，可以观察非消费性停留、免费活动和普通居民的日常使用。即使暂时不能获得完整经营数据，这些可直接调查的事项，也能让评估比“很有活力”更加具体，并为后续补充资料保留位置。",
+            "kind": "案例分析"
+          },
+          {
+            "text": "迁移到其他地区时，最先核对的不是可复制多少平方米，而是当地是否存在仍在工作的产业群体、相应的技能和供应链，以及能够长期承担协调工作的主体。陶溪川与景德镇陶瓷传统之间的关系具有地方性。另一座城市可以学习保护、服务与展示的组织方式，却需要重新寻找自己的生产基础；没有这一步，形似的红砖街区也可能缺少持续更新内容的人。",
+            "kind": "案例分析"
+          }
+        ]
+      },
+      {
+        "title": "建议的现场阅读顺序",
+        "paragraphs": [
+          {
+            "text": "第一次到访陶溪川，可以先沿旧厂房和烟囱观察厂区尺度，再进入遗产展示空间理解工艺，随后比较市集、长期展示和创作空间的差异，最后到二期观察新建筑与公共路径的连接。这个顺序有助于把“看见什么”与“为什么这样组织”联系起来。拍摄记录也应包括入口、后勤、设备和普通工作时段，而不只选择游客最多、灯光最好的画面。",
+            "kind": "案例分析"
+          },
+          {
+            "text": "进一步研究时，可围绕三个问题访谈：对创作者，哪些服务最难被个人独立承担；对运营者，保护维护与经营活动如何协调；对居民，更新之后日常使用发生了什么变化。不同对象的回答可能并不一致，这种差异本身就是案例的一部分。把访谈与公开制度、现场路线相互对照，能够形成比单纯罗列业态更有解释力的资料，也能帮助其他项目识别真正需要先行投入的环节。",
+            "kind": "案例分析"
+          }
+        ]
+      }
+    ],
+    "readingStats": {
+      "characters": 4050,
+      "minutes": 10
+    }
+  },
+  {
+    "id": "kendall",
+    "name": "肯德尔创新区",
+    "en": "KENDALL SQUARE",
+    "category": "城市",
+    "location": "美国 · 马萨诸塞州剑桥",
+    "theme": "创新城区",
+    "tags": [
+      "创新城区",
+      "产城融合",
+      "公共空间"
+    ],
+    "title": "创新需要密度，也需要相遇。",
+    "summary": "把高校、研发、创业与城市生活织入街区，让知识网络拥有可步行的公共界面。",
+    "facts": [
+      [
+        "项目类型",
+        "持续演进的城市创新片区"
+      ],
+      [
+        "所在地区",
+        "剑桥市，MIT 周边"
+      ],
+      [
+        "重要规划",
+        "K2C2 研究，2011—2012 年"
+      ],
+      [
+        "规划成果",
+        "2013 年最终报告"
+      ],
+      [
+        "参与主体",
+        "市政府、高校、企业与社区"
+      ],
+      [
+        "研究尺度",
+        "街区网络 / 公共界面"
+      ]
+    ],
+    "intro": "肯德尔广场是围绕 MIT、科研机构和企业长期演化形成的城市创新片区。它的研究价值在于知识机构、街道、公共空间、商业和交通怎样逐步形成一套城市网络。核心问题是，高度集聚的研发活动如何与一个可步行、可停留、可被不同人群使用的城区共存。",
+    "background": "剑桥市的规划研究指出，片区曾有规模可观的日间工作人群，却缺少明确的中心和完整的城市生活体验。创新要素集聚与街区公共性之间并不天然一致：大地块、单一办公功能及道路割裂，都可能减少街道层面的相遇。",
+    "strategies": [
+      {
+        "title": "从孤立地块转向街区网络",
+        "text": "规划研究把肯德尔、中央广场及 Main Street 沿线联系起来考察，强调连接、混合功能与更活跃的街道环境。片区应以连续公共网络理解，不能仅比较几栋标志性建筑。",
+        "source": 2
+      },
+      {
+        "title": "让首层成为城市界面",
+        "text": "零售、餐饮、开放活动和公共空间，使研发办公建筑与行人发生关系。将“到楼里工作”的通勤路径延伸为可以停留、交谈和使用的街区。",
+        "source": 3
+      },
+      {
+        "title": "在增长与公共性之间持续协调",
+        "text": "随着研发机构和企业集聚，办公、住房和商业成本也可能上升。肯德尔的规划讨论因此不仅涉及产业空间，也涉及住房、交通、公共空间和创新型小企业的进入条件。",
+        "source": 2
+      }
+    ],
+    "operations": "2011—2012 年，剑桥市开展 K2C2 综合规划研究；2013 年形成最终报告。政府、居民、产权主体和机构参与讨论，后续分区调整与具体地块开发逐步推进。MIT 东校区相关更新只是片区演变的一部分，并不代表整个肯德尔的建设范围。[2][3][4]",
+    "evidence": "公共空间、混合功能和街区连接是可观察的规划与建设动作。知识交流、创新产出和住房可负担性的变化，还需要长期数据与多主体观察；单个地块的指标也不能代表整个创新区。",
+    "lessons": [
+      {
+        "title": "锚定真实知识源",
+        "text": "大学和研发机构提供持续的知识与人才来源。应先识别已有网络，再通过空间缩短它们的联系距离。",
+        "source": 1
+      },
+      {
+        "title": "用公共界面连接组织",
+        "text": "明确首层对外功能、步行连续性和共享节点，比仅追求建筑密度更直接地影响日常接触。",
+        "source": 1
+      },
+      {
+        "title": "把可负担性作为长期问题",
+        "text": "企业集聚可能推高成本。初创空间、住房与交通应进入持续治理，不能被当作建成后自然解决的配套。",
+        "source": 1
+      }
+    ],
+    "limits": "依赖高水平知识源、成熟资本与服务网络、较强公共交通及长期协商治理。小城市或单一园区可学习连接机制，但不宜直接复制其密度和估值逻辑。",
+    "flow": [
+      "知识机构集聚",
+      "街区连接",
+      "公共界面与混合功能",
+      "长期治理与平衡"
+    ],
+    "gallery": [
+      {
+        "file": "image21.jpeg",
+        "caption": "肯德尔与查尔斯河周边城市环境。",
+        "kind": "项目实景",
+        "originLabel": "用户提供资料",
+        "asset": "assets/kendall/figure-1.webp",
+        "size": [
+          1080,
+          703
+        ]
+      },
+      {
+        "file": "image15.jpeg",
+        "caption": "材料中的零售与开放空间分析，用于观察街区界面。",
+        "kind": "研究图解",
+        "originLabel": "用户提供资料",
+        "asset": "assets/kendall/figure-2.webp",
+        "size": [
+          1080,
+          412
+        ]
+      },
+      {
+        "file": "image17.jpeg",
+        "caption": "混合功能的空间分布，图中范围与原材料一致。",
+        "kind": "研究图解",
+        "originLabel": "用户提供资料",
+        "asset": "assets/kendall/figure-3.webp",
+        "size": [
+          1080,
+          709
+        ]
+      },
+      {
+        "file": "image20.jpeg",
+        "caption": "街道层面的停留与公共活动场景。",
+        "kind": "项目实景",
+        "originLabel": "用户提供资料",
+        "asset": "assets/kendall/figure-4.webp",
+        "size": [
+          1080,
+          345
+        ]
+      },
+      {
+        "file": "image18.jpeg",
+        "caption": "建筑与公共空间的复合关系分析。",
+        "kind": "研究图解",
+        "originLabel": "用户提供资料",
+        "asset": "assets/kendall/figure-5.webp",
+        "size": [
+          1080,
+          585
+        ]
+      },
+      {
+        "file": "image13.jpeg",
+        "caption": "片区不同发展阶段的图像比较。",
+        "kind": "历史图像",
+        "originLabel": "用户提供资料",
+        "asset": "assets/kendall/figure-6.webp",
+        "size": [
+          1080,
+          717
+        ]
+      },
+      {
+        "file": "kendall-04.jpg",
+        "caption": "2020年肯德尔广场周边街道与建筑界面，展示不同建筑尺度的并置。",
+        "kind": "公开档案实景 / 历史记录",
+        "credit": "M2545",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:2020_Kendall_Square_Cambridge_Massachusetts.jpg",
+        "sourceNativeSize": [
+          4032,
+          3024
+        ],
+        "modification": "等比缩小并转为WebP；保留内容，无生成补绘。",
+        "originLabel": "来自于公开平台",
+        "asset": "assets/kendall/figure-7.webp",
+        "size": [
+          1920,
+          1440
+        ]
+      },
+      {
+        "file": "kendall-05.jpg",
+        "caption": "肯德尔广场社区滑冰活动记录：公共空间中的季节性使用。",
+        "kind": "公开档案实景 / 历史记录",
+        "credit": "Daderot",
+        "license": "CC0",
+        "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Community_Ice_Skating_at_Kendall_Square_-_Cambridge,_MA_-_DSC05545.JPG",
+        "sourceNativeSize": [
+          5472,
+          3648
+        ],
+        "modification": "等比缩小并转为WebP；保留内容，无生成补绘。",
+        "originLabel": "来自于公开平台",
+        "asset": "assets/kendall/figure-8.webp",
+        "size": [
+          1920,
+          1280
+        ]
+      },
+      {
+        "file": "kendall-06.jpg",
+        "caption": "肯德尔广场及周边城市肌理的历史航拍，展示片区与周边街道的关系。",
+        "kind": "公开档案实景 / 历史记录",
+        "credit": "Nick Allen",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kendall_Square_aerial.JPG",
+        "sourceNativeSize": [
+          6000,
+          4000
+        ],
+        "modification": "等比缩小并转为WebP；保留内容，无生成补绘。",
+        "originLabel": "来自于公开平台",
+        "asset": "assets/kendall/figure-9.webp",
+        "size": [
+          1920,
+          1280
+        ]
+      },
+      {
+        "file": "kendall-kendall-square-04.jpg",
+        "caption": "Main Street新旧建筑并置（2025年档案）",
+        "kind": "公开影像档案",
+        "originLabel": "来自于公开平台",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:238_Main_Street_-_Cambridge_(54960943775).jpg",
+        "credit": "ajay_suresh",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "sourceNativeSize": [
+          5783,
+          5783
+        ],
+        "modification": "按收录图等比转换为WebP；未裁切。",
+        "asset": "assets/kendall/figure-10.webp",
+        "size": [
+          1920,
+          1920
+        ]
+      },
+      {
+        "file": "kendall-kendall-square-05.jpg",
+        "caption": "Ames Street与Main Street交叉口（2021年档案）",
+        "kind": "公开影像档案",
+        "originLabel": "来自于公开平台",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ames_Street_and_Main_Street_intersection.jpg",
+        "credit": "Chris Rycroft",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "sourceNativeSize": [
+          6240,
+          4160
+        ],
+        "modification": "按收录图等比转换为WebP；未裁切。",
+        "study": 7,
+        "asset": "assets/kendall/figure-11.webp",
+        "size": [
+          1920,
+          1280
+        ]
+      },
+      {
+        "file": "kendall-kendall-square-08.jpg",
+        "caption": "Blue Garage前的绿地与休憩空间（2014年档案）",
+        "kind": "公开影像档案",
+        "originLabel": "来自于公开平台",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Blue_Garage,_Kendall_Center_-_Cambridge,_MA_-_DSC05551.JPG",
+        "credit": "Daderot",
+        "license": "CC0",
+        "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "sourceNativeSize": [
+          5472,
+          3648
+        ],
+        "modification": "按收录图等比转换为WebP；未裁切。",
+        "asset": "assets/kendall/figure-12.webp",
+        "size": [
+          1920,
+          1280
+        ]
+      },
+      {
+        "file": "kendall-kendall-square-09.jpg",
+        "caption": "街道上的公共自行车使用场景（2024年档案）",
+        "kind": "公开影像档案",
+        "originLabel": "来自于公开平台",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bluebike_Kendall_Square_rider.jpg",
+        "credit": "Spaghettifier",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sourceNativeSize": [
+          4227,
+          3204
+        ],
+        "modification": "按收录图等比转换为WebP；未裁切。",
+        "asset": "assets/kendall/figure-13.webp",
+        "size": [
+          1920,
+          1455
+        ]
+      },
+      {
+        "file": "kendall-kendall-square-12.jpg",
+        "caption": "公共艺术、座椅与广场界面（2019年档案）",
+        "kind": "公开影像档案",
+        "originLabel": "来自于公开平台",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cambridge,_MA_(2019)_-_01.jpg",
+        "credit": "Another Believer",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sourceNativeSize": [
+          5312,
+          2988
+        ],
+        "modification": "按收录图等比转换为WebP；未裁切。",
+        "study": 2,
+        "asset": "assets/kendall/figure-14.webp",
+        "size": [
+          1920,
+          1080
+        ]
+      },
+      {
+        "file": "kendall-kendall-square-14.jpg",
+        "caption": "Cambridge Center沿街建筑（2013年档案）",
+        "kind": "公开影像档案",
+        "originLabel": "来自于公开平台",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cambridge_Center_-_panoramio.jpg",
+        "credit": "Bohao Zhao",
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+        "sourceNativeSize": [
+          3000,
+          4000
+        ],
+        "modification": "按收录图等比转换为WebP；未裁切。",
+        "asset": "assets/kendall/figure-15.webp",
+        "size": [
+          1920,
+          2560
+        ]
+      },
+      {
+        "file": "kendall-kendall-square-17.jpg",
+        "caption": "310 Main Street地块建设过程（2019年档案）；为历史建设阶段，不代表当前状态",
+        "kind": "公开影像档案",
+        "originLabel": "来自于公开平台",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Construction_site_for_310_Main_Street,_Cambridge,_December_2019.jpg",
+        "credit": "James O'Keefe from Somerville, United States",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "sourceNativeSize": [
+          13482,
+          5950
+        ],
+        "modification": "按收录图等比转换为WebP；未裁切。",
+        "asset": "assets/kendall/figure-16.webp",
+        "size": [
+          1920,
+          847
+        ]
+      },
+      {
+        "file": "kendall-kendall-square-21.jpg",
+        "caption": "街道旁的日常停留与交流（2007年档案）",
+        "kind": "公开影像档案",
+        "originLabel": "来自于公开平台",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kendall_Square.jpg",
+        "credit": "Tim Pierce",
+        "license": "Public domain",
+        "licenseUrl": "https://commons.wikimedia.org/wiki/File:Kendall_Square.jpg",
+        "sourceNativeSize": [
+          3008,
+          2000
+        ],
+        "modification": "按收录图等比转换为WebP；未裁切。",
+        "asset": "assets/kendall/figure-17.webp",
+        "size": [
+          1920,
+          1277
+        ]
+      },
+      {
+        "file": "kendall-kendall-square-23.jpg",
+        "caption": "公共自行车站点及车辆组织（2016年档案）",
+        "kind": "公开影像档案",
+        "originLabel": "来自于公开平台",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kendall_Square_Hubway.jpg",
+        "credit": "Rtbhive",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sourceNativeSize": [
+          3264,
+          1836
+        ],
+        "modification": "按收录图等比转换为WebP；未裁切。",
+        "asset": "assets/kendall/figure-18.webp",
+        "size": [
+          1920,
+          1080
+        ]
+      },
+      {
+        "file": "kendall-kendall-square-24.jpg",
+        "caption": "Kendall Square溜冰场空间（2014年档案）",
+        "kind": "公开影像档案",
+        "originLabel": "来自于公开平台",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kendall_Square_Ice_Rink_Cambridge_(17489239872).jpg",
+        "credit": "Tony Webster from Portland, Oregon",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "sourceNativeSize": [
+          5760,
+          3728
+        ],
+        "modification": "按收录图等比转换为WebP；未裁切。",
+        "asset": "assets/kendall/figure-19.webp",
+        "size": [
+          1920,
+          1243
+        ]
+      },
+      {
+        "file": "kendall-kendall-square-27.jpg",
+        "caption": "Kendall Square影院入口（2009年档案）",
+        "kind": "公开影像档案",
+        "originLabel": "来自于公开平台",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kendall_Square_Theater,_Cambridge,_MA_(53814165735).jpg",
+        "credit": "Ethan Long",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "sourceNativeSize": [
+          2256,
+          1496
+        ],
+        "modification": "按收录图等比转换为WebP；未裁切。",
+        "asset": "assets/kendall/figure-20.webp",
+        "size": [
+          1920,
+          1273
+        ]
+      },
+      {
+        "file": "kendall-kendall-square-30.jpg",
+        "caption": "Bayer LifeHub周边的历史建筑与公共艺术（2014年档案）",
+        "kind": "公开影像档案",
+        "originLabel": "来自于公开平台",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kendall_Square_at_MIT_-_Bayer_LifeHub_Boston_-_Cambridge_(51711508085).jpg",
+        "credit": "Tony Webster",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "sourceNativeSize": [
+          5760,
+          3840
+        ],
+        "modification": "按收录图等比转换为WebP；未裁切。",
+        "asset": "assets/kendall/figure-21.webp",
+        "size": [
+          1920,
+          1280
+        ]
+      },
+      {
+        "file": "kendall-kendall-square-31.jpg",
+        "caption": "建筑前场、台阶与公共通行空间（2024年档案）",
+        "kind": "公开影像档案",
+        "originLabel": "来自于公开平台",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kendall_Square_neighborhood,_Cambridge,_Massachusetts.jpg",
+        "credit": "Kenneth C. Zirkel",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "sourceNativeSize": [
+          3600,
+          2400
+        ],
+        "modification": "按收录图等比转换为WebP；未裁切。",
+        "asset": "assets/kendall/figure-22.webp",
+        "size": [
+          1920,
+          1280
+        ]
+      },
+      {
+        "file": "kendall-kendall-square-32.jpg",
+        "caption": "Kendall/MIT车站站台（2011年档案）",
+        "kind": "公开影像档案",
+        "originLabel": "来自于公开平台",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kendall_Square_station,_November_2011.jpg",
+        "credit": "billy1125 from Taiwan",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "sourceNativeSize": [
+          4000,
+          2248
+        ],
+        "modification": "按收录图等比转换为WebP；未裁切。",
+        "asset": "assets/kendall/figure-23.webp",
+        "size": [
+          1920,
+          1079
+        ]
+      },
+      {
+        "file": "kendall-kendall-square-37.jpg",
+        "caption": "傍晚Main Street的街道界面（2021年档案）",
+        "kind": "公开影像档案",
+        "originLabel": "来自于公开平台",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Looking_along_Main_Street_in_Kendall_Square_at_sunset,_December_2021.jpg",
+        "credit": "Chris Rycroft from Madison, Wisconsin, United States",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "sourceNativeSize": [
+          6240,
+          4160
+        ],
+        "modification": "按收录图等比转换为WebP；未裁切。",
+        "asset": "assets/kendall/figure-24.webp",
+        "size": [
+          1920,
+          1280
+        ]
+      },
+      {
+        "file": "kendall-kendall-square-39.jpg",
+        "caption": "MIT E28建筑体量（2024年档案）",
+        "kind": "公开影像档案",
+        "originLabel": "来自于公开平台",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:M.I.T._Kendall_Square_Site_5_(Building_E28).jpg",
+        "credit": "Kenneth C. Zirkel",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "sourceNativeSize": [
+          2657,
+          3600
+        ],
+        "modification": "按收录图等比转换为WebP；未裁切。",
+        "asset": "assets/kendall/figure-25.webp",
+        "size": [
+          1920,
+          2601
+        ]
+      },
+      {
+        "file": "kendall-kendall-square-41.jpg",
+        "caption": "MIT Museum入口与步行前场（2025年档案）",
+        "kind": "公开影像档案",
+        "originLabel": "来自于公开平台",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:MIT_Museum_(54959752497).jpg",
+        "credit": "ajay_suresh",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "sourceNativeSize": [
+          9504,
+          6336
+        ],
+        "modification": "按收录图等比转换为WebP；未裁切。",
+        "study": 5,
+        "asset": "assets/kendall/figure-26.webp",
+        "size": [
+          1920,
+          1280
+        ]
+      },
+      {
+        "file": "kendall-kendall-square-43.jpg",
+        "caption": "新Volpe Center建筑及前场（2023年档案）",
+        "kind": "公开影像档案",
+        "originLabel": "来自于公开平台",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:New_Volpe_Center.jpg",
+        "credit": "SidewalkMD",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sourceNativeSize": [
+          3024,
+          4032
+        ],
+        "modification": "按收录图等比转换为WebP；未裁切。",
+        "study": 3,
+        "asset": "assets/kendall/figure-27.webp",
+        "size": [
+          1920,
+          2560
+        ]
+      },
+      {
+        "file": "kendall-kendall-square-46.jpg",
+        "caption": "Kendall Hotel历史建筑沿街界面（2017年档案）",
+        "kind": "公开影像档案",
+        "originLabel": "来自于公开平台",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Kendall_Hotel,_350_Main_Street,_Cambridge,_Massachusetts.jpg",
+        "credit": "Beyond My Ken",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sourceNativeSize": [
+          4038,
+          3020
+        ],
+        "modification": "按收录图等比转换为WebP；未裁切。",
+        "asset": "assets/kendall/figure-28.webp",
+        "size": [
+          1920,
+          1436
+        ]
+      },
+      {
+        "file": "kendall-kendall-square-49.jpg",
+        "caption": "Galaxy公共艺术装置细部（2014年档案）",
+        "kind": "公开影像档案",
+        "originLabel": "来自于公开平台",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:%E2%80%9CGalaxy-_Earth_Sphere%E2%80%9D_%E2%80%93_Kendall_Square_Cambridge_(17305058719).jpg",
+        "credit": "Tony Webster from Portland, Oregon",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "sourceNativeSize": [
+          5760,
+          3840
+        ],
+        "modification": "按收录图等比转换为WebP；未裁切。",
+        "asset": "assets/kendall/figure-29.webp",
+        "size": [
+          1920,
+          1280
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "用户材料：肯德尔创新区产城融合案例研究",
+        "url": "",
+        "note": "多篇研究摘编；原图中的统计时点保留，不作为当前数据。",
+        "id": "kendall-source-1"
+      },
+      {
+        "title": "剑桥市：Kendall Square Central Square Planning Study",
+        "url": "https://www.cambridgema.gov/cdd/projects/planning/k2c2",
+        "note": "官方规划过程与最终报告索引。",
+        "id": "kendall-source-2"
+      },
+      {
+        "title": "剑桥市：Volpe Site Rezoning",
+        "url": "https://www.cambridgema.gov/cdd/projects/zoning/pudksvolpesite",
+        "note": "具体地块的混合用途、公共空间和创新空间目标，不外推为全片区统一规则。",
+        "id": "kendall-source-3"
+      },
+      {
+        "title": "MIT：Planning the transformation of Kendall Square",
+        "url": "https://kendallsquare.mit.edu/planning/",
+        "note": "MIT 相关范围的规划与协作过程。",
+        "id": "kendall-source-4"
+      },
+      {
+        "id": 5,
+        "title": "剑桥市：East Cambridge / Kendall Square Open Space Planning",
+        "url": "https://www.cambridgema.gov/cdd/parks/osplanning/ecambkendallparks",
+        "note": "公共空间网络、2012年调研和2014—2015年设计竞赛；规划完成不等于全部节点建成。"
+      },
+      {
+        "id": 6,
+        "title": "MIT：A new hub for MIT innovation and entrepreneurship",
+        "url": "https://campusplanning.mit.edu/highlights-and-initiatives/a-new-hub-for-mit-innovation-and-entrepreneurship/",
+        "note": "2021-09-07；InnovationHQ、E38既有建筑改造及创业服务空间。"
+      },
+      {
+        "id": 7,
+        "title": "MIT News：MIT Museum opening",
+        "url": "https://news.mit.edu/2022/mit-museum-opening-0930",
+        "note": "2022-09-30；博物馆于2022年10月2日在肯德尔新址开放及公众教育。"
+      }
+    ],
+    "updated": "2026-09-27",
+    "heroKind": "概念示意，非项目原始效果图",
+    "deepDive": [
+      {
+        "title": "片区不是一个项目，而是多种关系的重叠",
+        "paragraphs": [
+          {
+            "text": "肯德尔广场与麻省理工学院、周边企业及城市公共空间相互交织。剑桥市的K2C2研究将肯德尔广场、中央广场和Main Street以南区域放在协调规划中讨论，2011—2012年的工作涉及居民、业主、企业和机构，内容包括土地使用、零售、住房与交通。这说明它的更新对象既是建筑，也是跨地块的城市关系。不能把某栋新楼或某次校园开发的范围等同于整个创新片区。[2]",
+            "kind": "资料解读"
+          },
+          {
+            "text": "理解这种关系，可以从三张不同尺度的图开始：城市尺度上看公共交通、居住地区和就业集聚；街区尺度上看步行路线、公共空间与首层活动；建筑尺度上看实验、办公、服务和交流空间。三张图相互关联，但不应混为一张展示效果的总平面图。某栋楼内部设施再完整，如果到达不便、邻近街道缺少日常服务，也未必能支持广泛的城市交往。",
+            "kind": "案例分析"
+          },
+          {
+            "text": "因此，肯德尔更适合被用作“如何协调多主体创新片区”的研究对象，而不是封闭园区的标准模板。大学、开发主体、公共部门和使用者对空间的责任与利益不同，长期演进要依赖持续协调。借鉴时，应先梳理本地哪些资源可以跨机构共享、哪些边界必须保留，再考虑是否需要统一的公共路径、信息服务或活动组织，而不宜先假设所有机构都会自动协同。",
+            "kind": "案例分析"
+          }
+        ]
+      },
+      {
+        "title": "公共空间网络，需要共同的设计与管理",
+        "paragraphs": [
+          {
+            "text": "剑桥市东剑桥及肯德尔公共空间规划记录了从2012年问卷、2013年步行调研，到2014—2015年设计竞赛的过程。其重点包括把分散的公共与私人开放空间连接起来，并讨论空间管理和活动组织。竞赛形成总体框架之后，各处公园仍需分别推进实施。总体方案完成，不代表网络中的每一个节点都在同一时间建成或达到同一种使用状态。[5]",
+            "kind": "资料解读"
+          },
+          {
+            "text": "这类网络的价值，在于人们能够连续地找到可走、可停、可休息的空间。地图上两个绿色地块距离很近，实际却可能被车道、台阶、门禁或不清晰的入口分隔。设计判断需要回到人的路径：午间能否轻松走到树荫下，下班后是否仍可进入，带儿童或行动不便者能否顺利通过。连通性既有物理层面，也有开放时间、标识和管理规则的层面。",
+            "kind": "案例分析"
+          },
+          {
+            "text": "实施上，可以先建立节点清单，逐一记录产权、维护单位、开放时段、无障碍条件和活动限制，再寻找缺失的连接。公共部门未必需要接管每一处空间，但需要让不同主体的安排能够共同支持使用。对其他创新街区而言，这种“小空间相互连接”的策略，可能比再建设一个孤立的大广场更有效；具体效果仍须通过路径调查和实际使用记录判断。",
+            "kind": "案例分析"
+          }
+        ]
+      },
+      {
+        "title": "Volpe更新，把公共目标带入大地块转变",
+        "paragraphs": [
+          {
+            "text": "剑桥市关于Volpe地块的规划材料，将住房、可负担住房、活跃首层、公共开放空间以及创新企业空间等列入更新讨论，并涉及公共审议及交通等配套要求。这里需要谨慎区分政策目标与交付结果：列入规划的住房、开放空间或公共贡献，应在相应建设和使用证据出现后，才能写成已经实现的成效。[3]",
+            "kind": "资料解读"
+          },
+          {
+            "text": "从机制上看，大地块更新提供了重新安排道路、建筑界面和公共空间的机会，也带来把原有封闭边界转变为城市联系的可能。关键不是简单增加功能种类，而是这些功能怎样在街道上发生联系。办公、住宅与商业若各自使用独立封闭入口，空间上虽然混合，日常路径仍可能互不交叉；如果首层活动和公共路径能够连续组织，才更有机会支持多时段使用。",
+            "kind": "案例分析"
+          },
+          {
+            "text": "用于本地项目评估时，可以把开发许可中的公共目标转成可核对事项：开放空间的位置和时段、住房类别和交付阶段、地面层可达性、步行连接及配套责任。涉及投入与回报的指标，应说明由谁承担、何时兑现、是否设有后续检查。这样，公共利益就不仅停留在愿景图上。这里提出的是分析方法，不代表肯德尔所有地块采用完全相同的制度或合同。",
+            "kind": "案例分析"
+          }
+        ]
+      },
+      {
+        "title": "创业空间的作用，在于降低跨机构协作成本",
+        "paragraphs": [
+          {
+            "text": "MIT在2021年介绍InnovationHQ时指出，项目利用改造后的E38建筑，形成约五万平方英尺、跨五层的创新与创业空间。这个例子与新建实验楼不同：它把创业支持和活动空间放入既有城市建筑，展示了创新基础设施还包括服务、辅导和交流，而不只有昂贵的科研设备。[6]",
+            "kind": "资料解读"
+          },
+          {
+            "text": "从使用者的角度，一次创业活动可能连续涉及组队、咨询、原型讨论、路演和与潜在合作方见面。如果这些环节分散在不同机构、预约和进入方式不清晰，空间距离之外还存在信息与组织成本。集中服务的意义，在于让使用者更容易找到下一步所需的人和资源；空间中的咖啡、会议和共享区域则为正式活动之外的接触提供条件。条件增加并不等于合作成果必然增加。",
+            "kind": "案例分析"
+          },
+          {
+            "text": "所以，借鉴创业中心时，不宜只复制开放工位和可移动家具。应明确谁能使用、如何预约、谁负责引导、服务团队是否持续在场，以及资源如何向外连接。对小型城市或资源有限的园区，可以先组织稳定的服务时间与合作网络，再逐步增加专用场地。空间品质很重要，但没有服务内容和责任人的“创新客厅”，很难仅凭装修承担真正的创业支持。",
+            "kind": "案例分析"
+          }
+        ]
+      },
+      {
+        "title": "科学传播，让公众能够进入创新片区",
+        "paragraphs": [
+          {
+            "text": "MIT博物馆在2022年于肯德尔广场的新址向公众开放。MIT对开馆的介绍强调了科学、技术与艺术之间的联系，以及面向公众的学习和参与。博物馆的意义不仅是新增一个文化目的地，也为不在高校或企业工作的人提供了理解片区内容的入口，使科研活动能够通过展览和教育被城市居民接触。[7]",
+            "kind": "资料解读"
+          },
+          {
+            "text": "这类开放设施与办公楼大堂的公共性不同。大堂即使允许进入，使用者也可能不清楚自己能做什么、能停留多久；有明确活动和学习内容的场所，则为到访提供更容易理解的理由。对创新城区而言，公众参与不应只停留在参观高科技建筑，还可以包括认识研究方法、讨论技术影响、体验制作或参加面向社区的活动。具体项目是否提供这些活动，应以各设施实际公布的安排为准。",
+            "kind": "案例分析"
+          },
+          {
+            "text": "迁移时，可以先选择当地已有且愿意面向公众的资源，例如高校展厅、企业展示、公共图书馆或定期开放的实验活动，再设计清晰的到达与预约方式。重要的是形成持续可用的城市服务，而不是开园时的一次展示。还应关注不同年龄和知识背景的人是否能理解内容，以及周边居民能否在日常时间使用。科学传播的开放程度，需要靠真实参与观察，而不是仅凭建筑透明度判断。",
+            "kind": "案例分析"
+          }
+        ]
+      },
+      {
+        "title": "衡量创新片区，也要观察普通的一天",
+        "paragraphs": [
+          {
+            "text": "高水平科研和企业集聚，是肯德尔的重要背景，但一个片区能否融入城市，还体现在通勤、午餐、照护、休息和夜间出行等普通活动。空间研究可以选择一条贯穿校园边缘、办公楼、交通站点与公共空间的路线，在不同时间重复记录。哪些街段只有上班时有人，哪些节点在周末仍有使用，能够帮助识别功能组合是否真正形成了连续的日常生活。",
+            "kind": "案例分析"
+          },
+          {
+            "text": "评价时，应把几个维度分开：机构与企业的集聚程度、街道和公共空间的使用、住房与日常服务的可获得性，以及不同主体承担的维护责任。它们可能相互支持，也可能出现张力。例如，地区吸引力提高并不自动意味着所有人都更容易居住或经营。缺少可靠数据时，应把这些问题保留为调查方向，而不是用“成功创新区”的称号替代对成本和分配的分析。",
+            "kind": "案例分析"
+          },
+          {
+            "text": "对中国城市最值得借鉴的，是将创新资源、城市公共空间和长期治理一起考虑。需要先确认大学或研究机构与地方产业之间是否存在真实联系，再安排创业服务和公共设施；也要识别地方政府、园区平台和地块业主各自能承担的责任。肯德尔经历长期演进，不能用一个短周期项目完整复制。可以分阶段改善路径、公共服务和协作机制，再根据实际使用调整下一步投入。",
+            "kind": "案例分析"
+          }
+        ]
+      },
+      {
+        "title": "把地块更新，放回连续的城市剖面",
+        "paragraphs": [
+          {
+            "text": "阅读肯德尔可以选择一条从交通站点到校园、经过办公和公共空间的步行剖面，连续记录建筑入口、首层用途、退界、座椅、绿化与过街条件。这样可以看到不同年代、不同主体建设的空间如何接合。一个节点设计优秀，并不能弥补整条路径中持续存在的中断；反过来，普通建筑之间清晰舒适的连接，也可能形成有价值的城市体验。",
+            "kind": "案例分析"
+          },
+          {
+            "text": "在比较案例时，应把这种剖面与本地项目相同尺度的路线放在一起，而不是将肯德尔最著名的建筑与本地最薄弱的角落比较。还要记录调查日期和时段，区分暂时施工、季节差异与长期问题。资料越接近实际使用，越能帮助决策者判断下一步应该改善公共交通接驳、首层服务还是开放空间管理，避免用一个综合性的创新排名替代具体的空间诊断。",
+            "kind": "案例分析"
+          }
+        ]
+      }
+    ],
+    "readingStats": {
+      "characters": 3962,
+      "minutes": 10
+    }
+  },
+  {
+    "id": "htce",
+    "name": "埃因霍温高科技园",
+    "en": "HIGH TECH CAMPUS EINDHOVEN",
+    "category": "城市",
+    "location": "荷兰 · 埃因霍温",
+    "theme": "创新城区",
+    "tags": [
+      "创新城区",
+      "共享设施",
+      "生态景观"
+    ],
+    "title": "让创新，在共享的日常里发生。",
+    "summary": "研发建筑各自独立，湖畔服务与步行网络相互开放，让园区成为可被共同使用的环境。",
+    "facts": [
+      [
+        "项目类型",
+        "开放创新园区"
+      ],
+      [
+        "所在地区",
+        "荷兰埃因霍温"
+      ],
+      [
+        "历史基础",
+        "飞利浦研发园区"
+      ],
+      [
+        "主要组织",
+        "High Tech Campus Eindhoven"
+      ],
+      [
+        "公共核心",
+        "The Strip 与中心湖区"
+      ],
+      [
+        "研究尺度",
+        "研发 / 共享服务 / 景观"
+      ]
+    ],
+    "intro": "埃因霍温高科技园在独立研发与共同使用之间建立分层。企业和实验空间保持各自边界，The Strip、湖区、步行系统和共享服务则构成跨机构使用的公共层。这个案例值得研究的，是园区如何用共享节点连接原本彼此独立的研发单元。",
+    "background": "传统研发园区容易形成一栋楼对应一个组织、服务各自配置的格局。埃因霍温的转变重点，是把部分餐饮、会议、专业服务和景观空间集中为共享系统，同时保留研发活动所需的安全与独立性。",
+    "strategies": [
+      {
+        "title": "把共享服务放在日常路径上",
+        "text": "The Strip 把餐饮、会议和公共服务集中在共同节点，使不同机构人员在日常使用中拥有共享路径和接触机会。这种空间组织提供交流条件，其对创新成果的影响需要进一步评价。",
+        "source": 3
+      },
+      {
+        "title": "让景观承担连接",
+        "text": "湖岸、树林、草地与步行道串联建筑，形成区别于单纯车行道路的公共系统。景观不是建筑之间的剩余空地，而是共同使用的工作环境。",
+        "source": 1
+      },
+      {
+        "title": "以平台补足单个机构的设施",
+        "text": "入驻机构使用独立办公或研发空间，同时可以接触园区提供的共享设施、专业服务和活动网络。这些服务是否转化为具体研发成果，需要另行评价。",
+        "source": 2
+      }
+    ],
+    "operations": "园区经历了从企业研发基地向开放创新生态转变的过程。2026 年 9 月 27 日核验时，官网表述为超过 300 家高科技企业、研究及相关机构；原始汇编中另有较早的 187 家企业数据，两者对应不同资料时点与统计范围。[1][2]",
+    "evidence": "共享服务和公共空间可以创造接触条件。其对研发或经营结果的影响，还应结合设施使用、活动组织与企业情况评价。园区持续演进，历史图像呈现的是相应时期的形态。",
+    "lessons": [
+      {
+        "title": "集中共享节点",
+        "text": "让不同组织会使用的服务出现在共同的空间节点，并用步行路径连接，提升公共投入的使用强度。",
+        "source": 1
+      },
+      {
+        "title": "用服务降低创新门槛",
+        "text": "共享实验、专业咨询和创业支持需要真实服务能力；建一栋“创新中心”并不等于提供了这些能力。",
+        "source": 1
+      },
+      {
+        "title": "保留内外不同的开放度",
+        "text": "研发内部可以有明确管理边界，建筑外部公共系统则保持可达。安全与开放通过分层组织协调。",
+        "source": 1
+      }
+    ],
+    "limits": "适用于具有研发需求和运营基础的科技集聚区。共享设施要有足够需求和维护能力，自然景观也不能替代专业技术平台。",
+    "flow": [
+      "独立研发单元",
+      "共享技术与服务",
+      "湖畔日常交往",
+      "跨组织协作"
+    ],
+    "gallery": [
+      {
+        "file": "image26.jpeg",
+        "caption": "园区鸟瞰与周边环境；原资料图像。",
+        "kind": "项目实景",
+        "originLabel": "用户提供资料",
+        "asset": "assets/htce/figure-1.webp",
+        "size": [
+          1080,
+          720
+        ]
+      },
+      {
+        "file": "image18.webp",
+        "caption": "The Strip 与中心湖区构成共同活动界面。",
+        "kind": "项目实景",
+        "originLabel": "用户提供资料",
+        "asset": "assets/htce/figure-2.webp",
+        "size": [
+          1000,
+          667
+        ]
+      },
+      {
+        "file": "image21.webp",
+        "caption": "滨水餐饮与步行停留空间。",
+        "kind": "项目实景",
+        "originLabel": "用户提供资料",
+        "asset": "assets/htce/figure-3.webp",
+        "size": [
+          1000,
+          667
+        ]
+      },
+      {
+        "file": "image10.webp",
+        "caption": "绿化介入建筑界面，减弱设施的突兀感。",
+        "kind": "项目实景",
+        "originLabel": "用户提供资料",
+        "asset": "assets/htce/figure-4.webp",
+        "size": [
+          1000,
+          667
+        ]
+      },
+      {
+        "file": "image13.webp",
+        "caption": "实验与制作能力是共享环境的专业基础。",
+        "kind": "项目实景",
+        "originLabel": "用户提供资料",
+        "asset": "assets/htce/figure-5.webp",
+        "size": [
+          1000,
+          664
+        ]
+      },
+      {
+        "file": "image22.webp",
+        "caption": "建筑前的步行路径与景观相连。",
+        "kind": "项目实景",
+        "originLabel": "用户提供资料",
+        "asset": "assets/htce/figure-6.webp",
+        "size": [
+          1000,
+          662
+        ]
+      },
+      {
+        "file": "htce-07.jpg",
+        "caption": "2005年的高科技园区水岸与建筑记录；历史照片，不能用于判断2026年建设状态。",
+        "kind": "公开档案实景 / 历史记录",
+        "credit": "HHahn",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:20051110_Eindhoven_HighTechCampus_0207.jpg",
+        "sourceNativeSize": [
+          2272,
+          1704
+        ],
+        "modification": "等比缩小并转为WebP；保留内容，无生成补绘。",
+        "originLabel": "来自于公开平台",
+        "asset": "assets/htce/figure-7.webp",
+        "size": [
+          1920,
+          1440
+        ]
+      },
+      {
+        "file": "htce-08.jpg",
+        "caption": "高科技园区中的VHP2办公建筑立面与入口界面。",
+        "kind": "公开档案实景 / 历史记录",
+        "credit": "KosterRob",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kantoor_VHP2_op_de_High_Tech_Campus_in_Eindhoven.jpg",
+        "sourceNativeSize": [
+          3787,
+          2840
+        ],
+        "modification": "等比缩小并转为WebP；保留内容，无生成补绘。",
+        "originLabel": "来自于公开平台",
+        "asset": "assets/htce/figure-8.webp",
+        "size": [
+          3787,
+          2840
+        ]
+      },
+      {
+        "file": "htce-09.jpg",
+        "caption": "2025年2月20日在园区举办的SelectUSA交流活动记录；展示具体活动场景，不作为创新成效证据。",
+        "kind": "公开档案实景 / 历史记录",
+        "credit": "U.S. Embassy The Hague",
+        "license": "Public domain",
+        "licenseUrl": "https://commons.wikimedia.org/wiki/File:SelectUSA,_Building_Bridges_to_the_USA_event_dedicated_to_helping_Dutch_companies_grow_in_the_United_States_at_the_High_Tech_Campus_Eindhoven_on_February_20,_2025_-_7.jpg",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:SelectUSA,_Building_Bridges_to_the_USA_event_dedicated_to_helping_Dutch_companies_grow_in_the_United_States_at_the_High_Tech_Campus_Eindhoven_on_February_20,_2025_-_7.jpg",
+        "sourceNativeSize": [
+          6000,
+          4000
+        ],
+        "modification": "等比缩小并转为WebP；保留内容，无生成补绘。",
+        "originLabel": "来自于公开平台",
+        "asset": "assets/htce/figure-9.webp",
+        "size": [
+          1920,
+          1280
+        ]
+      },
+      {
+        "file": "htce-htce-00.jpg",
+        "caption": "园区水岸与水鸟栖息环境（2013年档案）",
+        "kind": "公开影像档案",
+        "originLabel": "来自于公开平台",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:1302_Eindhoven_-_HTC_006.jpg",
+        "credit": "Microtoerisme",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "sourceNativeSize": [
+          1600,
+          1340
+        ],
+        "modification": "按收录图等比转换为WebP；未裁切。",
+        "study": 4,
+        "asset": "assets/htce/figure-10.webp",
+        "size": [
+          1600,
+          1340
+        ]
+      },
+      {
+        "file": "htce-htce-01.jpg",
+        "caption": "The Strip与园区建筑的导向标识（2013年档案）",
+        "kind": "公开影像档案",
+        "originLabel": "来自于公开平台",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:1302_Eindhoven_-_HTC_008.jpg",
+        "credit": "Microtoerisme",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "sourceNativeSize": [
+          1600,
+          1062
+        ],
+        "modification": "按收录图等比转换为WebP；未裁切。",
+        "study": 2,
+        "asset": "assets/htce/figure-11.webp",
+        "size": [
+          1600,
+          1062
+        ]
+      },
+      {
+        "file": "htce-htce-04.jpg",
+        "caption": "研发建筑转角与结构网格（2013年档案）",
+        "kind": "公开影像档案",
+        "originLabel": "来自于公开平台",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:1302_Eindhoven_-_HTC_018.jpg",
+        "credit": "Microtoerisme",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "sourceNativeSize": [
+          1600,
+          1118
+        ],
+        "modification": "按收录图等比转换为WebP；未裁切。",
+        "asset": "assets/htce/figure-12.webp",
+        "size": [
+          1600,
+          1118
+        ]
+      },
+      {
+        "file": "htce-htce-12.jpg",
+        "caption": "研发建筑完整临水界面（2013年档案）",
+        "kind": "公开影像档案",
+        "originLabel": "来自于公开平台",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:1302_Eindhoven_-_HTC_033.jpg",
+        "credit": "Microtoerisme",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "sourceNativeSize": [
+          1600,
+          1046
+        ],
+        "modification": "按收录图等比转换为WebP；未裁切。",
+        "asset": "assets/htce/figure-13.webp",
+        "size": [
+          1600,
+          1046
+        ]
+      },
+      {
+        "file": "htce-htce-more-04.jpg",
+        "caption": "园区建筑遮阳构件与玻璃立面（2006年上传的历史档案，拍摄日期未核实）",
+        "kind": "公开影像档案",
+        "originLabel": "来自于公开平台",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:PHTC_(DVS1_%26_2)_Eindhoven_-_2.JPG",
+        "credit": "Delta Nederland at Dutch Wikipedia",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "sourceNativeSize": [
+          3000,
+          4500
+        ],
+        "modification": "按收录图等比转换为WebP；未裁切。",
+        "asset": "assets/htce/figure-14.webp",
+        "size": [
+          1920,
+          2880
+        ]
+      },
+      {
+        "file": "htce-htce-more-15.jpg",
+        "caption": "WIRE交流活动中的技术展示（2016年档案）",
+        "kind": "公开影像档案",
+        "originLabel": "来自于公开平台",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:WIRE_2016_-_field_visit_HTCE_(27757302931).jpg",
+        "credit": "EU2016 NL from The Netherlands",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "sourceNativeSize": [
+          6016,
+          4016
+        ],
+        "modification": "按收录图等比转换为WebP；未裁切。",
+        "study": 3,
+        "asset": "assets/htce/figure-15.webp",
+        "size": [
+          1920,
+          1282
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "用户材料：埃因霍温高科技产业园",
+        "url": "",
+        "note": "包含历史文章与较新观察；图中历史数据不视为现状。",
+        "id": "htce-source-1"
+      },
+      {
+        "title": "High Tech Campus Eindhoven 官方网站",
+        "url": "https://www.hightechcampus.com/",
+        "note": "2026-09-27 核验；官网使用 300+ 企业、研究与相关机构的表述。",
+        "id": "htce-source-2"
+      },
+      {
+        "title": "HTCE：园区服务与 The Strip",
+        "url": "https://www.hightechcampus.com/nl/voorzieningen/",
+        "note": "官方公共服务目录，核对会议、餐饮及相关设施。",
+        "id": "htce-source-3"
+      },
+      {
+        "id": 4,
+        "title": "HTCE：25周年发展回顾",
+        "url": "https://blog.hightechcampus.com/htce/rewind-fast-forward-high-tech-campus-celebrates-25-years-turning-technology-into-business",
+        "note": "2024-04-10；1999、2003、2005、2012等历史节点。"
+      },
+      {
+        "id": 5,
+        "title": "Holst Centre：About us",
+        "url": "https://holstcentre.com/about/",
+        "note": "官方机构介绍；2005年由imec与TNO共同设立及专业研发合作。"
+      },
+      {
+        "id": 6,
+        "title": "HTCE：Overview Nature on High Tech Campus Eindhoven",
+        "url": "https://www.hightechcampus.com/news/overview-nature-high-tech-campus-eindhoven/",
+        "note": "2026-09-14；生态网络、水管理、植被维护与生物多样性监测。"
+      }
+    ],
+    "updated": "2026-09-27",
+    "heroKind": "概念示意，非项目原始效果图",
+    "deepDive": [
+      {
+        "title": "从企业研发园区，到开放的合作环境",
+        "paragraphs": [
+          {
+            "text": "高科技园区官网的25周年回顾，将1999年的园区建设、2003年向外部企业开放并使用High Tech Campus Eindhoven名称、2005年Holst Centre成立，以及2012年的产权变化，放在同一发展脉络中。对案例研究而言，这些节点说明开放并非仅指拆除围墙，而是研发资源、使用主体和运营组织逐步变化的过程。[4]",
+            "kind": "资料解读"
+          },
+          {
+            "text": "这一转变可以从三个层面理解：物理空间允许不同机构在相近位置开展工作；专业设施和服务为合作提供基础；运营组织持续连接潜在伙伴。三者缺少任何一项，都可能使“开放创新”只停留在口号。共享会议室并不等于共享研发能力，企业位置相邻也不等于愿意交换知识。能否合作，还受专业领域、知识产权、保密要求和实际商业需求影响。",
+            "kind": "案例分析"
+          },
+          {
+            "text": "借鉴时应先区分可以开放的资源与必须受控的环节。公共餐饮、会议活动和人才交流可以采用相对开放的组织方式，洁净室、实验数据及特定测试设施则需要专业准入和明确责任。一个成熟的合作环境不必让所有空间对所有人开放，而应让使用者清楚知道：可以在哪里交流、通过什么程序使用设施、遇到问题由谁处理。清晰边界反而有助于形成可靠合作。",
+            "kind": "案例分析"
+          }
+        ]
+      },
+      {
+        "title": "The Strip，把日常服务放在共同路径上",
+        "paragraphs": [
+          {
+            "text": "园区设施介绍中的The Strip，集中组织了餐饮、会议及生活服务等公共功能。与每栋办公楼分别设置完整配套相比，这种集中安排使不同企业的员工有机会在相近的日常目的地出现。它是园区空间结构中的公共服务带，也是理解共享设施如何影响使用路径的关键，但不能据此直接计算合作次数或创新产出。[3]",
+            "kind": "资料解读"
+          },
+          {
+            "text": "从行为角度看，重复发生的午餐、买咖啡、参加会议等活动，比偶尔举办的大型论坛更接近日常交往的基础。集中服务可以增加相遇机会，也可能带来距离不均、排队和高峰拥挤。是否有效，需要看各建筑到服务区的真实步行距离、天气条件、开放时段和容量，而不是仅看总平面上是否画了一条中央轴线。公共服务的位置应与员工每天的路线相互校验。",
+            "kind": "案例分析"
+          },
+          {
+            "text": "对新园区，可以比较分散、集中和多节点三种配置方式。规模较小、步行条件良好的园区可能适合一个共享中心；范围较大或分期时间较长的园区，则需要基础服务随使用需求逐步布点。无论采用哪一种形式，都要给日常运营留出配送、垃圾分类和设备维护条件。公共空间看起来整洁，只是最终呈现，背后仍需要可靠的服务合同、维护人员和稳定预算。",
+            "kind": "案例分析"
+          }
+        ]
+      },
+      {
+        "title": "Holst Centre说明，共享还需要专业组织",
+        "paragraphs": [
+          {
+            "text": "Holst Centre的官方介绍将其定位为由imec与TNO于2005年共同成立的研究与创新机构。与普通共享办公相比，专业研发机构所提供的价值，涉及技术能力、研究团队和产业合作组织。它使园区案例的重点从“大家在一起办公”，进一步转向“不同主体如何围绕具体技术任务共同工作”。[5]",
+            "kind": "资料解读"
+          },
+          {
+            "text": "这也提醒规划与设计工作，不应把所有共享需求简化为同一种建筑类型。初创企业讨论商业计划，可能需要小会议室和导师服务；硬件原型验证需要设备、操作人员及安全条件；涉及专业工艺的研发还可能要求洁净、振动控制、能源和特殊管线。空间共享能否成立，取决于技术要求是否兼容，以及专业人员能否持续承担管理。设备买齐，不等于设施已经可以有效开放。",
+            "kind": "案例分析"
+          },
+          {
+            "text": "可迁移的方法是先列技术服务清单，再推导建筑与运营条件。每项服务应明确使用对象、预约方式、人员资质、费用构成、设备停机安排及结果交付责任。对于本地尚未形成稳定需求的技术，不宜仅因其热门就建设大规模专用设施。可以先通过合作机构提供服务，核实使用频率和企业需求，再决定是否增加固定资产。这样更有利于避免空间投入先于产业需求。",
+            "kind": "案例分析"
+          }
+        ]
+      },
+      {
+        "title": "景观不是剩余绿地，而是需要管理的系统",
+        "paragraphs": [
+          {
+            "text": "园区2026年9月发布的自然环境介绍，提到其部分区域属于荷兰自然网络，并描述了水位管理、植被维护和生物多样性监测。材料中特别说明，湖区芦苇采取分期修剪，每年处理比例受到控制；草地维护也保留未修剪部分。这些做法表明，生态景观的品质不仅来自建成时的设计，还来自后续如何使用和维护。[6]",
+            "kind": "资料解读"
+          },
+          {
+            "text": "对于设计研究，最有价值的问题是维护规则怎样影响空间体验。全部同时修剪可以获得整齐外观，却可能减少生境连续性；适当保留植被能够提供生态条件，但也需要兼顾可见性、通行和公众理解。园区景观因此不是一种静态风格，而是由季节、水文、植物生长和维护安排共同决定的动态环境。不能仅从某个季节的照片，判断一年中的使用与生态状态。",
+            "kind": "案例分析"
+          },
+          {
+            "text": "在其他地区应用时，必须先回到当地气候和水文条件。荷兰的水管理和植被维护经验可以启发工作方法，却不能直接作为别处的种植或排水参数。更稳妥的借鉴是让景观设计人员、维护团队和使用者共同制定季节性工作表，明确哪些区域保持自然生长、哪些路径需要持续清理、何时开展监测。生态目标只有进入日常维护合同，才有机会在建成后持续实现。",
+            "kind": "案例分析"
+          }
+        ]
+      },
+      {
+        "title": "步行与停留，把共享服务连接到办公日常",
+        "paragraphs": [
+          {
+            "text": "本案例的照片和原始资料呈现了建筑、草地、水面与步行空间相互联系的园区环境。图像能够帮助识别可见的空间关系，却不能替代完整路线调查。因此，对慢行系统的解读，应从可核对的通行条件出发：入口是否清晰，路径能否连续到达，雨天和夜间是否方便，休息点是否位于员工愿意经过的位置。景观面积大，并不必然意味着步行体验好。",
+            "kind": "案例分析"
+          },
+          {
+            "text": "对研发人员而言，短暂离开工作环境、边走边讨论或在户外休息，可能是日常活动的一部分。空间可以为这些活动提供安静、舒适和易于到达的条件，但不能保证它们一定产生合作。设计上可以关注从办公入口到共享中心的短程步行体验，避免所有路径都依赖机动车；也应为需要安静和保密的谈话提供与热闹公共区不同的选择，使交往与专注能够同时存在。",
+            "kind": "案例分析"
+          },
+          {
+            "text": "实地调查可以记录一组具体问题：午餐高峰哪些路线最繁忙，天气变化后人流如何移动，轮椅和自行车是否会在狭窄节点冲突，景观维护是否影响通行。再把结果反馈到照明、铺装、标识和休息设施的调整中。这样的细部改进通常比抽象地增加“交流空间”更可执行，也更容易在建成后核对效果。其前提是运营方持续获得使用反馈，而不只在竣工时做一次验收。",
+            "kind": "案例分析"
+          }
+        ]
+      },
+      {
+        "title": "规模增长之后，仍要核对服务与责任",
+        "paragraphs": [
+          {
+            "text": "园区官网的企业数量会随时间变化，V1已把旧材料中的历史规模与2026年查询到的官网口径分开。扩充版延续这一原则：企业总数可以说明集聚规模，却不能直接说明每家公司都参与合作，也不能表示每家企业拥有同样的研发条件。对开放创新环境的评价，还需要了解企业类型、使用的技术服务，以及新进入企业能否找到适合自己的资源。",
+            "kind": "案例分析"
+          },
+          {
+            "text": "运营层面值得持续观察的是共享设施是否随规模增长而扩容，专业团队是否有足够能力响应需求，不同发展阶段的企业是否能够获得适配空间。初创团队与成熟研发机构对租期、设备、私密性和扩展条件的要求可能不同。如果只提供一种固定空间，园区即使企业数量增加，也可能难以承接企业成长。这里列出的是评估维度，不是对园区实际服务缺口的断言。",
+            "kind": "案例分析"
+          },
+          {
+            "text": "因此，埃因霍温的经验更适合被概括为“以专业研发能力为基础的共享系统”。可学习的是把技术服务、日常配套、景观维护和社群组织放在同一运营框架中考虑；难以直接复制的，是长期形成的产业人才、研究机构和企业网络。其他地方应先确认自身最强的专业能力，围绕真实需求建立合作，再逐步完善空间与服务，而不宜以高绿地率或共享餐厅作为成功的充分条件。",
+            "kind": "案例分析"
+          }
+        ]
+      },
+      {
+        "title": "用服务地图，检验园区是否真正共享",
+        "paragraphs": [
+          {
+            "text": "除了绘制建筑与景观，调研还可以制作一张服务地图：公共餐饮、会议、专业测试、创业支持分别在哪里，由谁提供，哪些对象可以使用，是否需要额外预约。这张图能揭示物理距离和组织距离的差异。有些资源离企业很近，却因为不清楚入口而难以使用；有些资源位于园区之外，但通过稳定合作仍然能够服务园内团队。",
+            "kind": "案例分析"
+          },
+          {
+            "text": "对运营改进而言，服务地图应与使用反馈一起更新。频繁出现的需求可能需要新增固定设施，偶发需求则可能通过外部合作解决。这样可以把建设投入与真实服务缺口对应起来，也能避免每家企业重复购买低频使用的设备。其判断依据应是需求、容量和责任清晰度，而不是共享空间越多越好。埃因霍温最值得深入研究的，正是这些空间背后持续工作的专业组织。",
+            "kind": "案例分析"
+          }
+        ]
+      }
+    ],
+    "readingStats": {
+      "characters": 3925,
+      "minutes": 10
+    }
+  },
+  {
+    "id": "one-north",
+    "name": "新加坡纬壹科技城",
+    "en": "ONE-NORTH",
+    "category": "城市",
+    "location": "新加坡 · 波那维斯达",
+    "theme": "创新城区",
+    "tags": [
+      "创新城区",
+      "产城融合",
+      "共享设施"
+    ],
+    "title": "把科研、生活与学习，组织在一起。",
+    "summary": "以不同专业集群和共享城市空间构成创新城区，在分期发展中连接工作与生活。",
+    "facts": [
+      [
+        "项目类型",
+        "科研与商业混合城区"
+      ],
+      [
+        "所在地区",
+        "新加坡波那维斯达"
+      ],
+      [
+        "总体尺度",
+        "约 200 公顷"
+      ],
+      [
+        "发展起点",
+        "2001 年"
+      ],
+      [
+        "统筹开发",
+        "JTC"
+      ],
+      [
+        "总体规划",
+        "Zaha Hadid Architects"
+      ]
+    ],
+    "intro": "纬壹是一套持续二十余年的创新城区开发框架。Biopolis、Fusionopolis、Mediapolis 等分区服务不同产业方向，创业载体、公共交通、绿地和生活服务则在更大的城市尺度上把它们联系起来。阅读这个案例，需要区分总体规划、各专业分区以及不同年份已经实施的内容。",
+    "background": "知识密集型产业需要高质量研发空间，也需要吸引和留住人才的生活条件。单一功能、远离生活服务的园区容易形成“上班到达、下班离开”的节奏。纬壹以工作、生活、休闲、学习相结合为方向，并采用持续分期的开发方式。[2][3]",
+    "strategies": [
+      {
+        "title": "专业集群各有重点",
+        "text": "Biopolis 以生命科学为重点，Fusionopolis 侧重信息通信与工程科技，Mediapolis 聚焦媒体相关活动。介绍总体时保留分区差异，不把一个子区的设施或成果归给全区。",
+        "source": 1
+      },
+      {
+        "title": "创业空间补上成长环节",
+        "text": "LaunchPad 等载体服务初创团队与生态伙伴。从空间和机构设置看，成熟研发集群与创业载体面向不同发展阶段的组织需求；它们是否形成稳定的企业成长路径，需要运营数据进一步证明。",
+        "source": 4
+      },
+      {
+        "title": "绿色与公共空间串联生活",
+        "text": "原材料中的公园、步行连接和复合建筑，回应工作与生活一体化的诉求。城市绿地提供的是日常公共网络，应与交通、底层功能和生活配套一起组织。",
+        "source": 1
+      }
+    ],
+    "operations": "JTC 官方资料将纬壹表述为约 200 公顷、2001 年开始发展的科研商业园区。园区持续分期演进；LaunchPad、Biopolis 等各自具有不同的发展路径。2019 年官方材料中的企业或人员规模只对应当时，不在本页冒充当前总量。[2][3][4]",
+    "evidence": "总体尺度、开发起点与分区功能有官方资料支持。各分区的实施进度与运营表现应分别判断，规划图表达的范围和功能也需要结合具体年份阅读。",
+    "lessons": [
+      {
+        "title": "总体框架稳定，分期内容可调整",
+        "text": "用公共空间、交通和土地组织提供长期框架，让产业与建筑在框架内逐步演进，避免一次性填满全部功能。",
+        "source": 1
+      },
+      {
+        "title": "把生活需求纳入产业规划",
+        "text": "把研发、创业、公共交通、绿地和生活服务放入同一城区框架。可借鉴的是功能之间的空间关系，以及分期开发中同步落实日常服务的安排。",
+        "source": 1
+      },
+      {
+        "title": "为不同发展阶段配置载体",
+        "text": "初创、成长和成熟机构需要不同成本与设施。共享平台连接这些阶段，比统一规格的标准办公楼更有针对性。",
+        "source": 1
+      }
+    ],
+    "limits": "依赖较强的长期统筹、交通服务及跨机构协作。可学习规划与运营的关系，不宜把新加坡的土地制度和开发组织直接移植。",
+    "flow": [
+      "城区总体框架",
+      "专业产业分区",
+      "分期建设与载体演进",
+      "交通与城市生活支撑"
+    ],
+    "gallery": [
+      {
+        "file": "image1.png",
+        "caption": "原材料中的总体鸟瞰示意，呈现城区级组织。",
+        "kind": "规划示意",
+        "originLabel": "用户提供资料",
+        "asset": "assets/one-north/figure-1.webp",
+        "size": [
+          553,
+          346
+        ]
+      },
+      {
+        "file": "image25.png",
+        "caption": "主要功能分区；图中范围与原材料一致。",
+        "kind": "规划图",
+        "originLabel": "用户提供资料",
+        "asset": "assets/one-north/figure-2.webp",
+        "size": [
+          866,
+          520
+        ]
+      },
+      {
+        "file": "image19.png",
+        "caption": "建筑之间的公共空间与步行联系。",
+        "kind": "项目实景",
+        "originLabel": "用户提供资料",
+        "asset": "assets/one-north/figure-3.webp",
+        "size": [
+          1002,
+          753
+        ]
+      },
+      {
+        "file": "image10.png",
+        "caption": "研发建筑与低层创业空间共同构成片区。",
+        "kind": "项目实景",
+        "originLabel": "用户提供资料",
+        "asset": "assets/one-north/figure-4.webp",
+        "size": [
+          865,
+          605
+        ]
+      },
+      {
+        "file": "image13.png",
+        "caption": "创业载体与公共界面的空间表达。",
+        "kind": "项目实景",
+        "originLabel": "用户提供资料",
+        "asset": "assets/one-north/figure-5.webp",
+        "size": [
+          1080,
+          607
+        ]
+      },
+      {
+        "file": "image30.png",
+        "caption": "Biopolis 分区空间图像。",
+        "kind": "资料图像",
+        "originLabel": "用户提供资料",
+        "asset": "assets/one-north/figure-6.webp",
+        "size": [
+          865,
+          648
+        ]
+      },
+      {
+        "file": "one-north-10.jpg",
+        "caption": "2009年的Fusionopolis建筑记录；用于理解早期组团形态，非当前全貌。",
+        "kind": "公开档案实景 / 历史记录",
+        "credit": "Kok Leng Yeo from Singapore.",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fusionopolis-onenorth-BuonaVista-Singapore-20090219.jpg",
+        "sourceNativeSize": [
+          3049,
+          2287
+        ],
+        "modification": "等比缩小并转为WebP；保留内容，无生成补绘。",
+        "originLabel": "来自于公开平台",
+        "asset": "assets/one-north/figure-7.webp",
+        "size": [
+          1920,
+          1440
+        ]
+      },
+      {
+        "file": "one-north-11.jpg",
+        "caption": "从Commonwealth Avenue West观察Buona Vista地铁站周边的步行与绿化环境。",
+        "kind": "公开档案实景 / 历史记录",
+        "credit": "Wzhkevin",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Buona_Vista_MRT_Station_from_Commonwealth_Avenue_West.jpg",
+        "sourceNativeSize": [
+          4032,
+          3024
+        ],
+        "modification": "等比缩小并转为WebP；保留内容，无生成补绘。",
+        "originLabel": "来自于公开平台",
+        "asset": "assets/one-north/figure-8.webp",
+        "size": [
+          1920,
+          1440
+        ]
+      },
+      {
+        "file": "one-north-12.jpg",
+        "caption": "North Buona Vista Drive附近、Nanos周边的Rail Corridor步道；不将其管理范围等同于one-north Park。",
+        "kind": "公开档案实景 / 历史记录",
+        "credit": "Wzhkevin",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rail_Corridor_near_Nanos_on_North_Buona_Vista_Drive.jpg",
+        "sourceNativeSize": [
+          4032,
+          3024
+        ],
+        "modification": "等比缩小并转为WebP；保留内容，无生成补绘。",
+        "originLabel": "来自于公开平台",
+        "asset": "assets/one-north/figure-9.webp",
+        "size": [
+          1920,
+          1440
+        ]
+      },
+      {
+        "file": "one-north-13.jpg",
+        "caption": "Biopolis建筑及公共空间的历史照片，展示科研组团的建筑尺度。",
+        "kind": "公开档案实景 / 历史记录",
+        "credit": "yeowatzup",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Biopolis,_One-North,_Singapore_(3333011360).jpg",
+        "sourceNativeSize": [
+          2304,
+          3072
+        ],
+        "modification": "等比缩小并转为WebP；保留内容，无生成补绘。",
+        "originLabel": "来自于公开平台",
+        "asset": "assets/one-north/figure-10.webp",
+        "size": [
+          1920,
+          2560
+        ]
+      },
+      {
+        "file": "one-north-fusionopolis-00.jpg",
+        "caption": "通往Fusionopolis的步行坡道（2009年档案）",
+        "kind": "公开影像档案",
+        "originLabel": "来自于公开平台",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fusionopolis,_One-North,_Singapore_(3291993929).jpg",
+        "credit": "yeowatzup",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "sourceNativeSize": [
+          2201,
+          2935
+        ],
+        "modification": "按收录图等比转换为WebP；未裁切。",
+        "asset": "assets/one-north/figure-11.webp",
+        "size": [
+          1920,
+          2560
+        ]
+      },
+      {
+        "file": "one-north-fusionopolis-01.jpg",
+        "caption": "道路、绿化与研发建筑的衔接（2009年档案）",
+        "kind": "公开影像档案",
+        "originLabel": "来自于公开平台",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fusionopolis,_One-North,_Singapore_(3292813068).jpg",
+        "credit": "yeowatzup",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "sourceNativeSize": [
+          2249,
+          2999
+        ],
+        "modification": "按收录图等比转换为WebP；未裁切。",
+        "asset": "assets/one-north/figure-12.webp",
+        "size": [
+          1920,
+          2560
+        ]
+      },
+      {
+        "file": "one-north-fusionopolis-02.jpg",
+        "caption": "Fusionopolis连通空间的玻璃顶棚（2009年档案）",
+        "kind": "公开影像档案",
+        "originLabel": "来自于公开平台",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fusionopolis,_One-North,_Singapore_(3321960431).jpg",
+        "credit": "yeowatzup",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "sourceNativeSize": [
+          2999,
+          2249
+        ],
+        "modification": "按收录图等比转换为WebP；未裁切。",
+        "asset": "assets/one-north/figure-13.webp",
+        "size": [
+          1920,
+          1440
+        ]
+      },
+      {
+        "file": "one-north-fusionopolis-03.jpg",
+        "caption": "Fusionopolis高层组合与空中连接（2009年档案）",
+        "kind": "公开影像档案",
+        "originLabel": "来自于公开平台",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fusionopolis,_One-North,_Singapore_(3322788992).jpg",
+        "credit": "yeowatzup",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "sourceNativeSize": [
+          3072,
+          2304
+        ],
+        "modification": "按收录图等比转换为WebP；未裁切。",
+        "asset": "assets/one-north/figure-14.webp",
+        "size": [
+          1920,
+          1440
+        ]
+      },
+      {
+        "file": "one-north-fusionopolis-04.jpg",
+        "caption": "半室内庭院与连续步行界面（2009年档案）",
+        "kind": "公开影像档案",
+        "originLabel": "来自于公开平台",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fusionopolis,_One-North,_Singapore_(3322795034).jpg",
+        "credit": "yeowatzup",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "sourceNativeSize": [
+          2258,
+          3010
+        ],
+        "modification": "按收录图等比转换为WebP；未裁切。",
+        "study": 2,
+        "asset": "assets/one-north/figure-15.webp",
+        "size": [
+          1920,
+          2559
+        ]
+      },
+      {
+        "file": "one-north-fusionopolis-08.jpg",
+        "caption": "Solaris建筑的层叠绿化界面（2012年档案）",
+        "kind": "公开影像档案",
+        "originLabel": "来自于公开平台",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Solaris_@_One-North.JPG",
+        "credit": "UbiSing",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "sourceNativeSize": [
+          1944,
+          2592
+        ],
+        "modification": "按收录图等比转换为WebP；未裁切。",
+        "asset": "assets/one-north/figure-16.webp",
+        "size": [
+          1920,
+          2560
+        ]
+      },
+      {
+        "file": "one-north-biopolis-02.jpg",
+        "caption": "Biopolis庭院中的公共艺术与休憩节点（2007年档案）",
+        "kind": "公开影像档案",
+        "originLabel": "来自于公开平台",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Biopolis-sculpture-20070418.jpg",
+        "credit": "Russianroulette2004 at en.wikipedia.",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "sourceNativeSize": [
+          2048,
+          1536
+        ],
+        "modification": "按收录图等比转换为WebP；未裁切。",
+        "asset": "assets/one-north/figure-17.webp",
+        "size": [
+          1920,
+          1440
+        ]
+      },
+      {
+        "file": "one-north-one-north-02.jpg",
+        "caption": "纬壹地铁站站厅与进出站组织（2020年档案）",
+        "kind": "公开影像档案",
+        "originLabel": "来自于公开平台",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:CC23_one-north_MRT_Concourse_20201213_152231.jpg",
+        "credit": "ZKang123",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sourceNativeSize": [
+          4000,
+          2250
+        ],
+        "modification": "按收录图等比转换为WebP；未裁切。",
+        "asset": "assets/one-north/figure-18.webp",
+        "size": [
+          1920,
+          1080
+        ]
+      },
+      {
+        "file": "one-north-one-north-06.jpg",
+        "caption": "地铁A出口与地面景观连接（2020年档案）",
+        "kind": "公开影像档案",
+        "originLabel": "来自于公开平台",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:CC23_one-north_MRT_Exit_A_20201213_152442.jpg",
+        "credit": "ZKang123",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sourceNativeSize": [
+          4000,
+          2250
+        ],
+        "modification": "按收录图等比转换为WebP；未裁切。",
+        "asset": "assets/one-north/figure-19.webp",
+        "size": [
+          1920,
+          1080
+        ]
+      },
+      {
+        "file": "one-north-one-north-12.jpg",
+        "caption": "地铁B出口与街道连接（2020年档案）",
+        "kind": "公开影像档案",
+        "originLabel": "来自于公开平台",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:CC23_one-north_MRT_Exit_B_20201213_153423.jpg",
+        "credit": "ZKang123",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sourceNativeSize": [
+          4000,
+          2250
+        ],
+        "modification": "按收录图等比转换为WebP；未裁切。",
+        "asset": "assets/one-north/figure-20.webp",
+        "size": [
+          1920,
+          1080
+        ]
+      },
+      {
+        "file": "one-north-one-north-19.jpg",
+        "caption": "地铁站内的竖向交通（2020年档案）",
+        "kind": "公开影像档案",
+        "originLabel": "来自于公开平台",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:CC23_one-north_MRT_Platforms_20201213_151936.jpg",
+        "credit": "ZKang123",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sourceNativeSize": [
+          4000,
+          2250
+        ],
+        "modification": "按收录图等比转换为WebP；未裁切。",
+        "study": 6,
+        "asset": "assets/one-north/figure-21.webp",
+        "size": [
+          1920,
+          1080
+        ]
+      },
+      {
+        "file": "one-north-one-north-29.jpg",
+        "caption": "纬壹地铁站建设阶段的片区关系（2008年档案）；为历史建设阶段，不代表当前状态",
+        "kind": "公开影像档案",
+        "originLabel": "来自于公开平台",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:CC23_one-north_MRT_construction_site_3143282191_e62deeff7b_o.jpg",
+        "credit": "songkeat@T201911",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sourceNativeSize": [
+          2048,
+          1536
+        ],
+        "modification": "按收录图等比转换为WebP；未裁切。",
+        "asset": "assets/one-north/figure-22.webp",
+        "size": [
+          1920,
+          1440
+        ]
+      },
+      {
+        "file": "one-north-one-north-47.jpg",
+        "caption": "周边公共服务节点The Star Vista夜景（2013年档案）",
+        "kind": "公开影像档案",
+        "originLabel": "来自于公开平台",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Star_Vista..._in_your_face!_(8527566637).jpg",
+        "credit": "Erwin Soo from Singapore, Singapore",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "sourceNativeSize": [
+          4384,
+          2994
+        ],
+        "modification": "按收录图等比转换为WebP；未裁切。",
+        "asset": "assets/one-north/figure-23.webp",
+        "size": [
+          1920,
+          1311
+        ]
+      },
+      {
+        "file": "one-north-wessex-00.jpg",
+        "caption": "Wessex既有居住建筑与绿地（2016年档案）",
+        "kind": "公开影像档案",
+        "originLabel": "来自于公开平台",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Insert_1.JPG",
+        "credit": "Boiderela",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sourceNativeSize": [
+          4320,
+          3240
+        ],
+        "modification": "按收录图等比转换为WebP；未裁切。",
+        "study": 4,
+        "asset": "assets/one-north/figure-24.webp",
+        "size": [
+          1920,
+          1440
+        ]
+      },
+      {
+        "file": "one-north-rochester-03.jpg",
+        "caption": "Rochester片区建设中的高层体量（2010年档案）；为历史建设阶段，不代表当前状态",
+        "kind": "公开影像档案",
+        "originLabel": "来自于公开平台",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Resi_Tower_In_Rochester_Park_-_panoramio.jpg",
+        "credit": "Mezanur Rahman",
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+        "sourceNativeSize": [
+          2304,
+          3072
+        ],
+        "modification": "按收录图等比转换为WebP；未裁切。",
+        "asset": "assets/one-north/figure-25.webp",
+        "size": [
+          1920,
+          2560
+        ]
+      },
+      {
+        "file": "one-north-rochester-04.jpg",
+        "caption": "Rochester片区分期施工状态（2010年档案）；为历史建设阶段，不代表当前状态",
+        "kind": "公开影像档案",
+        "originLabel": "来自于公开平台",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rochester_Park_Hotel_Blk_%5E_Condomunium_-_panoramio.jpg",
+        "credit": "Mezanur Rahman",
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+        "sourceNativeSize": [
+          3072,
+          2304
+        ],
+        "modification": "按收录图等比转换为WebP；未裁切。",
+        "asset": "assets/one-north/figure-26.webp",
+        "size": [
+          1920,
+          1440
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "用户材料：新加坡纬壹科技城",
+        "url": "",
+        "note": "规划、分区与运营资料汇编，规划图保留其图像性质。",
+        "id": "one-north-source-1"
+      },
+      {
+        "title": "JTC：one-north 官方手册",
+        "url": "https://www.jtc.gov.sg/-/media/project/jtc-cx/corpweb/assets/find-land/estates/one-north/one-north-brochure.pdf",
+        "note": "约 200 公顷、2001 年起点及工作生活学习框架。",
+        "id": "one-north-source-2"
+      },
+      {
+        "title": "JTC：one-north 与 AYE 连接工程公告",
+        "url": "https://www.jtc.gov.sg/about-jtc/news-and-stories/press-releases/opening-of-flyover-at-one-north-and-the-ayer-rajah-expressway",
+        "note": "2019-05-08；核对尺度、开发起点及 JTC 角色，文中规模数据为历史口径。",
+        "id": "one-north-source-3"
+      },
+      {
+        "title": "JTC：LaunchPad",
+        "url": "https://www.jtc.gov.sg/find-land/jtc-key-estates/launchpad",
+        "note": "创业载体定位与持续发展。",
+        "id": "one-north-source-4"
+      },
+      {
+        "title": "ZHA：One-North Masterplan",
+        "url": "https://www.zha.com/projects/masterplans/one-north-masterplan?disclaimer=true",
+        "note": "设计机构项目记录与总体规划理念。",
+        "id": "one-north-source-5"
+      },
+      {
+        "id": 6,
+        "title": "JTC：Wessex Estate",
+        "url": "https://www.jtc.gov.sg/find-space/wessex",
+        "note": "历史住宅环境及空间类型；不将现行租赁信息作为长期不变条件。"
+      },
+      {
+        "id": 7,
+        "title": "NParks：one-north Park",
+        "url": "https://www.nparks.gov.sg/visit/parks/park-detail/one-north-park",
+        "note": "截至2026-09-27公园页面，8.9公顷现行游园范围及分区；区别历史总体规划绿地。"
+      }
+    ],
+    "updated": "2026-09-27",
+    "heroKind": "概念示意，非项目原始效果图",
+    "deepDive": [
+      {
+        "title": "以长期框架，容纳不同阶段的创新活动",
+        "paragraphs": [
+          {
+            "text": "JTC对one-north的介绍将其定位为约200公顷、结合工作、生活、学习和休闲的创新片区。总体构想与专业分区共同构成了长期开发框架。这个尺度决定了纬壹不能被理解为一栋楼或一个同期交付的园区：不同组团在不同阶段形成，建筑使用和产业需求也会继续变化。研究时应把总体规划、各分区功能和具体设施的启用情况分别核对。[2]",
+            "kind": "资料解读"
+          },
+          {
+            "text": "长期框架的价值，是在不一次性确定所有建筑细节的情况下，保留必要的公共结构。例如交通联系、主要步行路径、开放空间和功能之间的基本关系，需要支持后续建设；而具体楼宇和服务配置，则可以随着需求逐步调整。这样既避免每一期完全独立，也不必假设未来使用已经被准确预测。总体规划是否有效，应通过后续各期是否仍能相互连接来观察。",
+            "kind": "案例分析"
+          },
+          {
+            "text": "对其他创新城区，可先区分“必须长期稳定的公共条件”和“可以随需求调整的开发内容”。前者可能包括道路、公共交通接驳和连续绿地，后者可能包括办公组合、创业服务和商业比例。分期方案还应说明建设期间如何保障已有使用者的到达与日常生活。仅有一张最终总平面图，无法回答一个持续开发多年的片区在中间阶段是否好用。",
+            "kind": "案例分析"
+          }
+        ]
+      },
+      {
+        "title": "专业分区，既需要识别度也需要联系",
+        "paragraphs": [
+          {
+            "text": "纬壹的生物医药、科技研发、传媒等专业组团，为不同产业活动提供相对集中的空间。原始资料与JTC公开介绍共同支持这种分区理解。但专业集聚并不意味着各组团应该相互隔离：片区中的公共交通、餐饮、居住与开放空间，仍然需要服务跨组团的日常活动。专业功能和城市生活，是需要同时组织的两个层次。[2]",
+            "kind": "资料解读"
+          },
+          {
+            "text": "从建筑与城市设计角度看，专业设施往往有各自的安全、物流和环境要求；公共空间则更关注可进入性、连续性和舒适度。二者的交界尤其重要：受控入口应清晰，公共路径不宜让人误入后勤区域；实验或生产设施的必要封闭，也不应使整段街道缺少可读的入口和日常服务。专业分区的识别度，可以通过明确的结构和服务形成，而不必只依赖造型差异。",
+            "kind": "案例分析"
+          },
+          {
+            "text": "可迁移的检查方法，是分别画出专业物流、员工通勤、访客到达和公共步行四类路径，再寻找冲突位置。需要受控的路径可以独立组织，需要交流的路径则应有适当交汇。这样，分区的作用是让复杂需求得到协调，而不是给每个地块贴上产业标签。项目能否促进跨领域合作，还要依赖机构合作与服务活动，不能单凭空间相邻作出判断。",
+            "kind": "案例分析"
+          }
+        ]
+      },
+      {
+        "title": "LaunchPad，把创业支持放入片区生命周期",
+        "paragraphs": [
+          {
+            "text": "JTC对LaunchPad的当前介绍回顾了其十年发展，并提出下一阶段的更新。其公开材料同时出现累计支持企业与当前社区规模等不同数字，二者不能直接互换。对案例研究，更重要的是它在纬壹中承担的功能：为创业团队提供相对集中的空间、服务与社群联系，并在自身发展过程中继续调整。页面中的更新计划也应与已经完成的设施区分。[4]",
+            "kind": "资料解读"
+          },
+          {
+            "text": "创业空间面对的并不是固定不变的使用者。团队可能从少量工位开始，逐渐需要会议室、原型空间、客户接待和更稳定的办公条件；也可能因为业务变化缩小规模。一个片区如果希望容纳这种变化，需要在空间组合和服务上提供选择，而不是把所有企业锁定在同一种户型。LaunchPad与周边专业组团的关系，因而可以被用来讨论创业阶段与后续发展空间如何衔接。",
+            "kind": "案例分析"
+          },
+          {
+            "text": "借鉴时，应优先建立可理解的进入、使用和退出规则，并让团队清楚知道可以获得哪些服务。社群活动需要对应具体需求，例如技术交流、人才、市场和合作伙伴，而不宜只追求活动频次。对规模较小的地方，稳定的服务团队和外部资源连接，可能比大量廉价工位更重要。不能把“创业企业在这里办公”直接写成“这里已经形成完整创新生态”。",
+            "kind": "案例分析"
+          }
+        ]
+      },
+      {
+        "title": "Wessex，把既有生活环境纳入创新城区",
+        "paragraphs": [
+          {
+            "text": "JTC对Wessex Estate的介绍，将其历史追溯至20世纪40年代，并列出步梯住宅和半独立住宅等既有建筑类型。它提供的空间体验，与纬壹的高层研发及办公建筑不同：低密度建筑、树木和日常生活环境构成了片区的另一种尺度。保留这类区域，使研究可以超越产业楼宇，进一步讨论居住、历史环境与工作空间的关系。[6]",
+            "kind": "资料解读"
+          },
+          {
+            "text": "这种差异并不意味着历史住宅天然适合所有创业活动。建筑结构、隔声、消防、物流和邻里关系，都可能对用途产生限制。设计上应先识别哪些空间适合安静办公、居住或小规模创作，哪些活动会显著增加噪声和交通，再安排功能。历史环境的吸引力来自长期形成的尺度与氛围，如果为增加经营面积而过度填建，可能反而削弱其独特条件。",
+            "kind": "案例分析"
+          },
+          {
+            "text": "对其他片区，值得学习的是允许不同类型的空间并存。新的专业设施解决技术需求，既有建筑可以承担适合其条件的生活和轻型工作功能，两者不必采用完全一致的形象。更新任务应围绕适配和维护展开，包括步行联系、基础设施、环境管理及建筑修缮。保留的意义不只是留下几栋旧房，而是让原有空间在新的片区结构中继续发挥合适的作用。",
+            "kind": "案例分析"
+          }
+        ]
+      },
+      {
+        "title": "公园网络，为高密度工作环境提供日常路径",
+        "paragraphs": [
+          {
+            "text": "新加坡国家公园局当前的one-north Park页面列出分布于Rochester、Biopolis、Fusionopolis和Mediapolis等处的公园空间，并以8.9公顷介绍现行游园范围。历史规划文献中出现的更大绿地框架，不能直接当作当前同口径的公园面积。这里最值得观察的，是多个绿地节点怎样与建筑和日常步行相结合，而不是单独比较一个面积数字。[7]",
+            "kind": "资料解读"
+          },
+          {
+            "text": "分布式公园的作用，在于让使用者在较短距离内接触绿地，并有机会沿着不同节点持续行走。但分布并不自动等于连通：道路过街、坡度、树荫、标识和开放时间，都影响实际路线。设计评估可以从一个办公入口出发，测试到最近休息点、餐饮设施和交通站点的完整过程。若途中存在明显障碍，即使地图上的绿地十分接近，也未必形成舒适的公共环境。",
+            "kind": "案例分析"
+          },
+          {
+            "text": "照片中的铁路走廊和绿化路径，可作为片区周边步行环境的观察材料，不能据此推定每一段都属于同一个公园管理范围。研究时应区分空间上的相邻、实际可通行和管理边界这三件事。其他项目也可以采用这种方法：先建立清楚的路径网络，再逐一确认责任单位和维护要求，避免把所有绿色区域笼统合并成一项已经实现的公共空间成果。",
+            "kind": "案例分析"
+          }
+        ]
+      },
+      {
+        "title": "交通、服务与建设阶段，需要一起安排",
+        "paragraphs": [
+          {
+            "text": "纬壹与地铁站点及周边城市道路相联系。对一个分期形成的创新片区，交通组织不仅涉及最终规模，还涉及每个阶段的使用条件。某个组团先投入使用时，周边服务和步行连接可能仍在完善；后续施工又可能临时改变路径。规划与运营需要共同应对这些变化，确保使用者能够理解路线，并持续获得必要的日常服务。此处是针对分期开发的分析，并非对现场施工状态的推断。",
+            "kind": "案例分析"
+          },
+          {
+            "text": "实地调研可以从交通站点分别走向不同组团，记录步行时间、遮阴、避雨、过街和入口识别，再与开车到达的路径比较。不能只用直线距离替代步行体验，也不能把有地铁站视为所有建筑都同等便利。餐饮和生活服务同样需要核对营业时段：工作日午间可用的设施，是否也能支持晚间或周末使用，应通过实际信息确认，而不是由功能名称推断。",
+            "kind": "案例分析"
+          },
+          {
+            "text": "纬壹可供借鉴的核心，是把产业分区、创业支持、历史环境、公共绿地与交通组织放进一个能够持续调整的框架。迁移时既要学习长期协调，也要承认其土地、机构和产业条件具有地方性。更现实的实施路径，是先保障公共结构和基础服务，再根据真实需求推进专业设施；用各阶段的使用反馈修正后续安排，而不是把完成最终效果图视为规划工作的结束。",
+            "kind": "案例分析"
+          }
+        ]
+      },
+      {
+        "title": "在一张图上，同时标明阶段与责任",
+        "paragraphs": [
+          {
+            "text": "纬壹的资料适合用分层地图整理：底图标注交通和公共空间，第二层标注专业组团，第三层标注已启用、建设中和规划中的设施。每一层都保留信息日期。这样既能够阅读总体结构，也不会把不同阶段的内容误认为同时存在。对于历史照片，特别应说明拍摄年代，避免用早期施工或刚落成的画面代表当前状态。",
+            "kind": "案例分析"
+          },
+          {
+            "text": "项目比较时，还可以为每类空间增加管理责任：哪些属于研发机构，哪些由园区或公共部门维护，哪些是独立经营设施。责任关系不一定直接出现在效果图中，却决定了开放时间、更新速度和服务稳定性。将时间与责任纳入图面，有助于把“长期发展框架”转化为实际可用的工作资料，也让后来补充的新信息能够落在明确位置，而不是不断叠加宣传片段。",
+            "kind": "案例分析"
+          }
+        ]
+      }
+    ],
+    "readingStats": {
+      "characters": 4039,
+      "minutes": 10
+    }
+  },
+  {
+    "id": "caojing",
+    "name": "漕泾数字游民国际村",
+    "en": "CAOJING DIGITAL NOMAD VILLAGE",
+    "category": "乡村",
+    "location": "中国 · 上海金山",
+    "theme": "乡村新业态",
+    "tags": [
+      "乡村新业态",
+      "存量空间",
+      "社群运营"
+    ],
+    "title": "从封闭厂房，到水岸共创生活。",
+    "summary": "以水乡景观、存量建筑和社群服务，把旅居、远程办公与公共生活组织在同一个场所。",
+    "facts": [
+      [
+        "项目类型",
+        "乡村旅居 / 共创社区"
+      ],
+      [
+        "所在地区",
+        "金山区漕泾镇水库村"
+      ],
+      [
+        "公开开村时点",
+        "2024 年 8 月 31 日"
+      ],
+      [
+        "协作主体",
+        "漕泾镇与原乡映客"
+      ],
+      [
+        "主要资源",
+        "水乡环境与存量建筑"
+      ],
+      [
+        "研究重点",
+        "空间复合 / 社群运营"
+      ]
+    ],
+    "intro": "漕泾把远程工作、短期居住和社群生活放进同一套运营场景。水乡环境和存量建筑提供场所基础，网络、住宿、共享空间和活动组织则为数字游民停留并工作提供条件。案例的重点在于，旅居需求如何通过空间配置和持续服务得到回应。",
+    "background": "乡村景观吸引短期游客，并不必然带来持续驻留。远程工作人群仍需要稳定网络、日常服务、可负担的住宿以及能建立关系的社群。空间更新的核心，是将封闭或单一用途的单元转成多时段、多人群共享的场所。",
+    "strategies": [
+      {
+        "title": "从单一用途变成复合场景",
+        "text": "用户材料将旧厂房转化为共享载体作为观察重点。办公、路演、聚餐和交流可以在不同时间使用同一空间，但运营与维护需要跟上这种复合使用。",
+        "source": 1
+      },
+      {
+        "title": "把环境资源转成可使用的日常",
+        "text": "水岸、林下与村庄公共空间共同构成工作和交往的背景。2024 年报道中的“十大类最美工位”属于当时规划推出的内容，不能全部视为当时已经完成。",
+        "source": 2
+      },
+      {
+        "title": "由生活配套支撑驻留",
+        "text": "官方转载报道记载了首期配套和网络覆盖建设。住宿、餐饮、日常服务与社群活动相互配合，才使“可以来”进一步变成“可以住下来工作”。",
+        "source": 2
+      }
+    ],
+    "operations": "上海市政府网站转载的 2024 年 9 月 1 日报道记载，前一日国际村开村，首批 12 名数字游民入驻。这是一个明确的开村时点和首批规模，不能代表现在的常住人数或入住率。报道同时介绍了乡镇与运营方的合作及首期生活配套。[2]",
+    "evidence": "开村、首批入驻与首期服务组织有公开报道。长期入住、稳定收益、创业产出和村民就业变化，仍需要持续运营数据；短期旅居热度只是其中一个观察维度。",
+    "lessons": [
+      {
+        "title": "先补足驻留的基本条件",
+        "text": "可靠网络、可用工作空间、住宿和日常服务，是吸引远程工作者的基础，不能只依靠景观营销。",
+        "source": 1
+      },
+      {
+        "title": "给共享空间可切换的使用方式",
+        "text": "家具、声学、储物和管理规则支持办公与活动转换，小团队可以共用较完整的设施。",
+        "source": 1
+      },
+      {
+        "title": "让运营者持续组织关系",
+        "text": "公共空间可以提供相遇条件；持续活动、成员服务和运营规则，则影响这种接触能否延续为较稳定的社群关系。",
+        "source": 1
+      }
+    ],
+    "limits": "适用于交通可达、具备基本服务和可利用存量的村庄。短期入住热度不等于可持续运营，需要关注淡旺季、维护成本及与本地居民的关系。",
+    "flow": [
+      "可驻留的乡村环境",
+      "工作与住宿基础",
+      "社群活动组织",
+      "旅居体验与持续维护"
+    ],
+    "gallery": [
+      {
+        "file": "漕泾.jpg",
+        "caption": "水岸建筑与乡村环境形成项目的场所背景。",
+        "kind": "项目实景",
+        "originLabel": "用户提供资料",
+        "asset": "assets/caojing/figure-1.webp",
+        "size": [
+          900,
+          510
+        ]
+      },
+      {
+        "file": "漕泾.png",
+        "caption": "用户材料中的片区导览，适合核对空间分布。",
+        "kind": "导览图",
+        "originLabel": "用户提供资料",
+        "asset": "assets/caojing/figure-2.webp",
+        "size": [
+          1447,
+          1018
+        ]
+      },
+      {
+        "file": "漕泾1.png",
+        "caption": "共享建筑外部界面。",
+        "kind": "项目实景",
+        "originLabel": "用户提供资料",
+        "asset": "assets/caojing/figure-3.webp",
+        "size": [
+          1446,
+          705
+        ]
+      },
+      {
+        "file": "漕泾2.png",
+        "caption": "存量居住空间的改造表达。",
+        "kind": "项目实景",
+        "originLabel": "用户提供资料",
+        "asset": "assets/caojing/figure-4.webp",
+        "size": [
+          596,
+          687
+        ]
+      },
+      {
+        "file": "漕泾3.png",
+        "caption": "室内共享办公与交流活动。",
+        "kind": "项目实景",
+        "originLabel": "用户提供资料",
+        "asset": "assets/caojing/figure-5.webp",
+        "size": [
+          900,
+          506
+        ]
+      },
+      {
+        "file": "caojing-courtyard.png",
+        "caption": "共享餐食与庭院日常；为主题解读而创作，不代表该项目实际空间",
+        "kind": "AI空间意向",
+        "originLabel": "意向图",
+        "generated": true,
+        "credit": "本项目 imagegen 生成",
+        "license": "本项目生成资产",
+        "study": 7,
+        "asset": "assets/caojing/figure-6.webp",
+        "size": [
+          1672,
+          941
+        ]
+      },
+      {
+        "file": "caojing-reading.png",
+        "caption": "共享阅读与水岸工作场景；为主题解读而创作，不代表该项目实际空间",
+        "kind": "AI空间意向",
+        "originLabel": "意向图",
+        "generated": true,
+        "credit": "本项目 imagegen 生成",
+        "license": "本项目生成资产",
+        "study": 1,
+        "asset": "assets/caojing/figure-7.webp",
+        "size": [
+          1672,
+          941
+        ]
+      },
+      {
+        "file": "caojing-riverside.png",
+        "caption": "滨水廊下的小型共享工位；为主题解读而创作，不代表该项目实际空间",
+        "kind": "AI空间意向",
+        "originLabel": "意向图",
+        "generated": true,
+        "credit": "本项目 imagegen 生成",
+        "license": "本项目生成资产",
+        "study": 5,
+        "asset": "assets/caojing/figure-8.webp",
+        "size": [
+          1672,
+          941
+        ]
+      },
+      {
+        "file": "caojing-room.png",
+        "caption": "短住空间中的居住与工作结合；为主题解读而创作，不代表该项目实际空间",
+        "kind": "AI空间意向",
+        "originLabel": "意向图",
+        "generated": true,
+        "credit": "本项目 imagegen 生成",
+        "license": "本项目生成资产",
+        "study": 3,
+        "asset": "assets/caojing/figure-9.webp",
+        "size": [
+          1672,
+          941
+        ]
+      },
+      {
+        "file": "caojing-night-path.png",
+        "caption": "低位照明、夜间通行与居住安静的协调；为主题解读而创作，不代表该项目实际空间",
+        "kind": "AI空间意向",
+        "originLabel": "意向图",
+        "generated": true,
+        "credit": "本项目 imagegen 生成",
+        "license": "本项目生成资产",
+        "study": 4,
+        "asset": "assets/caojing/figure-10.webp",
+        "size": [
+          1672,
+          941
+        ]
+      },
+      {
+        "file": "caojing-service-node.png",
+        "caption": "村内日常服务节点与自行车停靠；为主题解读而创作，不代表该项目实际空间",
+        "kind": "AI空间意向",
+        "originLabel": "意向图",
+        "generated": true,
+        "credit": "本项目 imagegen 生成",
+        "license": "本项目生成资产",
+        "study": 6,
+        "asset": "assets/caojing/figure-11.webp",
+        "size": [
+          1672,
+          941
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "用户材料：适配乡村新业态的新生产空间",
+        "url": "",
+        "note": "2026-09-21；漕泾案例章节及配套图片。",
+        "id": "caojing-source-1"
+      },
+      {
+        "title": "上海市政府网站：数字游民示范社区落地漕泾镇",
+        "url": "https://www.shanghai.gov.cn/nw4411/20240901/2fda134926164bdea330355dd645f5ec.html",
+        "note": "2024-09-01，来源解放日报；开村、首批入驻、合作主体与首期配套。",
+        "id": "caojing-source-2"
+      },
+      {
+        "id": 3,
+        "title": "金山区政府：数字游民党支部与服务站",
+        "url": "https://www.shanghai.gov.cn/nw15343/20250702/91e44f5cb2044810af11bad51883fe9e.html",
+        "note": "2025-07-02；组织与服务变化，累计200多位入驻属于当日报道口径。"
+      },
+      {
+        "id": 4,
+        "title": "金山区政府：漕泾数字游民OPC社区与数字候鸟运营",
+        "url": "https://www.shanghai.gov.cn/nw15343/20260814/0bb9eb47d77449628dda7f5410e605e5.html",
+        "note": "2026-08-14；OPC社区启动、累计人数与注册企业、生活服务及夜间照明协商。"
+      },
+      {
+        "id": 5,
+        "title": "上海市政府：水库村生态治理与长效发展",
+        "url": "https://www.shanghai.gov.cn/nw4411/20260812/842b44a29a65474ebb31ef9ae2bc8919.html",
+        "note": "2026-08-12；村庄整体生态、治理背景；村域指标不归因于单个数字游民项目。"
+      }
+    ],
+    "updated": "2026-09-27",
+    "heroKind": "概念示意，非项目原始效果图",
+    "deepDive": [
+      {
+        "title": "先把村庄中的已有空间连接起来",
+        "paragraphs": [
+          {
+            "text": "漕泾数字游民国际村的首期条件，并不是由一栋新建综合楼全部提供。2024年开村报道提到，住宿分布于民居和既有接待设施，网络及生活服务同步完善，闲置资产也被纳入后续使用安排。它的基本逻辑，是把分散的空间组织成可以工作和生活的网络。报道中提出的多种特色工位包含规划内容，不能全部当作开村时已经实现的设施。[2]",
+            "kind": "资料解读"
+          },
+          {
+            "text": "这种组织方式改变了设计任务的尺度。单个工位可以很小，但使用者每天还需要吃饭、住宿、通勤、开会和休息；如果这些环节之间缺少联系，漂亮的工作场景也可能只适合短暂停留。调研应从人的完整一天出发，把网络稳定性、步行距离、营业时间和遇到问题时的联系人放在一起考察。分散式布局的价值，需要通过服务的连续性才能转化为日常体验。",
+            "kind": "案例分析"
+          },
+          {
+            "text": "对其他村庄，起步时可以先制作可用资源清单：哪些房间能够合法合规地承担住宿，哪些公共空间适合安静工作，哪些经营主体可以提供餐饮，哪些路径夜间能够安全使用。再选择一组距离适宜、条件相对成熟的节点试运行，而不是一开始就要求全村同步改造。运营记录能够帮助识别真正的缺口，也能减少为了展示完整概念而过早增加的固定投入。",
+            "kind": "案例分析"
+          }
+        ]
+      },
+      {
+        "title": "用时间线理解社区如何发生变化",
+        "paragraphs": [
+          {
+            "text": "2025年7月的金山区政府资料记录了数字游民党支部及服务站的建立，并称自2024年开村以来累计已有200多位数字游民入驻。2026年8月的资料进一步记录：当年4月OPC社区启动，截至报道时累计400余名数字游民曾入驻、20余家企业注册。前者是人员累计口径，后者还有企业口径，两者不能合并为当日常住或实际办公人数。[3][4]",
+            "kind": "资料解读"
+          },
+          {
+            "text": "这组时间信息让项目不再只是一次开村活动。初期首先解决“能不能来”，包括住处、网络和基本生活；持续运营后，需要处理“来了以后如何参与”，涉及社群和公共服务；当创业活动增加，又要面对注册、咨询和产业资源连接。各阶段并不必然按固定顺序完成，也可能并行存在，但它们说明空间供给应随着使用需求变化，而不是在开业时一次定型。",
+            "kind": "案例分析"
+          },
+          {
+            "text": "用于比较研究，可以建立按日期更新的记录表，将首次到访、累计入住、复住、企业注册和活动参与分别列示。每项数字都注明统计对象和资料时间，不把短期招募人数直接画成长期人口增长。对尚未公开的经营数据，应保留空白。这样既能呈现项目确有发生的变化，也能避免因为数字看起来不断增加，就推定运营质量和收入同步提高。",
+            "kind": "案例分析"
+          }
+        ]
+      },
+      {
+        "title": "让流动工作者愿意回来，依靠日常服务",
+        "paragraphs": [
+          {
+            "text": "在2026年的运营报道中，居住选择、餐饮、出行和便民服务都被作为实际工作内容。与一次性的周末旅游相比，远程工作者停留时间较长，会反复使用村内设施，对网络、安静程度、生活便利和问题响应提出更持续的要求。地方报道已经开始关注复住现象，但本文不据此推算全年入住率或商业盈利。[4]",
+            "kind": "资料解读"
+          },
+          {
+            "text": "从产品组织看，短住者需要容易理解的预订和抵达方式，中期停留者更关注洗衣、做饭、收件、会议及稳定工作条件。有人喜欢共享活动，也有人需要较长时间独处。因此，社群氛围不应被理解为所有人必须持续参与集体活动。运营可以提供清楚的活动信息和选择，同时保留安静工作、私人休息和退出活动的空间，让不同生活节奏能够共存。",
+            "kind": "案例分析"
+          },
+          {
+            "text": "这也解释了为什么管家或运营人员的作用不能简单由线上平台替代。使用者遇到的问题可能涉及房屋、商户、交通或村内公共设施，跨越多个责任主体。能够找到人、得到明确答复、知道预计处理时间，本身就是服务品质。对外复制时，应把这部分人员与协调成本写进运营安排；如果预算只覆盖装修和招募，就很容易低估长期留住使用者所需的日常工作。",
+            "kind": "案例分析"
+          }
+        ]
+      },
+      {
+        "title": "一段夜路，说明新老居民怎样协商",
+        "paragraphs": [
+          {
+            "text": "2026年8月的金山区政府报道提供了一个具体细节：共享办公点与住处之间一段约700米的道路，出现夜间照明需求；附近居民又担心灯光影响卧室。经过现场协调，照明采用区分主路与步道的处理。这个案例的价值，在于看到新使用需求如何与原有居住环境一起讨论，而不是把增加设施视为单方面的技术决定。[4]",
+            "kind": "资料解读"
+          },
+          {
+            "text": "从设计方法看，照明问题同时涉及步行安全、光线方向、亮度、使用时段与住户感受。白天测量道路宽度无法替代夜间观察，统一设置高杆灯也未必适合所有位置。类似项目在改造前，可以让使用者、相邻住户和维护人员共同走一次实际路线，明确问题发生在哪里，再选择具体做法。方案完成后还应回访，确认原来的诉求是否解决、是否产生新的干扰。",
+            "kind": "案例分析"
+          },
+          {
+            "text": "这种协商也可以延伸到共享厨房、停车、晚间活动和宠物管理。新居民获得便利的同时，原住民不应只能被动适应。村民的参与可以包括提供服务、经营和出租，也应包括表达意见、了解安排和讨论公共资源如何使用。把不同群体的需求放在同一张议题表中，比笼统强调“新老融合”更便于执行，也能帮助运营方及早发现重复发生的问题。",
+            "kind": "案例分析"
+          }
+        ]
+      },
+      {
+        "title": "生态环境是基础，维护同样需要投入",
+        "paragraphs": [
+          {
+            "text": "水库村的生态治理早于数字游民社区。上海市政府网站2026年8月刊载的报道，介绍了水系整治、持续养护和村民议事等工作。这些内容说明，新业态进入的是一个已有生活、治理和生态维护基础的村庄。村域旅游接待、集体收入等整体指标，不能直接归因于数字游民项目，更不能把全村成绩作为该社区独立经营的收入或客流。[5]",
+            "kind": "资料解读"
+          },
+          {
+            "text": "对空间研究而言，水乡环境提供了独特体验，也带来持续维护要求。水岸通行、排水、防滑、季节性蚊虫和绿化养护，都可能影响长时间工作与居住。这些事项未必出现在宣传照片里，却会进入使用者每天的感受。生态资源能够成为吸引力，前提是其质量得以维持，并且新增活动没有超出环境和公共设施的承载条件。",
+            "kind": "案例分析"
+          },
+          {
+            "text": "其他村庄在导入类似业态前，可以先把既有维护工作与新增需求放在一起测算：原有人员是否能够覆盖新增公共空间，活动高峰怎样处理垃圾和交通，滨水路径怎样巡查。不能假设外来人群增加后，景观会自然保持良好。更有意义的学习，是把环境维护当作运营的一部分，而不是只在开业前集中整治一次；必要时从较小规模开始，通过真实使用逐步调整。",
+            "kind": "案例分析"
+          }
+        ]
+      },
+      {
+        "title": "从旅居到创业，服务内容需要进一步变细",
+        "paragraphs": [
+          {
+            "text": "漕泾向OPC社区延伸，意味着服务对象中开始包含以个人或小团队开展业务的人。OPC在本案例中作为项目公开使用的创业组织概念理解，不代表每位旅居者都已经注册公司，也不代表任何一个人都能独立完成完整业务。企业注册是可记录的阶段行为，经营是否持续，还需要订单、交付、收入与成本等更长期资料，本版不作推算。",
+            "kind": "案例分析"
+          },
+          {
+            "text": "从空间需求分析，旅居与创业有重合，也有区别。二者都需要稳定工作条件，创业活动还可能需要客户接待、线上会议、样品存放、专业咨询和相对连续的使用期限。运营者可以先收集具体需求，再通过村内空间调整或外部合作提供服务。并非每项能力都必须在村中建设实体设施，关键是使用者知道如何获得资源，以及相应服务能否可靠完成。",
+            "kind": "案例分析"
+          },
+          {
+            "text": "与本地产业连接，也需要从具体任务开始。可以先识别当地经营主体真实需要的设计、内容、数字工具或市场服务，再匹配有相应能力的工作者。合作应明确任务、交付与报酬，不能把“帮助乡村”当成长期无偿工作的前提。这样的连接更接近实际生产活动，也比一次展示或合影更容易判断是否有用。本文把它作为迁移建议，而不把所有可能的服务都写成漕泾已经实现。",
+            "kind": "案例分析"
+          }
+        ]
+      },
+      {
+        "title": "现场调研应同时访问三类人",
+        "paragraphs": [
+          {
+            "text": "漕泾的后续研究，可以分别访问短期住客、长期或重复入住者，以及原住民。第一类人能说明抵达和初次使用是否顺畅，第二类人更了解服务是否稳定，第三类人则能反映公共空间和生活秩序的变化。三类人的评价可能不同，应保留差异，而不是只选择最愿意参加活动的人作为代表。运营者的介绍可以提供组织视角，但不应取代其他使用者的体验。",
+            "kind": "案例分析"
+          },
+          {
+            "text": "调查还可以记录一份普通工作日的时间表：何时出门、在哪里工作、如何解决午餐、晚上从哪里返回、遇到什么问题。把多份时间表叠加，可以发现空间网络真正的高频节点，以及哪些特色场景只在短暂停留时被使用。由此调整资源配置，比单看拍照热度更贴近长期运营。漕泾的可借鉴之处，最终落在把分散空间、生活服务与协商机制持续组织起来的能力上。",
+            "kind": "案例分析"
+          }
+        ]
+      }
+    ],
+    "readingStats": {
+      "characters": 3886,
+      "minutes": 10
+    }
+  },
+  {
+    "id": "xinfeng",
+    "name": "张江新丰村",
+    "en": "XINFENG · ZHANGJIANG",
+    "category": "乡村",
+    "location": "中国 · 上海浦东",
+    "theme": "乡村新业态",
+    "tags": [
+      "乡村新业态",
+      "生态景观",
+      "社群运营"
+    ],
+    "title": "让林间的一天，容纳工作与生活。",
+    "summary": "以林下办公、科创小院和人才居住三个载体，连接张江的创新资源与乡村日常。",
+    "facts": [
+      [
+        "项目类型",
+        "林下共享办公 / OPC 社区"
+      ],
+      [
+        "所在地区",
+        "浦东新区张江镇新丰村"
+      ],
+      [
+        "社区启幕",
+        "2026 年 7 月 4 日"
+      ],
+      [
+        "主要载体",
+        "模力森林 / 科创小院 / 青创之家"
+      ],
+      [
+        "运营方",
+        "原乡映客"
+      ],
+      [
+        "研究重点",
+        "分布式工作与生活网络"
+      ]
+    ],
+    "intro": "新丰村邻近张江科技创新资源，同时保留林地与村庄生活环境。项目通过林下模块化工作空间、村内共享交流场所和农宅居住，把办公功能分散嵌入村庄。案例呈现了一套由不同载体共同承担工作与生活的小尺度网络。",
+    "background": "自然环境本身不等于创业基础设施。林下空间如何被轻量使用、共享服务如何送达、办公和居住如何连接，是这个案例真正的问题。还需要区分村级社区的实际设施与整个张江区域的产业能力。",
+    "strategies": [
+      {
+        "title": "以模块化载体介入林间",
+        "text": "公开报道记载，模块化办公木屋嵌入林地，辅以相关功能空间。模块化为后续调整保留一定弹性；实际介入强度仍应结合基础施工、林地使用和维护方式判断。",
+        "source": 2
+      },
+      {
+        "title": "三个载体组成日常闭环",
+        "text": "模力森林承担办公，科创小院组织共享会议和交流，青创之家利用闲置农宅提供居住。三类载体在村域内共同承担不同功能，使工作场所分布在村庄日常环境中。",
+        "source": 2
+      },
+      {
+        "title": "共享服务支持个体创业",
+        "text": "社群组织、对接资源和公共服务帮助个体获得单独难以承担的支持。但“提供服务”与“产生创业收益”是不同层面的事实，应分别评价。",
+        "source": 1
+      }
+    ],
+    "operations": "浦东官方报道记载，2026 年 7 月 4 日社区正式启幕，现场开展 AI 产品市集与创业交流。报道中的二三十名创业者为提交入驻申请的口径，不等于已经长期入驻。2026 年 8 月关于林地利用的报道提到，AI 算力服务站当时仍在筹建。[2][3]",
+    "evidence": "启幕、模块化办公与三个载体的功能有公开报道。林地生产价值与服务网络属于案例分析；资产增值和创业收益则需要进一步数据，区域产业资源也应与村级实际成果分别评价。",
+    "lessons": [
+      {
+        "title": "把自然优势接到具体需求上",
+        "text": "使用者需要的不只是林景，还需要网络、供电、会议和服务。先识别真实工作流程，再配置空间。",
+        "source": 1
+      },
+      {
+        "title": "以步行串联分散载体",
+        "text": "办公、共享交流和居住不必集中在一栋建筑里；短距离、可辨识的路径能让存量村庄形成整体服务。",
+        "source": 1
+      },
+      {
+        "title": "保留调整的余地",
+        "text": "轻型、模块化的载体更便于随需求调整，但仍应核对林地使用、基础设施和维护条件。",
+        "source": 1
+      }
+    ],
+    "limits": "临近创新就业中心、具备可利用农宅和服务组织，是重要前提。林下利用必须适应当地生态与管理条件，不能把个案措施视为普遍许可。",
+    "flow": [
+      "林地与村庄资源",
+      "模块化林下办公",
+      "分布式交流与居住",
+      "服务连接与维护"
+    ],
+    "gallery": [
+      {
+        "file": "张江.jpg",
+        "caption": "社区启幕活动的视觉记录。",
+        "kind": "项目实景",
+        "originLabel": "用户提供资料",
+        "asset": "assets/xinfeng/figure-1.webp",
+        "size": [
+          900,
+          600
+        ]
+      },
+      {
+        "file": "张江1.jpg",
+        "caption": "木屋内部的共享工作场景。",
+        "kind": "项目实景",
+        "originLabel": "用户提供资料",
+        "asset": "assets/xinfeng/figure-2.webp",
+        "size": [
+          1080,
+          762
+        ]
+      },
+      {
+        "file": "张江2.jpg",
+        "caption": "林间工作载体与步道的关系。",
+        "kind": "项目实景",
+        "originLabel": "用户提供资料",
+        "asset": "assets/xinfeng/figure-3.webp",
+        "size": [
+          1080,
+          720
+        ]
+      },
+      {
+        "file": "xinfeng-forest-work.png",
+        "caption": "林间小型办公载体与步行连接；为主题解读而创作，不代表该项目实际空间",
+        "kind": "AI空间意向",
+        "originLabel": "意向图",
+        "generated": true,
+        "credit": "本项目 imagegen 生成",
+        "license": "本项目生成资产",
+        "study": 1,
+        "asset": "assets/xinfeng/figure-4.webp",
+        "size": [
+          1672,
+          941
+        ]
+      },
+      {
+        "file": "xinfeng-path-network.png",
+        "caption": "分散工作载体之间的路径组织；为主题解读而创作，不代表该项目实际空间",
+        "kind": "AI空间意向",
+        "originLabel": "意向图",
+        "generated": true,
+        "credit": "本项目 imagegen 生成",
+        "license": "本项目生成资产",
+        "study": 2,
+        "asset": "assets/xinfeng/figure-5.webp",
+        "size": [
+          1672,
+          941
+        ]
+      },
+      {
+        "file": "xinfeng-quiet-work.png",
+        "caption": "静音工作与林间环境的室内衔接；为主题解读而创作，不代表该项目实际空间",
+        "kind": "AI空间意向",
+        "originLabel": "意向图",
+        "generated": true,
+        "credit": "本项目 imagegen 生成",
+        "license": "本项目生成资产",
+        "study": 4,
+        "asset": "assets/xinfeng/figure-6.webp",
+        "size": [
+          1672,
+          941
+        ]
+      },
+      {
+        "file": "xinfeng-forest-forum.png",
+        "caption": "林间小组交流与夜间使用；为主题解读而创作，不代表该项目实际空间",
+        "kind": "AI空间意向",
+        "originLabel": "意向图",
+        "generated": true,
+        "credit": "本项目 imagegen 生成",
+        "license": "本项目生成资产",
+        "study": 6,
+        "asset": "assets/xinfeng/figure-7.webp",
+        "size": [
+          1672,
+          941
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "用户材料：适配乡村新业态的新生产空间",
+        "url": "",
+        "note": "2026-09-21；张江新丰村章节及配套图片。",
+        "id": "xinfeng-source-1"
+      },
+      {
+        "title": "上海市政府网站：森林共享办公社区在浦东张江启航",
+        "url": "https://www.shanghai.gov.cn/nw15343/20260708/a65eae6b99464aac92152345c3882a35.html",
+        "note": "正文日期 2026-07-07，来源浦东新区人民政府；启幕、三个载体和申请口径。",
+        "id": "xinfeng-source-2"
+      },
+      {
+        "title": "上海市政府网站：上海林地含金量持续提升",
+        "url": "https://www.shanghai.gov.cn/nw4411/20260822/9337b94d2a094976a69961d72eaa02ce.html",
+        "note": "2026-08-22；区分已有场景和当时筹建的服务站。",
+        "id": "xinfeng-source-3"
+      },
+      {
+        "id": 4,
+        "title": "浦东新区政府：三大OPC项目落地张江",
+        "url": "https://www.shanghai.gov.cn/nw15343/20260414/9c9f990ee74f4c10b3933cfe2be2085b.html",
+        "note": "正文日期2026-04-13；4月12日发布及三个不同项目，资源服务为公开安排。"
+      },
+      {
+        "id": 5,
+        "title": "人民网：三大OPC项目落地张江",
+        "url": "https://sh.people.com.cn/n2/2026/0412/c134768-41549925.html",
+        "note": "2026-04-12；项目定位和科创生态合伙人安排；区域企业规模不等同于新丰入驻规模。"
+      }
+    ],
+    "updated": "2026-09-27",
+    "heroKind": "概念示意，非项目原始效果图",
+    "deepDive": [
+      {
+        "title": "新丰是张江创业网络中的一种空间选择",
+        "paragraphs": [
+          {
+            "text": "2026年4月，张江发布的三个OPC项目分别位于产业园区、人才居住社区和新丰村。“新丰科创小院”所承担的是其中偏向乡村环境与工作生活结合的部分。这一背景很重要：新丰并不是脱离城市产业条件、独立建设的创业园，而是与张江已有资源相联系的一种空间选择。其他两个项目的企业数量和建筑面积，也不能被移用为新丰自身的规模。[4]",
+            "kind": "资料解读"
+          },
+          {
+            "text": "从案例分析看，区位价值不只由到市中心的距离决定，还取决于能否接触客户、同行、技术服务与公共交通。村庄环境可以提供与城市办公不同的体验，但创业者仍然可能需要频繁往返产业机构、参加活动或拜访客户。研究新丰时，应把乡村场地与张江资源网络同时画出来，区分哪些服务在村内提供，哪些需要外部连接，避免只用林地照片解释项目成立条件。",
+            "kind": "案例分析"
+          },
+          {
+            "text": "对其他城市近郊村庄，可以先确认周边产业体系中真实存在什么人群，他们为什么愿意在村里工作或居住，又有哪些需求必须继续依靠城市。只有这些关系明确之后，空间定位才有依据。若当地缺少稳定的工作机会和专业服务，仅复制林间办公设施，可能更接近休闲场所。二者都可以有价值，但目标不同，不能用同一种运营预期衡量。",
+            "kind": "案例分析"
+          }
+        ]
+      },
+      {
+        "title": "三类载体，把工作与生活分散组织",
+        "paragraphs": [
+          {
+            "text": "2026年7月的官方启用报道，将林下办公、社区配套和居住空间放在同一组织框架中，并说明相关载体可以步行联系。报道记录了林间木屋及共享活动场景，但这些事实不等于所有工位都适合全年、全天候办公。项目的空间特色，在于通过不同环境承接不同活动，而不是用一栋综合楼包办所有功能。[2]",
+            "kind": "资料解读"
+          },
+          {
+            "text": "分散布局使使用者能够在相对安静、开放交流和日常生活之间切换，也要求运营把节点之间的联系做得更清楚。一个人在林间完成短时讨论后，可能需要回到室内进行视频会议；长期工作还涉及设备充电、文件存放、打印和收件。路径距离、天气变化和服务时段，都影响这种切换是否轻松。看似轻巧的建筑组合，背后仍然需要完整的日常使用安排。",
+            "kind": "案例分析"
+          },
+          {
+            "text": "实地调研可以选择三种情境测试：独自专注工作、与两三人开会、带设备参加公共活动。分别记录从住处到工作点、从工作点到餐饮和卫生设施的过程，观察是否需要频繁绕行或搬运。再根据结果调整功能分配。这样能够判断哪些空间适合固定工作，哪些更适合作为补充场景，而不是把所有可坐的位置都计入同一种办公能力。",
+            "kind": "案例分析"
+          }
+        ]
+      },
+      {
+        "title": "从林下种植到服务空间，需求推动内容变化",
+        "paragraphs": [
+          {
+            "text": "2026年8月关于上海林下经济的报道，介绍了新丰这片林地由菌菇种植、结合采摘与露营的活动，进一步转向林下共享和服务空间的变化。文章把这种调整与村庄新使用者的需求联系起来，并明确AI算力服务站当时仍在筹建。这里的演进说明，既有资源可以因使用需求改变而重新组织，但筹建内容仍应保留其阶段。[3]",
+            "kind": "资料解读"
+          },
+          {
+            "text": "这种变化值得从“保留什么、增加什么、撤除什么”三个方向分析。原有树木和生态条件是场地基础，新的设施与活动应适应这些条件；低频或不再合适的功能，则需要有调整和退出的可能。林下空间不应被理解为等待建筑填满的空白地块。它的价值部分来自开放、遮阴和季节变化，若为了增加经营内容不断叠加设施，可能损害最初吸引人的环境。",
+            "kind": "案例分析"
+          },
+          {
+            "text": "迁移时应先调查树木、根系、地形、排水和原有使用，再确定设施位置、施工方式及维护路径。是否允许设置具体设施，需要依据当地适用要求和项目审批确认，不能由“可移动”三个字自动推定。其他试点的管理做法也不能直接写成新丰已经采用的措施。可借鉴的是让设施服从场地条件，并为后续调整留出空间，而不是复制某一种木屋形式。",
+            "kind": "案例分析"
+          }
+        ]
+      },
+      {
+        "title": "林间办公的舒适度，要经得起季节变化",
+        "paragraphs": [
+          {
+            "text": "照片容易呈现天气良好时的工作场景，而长期使用需要经历不同温度、湿度、降雨和光照。对林间办公而言，屏幕反光、插座位置、网络稳定、蚊虫、噪声以及雨后地面状态，都可能影响实际体验。这些是根据工作活动提出的调查问题，不能在缺少现场数据时直接判断新丰已经全部解决，或断言存在相应缺陷。",
+            "kind": "案例分析"
+          },
+          {
+            "text": "空间设计可以把活动分成适合户外的短时交流、需要半室外保护的讨论，以及对环境更稳定的专注办公。各类空间之间提供清楚的转换路径，有助于在天气变化时继续使用。真正的灵活性并非家具能够移动，而是使用者不需要付出过高成本，就能从一个场景转到另一个适合当前任务的地方。对行动不便者，也应核对路径和设施是否具有同等可达性。",
+            "kind": "案例分析"
+          },
+          {
+            "text": "因此，项目调研不宜只安排一次开放日参观。可以分别观察雨后、炎热午后和普通工作日，记录实际使用者选择了哪些位置、停留多久、为何离开。若某些设施只适合季节性活动，就应在运营信息中说明其条件。这样的反馈能够帮助调整遮阴、照明、设备和服务配置，也比单纯统计设置了多少座小屋更接近日常工作品质。",
+            "kind": "案例分析"
+          }
+        ]
+      },
+      {
+        "title": "小团队所需的支撑，很多发生在建筑之外",
+        "paragraphs": [
+          {
+            "text": "张江的项目发布材料提出，为相关创业空间配置专业服务，并组织场景、资源和服务支持；人民网同期报道也记录了科创生态合伙人计划。这些安排说明，面向个人或小团队的社区，不能只提供桌椅和网络，还需要连接外部能力。公开提出服务安排，不等于每一项服务已经被所有入驻者使用，也不能据此推定企业已经获得订单或融资。[4][5]",
+            "kind": "资料解读"
+          },
+          {
+            "text": "从使用流程分析，创业者可能需要先判断自己的问题属于技术、市场还是日常经营，再找到适合的机构。运营方的作用，是降低这一寻找过程的困难，帮助使用者获得明确入口，而不是替代所有专业机构。哪些服务可随时获得，哪些需要预约，哪些另行收费，应尽量清楚。对于复杂问题，准确转介和跟进可能比设置一间名称完整、却缺少人员的服务室更有价值。",
+            "kind": "案例分析"
+          },
+          {
+            "text": "这类支撑也需要与空间相配合。公开交流可以在共享区域发生，涉及客户、商业信息或个人资料的咨询则需要相对独立环境；线上会议还需要可靠网络与声学条件。服务的保密性、可用性和响应速度，不能只由空间氛围代替。对其他村庄而言，可以先组织一组稳定合作的外部服务，再逐步完善现场设施，让投入对应已经出现的真实需求。",
+            "kind": "案例分析"
+          }
+        ]
+      },
+      {
+        "title": "项目启用之后，怎样判断工作网络是否形成",
+        "paragraphs": [
+          {
+            "text": "新丰的2026年资料包含项目发布、社区启用和后续设施筹建等不同阶段。V1引用的二三十名属于当时申请口径，本版仍不把它写成长期入住。面向公众介绍时，阶段信息应服务于理解项目，而不是用一串活动日期制造成熟度。真正需要持续观察的是：空间是否被反复使用，不同载体是否协同，服务是否能够支持实际工作。",
+            "kind": "案例分析"
+          },
+          {
+            "text": "可以分别记录工位使用、居住停留、活动参与和专业服务四组信息，不用一个总人数概括全部。尤其需要注意，参加一次市集或发布活动的人，未必是社区的持续使用者；注册在相关区域的企业，也未必每天在林间办公。不同指标适合回答不同问题，只有定义清楚，后续增长或减少才有解释意义。本文不依据这些零散报道推算出租率、经营收入或创业成功率。",
+            "kind": "案例分析"
+          },
+          {
+            "text": "从实施建议看，运营复盘可以围绕具体障碍展开：工作者最常找不到什么服务，哪些路径使用率低，活动是否影响其他工作，居民是否获得表达意见的机会。把反馈转化为小规模调整，再观察使用变化，能够让项目持续改进。新丰的可迁移经验，不在于证明林地适合一切数字工作，而在于探索自然环境、分散空间与城市专业资源怎样建立适合特定人群的联系。",
+            "kind": "案例分析"
+          }
+        ]
+      },
+      {
+        "title": "让原住民与新使用者共同定义日常秩序",
+        "paragraphs": [
+          {
+            "text": "村庄中的办公和社交活动，会与原有居住、出行及公共空间使用相遇。调研需要了解林间活动的声音、照明、停车和垃圾如何影响周边生活，也要了解村民希望如何参与。提供住宿、餐饮或维护，可以成为具体连接，但参与方式不应仅限于服务外来人群。公共资源如何分配、活动什么时候举行，同样需要让相关居民能够理解和表达意见。",
+            "kind": "案例分析"
+          },
+          {
+            "text": "一个可执行的起点，是把共享空间的使用规则与反馈渠道放在显眼位置，并为反复发生的问题设置共同讨论的时间。运营者负责把意见转成可处理事项，设计人员则帮助判断哪些问题需要空间调整，哪些可以通过时间和管理安排解决。这样，“工作与生活融合”才能对应具体日常关系，而不是只成为视觉主题。其实际效果仍须由持续使用和居民反馈来检验。",
+            "kind": "案例分析"
+          }
+        ]
+      }
+    ],
+    "readingStats": {
+      "characters": 3847,
+      "minutes": 10
+    }
+  },
+  {
+    "id": "jianghai",
+    "name": "南桥江海村",
+    "en": "JIANGHAI · NANQIAO",
+    "category": "乡村",
+    "location": "中国 · 上海奉贤",
+    "theme": "乡村新业态",
+    "tags": [
+      "乡村新业态",
+      "存量空间",
+      "产业培育"
+    ],
+    "title": "把真实的乡村，变成应用场景。",
+    "summary": "以闲置农宅承接办公，以企业实际测试与应用需求选择乡村场所，连接存量再利用与产业服务。",
+    "facts": [
+      [
+        "项目类型",
+        "农宅再利用 / 乡村总部空间"
+      ],
+      [
+        "所在地区",
+        "奉贤区南桥镇江海村"
+      ],
+      [
+        "主要载体",
+        "江海蜂巢"
+      ],
+      [
+        "观察对象",
+        "小型总部与无人机应用"
+      ],
+      [
+        "空间基础",
+        "既有农房与村域开放环境"
+      ],
+      [
+        "研究重点",
+        "场景牵引 / 存量盘活"
+      ]
+    ],
+    "intro": "江海村的企业入驻案例中，一些业务需要更开阔、更接近真实应用环境的测试条件，闲置农宅因此可以与村域场景共同成为企业使用资源。这个案例的研究重点，是企业需求如何反过来影响空间选择与改造。",
+    "background": "处于城乡结合部的村庄，一方面存在闲置建筑，另一方面接近城市企业与服务需求。单纯把农房装修成办公室，并不一定形成持续产业。案例提出的问题是：空间与场景能否共同支持企业，而不只提供较低租金。",
+    "strategies": [
+      {
+        "title": "用存量农房承接轻办公",
+        "text": "原材料以江海蜂巢为载体，描述了保留乡村风貌、植入现代办公功能的路径。项目应以农宅适配、小规模组织和分期使用理解，而非大体量产业园建设。",
+        "source": 1
+      },
+      {
+        "title": "让应用需求选择空间",
+        "text": "南桥镇公开报刊记载，企业因需要更合适的无人机试飞与办公环境，在 2020 年搬入江海蜂巢。这说明真实业务条件是选址的重要因素。",
+        "source": 2
+      },
+      {
+        "title": "连接企业应用与村庄日常",
+        "text": "2025 年南桥镇报刊介绍，入驻企业参与了村域数字建模与无人机巡查，并将其用于日常治理。案例说明业务场景可以与地方任务对接；用户材料中的送餐、培训等设想，则需另行核对实施状态。",
+        "source": 2
+      }
+    ],
+    "operations": "南桥镇的公开报刊可核对江海蜂巢的乡村总部载体及企业因试飞需求入驻的案例。2024 年报刊介绍了 50 余家企业的历史入驻情况，该数字不视为今天的实时运营规模。原文中的农宅收储数量和具体收益口径未在本页作为成效指标。[2][3]",
+    "evidence": "企业因试飞需求入驻，以及参与村庄治理，有公开报刊记录。具体业务能否常态化运行，仍依赖场地、管理和服务条件；各类规划应用不等于已形成持续业务。",
+    "lessons": [
+      {
+        "title": "先找业务场景，再适配空间",
+        "text": "将企业真正需要的测试、服务或协作条件作为选址依据，减少“先建好再找用途”的风险。",
+        "source": 1
+      },
+      {
+        "title": "把房屋与村庄作为整体资源",
+        "text": "农房提供办公，外部环境提供应用条件；基础设施和地方协调能力使两者真正可用。",
+        "source": 1
+      },
+      {
+        "title": "把应用场景与地方需求对照",
+        "text": "在引入企业前，明确测试、服务或运营活动会占用哪些公共资源、解决什么地方问题，以及村集体和居民如何参与或受影响，避免空间出租与村庄发展彼此脱节。",
+        "source": 1
+      }
+    ],
+    "limits": "需要适配的企业、可用存量建筑、清晰的使用关系和持续协调。技术试验、村庄生活及生态环境之间应保留明确边界。",
+    "flow": [
+      "闲置农宅盘活",
+      "企业真实需求",
+      "村域应用场景",
+      "地方服务协同"
+    ],
+    "gallery": [
+      {
+        "file": "江海.png",
+        "caption": "既有农房植入办公功能，外部仍保持乡村尺度。",
+        "kind": "项目实景",
+        "originLabel": "用户提供资料",
+        "asset": "assets/jianghai/figure-1.webp",
+        "size": [
+          1567,
+          1060
+        ]
+      },
+      {
+        "file": "江海.jpg",
+        "caption": "材料提供的室内会议与展示空间。",
+        "kind": "项目实景",
+        "originLabel": "用户提供资料",
+        "asset": "assets/jianghai/figure-2.webp",
+        "size": [
+          4096,
+          1816
+        ]
+      },
+      {
+        "file": "江海1.jpg",
+        "caption": "农宅内部现代办公空间；原图宽 4096 像素。",
+        "kind": "项目实景",
+        "originLabel": "用户提供资料",
+        "asset": "assets/jianghai/figure-3.webp",
+        "size": [
+          4096,
+          1816
+        ]
+      },
+      {
+        "file": "jianghai-adapted-office.png",
+        "caption": "普通农宅适配为小型办公空间；为主题解读而创作，不代表该项目实际空间",
+        "kind": "AI空间意向",
+        "originLabel": "意向图",
+        "generated": true,
+        "credit": "本项目 imagegen 生成",
+        "license": "本项目生成资产",
+        "study": 3,
+        "asset": "assets/jianghai/figure-4.webp",
+        "size": [
+          1672,
+          941
+        ]
+      },
+      {
+        "file": "jianghai-prototype.png",
+        "caption": "庭院中的原型制作与技术测试场景；为主题解读而创作，不代表该项目实际空间",
+        "kind": "AI空间意向",
+        "originLabel": "意向图",
+        "generated": true,
+        "credit": "本项目 imagegen 生成",
+        "license": "本项目生成资产",
+        "study": 2,
+        "asset": "assets/jianghai/figure-5.webp",
+        "size": [
+          1672,
+          941
+        ]
+      },
+      {
+        "file": "jianghai-mapping.png",
+        "caption": "数字技术参与村庄空间研究的场景；为主题解读而创作，不代表该项目实际空间",
+        "kind": "AI空间意向",
+        "originLabel": "意向图",
+        "generated": true,
+        "credit": "本项目 imagegen 生成",
+        "license": "本项目生成资产",
+        "study": 5,
+        "asset": "assets/jianghai/figure-6.webp",
+        "size": [
+          1672,
+          941
+        ]
+      },
+      {
+        "file": "jianghai-consultation.png",
+        "caption": "村民与新使用者共同讨论空间安排；为主题解读而创作，不代表该项目实际空间",
+        "kind": "AI空间意向",
+        "originLabel": "意向图",
+        "generated": true,
+        "credit": "本项目 imagegen 生成",
+        "license": "本项目生成资产",
+        "study": 6,
+        "asset": "assets/jianghai/figure-7.webp",
+        "size": [
+          1672,
+          941
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "用户材料：适配乡村新业态的新生产空间",
+        "url": "",
+        "note": "2026-09-21；江海村章节及配套图片。",
+        "id": "jianghai-source-1"
+      },
+      {
+        "title": "南桥镇公开报刊：无人机企业与江海蜂巢",
+        "url": "https://www.fengxian.gov.cn/nqz/nqdzb/20250611/90539/e56e2682d52b4067a445119144b510d3.pdf",
+        "note": "报纸日期 2025-06-01；核对 2020 年迁入与试飞选址需求。",
+        "id": "jianghai-source-2"
+      },
+      {
+        "title": "南桥镇公开报刊：江海村发展资料",
+        "url": "https://www.fengxian.gov.cn/nqz/nqdzb/20240209/63264/5a37da820f3046a0ac9a8fb4a9403dab.pdf",
+        "note": "2024-02-09；企业数量为该时期报道口径。",
+        "id": "jianghai-source-3"
+      },
+      {
+        "id": 4,
+        "title": "东方城乡报：江海村宅基改革与总部经济",
+        "url": "https://www.dfcxb.com/resfile/2024-02-27/02/dfcxb-20240227-002.pdf",
+        "note": "2024-02-27报刊；15套总部办公楼、租赁收支等历史报道口径，不计算净利润或当前入住率。"
+      }
+    ],
+    "updated": "2026-09-27",
+    "heroKind": "概念示意，非项目原始效果图",
+    "deepDive": [
+      {
+        "title": "农宅盘活，先组织分散的空间与主体",
+        "paragraphs": [
+          {
+            "text": "南桥镇2024年的公开报刊介绍了江海村农宅盘活和江海蜂巢的发展。资料中的签约户、办公载体和注册企业分别对应不同对象，不能混为一项规模指标。与在一块空地上新建园区不同，这类更新先要面对既有房屋的差异、住户意愿以及空间如何统一对接需求，建筑改造只是其中一部分。[3]",
+            "kind": "资料解读"
+          },
+          {
+            "text": "从实施逻辑看，分散农宅可能在结构、层高、设备和可进入条件上各不相同。企业需要的则往往是稳定、清楚、可持续使用的空间。中间必须有主体把房源调查、功能适配、维修和日常联系组织起来，否则企业即使喜欢村庄环境，也可能难以判断空间能否满足工作要求。统一对接的意义，不必然是把所有建筑改成同一种样子，而是让使用条件更加明确。",
+            "kind": "案例分析"
+          },
+          {
+            "text": "对其他村庄，可以先从少量条件相对成熟、权责能够清晰确认的房屋试点，记录改造成本、使用需求和维护问题，再决定是否扩大。不同房屋适合承担不同功能，安静办公、展示接待、会议或生活配套不一定需要相同的标准。应先完成适用性判断，再确定招商方向，避免先承诺某种产业用途，之后才发现结构、安全或环境条件难以支持。",
+            "kind": "案例分析"
+          }
+        ]
+      },
+      {
+        "title": "从企业业务反推选址，而不是先给空间贴标签",
+        "paragraphs": [
+          {
+            "text": "2025年南桥镇公开报刊记录了入驻江海蜂巢的无人机企业，并把乡村较开阔的环境与企业测试需求联系起来。这个事实为案例提供了明确线索：企业选择乡村，不只因为租赁空间或景观，也可能因为实际业务与当地环境存在适配关系。具体试飞和使用仍须符合相应管理要求，开阔空间本身不是任意开展活动的许可。[2]",
+            "kind": "资料解读"
+          },
+          {
+            "text": "因此，招商研究可以先问企业的一天是怎样度过的：多少时间在电脑前，多少时间需要测试、装配、培训或客户接待；哪些活动必须室内完成，哪些需要外部场景；设备怎样运输，人员是否频繁往返市区。把这些活动画出来，再判断农宅、院落、道路和周边环境能够承担什么。这样的匹配，比笼统把企业归入数字经济或科技创新更有助于安排空间。",
+            "kind": "案例分析"
+          },
+          {
+            "text": "需要注意，适合某一家企业的条件，不必然适合整个行业。不同无人机业务对空域、设备和人员的要求可能差别很大，其他技术企业也未必需要同样的乡村场景。可借鉴的是从业务任务出发的方法，而不是复制某个招商名单。对于暂时无法满足的专业需求，应明确说明或寻找外部合作，不宜因为企业有意向就推定村庄已经具备完整产业承载能力。",
+            "kind": "案例分析"
+          }
+        ]
+      },
+      {
+        "title": "建筑适配需要兼顾工作流程与村庄尺度",
+        "paragraphs": [
+          {
+            "text": "农宅转为办公使用之后，房间分隔、垂直交通、设备布置和访客流线可能需要调整。对江海这样的存量更新，研究重点应包括如何让建筑适应新任务，同时避免对周边生活形成不必要干扰。公开照片能够帮助识别建筑形态，却不能替代结构、消防和使用条件的专业核查，本案例也不根据图像推定每栋房屋的技术状态。",
+            "kind": "案例分析"
+          },
+          {
+            "text": "设计上可以区分相对安静的办公区域、需要频繁接待的入口，以及可能产生设备和运输需求的工作区。院落既可能承担休息，也可能涉及临时装卸，两种用途需要协调。访客标识应清楚，但不必把整个村庄改造成企业园区的形象。停车和配送还需要与村民出行一并考虑，不能因为单栋房屋可改造，就忽略其接入村庄道路后的整体影响。",
+            "kind": "案例分析"
+          },
+          {
+            "text": "实施前可以让潜在使用者带着真实设备和工作清单走访，检查桌面、门洞、电力、网络、仓储及人员动线，再形成分阶段改造方案。先满足必要工作条件，再根据稳定需求完善附加设施，有助于控制初期投入。对长期使用者，还应明确维护和变更程序，避免企业自行增加设备或改变用途后，原有建筑条件与实际使用逐渐脱节。",
+            "kind": "案例分析"
+          }
+        ]
+      },
+      {
+        "title": "统一运营与收益分享，需要分别核对",
+        "paragraphs": [
+          {
+            "text": "东方城乡报2024年2月关于江海村的报道，提及15套总部办公楼在当时已满租，并分别披露年租金收入约201万元、支付村民租金约110万元。这是特定时点的历史报道，不能作为2026年的出租现状；两项金额之间的差额，也不能直接当作净利润，因为改造、维护、人员等其他成本并未在同一口径中完整列明。[4]",
+            "kind": "资料解读"
+          },
+          {
+            "text": "这组资料的研究价值，在于提示村民、村集体和企业之间存在不同的收入与责任关系。企业为使用空间支付费用，房屋提供者获得相应租金，运营主体还需要承担协调和管理工作。分析项目时，应分别核对哪些支出用于房屋使用、哪些用于服务，收益是否与实际承担的责任对应。仅看到空间出租，就推定所有参与者都获得同等收益，会掩盖重要差异。",
+            "kind": "案例分析"
+          },
+          {
+            "text": "对类似项目，更可操作的资料框架是按阶段记录投入和责任：前期整修由谁承担，日常维修怎样处理，设备更新由谁决定，空置期和退出时如何衔接。这些问题需要依据具体协议和适用要求确认，本案例不提供替代性的法律结论。清楚的安排可以降低后续协调成本，也使村民与企业更容易理解长期参与意味着什么，而不只关注开业时的一次性承诺。",
+            "kind": "案例分析"
+          }
+        ]
+      },
+      {
+        "title": "企业能力如何进入村庄的真实任务",
+        "paragraphs": [
+          {
+            "text": "2025年南桥镇报刊不仅介绍企业入驻，还记录了村域数字建模、无人机巡查等具体应用。这使江海村的案例超越“企业把办公室搬到乡村”：企业的专业能力开始与地方管理任务相遇。与此同时，送餐、培训等其他设想仍应分别核对实施情况，不能因为已有一项应用，就把所有延伸场景都写成成熟服务。[2]",
+            "kind": "资料解读"
+          },
+          {
+            "text": "从机制分析看，一个真实应用至少包含需求提出、任务安排、实施、结果交付和后续使用。无人机获得影像，只是其中一个环节；地方管理者还需要知道信息是否准确、问题由谁处理、再次检查在什么时间。若数据采集后没有进入工作流程，技术展示与日常治理之间仍然存在距离。因此，评价应关注具体任务是否更容易完成，而不是仅记录使用了多少次新设备。",
+            "kind": "案例分析"
+          },
+          {
+            "text": "对于其他村庄，可以先选择范围清楚、重复发生、责任人明确的任务，开展小规模合作，并约定需要交付什么成果、谁接收、怎样反馈。涉及居民影像或其他信息时，还应在实际项目中明确相应使用边界。技术服务的可持续性也需要人员和维护支持，不能默认一次项目交付后会长期自动运行。把合作嵌入日常工作，才更接近可持续的产业与地方联系。",
+            "kind": "案例分析"
+          }
+        ]
+      },
+      {
+        "title": "产业导入之后，仍然要观察居民的日常生活",
+        "paragraphs": [
+          {
+            "text": "企业进入村庄可能带来新的工作、服务和消费需求，也可能改变停车、道路、噪声和公共空间使用。江海村研究不能只从招商视角描述建筑利用，还应观察原住民的生活是否便利，以及不同群体能否表达诉求。没有分组调查时，不宜把个别企业负责人或房屋出租者的积极评价，推广为所有村民的共同体验。",
+            "kind": "案例分析"
+          },
+          {
+            "text": "可以把居民分为参与房屋出租、参与就业经营和暂未直接参与的不同群体，分别了解他们感受到的变化。前两类可能更容易看到经济机会，第三类则可能更关注环境与公共资源。这样的区分不是预设彼此冲突，而是避免只听到最容易被项目触达的人。公共空间的改善也应记录实际使用者，看看是否同时服务于村民和企业人员，而不是仅成为企业展示的背景。",
+            "kind": "案例分析"
+          },
+          {
+            "text": "对后续运营，可以建立简单而稳定的反馈机制：问题在哪里发生、影响什么人、由谁回复、怎样确认处理完成。能够通过管理解决的事项，不必立即增加建设；反复出现的空间问题，则应进入下一轮改造。这样，村庄更新可以在使用中逐步调整。企业活动与居民生活能否形成长期相容的关系，是江海案例需要持续观察的内容，而不应在招商完成时就宣布全部实现。",
+            "kind": "案例分析"
+          }
+        ]
+      },
+      {
+        "title": "比较江海村，要比较匹配过程与维护能力",
+        "paragraphs": [
+          {
+            "text": "江海村与单纯住宿型乡村项目的差异，在于企业业务场景参与了空间选择，部分技术能力又进入村庄任务。比较时，应分别看房屋是否适用、企业是否真实使用、业务场景是否持续，以及地方是否能够接收和维护合作成果。注册企业数可以提供背景，却不能代替这些具体观察；历史满租也不能证明以后不会出现空置或需求变化。",
+            "kind": "案例分析"
+          },
+          {
+            "text": "最值得迁移的步骤，是先寻找真实业务，再识别可用空间，随后建立日常运营与居民协商，最后根据实际使用扩大。每一步都可能需要调整，不能把一条成功报道转换成必然有效的公式。对没有相似产业需求的村庄，可以借鉴其存量组织和服务方法，但应选择与本地条件相匹配的用途。保留地方生活尺度、避免过度承诺，并让空间持续可用，比复制一个响亮的产业名称更重要。",
+            "kind": "案例分析"
+          }
+        ]
+      }
+    ],
+    "readingStats": {
+      "characters": 3864,
+      "minutes": 10
+    }
+  }
+]
