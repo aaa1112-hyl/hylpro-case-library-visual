@@ -2,27 +2,31 @@
 
 更新于 2026-10-22。
 
-用户已授权将现有图阵版提交到 GitHub 私有仓库，并部署到自己的 Cloudflare；与原案例库并存，访问范围沿用之前确认的六个邮箱。
+独立图阵站已上线：[visual-library.hylpro.com](https://visual-library.hylpro.com)。与原案例库 [library.hylpro.com](https://library.hylpro.com) 并存，访问范围沿用原站当前配置中的六个邮箱。
 
-## 已完成
+## 发布结果
 
-- 网页源码已提交至 `aaa1112-hyl/hylpro-case-library-visual` 的 `main`；视觉实现提交为 `6e0bb1b410aab4a9ff31d6dd76a6d4a325631b55`。
+- 网页源码与发布准备已提交至私有仓库 `aaa1112-hyl/hylpro-case-library-visual` 的 `main`；发布前提交 `6f376e8` 已核实与远端一致。
+- 新 Pages 项目：`hylpro-case-library-visual`，项目 ID 为 `473d9334-2d22-4cc3-b7c8-711ac4977efa`。
+- 完整内容部署：`7a90d360-74d7-4864-a5c5-da18bc113d90`，状态为 `success`；自定义域名 `visual-library.hylpro.com` 状态为 `active`。
 - 最小静态包已生成：8 个 HTML、39 张图片及 `_headers`，共 48 个文件。生成方法见 [release-package.md](release-package.md)。
-- 发布包链接、图片摘要、ZIP 内容与根目录结构检查通过。
-- 使用真实 Chrome 和发布包响应头完成首页搜索、空结果恢复、布局切换，以及七个项目的图片打开、左右切换、Esc 关闭和焦点恢复；脚本错误与控制台错误均为 0。记录见 [release-browser-qa.json](release-browser-qa.json)。这是本地检查，不代表 Cloudflare 验收。
+- 发布包链接、图片摘要、ZIP 内容与根目录结构检查通过；ZIP SHA-256 为 `b2bd93738671edd3e5eb817c96ef4a3553364d0bfb0bba7e4af68dd9b2198bf5`。
 
-## 当前阻塞
+## 访问权限与线上验收
 
-共享浏览器的专用 Tokyo2 出口访问 Cloudflare 和其他外网页面时出现 `ERR_CONNECTION_CLOSED`；正常重启后仍未恢复。没有变更代理配置、登录资料、Cloudflare 项目、域名或权限。
+- 从原站当前有效 Access 策略直接取得六邮箱名单，新站的六个互异 email 规则逐项一致；新站只有一个 Allow 策略，没有其他规则扩大访问范围。文档不保存邮箱明文。
+- 新 Access 应用 ID：`12ffa677-a2d3-42e6-a873-6b186de6331b`；采用 One-time PIN，会话时长 8 小时。
+- 保护范围包含 `visual-library.hylpro.com`、`hylpro-case-library-visual.pages.dev` 与 `*.hylpro-case-library-visual.pages.dev`。
+- 上传真实内容前，三个入口的匿名访问均已返回 302 并进入 Access。上线后对自定义域名、Pages 默认域名、部署域名和 main 分支域名各测试首页、项目页、代表图片，共 12 项匿名请求，全部返回 302 Access，未取得网站内容。
+- 使用用户本人邮箱完成 OTP 登录，验证首页和七案的灯箱导航与关闭；47 个可服务文件的 SHA-256 均与本地一致，39 张图片实际滚动加载、解码全部通过，没有横向溢出。`_headers` 为平台配置文件，不计入 47 个可服务文件。
+- 登录实测仅覆盖用户本人邮箱；六邮箱访问范围已核对配置，不表示六个账号均已分别登录测试。
+- Cloudflare 自动注入的可选 analytics beacon 被现有 CSP 阻止，不影响页面功能；未放宽 CSP，也未修改整个 zone 的设置。
+- 线上证据见 [Cloudflare 发布验收记录](cloudflare-deployment-qa.json)。本地响应头与交互检查另见 [发布包浏览器记录](release-browser-qa.json)。
 
-用户已明确选择「保留原出口，我先处理网络」。继续保留此出口，等待用户处理网络；不得改走系统代理、其他节点或直连。
+## 原库保护与后续维护
 
-## 恢复后继续
+原站继续使用 `hylpro-library` 项目和 `library.hylpro.com`，原部署 `8eca0712-60c1-4537-8664-23c9923c8fcd` 保留。旧 Access 应用、旧 Pages 项目和 DNS 的 JSON 摘要在本轮前后完全一致，原库未被覆盖。
 
-1. 通过标准共享浏览器入口确认 Cloudflare 控制台和目标项目配置实际可读。
-2. 从现有 Access 配置核实六邮箱允许名单；历史单邮箱记录不能代替本次要求，当前尚未读取到六邮箱名单。
-3. 创建独立站点，选择不与原库冲突的名称及域名。原 `hylpro-library` 项目与 `library.hylpro.com` 不作为修改或覆盖目标。
-4. 在上传真实内容前落实新站全部入口的 Access 保护，包括自定义域名、Pages 默认域名及预览域名；根据 Cloudflare 当时的配置流程安排空占位部署与域名绑定。
-5. 上传 `release/site/` 或等价 ZIP，并验证未登录拦截、允许名单准确性、已登录页面与图片、默认/预览域名不存在访问旁路。另行记录部署标识和实际网址。
+此前连接中断由用户修复网络后恢复；本轮始终保留原 Tokyo2 出口，没有切换路由。
 
-**当前未上线；原案例库未变更。**
+后续继续在本地修改、完成必要验证、提交并推送 Git，再更新独立的 `hylpro-case-library-visual` Pages 项目。页面变化后须重新生成发布包及 CSP 哈希，并复核新站访问保护；不修改原案例库。

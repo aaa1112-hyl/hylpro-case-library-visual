@@ -20,4 +20,4 @@ CSP 默认拒绝资源，只允许当前 HTML 中经过 SHA-256 校验的内联�
 
 这些响应头不能替代身份验证。上线需要独立 Cloudflare Pages 项目，并在任何含实际内容的部署前，完成新站自定义域名、Pages 默认域名、预览域名的 Access 保护；沿用经核实的六邮箱访问范围。原 `hylpro-library` 项目及 `library.hylpro.com` 不属于此包的部署目标。
 
-此脚本不调用外部服务、不使用凭据、不提交或推送 Git，也不部署网站。上线状态与六邮箱策略由实际 Cloudflare 配置和访问测试另行确认。
+此脚本不调用外部服务、不使用凭据、不提交或推送 Git，也不部署网站。当前独立站点已完成实际 Cloudflare 配置和访问测试，见 [发布状态](deployment-status.md) 与 [线上验收记录](cloudflare-deployment-qa.json)。后续每次更新仍需上传发布包并核验，Git 推送不会自动部署。

@@ -1,0 +1,588 @@
+{
+  "date": "2026-10-22",
+  "canonical_url": "https://visual-library.hylpro.com/",
+  "source_commit": "6f376e8d033d2352f947dba66c9ec00e8fa7d6d3",
+  "release_zip_sha256": "b2bd93738671edd3e5eb817c96ef4a3553364d0bfb0bba7e4af68dd9b2198bf5",
+  "cloudflare": {
+    "projectId": "473d9334-2d22-4cc3-b7c8-711ac4977efa",
+    "name": "hylpro-case-library-visual",
+    "domainStatus": "active",
+    "deploymentId": "7a90d360-74d7-4864-a5c5-da18bc113d90",
+    "deploymentStatus": "success",
+    "url": "https://7a90d360.hylpro-case-library-visual.pages.dev",
+    "accessAppId": "12ffa677-a2d3-42e6-a873-6b186de6331b",
+    "policyId": "d24d9c02-fab6-483a-9c07-676a1a7e4c4b",
+    "domains": [
+      "visual-library.hylpro.com",
+      "hylpro-case-library-visual.pages.dev",
+      "*.hylpro-case-library-visual.pages.dev"
+    ],
+    "policyCount": 1,
+    "onlyEmailRules": true,
+    "emailCount": 6,
+    "exactSameSixEmails": true,
+    "policyDecision": "allow",
+    "sessionDuration": "8h",
+    "idpsMatch": true
+  },
+  "original_site": {
+    "name": "hylpro-library",
+    "canonical_url": "https://library.hylpro.com/",
+    "unchanged": true,
+    "before": {
+      "appsHash": "28da6bd9ba213d802594cf411eb5c7bf9a4b1d9f00f7801b0ed378821fb8758f",
+      "projectHash": "e8f052a95d8f39deb70ccb45bcce0dff96ef17d6e6d169fc3b0db5e62677c28b",
+      "dnsHash": "82a539c122c7306d9184b295ad696b3d85474ae107b829a04b4440231e8b4f37",
+      "deployment": "8eca0712-60c1-4537-8664-23c9923c8fcd"
+    },
+    "after": {
+      "appsHash": "28da6bd9ba213d802594cf411eb5c7bf9a4b1d9f00f7801b0ed378821fb8758f",
+      "projectHash": "e8f052a95d8f39deb70ccb45bcce0dff96ef17d6e6d169fc3b0db5e62677c28b",
+      "dnsHash": "82a539c122c7306d9184b295ad696b3d85474ae107b829a04b4440231e8b4f37",
+      "deployment": "8eca0712-60c1-4537-8664-23c9923c8fcd"
+    }
+  },
+  "authentication": {
+    "method": "One-time PIN",
+    "tested_accounts": 1,
+    "role": "owner whose connected Gmail profile matches the allowed account",
+    "six_accounts_individually_tested": false,
+    "raw_emails_or_credentials_saved": false
+  },
+  "preupload_protection": "Canonical, default and initial deployment domains each returned HTTP 302 to Cloudflare Access before the real release was uploaded.",
+  "anonymous_checks": {
+    "method": "Playwright API requests through the existing browser configuration, Cookie header explicitly empty, redirects disabled; repeated after owner login to confirm no inherited authorization.",
+    "results": [
+      {
+        "host": "visual-library.hylpro.com",
+        "path": "/",
+        "status": 302,
+        "location": "https://red-butterfly-5aa8.cloudflareaccess.com/cdn-cgi/access/login/visual-library.hylpro.com",
+        "protected": true
+      },
+      {
+        "host": "visual-library.hylpro.com",
+        "path": "/cases/taoxichuan.html",
+        "status": 302,
+        "location": "https://red-butterfly-5aa8.cloudflareaccess.com/cdn-cgi/access/login/visual-library.hylpro.com",
+        "protected": true
+      },
+      {
+        "host": "visual-library.hylpro.com",
+        "path": "/assets/caojing/figure-1.webp",
+        "status": 302,
+        "location": "https://red-butterfly-5aa8.cloudflareaccess.com/cdn-cgi/access/login/visual-library.hylpro.com",
+        "protected": true
+      },
+      {
+        "host": "hylpro-case-library-visual.pages.dev",
+        "path": "/",
+        "status": 302,
+        "location": "https://red-butterfly-5aa8.cloudflareaccess.com/cdn-cgi/access/login/hylpro-case-library-visual.pages.dev",
+        "protected": true
+      },
+      {
+        "host": "hylpro-case-library-visual.pages.dev",
+        "path": "/cases/taoxichuan.html",
+        "status": 302,
+        "location": "https://red-butterfly-5aa8.cloudflareaccess.com/cdn-cgi/access/login/hylpro-case-library-visual.pages.dev",
+        "protected": true
+      },
+      {
+        "host": "hylpro-case-library-visual.pages.dev",
+        "path": "/assets/caojing/figure-1.webp",
+        "status": 302,
+        "location": "https://red-butterfly-5aa8.cloudflareaccess.com/cdn-cgi/access/login/hylpro-case-library-visual.pages.dev",
+        "protected": true
+      },
+      {
+        "host": "7a90d360.hylpro-case-library-visual.pages.dev",
+        "path": "/",
+        "status": 302,
+        "location": "https://red-butterfly-5aa8.cloudflareaccess.com/cdn-cgi/access/login/7a90d360.hylpro-case-library-visual.pages.dev",
+        "protected": true
+      },
+      {
+        "host": "7a90d360.hylpro-case-library-visual.pages.dev",
+        "path": "/cases/taoxichuan.html",
+        "status": 302,
+        "location": "https://red-butterfly-5aa8.cloudflareaccess.com/cdn-cgi/access/login/7a90d360.hylpro-case-library-visual.pages.dev",
+        "protected": true
+      },
+      {
+        "host": "7a90d360.hylpro-case-library-visual.pages.dev",
+        "path": "/assets/caojing/figure-1.webp",
+        "status": 302,
+        "location": "https://red-butterfly-5aa8.cloudflareaccess.com/cdn-cgi/access/login/7a90d360.hylpro-case-library-visual.pages.dev",
+        "protected": true
+      },
+      {
+        "host": "main.hylpro-case-library-visual.pages.dev",
+        "path": "/",
+        "status": 302,
+        "location": "https://red-butterfly-5aa8.cloudflareaccess.com/cdn-cgi/access/login/main.hylpro-case-library-visual.pages.dev",
+        "protected": true
+      },
+      {
+        "host": "main.hylpro-case-library-visual.pages.dev",
+        "path": "/cases/taoxichuan.html",
+        "status": 302,
+        "location": "https://red-butterfly-5aa8.cloudflareaccess.com/cdn-cgi/access/login/main.hylpro-case-library-visual.pages.dev",
+        "protected": true
+      },
+      {
+        "host": "main.hylpro-case-library-visual.pages.dev",
+        "path": "/assets/caojing/figure-1.webp",
+        "status": 302,
+        "location": "https://red-butterfly-5aa8.cloudflareaccess.com/cdn-cgi/access/login/main.hylpro-case-library-visual.pages.dev",
+        "protected": true
+      }
+    ]
+  },
+  "file_checks": {
+    "checked": 47,
+    "matched": 47,
+    "files": [
+      {
+        "path": "assets/caojing/figure-1.webp",
+        "status": 200,
+        "size": 125170,
+        "match": true,
+        "sha256": "6a33d83623b95b8f4cc97255eff673888e852b562ff306b32a44843d666197d3"
+      },
+      {
+        "path": "assets/caojing/figure-2.webp",
+        "status": 200,
+        "size": 279834,
+        "match": true,
+        "sha256": "efbe118a867b90bef7b97a797f9f31e333d408c96ae1b41f6363f6651c368c21"
+      },
+      {
+        "path": "assets/caojing/figure-3.webp",
+        "status": 200,
+        "size": 105716,
+        "match": true,
+        "sha256": "c3a5b9260d62dc42c483f06bf1b3461adc0add46f583042820692eeb23a72000"
+      },
+      {
+        "path": "assets/caojing/figure-4.webp",
+        "status": 200,
+        "size": 36006,
+        "match": true,
+        "sha256": "3571110afe67e7dd167fb054e5351c80c7986c9f67498c35c1f9ce91ef7c1771"
+      },
+      {
+        "path": "assets/caojing/figure-5.webp",
+        "status": 200,
+        "size": 50816,
+        "match": true,
+        "sha256": "b5e966fbb0f04b232c1a374d3ec3e547a359ac53d0147aeb0f6037ce16fda9c2"
+      },
+      {
+        "path": "assets/htce/figure-1.webp",
+        "status": 200,
+        "size": 225708,
+        "match": true,
+        "sha256": "db3e881a3e53ef87e7320a40ad550b490c47c1572b66ddbe5f1a7021e7876b7b"
+      },
+      {
+        "path": "assets/htce/figure-2.webp",
+        "status": 200,
+        "size": 188842,
+        "match": true,
+        "sha256": "3131f58a6229e529f00cf061f184b7a1993cf8d977eee000e4a12bdbef9fd8e0"
+      },
+      {
+        "path": "assets/htce/figure-3.webp",
+        "status": 200,
+        "size": 184204,
+        "match": true,
+        "sha256": "9010c2641cf6038986857aa8485d9bba6add5035e879e00d9330ac5ef696165c"
+      },
+      {
+        "path": "assets/htce/figure-4.webp",
+        "status": 200,
+        "size": 212192,
+        "match": true,
+        "sha256": "787c15364fcd8fa5d2d3e3f74c5d90f5b216920a0de729aac5d5301dc6ca7c17"
+      },
+      {
+        "path": "assets/htce/figure-5.webp",
+        "status": 200,
+        "size": 102852,
+        "match": true,
+        "sha256": "858f0c8356290053dd9a01c2dcb6d39425f3d4d891cbbac4c220056c5590eb48"
+      },
+      {
+        "path": "assets/htce/figure-6.webp",
+        "status": 200,
+        "size": 248970,
+        "match": true,
+        "sha256": "71fbb7df3ca758304e30a3fc2db62e71837b35ab3d812e6b2ab4cd2324bfe5f5"
+      },
+      {
+        "path": "assets/htce/figure-7.webp",
+        "status": 200,
+        "size": 432946,
+        "match": true,
+        "sha256": "1c8fd87511f5cbac2df49137b1db9e8a3f050970b29479ce9d72c36ff8566638"
+      },
+      {
+        "path": "assets/jianghai/figure-1.webp",
+        "status": 200,
+        "size": 233318,
+        "match": true,
+        "sha256": "29a945b785a2c206e44b8939af0bbf893ec15d1470f82b85186a8ea6284282d8"
+      },
+      {
+        "path": "assets/jianghai/figure-2.webp",
+        "status": 200,
+        "size": 78042,
+        "match": true,
+        "sha256": "1a5652b84a895bed7636d3805b573fcbe88366368b8a7598f3e6fe651a3842ec"
+      },
+      {
+        "path": "assets/jianghai/figure-3.webp",
+        "status": 200,
+        "size": 174578,
+        "match": true,
+        "sha256": "8d020efc0754a96c6eb7aa76d6dfc3ac5fa0e99c75f5ce238cf7a585a06d909c"
+      },
+      {
+        "path": "assets/kendall/figure-1.webp",
+        "status": 200,
+        "size": 154426,
+        "match": true,
+        "sha256": "0a1ef9cc368e5676f70609080fa59dec4884205196a33890dd0b303305db676d"
+      },
+      {
+        "path": "assets/kendall/figure-2.webp",
+        "status": 200,
+        "size": 68306,
+        "match": true,
+        "sha256": "96a0358b7f090f2473e813e69b8e0c7b4a6702351faf06eb3640b4feb10aa315"
+      },
+      {
+        "path": "assets/kendall/figure-3.webp",
+        "status": 200,
+        "size": 94344,
+        "match": true,
+        "sha256": "3b810067d026ece61e32440642729c0236ae93c1671acd97eea5462745572362"
+      },
+      {
+        "path": "assets/kendall/figure-4.webp",
+        "status": 200,
+        "size": 93036,
+        "match": true,
+        "sha256": "249e5b11a5700d8c56842b789694c0afbba866206a00a5a71983c7c303983554"
+      },
+      {
+        "path": "assets/kendall/figure-5.webp",
+        "status": 200,
+        "size": 104958,
+        "match": true,
+        "sha256": "0bafc67aa7da3c81a9895d1db503d98ce1f9f5eecadb3defc6eb82b81c43de82"
+      },
+      {
+        "path": "assets/kendall/figure-6.webp",
+        "status": 200,
+        "size": 186974,
+        "match": true,
+        "sha256": "1a0dd5b16a63ddf3a5e2b695dac690ba900a8729876b816dd2a563a9343b584c"
+      },
+      {
+        "path": "assets/kendall/figure-7.webp",
+        "status": 200,
+        "size": 407908,
+        "match": true,
+        "sha256": "511413cf6cf528b9ca228bd4854f0ef4500c9614c466e99222697ea54ca95393"
+      },
+      {
+        "path": "assets/one-north/figure-1.webp",
+        "status": 200,
+        "size": 61070,
+        "match": true,
+        "sha256": "5291df9715fa13c254cb23be5dc3c1b6ad9950001ab70b70df4c90a54a9052ba"
+      },
+      {
+        "path": "assets/one-north/figure-2.webp",
+        "status": 200,
+        "size": 41822,
+        "match": true,
+        "sha256": "149190084fd7a9d17938c540e016d26b674de596769583c8ae1498225d0e24ab"
+      },
+      {
+        "path": "assets/one-north/figure-3.webp",
+        "status": 200,
+        "size": 172936,
+        "match": true,
+        "sha256": "35170c86f5e13e374da82135b6e196cff34fe05b77a7cabbac7edf523c23f405"
+      },
+      {
+        "path": "assets/one-north/figure-4.webp",
+        "status": 200,
+        "size": 119244,
+        "match": true,
+        "sha256": "2ad19b147492ae17a37c7b6248703c15a3a4a9897d76ade0a24fb4326f454c65"
+      },
+      {
+        "path": "assets/one-north/figure-5.webp",
+        "status": 200,
+        "size": 104996,
+        "match": true,
+        "sha256": "86e55481aad7845af21a81104afc9eb3415543ddf45a08a894cc8607d23c8e42"
+      },
+      {
+        "path": "assets/one-north/figure-6.webp",
+        "status": 200,
+        "size": 185560,
+        "match": true,
+        "sha256": "952a47e69488d05b46ffbb5cfb8a14f6a697857ea791511c506a34f3143ce814"
+      },
+      {
+        "path": "assets/one-north/figure-7.webp",
+        "status": 200,
+        "size": 357804,
+        "match": true,
+        "sha256": "89bb13fa946608135b73e34c8b512721a0f5b07b471d3d4de78b3d32564580d3"
+      },
+      {
+        "path": "assets/taoxichuan/figure-1.webp",
+        "status": 200,
+        "size": 99560,
+        "match": true,
+        "sha256": "2900866f9a28a1302eb498662550efa2428d5d206875aafc0aaf4f8b9138b72b"
+      },
+      {
+        "path": "assets/taoxichuan/figure-2.webp",
+        "status": 200,
+        "size": 78152,
+        "match": true,
+        "sha256": "b736b1efd20b94efcd006d715184b260bebcb510d31246f17951e16d6e5ba332"
+      },
+      {
+        "path": "assets/taoxichuan/figure-3.webp",
+        "status": 200,
+        "size": 188174,
+        "match": true,
+        "sha256": "7a81b939482da50fed04bed02ca648da94682194fb67977a37515d3480a00f57"
+      },
+      {
+        "path": "assets/taoxichuan/figure-4.webp",
+        "status": 200,
+        "size": 194658,
+        "match": true,
+        "sha256": "deeb1fb2116e226eb2595871942eba023814c679fd082af1017c35cd8304708e"
+      },
+      {
+        "path": "assets/taoxichuan/figure-5.webp",
+        "status": 200,
+        "size": 160420,
+        "match": true,
+        "sha256": "d17fb2581062735798a9cc97c7e4a665d3272a2ac835a4ec640cc9d64be2c07e"
+      },
+      {
+        "path": "assets/taoxichuan/figure-6.webp",
+        "status": 200,
+        "size": 165202,
+        "match": true,
+        "sha256": "4193386e0448a2074855dfee7adb59a6d3013887cc7969ebe96035c221fa88ca"
+      },
+      {
+        "path": "assets/taoxichuan/figure-7.webp",
+        "status": 200,
+        "size": 354350,
+        "match": true,
+        "sha256": "3fa1ea6622f71287d422107923ddc4cbe315ff27a3ce4c80874faf63f6a7764c"
+      },
+      {
+        "path": "assets/xinfeng/figure-1.webp",
+        "status": 200,
+        "size": 108462,
+        "match": true,
+        "sha256": "7dbc8cf19dff76eab4bcf7f6bc363eb36e76c95752be99344dc626ab5c4f4374"
+      },
+      {
+        "path": "assets/xinfeng/figure-2.webp",
+        "status": 200,
+        "size": 82118,
+        "match": true,
+        "sha256": "a31342bf4d30b56a13fb4804d94437f90a8980718ea55a8049116e4def352b84"
+      },
+      {
+        "path": "assets/xinfeng/figure-3.webp",
+        "status": 200,
+        "size": 233116,
+        "match": true,
+        "sha256": "71317f5f54e23b5d5282c8518e19c8a7e5b5d3a761a4a9c2ebbf7a1ad5ccde4b"
+      },
+      {
+        "path": "cases/caojing.html",
+        "status": 200,
+        "size": 30382,
+        "match": true,
+        "sha256": "fc3ffcae2a29a0a64ee3389092d818098c9ecfac2fc21a8f45bae95b43c825f8"
+      },
+      {
+        "path": "cases/htce.html",
+        "status": 200,
+        "size": 33858,
+        "match": true,
+        "sha256": "18b78b292acdd123ec93735ef6b76fb61afbe5cb456f6df0c876dac93d799ac7"
+      },
+      {
+        "path": "cases/jianghai.html",
+        "status": 200,
+        "size": 27550,
+        "match": true,
+        "sha256": "40654070391d2c9f3557fd336eaae9a7e9cc887f822a6a78ad01033183f51cfd"
+      },
+      {
+        "path": "cases/kendall.html",
+        "status": 200,
+        "size": 34302,
+        "match": true,
+        "sha256": "e7aa7dcb61ba6c9e7630fad364b5d1f3287d32bfe8fb2674233422f61e3f3a30"
+      },
+      {
+        "path": "cases/one-north.html",
+        "status": 200,
+        "size": 34168,
+        "match": true,
+        "sha256": "0c2d3d52b815cd85aa24f58947d52b7bdc57337788ea0fb1c6e3310b223494a8"
+      },
+      {
+        "path": "cases/taoxichuan.html",
+        "status": 200,
+        "size": 34123,
+        "match": true,
+        "sha256": "0bdf2499caa6f30b202514f48d5f8a6086a4503904898b94ad3702ff6957913b"
+      },
+      {
+        "path": "cases/xinfeng.html",
+        "status": 200,
+        "size": 27720,
+        "match": true,
+        "sha256": "51be1f9205aeddefe758f4af4e3143af6f785231b36a252ed3f76d2490565481"
+      },
+      {
+        "path": "index.html",
+        "status": 200,
+        "size": 18153,
+        "match": true,
+        "sha256": "98066ed862007e09825d31e8045cb376532a3ae50409adff66b168ffcbf0fa49"
+      }
+    ],
+    "headers": {
+      "content-security-policy": "default-src 'none'; script-src 'sha256-50xzHtUalOyZR7F9hjXHRZccByQIertY/tOPN0FshrM=' 'sha256-CTPNzcZyTvworE3NoIFakIxratKOHCoMXa+NZMp+wEo='; script-src-attr 'none'; style-src 'sha256-9wALGLFtrv9Wgoq21TqVlBqGxJRpWv+G9VKfjOM2kmU=' 'sha256-b8fZVIJh2m1atnGywddh2K2fChdspEYS2aGvOuy/v1Q='; style-src-attr 'none'; img-src 'self' data:; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'; worker-src 'none'",
+      "cache-control": "private, no-store, max-age=0",
+      "x-robots-tag": "noindex, nofollow, noarchive, nosnippet",
+      "x-frame-options": "DENY",
+      "x-content-type-options": "nosniff",
+      "referrer-policy": "same-origin"
+    }
+  },
+  "browser_checks": {
+    "search_result_count": 1,
+    "layout_switch": "mosaic",
+    "cases": [
+      {
+        "slug": "taoxichuan",
+        "opened": true,
+        "next": true,
+        "images": true
+      },
+      {
+        "slug": "kendall",
+        "opened": true,
+        "next": true,
+        "images": true
+      },
+      {
+        "slug": "htce",
+        "opened": true,
+        "next": true,
+        "images": true
+      },
+      {
+        "slug": "one-north",
+        "opened": true,
+        "next": true,
+        "images": true
+      },
+      {
+        "slug": "caojing",
+        "opened": true,
+        "next": true,
+        "images": true
+      },
+      {
+        "slug": "xinfeng",
+        "opened": true,
+        "next": true,
+        "images": true
+      },
+      {
+        "slug": "jianghai",
+        "opened": true,
+        "next": true,
+        "images": true
+      }
+    ],
+    "image_checks": [
+      {
+        "slug": "taoxichuan",
+        "count": 7,
+        "loaded": true,
+        "noOverflow": true
+      },
+      {
+        "slug": "kendall",
+        "count": 7,
+        "loaded": true,
+        "noOverflow": true
+      },
+      {
+        "slug": "htce",
+        "count": 7,
+        "loaded": true,
+        "noOverflow": true
+      },
+      {
+        "slug": "one-north",
+        "count": 7,
+        "loaded": true,
+        "noOverflow": true
+      },
+      {
+        "slug": "caojing",
+        "count": 5,
+        "loaded": true,
+        "noOverflow": true
+      },
+      {
+        "slug": "xinfeng",
+        "count": 3,
+        "loaded": true,
+        "noOverflow": true
+      },
+      {
+        "slug": "jianghai",
+        "count": 3,
+        "loaded": true,
+        "noOverflow": true
+      }
+    ],
+    "initial_lazy_image_note": "The initial immediate checks preceded loading of below-fold images. Each gallery image was subsequently scrolled into view and decoded; all 39 passed.",
+    "console": {
+      "application_errors": [],
+      "blocked_optional_analytics_count": 9,
+      "notes": "Cloudflare injects an optional analytics beacon on document navigation. Existing CSP blocks it; application functionality passed. CSP was not relaxed and zone-wide analytics settings were not modified."
+    }
+  },
+  "network": {
+    "route": "Tokyo2",
+    "changed": false
+  },
+  "scope": "Only the new Pages project, its new DNS record and its own Access application were created or edited."
+}

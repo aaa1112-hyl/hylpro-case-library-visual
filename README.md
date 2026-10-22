@@ -4,6 +4,7 @@
 
 ## 查看页面
 
+- [在线深色图阵版](https://visual-library.hylpro.com/)：独立 Cloudflare 站点，限原先指定的六个邮箱通过验证码登录；与 [原案例库](https://library.hylpro.com/) 并存。
 - [案例库入口](index.html)：Hugo Gallery 三列结构，城乡筛选、项目/地点/标签搜索、图集/拼贴排布切换。
 - [陶溪川项目页](cases/taoxichuan.html)：完整矩形图阵、图片放大与来源、四段既定正文、深色特色卡片。
 - [陶溪川独立 HTML 样例](deliverables/taoxichuan-case-demo.html)：图片与样式内嵌，可单独下载离线查看。
@@ -29,7 +30,7 @@ GitHub 的代码页面不直接运行 HTML。完整站点可在下载仓库后�
 
 正式本地仓库：`C:/Users/HYL/Documents/Codex/Projects/019-城乡案例库/hylpro-case-library-visual`。
 
-当前聊天目录 `C:/Users/HYL/Documents/ChatGPT/案例库` 通过目录联接访问同一仓库。先本地修改和验证，再提交并推送 [GitHub 私有仓库](https://github.com/aaa1112-hyl/hylpro-case-library-visual)。源码推送不等于网站部署，本轮不改变在线站点或访问权限。
+当前聊天目录 `C:/Users/HYL/Documents/ChatGPT/案例库` 通过目录联接访问同一仓库。先本地修改和验证，再提交并推送 [GitHub 私有仓库](https://github.com/aaa1112-hyl/hylpro-case-library-visual)，再更新独立的 `hylpro-case-library-visual` Pages 项目。当前采用直接上传发布包，Git 推送不会自动触发部署；不得覆盖原 `hylpro-library` 项目。实际部署与权限验收见 [发布状态](docs/deployment-status.md)。
 
 | 修改入口 | 用途 |
 | --- | --- |
@@ -40,6 +41,7 @@ GitHub 的代码页面不直接运行 HTML。完整站点可在下载仓库后�
 | `research/build_docs.py` | 同步可读文案与素材署名 |
 | `research/selected-assets.json` | 39 张选图与原文件校验摘要 |
 | `research/check_site.py` | 原文、图片、链接与运行依赖检查 |
+| `scripts/build_release.py` | 生成并校验最小 Cloudflare 发布包 |
 
 ## 本地生成
 
