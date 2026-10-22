@@ -4,6 +4,16 @@
 
 本仓库用于保存本轮全部实质成果，并作为后续修改入口。当前完成 **7 个项目的文字与标签，以及陶溪川项目页样例**。
 
+## 本地维护入口
+
+正式本地仓库：`C:\Users\HYL\Documents\Codex\Projects\019-城乡案例库\hylpro-case-library-visual`。
+
+GitHub 私有仓库：[aaa1112-hyl/hylpro-case-library-visual](https://github.com/aaa1112-hyl/hylpro-case-library-visual)，主分支为 `main`。
+
+后续先在此本地仓库修改，完成与改动相称的检查，再提交并推送到 GitHub。上传源码不等于部署网站。
+
+当前聊天的 `C:\Users\HYL\Documents\ChatGPT\案例库` 是指向上述正式仓库的目录联接，访问的是同一套文件。原临时工作目录 `C:\workspace\hylpro-case-library-visual` 已迁出；最初接收的 `Codextasktest` 成果目录仍保留，不作为日常编辑入口。
+
 ## 直接查看
 
 - [七案文字与标签](docs/project-copy.md)：GitHub 页面和手机上均可阅读的 Markdown。

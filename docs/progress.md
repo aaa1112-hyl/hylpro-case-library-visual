@@ -2,6 +2,9 @@
 
 截至 2026-10-22：
 
+- 已完整接收 35 个基线文件，校验 7 案、28 段正文、21 个标签及 7 张样页图片；原始接收目录保留。
+- 已创建并推送独立 GitHub 私有仓库 `aaa1112-hyl/hylpro-case-library-visual`，接手基线提交为 `72c79c348880f1db8c733292fd6d69fef3a4491d`。
+- 已将完整 Git 仓库迁入 `C:\Users\HYL\Documents\Codex\Projects\019-城乡案例库\hylpro-case-library-visual`；当前聊天目录通过目录联接访问同一仓库。后续先本地修改、验证，再提交和推送。
 - 已读取原库七案数据，完成 28 段说明和 21 个特色标签。
 - 已整理 Hugo Gallery、nanogallery2、egjs-grid 等前端参考及官方预览图。参考图为作者提供的截图或示意，不冒称现场浏览器截图。
 - 已完成陶溪川单页样例，使用 7 张实景和历史图；图片全部内嵌，可离线显示。

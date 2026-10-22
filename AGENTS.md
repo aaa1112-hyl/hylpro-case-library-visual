@@ -1,6 +1,7 @@
 # 后续维护约定
 
 - 此仓库是 HYL 案例库图阵版的后续修改入口。以用户最新要求和当前仓库内容为准。
+- 正式本地仓库位于 `C:\Users\HYL\Documents\Codex\Projects\019-城乡案例库\hylpro-case-library-visual`。后续先在本地修改并完成相应验证，再提交并推送到 GitHub 私有仓库；不要直接在远端改文件造成两端分叉。
 - 用户已暂定七案文案，未要求时不要自行大幅改写正文或标签。
 - 编辑正文/标签用 `research/case-copy-draft.json`，编辑样页用 `research/build_demo.py`；同步生成结果与 `docs/project-copy.md`。
 - 图片来源、许可和 AI 标记必须保留；实景与历史照片不得被描述为原始效果图。
