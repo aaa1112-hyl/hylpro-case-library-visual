@@ -1,0 +1,102 @@
+{
+  "date": "2026-10-22",
+  "scope": "Local Chrome verification of the generated release package with its exact _headers applied to this chat's page responses.",
+  "method": "Per-page Playwright route response headers on loopback HTTP; route removed afterwards. This does not verify Cloudflare deployment or Access.",
+  "actualCsp": true,
+  "cacheControl": "private, no-store, max-age=0",
+  "home": {
+    "before": 7,
+    "searched": 1,
+    "emptyVisible": true,
+    "reset": 7,
+    "view": "mosaic"
+  },
+  "cases": [
+    {
+      "slug": "taoxichuan",
+      "opened": true,
+      "locked": true,
+      "advanced": true,
+      "restored": true,
+      "styling": {
+        "background": "rgb(17, 17, 17)",
+        "width": true
+      },
+      "imgs": true
+    },
+    {
+      "slug": "kendall",
+      "opened": true,
+      "locked": true,
+      "advanced": true,
+      "restored": true,
+      "styling": {
+        "background": "rgb(17, 17, 17)",
+        "width": true
+      },
+      "imgs": true
+    },
+    {
+      "slug": "htce",
+      "opened": true,
+      "locked": true,
+      "advanced": true,
+      "restored": true,
+      "styling": {
+        "background": "rgb(17, 17, 17)",
+        "width": true
+      },
+      "imgs": true
+    },
+    {
+      "slug": "one-north",
+      "opened": true,
+      "locked": true,
+      "advanced": true,
+      "restored": true,
+      "styling": {
+        "background": "rgb(17, 17, 17)",
+        "width": true
+      },
+      "imgs": true
+    },
+    {
+      "slug": "caojing",
+      "opened": true,
+      "locked": true,
+      "advanced": true,
+      "restored": true,
+      "styling": {
+        "background": "rgb(17, 17, 17)",
+        "width": true
+      },
+      "imgs": true
+    },
+    {
+      "slug": "xinfeng",
+      "opened": true,
+      "locked": true,
+      "advanced": true,
+      "restored": true,
+      "styling": {
+        "background": "rgb(17, 17, 17)",
+        "width": true
+      },
+      "imgs": true
+    },
+    {
+      "slug": "jianghai",
+      "opened": true,
+      "locked": true,
+      "advanced": true,
+      "restored": true,
+      "styling": {
+        "background": "rgb(17, 17, 17)",
+        "width": true
+      },
+      "imgs": true
+    }
+  ],
+  "errors": [],
+  "consoleErrors": []
+}
