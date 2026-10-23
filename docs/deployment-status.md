@@ -1,10 +1,22 @@
 # 独立图阵站发布状态
 
-更新于 2026-10-22。
+更新于 2026-10-23。
 
 独立图阵站已上线：[visual-library.hylpro.com](https://visual-library.hylpro.com)。与原案例库 [library.hylpro.com](https://library.hylpro.com) 并存，访问范围沿用原站当前配置中的六个邮箱。
 
-## 发布结果
+## 2026-10-23 六标签更新
+
+- 源码提交 `13523f3` 已推送到私有仓库 `main`；七案各六项特色、六色卡片及关键词强调已上线。
+- 新生产部署：`fa1ebd12-a34a-4da1-836d-8d6a5642c04c`，状态 `success`；独立自定义域名状态 `active`。
+- 发布包仍为48文件；ZIP SHA-256：`cb20604f208aa38f9d61b3889aa5078e0769748b11ddebdd5a4c78dd4b1975e1`。
+- 线上47个可服务文件的SHA-256逐项匹配；首页第六标签搜索、七案六卡/六色/12处强调、定位、深入阅读、39张图片加载及代表灯箱交互通过，无页面脚本异常。
+- 原先六邮箱白名单逐项一致；只有一个Allow策略。四类域名的首页、项目页及图片共12项匿名请求均被Access拦截；本人登录后额外空Cookie请求也仍返回302。
+- 原库Pages项目、Access应用和策略摘要前后完全一致，旧部署仍为 `8eca0712-60c1-4537-8664-23c9923c8fcd`。本轮不改原库、DNS或网络出口。
+- 本轮证据：[Cloudflare六标签发布验收](cloudflare-six-tag-qa.json)、[内容与视觉验收](six-tag-update.md)。
+
+以下为2026-10-22首次发布记录，保留原部署信息供追溯。
+
+## 首次发布结果
 
 - 网页源码与发布准备已提交至私有仓库 `aaa1112-hyl/hylpro-case-library-visual` 的 `main`；发布前提交 `6f376e8` 已核实与远端一致。
 - 新 Pages 项目：`hylpro-case-library-visual`，项目 ID 为 `473d9334-2d22-4cc3-b7c8-711ac4977efa`。

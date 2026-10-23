@@ -22,5 +22,4 @@
 - 静态审计失败项 0，九个 HTML、42 标签、42 说明、28 原段落及 39 张选图均通过。证据见 [静态审计](qa-report.json) 和 [浏览器检查](six-tag-browser-qa.json)。
 - 截图目录：`deliverables/six-tag-qa/`。验收采用 Chrome 视口模拟，未覆盖实体手机或所有浏览器。
 
-构建器同时修复了旧四段文案与新六标签的耦合，并显式输出 LF 换行，确保 Windows 下重复生成稳定。静态发布包仍为 8 个 HTML、39 张图片及响应头配置，共 48 文件。线上结果另见发布状态和本轮 Cloudflare 验收记录。
-
+构建器同时修复了旧四段文案与新六标签的耦合，并显式输出 LF 换行，确保 Windows 下重复生成稳定。静态发布包仍为 8 个 HTML、39 张图片及响应头配置，共 48 文件。线上部署已成功，47个可服务文件与本地一致，六邮箱访问范围和原库不变检查通过。详见 [发布状态](deployment-status.md) 和 [本轮 Cloudflare 验收](cloudflare-six-tag-qa.json)。

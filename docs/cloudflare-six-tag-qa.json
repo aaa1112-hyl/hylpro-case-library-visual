@@ -1,0 +1,672 @@
+{
+  "date": "2026-10-23",
+  "source_commit": "13523f3",
+  "deployment": {
+    "success": true,
+    "id": "fa1ebd12-a34a-4da1-836d-8d6a5642c04c",
+    "status": "success",
+    "url": "https://fa1ebd12.hylpro-case-library-visual.pages.dev",
+    "domains": [
+      "hylpro-case-library-visual.pages.dev",
+      "visual-library.hylpro.com"
+    ]
+  },
+  "package": {
+    "file_count": 48,
+    "html_count": 8,
+    "image_count": 39,
+    "total_bytes": 6788190,
+    "largest_file_bytes": 432946,
+    "zip_bytes": 6587258,
+    "zip_sha256": "cb20604f208aa38f9d61b3889aa5078e0769748b11ddebdd5a4c78dd4b1975e1",
+    "csp_script_hash_count": 2,
+    "csp_style_hash_count": 2,
+    "case_copy_sha256": "3b7b98643402e0a830edd676b290b62d7864fb394d5468cb4f93aca8b11df67f",
+    "selected_assets_sha256": "ab38cd959f08ef5b32ea87279aaa26c05c162aa896f167207e920dc18e304cf3",
+    "checks": {
+      "local_links_checked": 162,
+      "external_reference_links_preserved": 93,
+      "data_image_links": 8,
+      "referenced_image_files": 39
+    }
+  },
+  "accessBefore": {
+    "domains": [
+      "visual-library.hylpro.com",
+      "hylpro-case-library-visual.pages.dev",
+      "*.hylpro-case-library-visual.pages.dev"
+    ],
+    "sessionDuration": "8h",
+    "policyCount": 1,
+    "decisions": [
+      "allow"
+    ],
+    "emailCount": 6,
+    "sixEmailsMatch": true,
+    "includeOnlyEmail": true,
+    "require": [
+      []
+    ],
+    "exclude": [
+      []
+    ],
+    "oldAppHash": "c0f67eb2d53b6dc89a12e1e5808f38a99a501b233924984a6362aee06c5f0c12",
+    "oldPolicyHash": "116ae6de6d46e652d624eb45513eb52dad23dc47e653c44552e98625951fc40a",
+    "oldPagesHash": "e8f052a95d8f39deb70ccb45bcce0dff96ef17d6e6d169fc3b0db5e62677c28b",
+    "oldDeployment": "8eca0712-60c1-4537-8664-23c9923c8fcd"
+  },
+  "accessAfter": {
+    "domains": [
+      "visual-library.hylpro.com",
+      "hylpro-case-library-visual.pages.dev",
+      "*.hylpro-case-library-visual.pages.dev"
+    ],
+    "sessionDuration": "8h",
+    "policyCount": 1,
+    "decisions": [
+      "allow"
+    ],
+    "emailCount": 6,
+    "sixEmailsMatch": true,
+    "includeOnlyEmail": true,
+    "oldAppHash": "c0f67eb2d53b6dc89a12e1e5808f38a99a501b233924984a6362aee06c5f0c12",
+    "oldPolicyHash": "116ae6de6d46e652d624eb45513eb52dad23dc47e653c44552e98625951fc40a",
+    "oldPagesHash": "e8f052a95d8f39deb70ccb45bcce0dff96ef17d6e6d169fc3b0db5e62677c28b",
+    "oldDeployment": "8eca0712-60c1-4537-8664-23c9923c8fcd",
+    "domainStatus": "active"
+  },
+  "originalLibraryUnchanged": true,
+  "anonymous": [
+    {
+      "host": "visual-library.hylpro.com",
+      "path": "/",
+      "status": 302,
+      "accessRedirect": true
+    },
+    {
+      "host": "visual-library.hylpro.com",
+      "path": "/cases/taoxichuan.html",
+      "status": 302,
+      "accessRedirect": true
+    },
+    {
+      "host": "visual-library.hylpro.com",
+      "path": "/assets/taoxichuan/figure-3.webp",
+      "status": 302,
+      "accessRedirect": true
+    },
+    {
+      "host": "hylpro-case-library-visual.pages.dev",
+      "path": "/",
+      "status": 302,
+      "accessRedirect": true
+    },
+    {
+      "host": "hylpro-case-library-visual.pages.dev",
+      "path": "/cases/taoxichuan.html",
+      "status": 302,
+      "accessRedirect": true
+    },
+    {
+      "host": "hylpro-case-library-visual.pages.dev",
+      "path": "/assets/taoxichuan/figure-3.webp",
+      "status": 302,
+      "accessRedirect": true
+    },
+    {
+      "host": "fa1ebd12.hylpro-case-library-visual.pages.dev",
+      "path": "/",
+      "status": 302,
+      "accessRedirect": true
+    },
+    {
+      "host": "fa1ebd12.hylpro-case-library-visual.pages.dev",
+      "path": "/cases/taoxichuan.html",
+      "status": 302,
+      "accessRedirect": true
+    },
+    {
+      "host": "fa1ebd12.hylpro-case-library-visual.pages.dev",
+      "path": "/assets/taoxichuan/figure-3.webp",
+      "status": 302,
+      "accessRedirect": true
+    },
+    {
+      "host": "main.hylpro-case-library-visual.pages.dev",
+      "path": "/",
+      "status": 302,
+      "accessRedirect": true
+    },
+    {
+      "host": "main.hylpro-case-library-visual.pages.dev",
+      "path": "/cases/taoxichuan.html",
+      "status": 302,
+      "accessRedirect": true
+    },
+    {
+      "host": "main.hylpro-case-library-visual.pages.dev",
+      "path": "/assets/taoxichuan/figure-3.webp",
+      "status": 302,
+      "accessRedirect": true
+    }
+  ],
+  "authenticatedFiles": [
+    {
+      "path": "assets/caojing/figure-1.webp",
+      "status": 200,
+      "match": true,
+      "sha256": "6a33d83623b95b8f4cc97255eff673888e852b562ff306b32a44843d666197d3",
+      "bytes": 125170,
+      "cacheControl": "private, no-store, max-age=0",
+      "cspPresent": true
+    },
+    {
+      "path": "assets/caojing/figure-2.webp",
+      "status": 200,
+      "match": true,
+      "sha256": "efbe118a867b90bef7b97a797f9f31e333d408c96ae1b41f6363f6651c368c21",
+      "bytes": 279834,
+      "cacheControl": "private, no-store, max-age=0",
+      "cspPresent": true
+    },
+    {
+      "path": "assets/caojing/figure-3.webp",
+      "status": 200,
+      "match": true,
+      "sha256": "c3a5b9260d62dc42c483f06bf1b3461adc0add46f583042820692eeb23a72000",
+      "bytes": 105716,
+      "cacheControl": "private, no-store, max-age=0",
+      "cspPresent": true
+    },
+    {
+      "path": "assets/caojing/figure-4.webp",
+      "status": 200,
+      "match": true,
+      "sha256": "3571110afe67e7dd167fb054e5351c80c7986c9f67498c35c1f9ce91ef7c1771",
+      "bytes": 36006,
+      "cacheControl": "private, no-store, max-age=0",
+      "cspPresent": true
+    },
+    {
+      "path": "assets/caojing/figure-5.webp",
+      "status": 200,
+      "match": true,
+      "sha256": "b5e966fbb0f04b232c1a374d3ec3e547a359ac53d0147aeb0f6037ce16fda9c2",
+      "bytes": 50816,
+      "cacheControl": "private, no-store, max-age=0",
+      "cspPresent": true
+    },
+    {
+      "path": "assets/htce/figure-1.webp",
+      "status": 200,
+      "match": true,
+      "sha256": "db3e881a3e53ef87e7320a40ad550b490c47c1572b66ddbe5f1a7021e7876b7b",
+      "bytes": 225708,
+      "cacheControl": "private, no-store, max-age=0",
+      "cspPresent": true
+    },
+    {
+      "path": "assets/htce/figure-2.webp",
+      "status": 200,
+      "match": true,
+      "sha256": "3131f58a6229e529f00cf061f184b7a1993cf8d977eee000e4a12bdbef9fd8e0",
+      "bytes": 188842,
+      "cacheControl": "private, no-store, max-age=0",
+      "cspPresent": true
+    },
+    {
+      "path": "assets/htce/figure-3.webp",
+      "status": 200,
+      "match": true,
+      "sha256": "9010c2641cf6038986857aa8485d9bba6add5035e879e00d9330ac5ef696165c",
+      "bytes": 184204,
+      "cacheControl": "private, no-store, max-age=0",
+      "cspPresent": true
+    },
+    {
+      "path": "assets/htce/figure-4.webp",
+      "status": 200,
+      "match": true,
+      "sha256": "787c15364fcd8fa5d2d3e3f74c5d90f5b216920a0de729aac5d5301dc6ca7c17",
+      "bytes": 212192,
+      "cacheControl": "private, no-store, max-age=0",
+      "cspPresent": true
+    },
+    {
+      "path": "assets/htce/figure-5.webp",
+      "status": 200,
+      "match": true,
+      "sha256": "858f0c8356290053dd9a01c2dcb6d39425f3d4d891cbbac4c220056c5590eb48",
+      "bytes": 102852,
+      "cacheControl": "private, no-store, max-age=0",
+      "cspPresent": true
+    },
+    {
+      "path": "assets/htce/figure-6.webp",
+      "status": 200,
+      "match": true,
+      "sha256": "71fbb7df3ca758304e30a3fc2db62e71837b35ab3d812e6b2ab4cd2324bfe5f5",
+      "bytes": 248970,
+      "cacheControl": "private, no-store, max-age=0",
+      "cspPresent": true
+    },
+    {
+      "path": "assets/htce/figure-7.webp",
+      "status": 200,
+      "match": true,
+      "sha256": "1c8fd87511f5cbac2df49137b1db9e8a3f050970b29479ce9d72c36ff8566638",
+      "bytes": 432946,
+      "cacheControl": "private, no-store, max-age=0",
+      "cspPresent": true
+    },
+    {
+      "path": "assets/jianghai/figure-1.webp",
+      "status": 200,
+      "match": true,
+      "sha256": "29a945b785a2c206e44b8939af0bbf893ec15d1470f82b85186a8ea6284282d8",
+      "bytes": 233318,
+      "cacheControl": "private, no-store, max-age=0",
+      "cspPresent": true
+    },
+    {
+      "path": "assets/jianghai/figure-2.webp",
+      "status": 200,
+      "match": true,
+      "sha256": "1a5652b84a895bed7636d3805b573fcbe88366368b8a7598f3e6fe651a3842ec",
+      "bytes": 78042,
+      "cacheControl": "private, no-store, max-age=0",
+      "cspPresent": true
+    },
+    {
+      "path": "assets/jianghai/figure-3.webp",
+      "status": 200,
+      "match": true,
+      "sha256": "8d020efc0754a96c6eb7aa76d6dfc3ac5fa0e99c75f5ce238cf7a585a06d909c",
+      "bytes": 174578,
+      "cacheControl": "private, no-store, max-age=0",
+      "cspPresent": true
+    },
+    {
+      "path": "assets/kendall/figure-1.webp",
+      "status": 200,
+      "match": true,
+      "sha256": "0a1ef9cc368e5676f70609080fa59dec4884205196a33890dd0b303305db676d",
+      "bytes": 154426,
+      "cacheControl": "private, no-store, max-age=0",
+      "cspPresent": true
+    },
+    {
+      "path": "assets/kendall/figure-2.webp",
+      "status": 200,
+      "match": true,
+      "sha256": "96a0358b7f090f2473e813e69b8e0c7b4a6702351faf06eb3640b4feb10aa315",
+      "bytes": 68306,
+      "cacheControl": "private, no-store, max-age=0",
+      "cspPresent": true
+    },
+    {
+      "path": "assets/kendall/figure-3.webp",
+      "status": 200,
+      "match": true,
+      "sha256": "3b810067d026ece61e32440642729c0236ae93c1671acd97eea5462745572362",
+      "bytes": 94344,
+      "cacheControl": "private, no-store, max-age=0",
+      "cspPresent": true
+    },
+    {
+      "path": "assets/kendall/figure-4.webp",
+      "status": 200,
+      "match": true,
+      "sha256": "249e5b11a5700d8c56842b789694c0afbba866206a00a5a71983c7c303983554",
+      "bytes": 93036,
+      "cacheControl": "private, no-store, max-age=0",
+      "cspPresent": true
+    },
+    {
+      "path": "assets/kendall/figure-5.webp",
+      "status": 200,
+      "match": true,
+      "sha256": "0bafc67aa7da3c81a9895d1db503d98ce1f9f5eecadb3defc6eb82b81c43de82",
+      "bytes": 104958,
+      "cacheControl": "private, no-store, max-age=0",
+      "cspPresent": true
+    },
+    {
+      "path": "assets/kendall/figure-6.webp",
+      "status": 200,
+      "match": true,
+      "sha256": "1a0dd5b16a63ddf3a5e2b695dac690ba900a8729876b816dd2a563a9343b584c",
+      "bytes": 186974,
+      "cacheControl": "private, no-store, max-age=0",
+      "cspPresent": true
+    },
+    {
+      "path": "assets/kendall/figure-7.webp",
+      "status": 200,
+      "match": true,
+      "sha256": "511413cf6cf528b9ca228bd4854f0ef4500c9614c466e99222697ea54ca95393",
+      "bytes": 407908,
+      "cacheControl": "private, no-store, max-age=0",
+      "cspPresent": true
+    },
+    {
+      "path": "assets/one-north/figure-1.webp",
+      "status": 200,
+      "match": true,
+      "sha256": "5291df9715fa13c254cb23be5dc3c1b6ad9950001ab70b70df4c90a54a9052ba",
+      "bytes": 61070,
+      "cacheControl": "private, no-store, max-age=0",
+      "cspPresent": true
+    },
+    {
+      "path": "assets/one-north/figure-2.webp",
+      "status": 200,
+      "match": true,
+      "sha256": "149190084fd7a9d17938c540e016d26b674de596769583c8ae1498225d0e24ab",
+      "bytes": 41822,
+      "cacheControl": "private, no-store, max-age=0",
+      "cspPresent": true
+    },
+    {
+      "path": "assets/one-north/figure-3.webp",
+      "status": 200,
+      "match": true,
+      "sha256": "35170c86f5e13e374da82135b6e196cff34fe05b77a7cabbac7edf523c23f405",
+      "bytes": 172936,
+      "cacheControl": "private, no-store, max-age=0",
+      "cspPresent": true
+    },
+    {
+      "path": "assets/one-north/figure-4.webp",
+      "status": 200,
+      "match": true,
+      "sha256": "2ad19b147492ae17a37c7b6248703c15a3a4a9897d76ade0a24fb4326f454c65",
+      "bytes": 119244,
+      "cacheControl": "private, no-store, max-age=0",
+      "cspPresent": true
+    },
+    {
+      "path": "assets/one-north/figure-5.webp",
+      "status": 200,
+      "match": true,
+      "sha256": "86e55481aad7845af21a81104afc9eb3415543ddf45a08a894cc8607d23c8e42",
+      "bytes": 104996,
+      "cacheControl": "private, no-store, max-age=0",
+      "cspPresent": true
+    },
+    {
+      "path": "assets/one-north/figure-6.webp",
+      "status": 200,
+      "match": true,
+      "sha256": "952a47e69488d05b46ffbb5cfb8a14f6a697857ea791511c506a34f3143ce814",
+      "bytes": 185560,
+      "cacheControl": "private, no-store, max-age=0",
+      "cspPresent": true
+    },
+    {
+      "path": "assets/one-north/figure-7.webp",
+      "status": 200,
+      "match": true,
+      "sha256": "89bb13fa946608135b73e34c8b512721a0f5b07b471d3d4de78b3d32564580d3",
+      "bytes": 357804,
+      "cacheControl": "private, no-store, max-age=0",
+      "cspPresent": true
+    },
+    {
+      "path": "assets/taoxichuan/figure-1.webp",
+      "status": 200,
+      "match": true,
+      "sha256": "2900866f9a28a1302eb498662550efa2428d5d206875aafc0aaf4f8b9138b72b",
+      "bytes": 99560,
+      "cacheControl": "private, no-store, max-age=0",
+      "cspPresent": true
+    },
+    {
+      "path": "assets/taoxichuan/figure-2.webp",
+      "status": 200,
+      "match": true,
+      "sha256": "b736b1efd20b94efcd006d715184b260bebcb510d31246f17951e16d6e5ba332",
+      "bytes": 78152,
+      "cacheControl": "private, no-store, max-age=0",
+      "cspPresent": true
+    },
+    {
+      "path": "assets/taoxichuan/figure-3.webp",
+      "status": 200,
+      "match": true,
+      "sha256": "7a81b939482da50fed04bed02ca648da94682194fb67977a37515d3480a00f57",
+      "bytes": 188174,
+      "cacheControl": "private, no-store, max-age=0",
+      "cspPresent": true
+    },
+    {
+      "path": "assets/taoxichuan/figure-4.webp",
+      "status": 200,
+      "match": true,
+      "sha256": "deeb1fb2116e226eb2595871942eba023814c679fd082af1017c35cd8304708e",
+      "bytes": 194658,
+      "cacheControl": "private, no-store, max-age=0",
+      "cspPresent": true
+    },
+    {
+      "path": "assets/taoxichuan/figure-5.webp",
+      "status": 200,
+      "match": true,
+      "sha256": "d17fb2581062735798a9cc97c7e4a665d3272a2ac835a4ec640cc9d64be2c07e",
+      "bytes": 160420,
+      "cacheControl": "private, no-store, max-age=0",
+      "cspPresent": true
+    },
+    {
+      "path": "assets/taoxichuan/figure-6.webp",
+      "status": 200,
+      "match": true,
+      "sha256": "4193386e0448a2074855dfee7adb59a6d3013887cc7969ebe96035c221fa88ca",
+      "bytes": 165202,
+      "cacheControl": "private, no-store, max-age=0",
+      "cspPresent": true
+    },
+    {
+      "path": "assets/taoxichuan/figure-7.webp",
+      "status": 200,
+      "match": true,
+      "sha256": "3fa1ea6622f71287d422107923ddc4cbe315ff27a3ce4c80874faf63f6a7764c",
+      "bytes": 354350,
+      "cacheControl": "private, no-store, max-age=0",
+      "cspPresent": true
+    },
+    {
+      "path": "assets/xinfeng/figure-1.webp",
+      "status": 200,
+      "match": true,
+      "sha256": "7dbc8cf19dff76eab4bcf7f6bc363eb36e76c95752be99344dc626ab5c4f4374",
+      "bytes": 108462,
+      "cacheControl": "private, no-store, max-age=0",
+      "cspPresent": true
+    },
+    {
+      "path": "assets/xinfeng/figure-2.webp",
+      "status": 200,
+      "match": true,
+      "sha256": "a31342bf4d30b56a13fb4804d94437f90a8980718ea55a8049116e4def352b84",
+      "bytes": 82118,
+      "cacheControl": "private, no-store, max-age=0",
+      "cspPresent": true
+    },
+    {
+      "path": "assets/xinfeng/figure-3.webp",
+      "status": 200,
+      "match": true,
+      "sha256": "71317f5f54e23b5d5282c8518e19c8a7e5b5d3a761a4a9c2ebbf7a1ad5ccde4b",
+      "bytes": 233116,
+      "cacheControl": "private, no-store, max-age=0",
+      "cspPresent": true
+    },
+    {
+      "path": "cases/caojing.html",
+      "status": 200,
+      "match": true,
+      "sha256": "3b5a406dca96cc6719cdd611e4b318545ccfecb497e5536e07b0a4ea3923207b",
+      "bytes": 37620,
+      "cacheControl": "private, no-store, max-age=0",
+      "cspPresent": true
+    },
+    {
+      "path": "cases/htce.html",
+      "status": 200,
+      "match": true,
+      "sha256": "a3521754b3d9c532d317b9c1e9494079eb5a599f3bb18cde1fa715bf85d47aeb",
+      "bytes": 40796,
+      "cacheControl": "private, no-store, max-age=0",
+      "cspPresent": true
+    },
+    {
+      "path": "cases/jianghai.html",
+      "status": 200,
+      "match": true,
+      "sha256": "fb6eb0b932b9b8b0f8f7aa343c2a159ab7d29260b582af4bbc718f7ddfacded9",
+      "bytes": 34572,
+      "cacheControl": "private, no-store, max-age=0",
+      "cspPresent": true
+    },
+    {
+      "path": "cases/kendall.html",
+      "status": 200,
+      "match": true,
+      "sha256": "cc22a36abf71b175ef4126e8abddb6063a9d1474c5576322746c7fd898aa6c9b",
+      "bytes": 40820,
+      "cacheControl": "private, no-store, max-age=0",
+      "cspPresent": true
+    },
+    {
+      "path": "cases/one-north.html",
+      "status": 200,
+      "match": true,
+      "sha256": "2a25a06bd3d5a183b279d874ab6133dfdd59bce7ba07dbb862181e9d76db5326",
+      "bytes": 40699,
+      "cacheControl": "private, no-store, max-age=0",
+      "cspPresent": true
+    },
+    {
+      "path": "cases/taoxichuan.html",
+      "status": 200,
+      "match": true,
+      "sha256": "3361a3f1e0b5adb8ca1e62a372fdc2618d907a99e41c7997ef7ef6286c22fd14",
+      "bytes": 41029,
+      "cacheControl": "private, no-store, max-age=0",
+      "cspPresent": true
+    },
+    {
+      "path": "cases/xinfeng.html",
+      "status": 200,
+      "match": true,
+      "sha256": "dd6723c0ff4fefc51453aaec709bedb6598892d631609254b15cb9c6e2541af1",
+      "bytes": 35129,
+      "cacheControl": "private, no-store, max-age=0",
+      "cspPresent": true
+    },
+    {
+      "path": "index.html",
+      "status": 200,
+      "match": true,
+      "sha256": "2cda3bbcad1b5f1cb63cb36e44db68776373a407030b31a83ef2376625b3afe4",
+      "bytes": 20051,
+      "cacheControl": "private, no-store, max-age=0",
+      "cspPresent": true
+    }
+  ],
+  "browser": {
+    "cases": [
+      {
+        "id": "taoxichuan",
+        "tags": 6,
+        "features": 6,
+        "emphasis": 12,
+        "colors": 6,
+        "anchor": true,
+        "deepRead": true,
+        "overflow": false,
+        "images": true
+      },
+      {
+        "id": "kendall",
+        "tags": 6,
+        "features": 6,
+        "emphasis": 12,
+        "colors": 6,
+        "anchor": true,
+        "deepRead": true,
+        "overflow": false,
+        "images": true
+      },
+      {
+        "id": "htce",
+        "tags": 6,
+        "features": 6,
+        "emphasis": 12,
+        "colors": 6,
+        "anchor": true,
+        "deepRead": true,
+        "overflow": false,
+        "images": true
+      },
+      {
+        "id": "one-north",
+        "tags": 6,
+        "features": 6,
+        "emphasis": 12,
+        "colors": 6,
+        "anchor": true,
+        "deepRead": true,
+        "overflow": false,
+        "images": true
+      },
+      {
+        "id": "caojing",
+        "tags": 6,
+        "features": 6,
+        "emphasis": 12,
+        "colors": 6,
+        "anchor": true,
+        "deepRead": true,
+        "overflow": false,
+        "images": true
+      },
+      {
+        "id": "xinfeng",
+        "tags": 6,
+        "features": 6,
+        "emphasis": 12,
+        "colors": 6,
+        "anchor": true,
+        "deepRead": true,
+        "overflow": false,
+        "images": true
+      },
+      {
+        "id": "jianghai",
+        "tags": 6,
+        "features": 6,
+        "emphasis": 12,
+        "colors": 6,
+        "anchor": true,
+        "deepRead": true,
+        "overflow": false,
+        "images": true
+      }
+    ],
+    "errors": [],
+    "homeSixthSearch": true,
+    "lightbox": true,
+    "nextPhoto": true,
+    "closed": true,
+    "anonymousAfterOwnerLogin": {
+      "status": 302,
+      "accessRedirect": true
+    }
+  },
+  "limitations": [
+    "Owner account login tested; six email rules matched, not six independent account logins.",
+    "Chrome viewport simulation, not physical-device coverage."
+  ]
+}
