@@ -2,9 +2,12 @@
   {
     "id": "taoxichuan",
     "tags": [
-      "工业遗产再用",
-      "创作者孵化",
-      "公共文化叙事"
+      "厂房原貌续用",
+      "窑工记忆展陈",
+      "市集连接市场",
+      "创业事务支持",
+      "青年公寓安居",
+      "步行串联新旧"
     ],
     "paragraphs": [
       {
@@ -38,14 +41,121 @@
         ],
         "text": "工业遗产展示把制瓷工具、生产流程与工人口述材料联系起来，使公众能够从建筑和设备读到地方产业与劳动记忆。可借鉴的是把文化解释嵌入具体空间：入口讲厂区背景，设备旁讲工序，展馆呈现人物故事。这样既形成由浅入深的阅读路径，也让工业遗产的独特性超出拍照景观和怀旧装饰。"
       }
+    ],
+    "tag_details": [
+      {
+        "label": "厂房原貌续用",
+        "text": "陶溪川保留老瓷厂的锯齿形厂房、烟囱和窑炉，延续原有工业建筑的结构与生产尺度。改造尽量减少对既有建筑的干预，并回收利用旧窑砖，使新功能能够依托原有材料、建筑空间和厂区界面展开。",
+        "emphasis": [
+          "锯齿形厂房",
+          "旧窑砖"
+        ],
+        "source_refs": [
+          {
+            "title": "张杰：文绿融合 新旧共生——遗产保护传承引领城市更新",
+            "url": "https://tucsu.tsinghua.edu.cn/info/1042/2130.htm",
+            "publisher": "清华大学中国新型城镇化研究院",
+            "date": "2023-11-09"
+          },
+          {
+            "title": "陶溪川文创街区",
+            "url": "https://jdz.gov.cn/zjcd/mljdz/sj/t932854.shtml",
+            "publisher": "景德镇市人民政府",
+            "date": "2023-11-24"
+          }
+        ]
+      },
+      {
+        "label": "窑工记忆展陈",
+        "text": "工业遗产博物馆通过生产工具、设备、制瓷工艺流程和工人口述材料，呈现陶瓷工业的发展历程。展陈不仅介绍工厂的生产技术，也将劳动者经历纳入历史叙事，使旧厂区的地方记忆有具体的人物与实物承载。",
+        "emphasis": [
+          "工人口述材料",
+          "历史叙事"
+        ],
+        "source_refs": [
+          {
+            "title": "陶溪川文创街区",
+            "url": "https://jdz.gov.cn/zjcd/mljdz/sj/t932854.shtml",
+            "publisher": "景德镇市人民政府",
+            "date": "2023-11-24"
+          }
+        ]
+      },
+      {
+        "label": "市集连接市场",
+        "text": "陶溪川通过创意集市、邑空间商城和线上销售渠道，为创作者提供不同类型的作品展示与交易场所。临时摊位适合现场交流，商城与线上渠道承接其他展销需求，形成多种并行的市场接触方式。",
+        "emphasis": [
+          "邑空间商城",
+          "临时摊位"
+        ],
+        "source_refs": [
+          {
+            "title": "景德镇陶溪川邑空间创业孵化基地",
+            "url": "https://chinajob.mohrss.gov.cn/h5/c/2022-10-25/363065.shtml",
+            "publisher": "中国就业培训技术指导中心",
+            "date": "2022-10-25"
+          }
+        ]
+      },
+      {
+        "label": "创业事务支持",
+        "text": "邑空间公开介绍的创业服务包括登记代办、财务服务、版权登记和法律维权，协助创作者处理经营事务。支持内容从开办手续延伸到日常财务与权益维护，补充个体创业所需的专业能力。",
+        "emphasis": [
+          "版权登记",
+          "权益维护"
+        ],
+        "source_refs": [
+          {
+            "title": "景德镇陶溪川邑空间创业孵化基地",
+            "url": "https://chinajob.mohrss.gov.cn/h5/c/2022-10-25/363065.shtml",
+            "publisher": "中国就业培训技术指导中心",
+            "date": "2022-10-25"
+          }
+        ]
+      },
+      {
+        "label": "青年公寓安居",
+        "text": "陶公寓面向青年创作者设置紧凑居住单元，并配套公共活动、健身和生活服务空间。居住功能与厂区创作、展示及商业活动形成互补，为青年创作者在当地生活提供专门载体，使更新内容延伸到日常起居。",
+        "emphasis": [
+          "紧凑居住单元",
+          "生活服务空间"
+        ],
+        "source_refs": [
+          {
+            "title": "张杰：文绿融合 新旧共生——遗产保护传承引领城市更新",
+            "url": "https://tucsu.tsinghua.edu.cn/info/1042/2130.htm",
+            "publisher": "清华大学中国新型城镇化研究院",
+            "date": "2023-11-09"
+          }
+        ]
+      },
+      {
+        "label": "步行串联新旧",
+        "text": "陶溪川二期文化片区以南北向步行轴和平行街道组织公共空间，联系既有厂房、新建剧院及酒店等设施。步行网络将不同建设阶段的建筑纳入整体布局，让老厂区与新增文化功能相互衔接。",
+        "emphasis": [
+          "南北向步行轴",
+          "不同建设阶段"
+        ],
+        "source_refs": [
+          {
+            "title": "Ceramic Art Avenue Taoxichuan",
+            "url": "https://davidchipperfield.com/projects/cultural-district-jingdezhen",
+            "publisher": "David Chipperfield Architects",
+            "date": "项目完成年份2021；网页无发布日期"
+          }
+        ]
+      }
     ]
   },
   {
     "id": "kendall",
     "tags": [
       "公共空间成网",
-      "创业服务嵌入",
-      "多方协同规划"
+      "细分混合街区",
+      "创业服务集聚",
+      "科学面向公众",
+      "主街商业重构",
+      "社区愿景入规"
     ],
     "paragraphs": [
       {
@@ -80,14 +190,115 @@
         ],
         "text": "肯德尔与中央广场的规划研究将政府、居民、产权主体、企业和高校纳入讨论，议题覆盖土地使用、住房、商业和交通。可借鉴的是在地块更新之前明确共同的公共目标，并通过后续规划与项目审议持续落实。住房、开放空间和创新企业空间应逐项核对交付，规划承诺不能直接当成建成成效。"
       }
+    ],
+    "tag_details": [
+      {
+        "label": "公共空间成网",
+        "text": "肯德尔规划将新旧公园、广场以及公共和私人开放空间纳入统一网络，通过步行路径、活动组织和日常管理，统筹各类空间的使用，让分散的开放空间建立联系。",
+        "emphasis": [
+          "统一网络",
+          "日常管理"
+        ],
+        "source_refs": [
+          {
+            "title": "Eastern Cambridge/Kendall Square Open Space Study",
+            "url": "https://www.cambridgema.gov/cdd/parks/osplanning/ecambkendallparks",
+            "publisher": "City of Cambridge, Community Development Department",
+            "date": null
+          }
+        ]
+      },
+      {
+        "label": "细分混合街区",
+        "text": "规划以尺度更小的街区组织住宅与商业，结合不同建筑体量及共享开放空间，调整地块相互分隔的开发方式。小街区布局强调功能混合，在研发城区中嵌入居住与日常服务。",
+        "emphasis": [
+          "更小的街区",
+          "功能混合"
+        ],
+        "source_refs": [
+          {
+            "title": "Kendall Square Planning Study",
+            "url": "https://www.cbtarchitects.com/project/kendall-square-planning-study",
+            "publisher": "CBT Architects",
+            "date": null
+          }
+        ]
+      },
+      {
+        "label": "创业服务集聚",
+        "text": "麻省理工学院在改造后的既有建筑中设立创新创业中心，集中原先分散的创业支持机构，并配置辅导、会议和灵活活动空间，为校内相关创业群体提供较集中的服务入口。",
+        "emphasis": [
+          "创业支持机构",
+          "服务入口"
+        ],
+        "source_refs": [
+          {
+            "title": "A new hub for MIT innovation and entrepreneurship",
+            "url": "https://campusplanning.mit.edu/highlights-and-initiatives/a-new-hub-for-mit-innovation-and-entrepreneurship/",
+            "publisher": "MIT Office of Campus Planning",
+            "date": "2021-09-07"
+          }
+        ]
+      },
+      {
+        "label": "科学面向公众",
+        "text": "迁入肯德尔的麻省理工学院博物馆通过互动展览、动手制作空间和工作坊展示科学研究，并设置讨论科技社会影响的活动内容。展馆将实验室之外的公众体验和科学交流引入街区文化生活。",
+        "emphasis": [
+          "互动展览",
+          "科技社会影响"
+        ],
+        "source_refs": [
+          {
+            "title": "Reimagined MIT Museum encourages visitors to join MIT’s community",
+            "url": "https://news.mit.edu/2022/mit-museum-opening-0930",
+            "publisher": "MIT News",
+            "date": "2022-09-30"
+          }
+        ]
+      },
+      {
+        "label": "主街商业重构",
+        "text": "规划将朗费罗桥至中央广场的主街走廊列为更新重点，统筹街区识别、道路层级、交通组织和沿街零售机会。更新聚焦公共道路的到达体验，以及道路两侧的日常经营条件。",
+        "emphasis": [
+          "主街走廊",
+          "沿街零售机会"
+        ],
+        "source_refs": [
+          {
+            "title": "Kendall Square Planning Study",
+            "url": "https://www.cbtarchitects.com/project/kendall-square-planning-study",
+            "publisher": "CBT Architects",
+            "date": null
+          }
+        ]
+      },
+      {
+        "label": "社区愿景入规",
+        "text": "设计团队从居民提出的以人为先的街区诉求出发，形成整体空间愿景，推动方案获得城市批准并衔接规划与区划管理。居民关注由前期讨论进入正式规则，为后续地块开发提供共同目标。",
+        "emphasis": [
+          "以人为先",
+          "正式规则"
+        ],
+        "source_refs": [
+          {
+            "title": "Kendall Square Planning Study",
+            "url": "https://www.cbtarchitects.com/project/kendall-square-planning-study",
+            "publisher": "CBT Architects",
+            "date": null
+          }
+        ]
+      }
     ]
   },
   {
     "id": "htce",
     "tags": [
-      "共享服务中枢",
-      "专业研发平台",
-      "生态景观运维"
+      "开放研发转型",
+      "共享生活中枢",
+      "联合研发平台",
+      "成长空间适配",
+      "技术主题社群",
+      "生态分期养护"
     ],
     "paragraphs": [
       {
@@ -120,14 +331,115 @@
         ],
         "text": "园区湖区、树林、草地与步行路径构成建筑之间的公共环境，相关资料还记录水位管理、分期修剪和生物多样性监测。可借鉴的是把景观设计与长期维护一起安排，使生态空间持续承担通行、休息和环境调节功能。绿化因此需要明确养护方式和责任，而不只是建设完成时的一组景观照片。"
       }
+    ],
+    "tag_details": [
+      {
+        "label": "开放研发转型",
+        "text": "园区由飞利浦研发场所逐步转向多机构参与的创新园区，外部企业自2003年前后陆续进入。原有技术基础与新进入的研发主体在此集聚，形成跨机构合作，同时各方保留自身研发边界。",
+        "emphasis": [
+          "多机构参与",
+          "研发边界"
+        ],
+        "source_refs": [
+          {
+            "title": "Rewind & Fast Forward: High Tech Campus Eindhoven celebrates 25 years of Turning Technology into Business",
+            "url": "https://blog.hightechcampus.com/htce/rewind-fast-forward-high-tech-campus-celebrates-25-years-turning-technology-into-business",
+            "publisher": "High Tech Campus Eindhoven",
+            "date": "2024-04-10"
+          }
+        ]
+      },
+      {
+        "label": "共享生活中枢",
+        "text": "中央服务带 The Strip 集中布置餐饮、会议、运动和便利服务，成为不同研发楼宇员工共同使用的生活与社交场所。午餐、会议和日常办事在此交汇，为跨机构人员提供面对面接触的机会。",
+        "emphasis": [
+          "中央服务带",
+          "面对面接触"
+        ],
+        "source_refs": [
+          {
+            "title": "Voorzieningen op de Campus — Ontmoet, ontspan en laad op",
+            "url": "https://www.hightechcampus.com/nl/voorzieningen/",
+            "publisher": "High Tech Campus Eindhoven",
+            "date": null
+          }
+        ]
+      },
+      {
+        "label": "联合研发平台",
+        "text": "霍尔斯特中心由两家专业研究机构联合发起，围绕传感、医疗技术等方向开展研究与产业合作。中心以研究团队和技术能力承接具体研发任务，为园区企业合作提供专业技术平台。",
+        "emphasis": [
+          "联合发起",
+          "专业技术平台"
+        ],
+        "source_refs": [
+          {
+            "title": "About us — Founded to bridge research and reality",
+            "url": "https://holstcentre.com/about/",
+            "publisher": "Holst Centre",
+            "date": null
+          }
+        ]
+      },
+      {
+        "label": "成长空间适配",
+        "text": "园区运营方持续改进既有建筑，根据租户成长及研发任务变化，调整洁净室等专业技术空间。空间供给随团队发展而改变，回应实验条件、设施配置和使用方式带来的实际需求。",
+        "emphasis": [
+          "租户成长",
+          "洁净室"
+        ],
+        "source_refs": [
+          {
+            "title": "Rewind & Fast Forward: High Tech Campus Eindhoven celebrates 25 years of Turning Technology into Business",
+            "url": "https://blog.hightechcampus.com/htce/rewind-fast-forward-high-tech-campus-celebrates-25-years-turning-technology-into-business",
+            "publisher": "High Tech Campus Eindhoven",
+            "date": "2024-04-10"
+          }
+        ]
+      },
+      {
+        "label": "技术主题社群",
+        "text": "人工智能创新中心、5G Hub 等技术主题节点，为相关企业和研发人员提供专业交流入口。交流围绕技术问题和行业合作展开，与面向全体员工的日常生活服务各有侧重。",
+        "emphasis": [
+          "技术主题节点",
+          "行业合作"
+        ],
+        "source_refs": [
+          {
+            "title": "Rewind & Fast Forward: High Tech Campus Eindhoven celebrates 25 years of Turning Technology into Business",
+            "url": "https://blog.hightechcampus.com/htce/rewind-fast-forward-high-tech-campus-celebrates-25-years-turning-technology-into-business",
+            "publisher": "High Tech Campus Eindhoven",
+            "date": "2024-04-10"
+          }
+        ]
+      },
+      {
+        "label": "生态分期养护",
+        "text": "园区通过草地分期修剪、水位管理及植物、蜻蜓等物种观察，持续维护湖岸、林地和不同高度的植被环境。生态管理不只依赖景观建成时的设计，还落实到日常养护、栖息地维护和环境变化记录之中。",
+        "emphasis": [
+          "草地分期修剪",
+          "物种观察"
+        ],
+        "source_refs": [
+          {
+            "title": "Sustainability and biodiversity at High Tech Campus Eindhoven",
+            "url": "https://www.hightechcampus.com/news/overview-nature-high-tech-campus-eindhoven/",
+            "publisher": "High Tech Campus Eindhoven",
+            "date": "2026-09-14"
+          }
+        ]
+      }
     ]
   },
   {
     "id": "one-north",
     "tags": [
-      "专业组团协同",
-      "长期分期开发",
-      "多尺度生活配套"
+      "专业组团并置",
+      "分期留白生长",
+      "起步谷创业支持",
+      "历史住区延续",
+      "公园串联组团",
+      "轨交上盖混合"
     ],
     "paragraphs": [
       {
@@ -165,14 +477,115 @@
         ],
         "text": "纬壹不仅包含研发楼宇，还保留威塞克斯的历史住宅环境，并通过分布于不同组团的公园节点提供日常休息和步行空间。高密度工作场所与低密度生活环境因而形成不同尺度的选择。可借鉴的是把居住、历史环境和绿地共同纳入产业城区，关注工作之外的日常使用，而不是把生活配套推迟到开发末期。"
       }
+    ],
+    "tag_details": [
+      {
+        "label": "专业组团并置",
+        "text": "纬壹以生命科学、信息通信与工程、媒体等专业组团组织研发机构和企业。各组团依据产业特点配置空间与设施，同时纳入统一的城区结构，形成相邻而有分工的研发片区。",
+        "emphasis": [
+          "专业组团",
+          "产业特点"
+        ],
+        "source_refs": [
+          {
+            "title": "one-north: Fostering Research, Innovation and Entrepreneurship",
+            "url": "https://www.clc.gov.sg/docs/default-source/urban-systems-studies/uss-one-north.pdf",
+            "publisher": "Centre for Liveable Cities, Singapore",
+            "date": "2018"
+          }
+        ]
+      },
+      {
+        "label": "分期留白生长",
+        "text": "纬壹在不同产业组团之间预留后续开发地块，并在规划过程中按阶段需求调整混合用途比例。长期框架保持连续，预留空间则容纳尚未确定的产业与用途，为逐步发展留下余地。",
+        "emphasis": [
+          "后续开发地块",
+          "按阶段需求"
+        ],
+        "source_refs": [
+          {
+            "title": "one-north: Fostering Research, Innovation and Entrepreneurship",
+            "url": "https://www.clc.gov.sg/docs/default-source/urban-systems-studies/uss-one-north.pdf",
+            "publisher": "Centre for Liveable Cities, Singapore",
+            "date": "2018"
+          }
+        ]
+      },
+      {
+        "label": "起步谷创业支持",
+        "text": "起步谷将创业办公、孵化与加速机构以及交流服务集中在相邻楼栋，形成面向初创团队的专门片区。除日常工作场所，还提供连接企业与创新伙伴的服务，回应企业起步阶段的需求。",
+        "emphasis": [
+          "孵化与加速机构",
+          "初创团队"
+        ],
+        "source_refs": [
+          {
+            "title": "LaunchPad",
+            "url": "https://www.jtc.gov.sg/find-land/jtc-key-estates/launchpad/",
+            "publisher": "JTC",
+            "date": null
+          }
+        ]
+      },
+      {
+        "label": "历史住区延续",
+        "text": "威塞克斯保留二十世纪四十年代形成的住宅环境，以步梯公寓和半独立住宅提供居住选择，纬壹工作人群可按相关安排申请。绿地中的低层建筑延续原有生活尺度，与邻近研发楼宇并置。",
+        "emphasis": [
+          "住宅环境",
+          "低层建筑"
+        ],
+        "source_refs": [
+          {
+            "title": "Wessex",
+            "url": "https://www.jtc.gov.sg/find-space/wessex",
+            "publisher": "JTC",
+            "date": "2026-10-06"
+          }
+        ]
+      },
+      {
+        "label": "公园串联组团",
+        "text": "纬壹公园由分布于不同组团的绿地节点组成，连接生命科学、信息通信、媒体片区及地铁站。自然廊道兼顾步行联系与日常休憩，将多个专业片区之间的绿地组织为连续网络。",
+        "emphasis": [
+          "绿地节点",
+          "自然廊道"
+        ],
+        "source_refs": [
+          {
+            "title": "one-north Park",
+            "url": "https://www.nparks.gov.sg/visit/parks/park-detail/one-north-park/",
+            "publisher": "National Parks Board, Singapore",
+            "date": "2026-01-27"
+          }
+        ]
+      },
+      {
+        "label": "轨交上盖混合",
+        "text": "纬壹地铁站上方的Fusionopolis One，将办公研究、服务公寓、商业和休闲设施组合在同一综合体内，并以内部空间连接车站。垂直叠合的开发方式，使研发活动、生活服务与轨道交通紧密相邻。",
+        "emphasis": [
+          "内部空间连接车站",
+          "垂直叠合"
+        ],
+        "source_refs": [
+          {
+            "title": "one-north: Fostering Research, Innovation and Entrepreneurship",
+            "url": "https://www.clc.gov.sg/docs/default-source/urban-systems-studies/uss-one-north.pdf",
+            "publisher": "Centre for Liveable Cities, Singapore",
+            "date": "2018"
+          }
+        ]
+      }
     ]
   },
   {
     "id": "caojing",
     "tags": [
-      "分散资产组网",
-      "驻留日常服务",
-      "新老居民协商"
+      "水乡分布工位",
+      "民居嵌入旅居",
+      "远郊生活补给",
+      "乡企订单对接",
+      "项目弹性组队",
+      "新老住民协商"
     ],
     "paragraphs": [
       {
@@ -206,14 +619,115 @@
         ],
         "text": "既有报道记录了办公点与住处之间夜间照明的协调：工作者需要安全通行，邻近居民担心灯光影响休息，最终通过区分主路与步道处理需求。可借鉴的是把新增服务放回村庄已有生活中讨论，让使用者、居民和运营者共同识别影响。设施改善应兼顾双方日常，而不是只围绕新进入人群设计。"
       }
+    ],
+    "tag_details": [
+      {
+        "label": "水乡分布工位",
+        "text": "漕泾水库村利用图书馆、咖啡室和荷塘书院提供不同类型的工作场所，驻留者可在村内选择适合自己的办公环境。工位分散嵌入原有公共设施与水乡景观，让远程工作不局限于单一办公楼。",
+        "emphasis": [
+          "荷塘书院",
+          "工位分散"
+        ],
+        "source_refs": [
+          {
+            "title": "区域经济新赛道｜金山小镇的“逆流”实验：不做短暂停留的网红打卡地，让数字游民扎根生长",
+            "url": "https://www.51ldb.com/shsldb/sz/content/019d42b79eaec001000066d533acd97d.html",
+            "publisher": "劳动观察，记者郭娜",
+            "date": "2026-04-07"
+          }
+        ]
+      },
+      {
+        "label": "民居嵌入旅居",
+        "text": "村庄通过村民住宅、客栈和既有接待设施提供住宿，部分农户保留自住空间，将闲置房间纳入旅居运营。分散房源由统一物业服务衔接，使远程工作者的居住活动进入原有村庄生活，而非集中在独立宿舍区。",
+        "emphasis": [
+          "闲置房间",
+          "统一物业服务"
+        ],
+        "source_refs": [
+          {
+            "title": "栖林下居水畔，“只工作不上班” 上海首个“数字游民”示范社区落地金山漕泾镇",
+            "url": "https://www.shanghai.gov.cn/nw4411/20240901/2fda134926164bdea330355dd645f5ec.html",
+            "publisher": "解放日报／上海市人民政府网站",
+            "date": "2024-09-01"
+          }
+        ]
+      },
+      {
+        "label": "远郊生活补给",
+        "text": "社区组织定点送餐、公共厨房和村民司机联络服务，回应远郊驻留者的用餐与短途出行需求。其中相关出行订单通过正规平台结算，将分散的生活需求纳入具体服务安排，补充村内既有配套。",
+        "emphasis": [
+          "公共厨房",
+          "正规平台结算"
+        ],
+        "source_refs": [
+          {
+            "title": "全国首个数字游民党支部，这样打造“数字候鸟”创业栖息地",
+            "url": "https://www.shanghai.gov.cn/nw15343/20260814/0bb9eb47d77449628dda7f5410e605e5.html",
+            "publisher": "金山区人民政府／上海市人民政府网站",
+            "date": "2026-08-14"
+          }
+        ]
+      },
+      {
+        "label": "乡企订单对接",
+        "text": "运营方汇集远程工作者的专业能力与本地企业需求，通过沙龙和企业走访寻找合作机会。已有设计团队参与水产企业的产品包装和数字推广，使村内企业成为远程人才承接专业任务的具体服务对象。",
+        "emphasis": [
+          "企业走访",
+          "数字推广"
+        ],
+        "source_refs": [
+          {
+            "title": "区域经济新赛道｜金山小镇的“逆流”实验：不做短暂停留的网红打卡地，让数字游民扎根生长",
+            "url": "https://www.51ldb.com/shsldb/sz/content/019d42b79eaec001000066d533acd97d.html",
+            "publisher": "劳动观察，记者郭娜",
+            "date": "2026-04-07"
+          }
+        ]
+      },
+      {
+        "label": "项目弹性组队",
+        "text": "受访工程师与在社区结识的伙伴临时组队，共同开展产品开发，并围绕任务形成实际分工。这一经历展示了远程工作者如何从日常交流转入具体项目协作，社区在其中提供了寻找合作者的接触机会。",
+        "emphasis": [
+          "临时组队",
+          "实际分工"
+        ],
+        "source_refs": [
+          {
+            "title": "区域经济新赛道｜金山小镇的“逆流”实验：不做短暂停留的网红打卡地，让数字游民扎根生长",
+            "url": "https://www.51ldb.com/shsldb/sz/content/019d42b79eaec001000066d533acd97d.html",
+            "publisher": "劳动观察，记者郭娜",
+            "date": "2026-04-07"
+          }
+        ]
+      },
+      {
+        "label": "新老住民协商",
+        "text": "针对夜间返程照明与沿路住户休息之间的矛盾，社区组织实地勘察和共同议事，提出主路高灯、宅前低灯的分层照明方案。设施讨论同时纳入驻留者的夜间通行需求和原有村民的居住感受。",
+        "emphasis": [
+          "共同议事",
+          "分层照明方案"
+        ],
+        "source_refs": [
+          {
+            "title": "全国首个数字游民党支部，这样打造“数字候鸟”创业栖息地",
+            "url": "https://www.shanghai.gov.cn/nw15343/20260814/0bb9eb47d77449628dda7f5410e605e5.html",
+            "publisher": "金山区人民政府／上海市人民政府网站",
+            "date": "2026-08-14"
+          }
+        ]
+      }
     ]
   },
   {
     "id": "xinfeng",
     "tags": [
-      "林间模块办公",
-      "工作生活分布",
-      "科创资源连接"
+      "林下模块工位",
+      "小院共享学习",
+      "闲置农宅安居",
+      "林地用途迭代",
+      "产品市集试水",
+      "张江能力接入"
     ],
     "paragraphs": [
       {
@@ -248,14 +762,121 @@
         ],
         "text": "新丰是张江创业空间网络中的一种选择，相关发布材料提出专业服务与生态伙伴支持，为小团队连接自身难以独立配置的能力。可借鉴的是明确服务入口、对接人员和转介方式，让村内工作空间能够使用外部专业资源。区域拥有资源不等于每位入驻者已经获得支持，服务安排与实际使用应分开评价。"
       }
+    ],
+    "tag_details": [
+      {
+        "label": "林下模块工位",
+        "text": "模力森林在既有林地中设置模块化木屋，形成分散布置的独立办公单元。工作空间直接嵌入林间环境，为创业者提供尺度较小的工位选择，让日常工作与周围自然景观保持直接联系。",
+        "emphasis": [
+          "模块化木屋",
+          "独立办公单元"
+        ],
+        "source_refs": [
+          {
+            "title": "全国首个森林共享办公社区在浦东张江启航",
+            "url": "https://www.shanghai.gov.cn/nw15343/20260708/a65eae6b99464aac92152345c3882a35.html",
+            "publisher": "浦东新区人民政府／上海市人民政府网站",
+            "date": "2026-07-07"
+          }
+        ]
+      },
+      {
+        "label": "小院共享学习",
+        "text": "科创小院配置共享会议、案例拆解和路演等功能，为独立创业者提供面对面讨论与学习的公共场所。它与林间木屋的独立工位形成互补，分别承接日常专注工作和需要多人参与的交流活动。",
+        "emphasis": [
+          "案例拆解",
+          "公共场所"
+        ],
+        "source_refs": [
+          {
+            "title": "全国首个森林共享办公社区在浦东张江启航",
+            "url": "https://www.shanghai.gov.cn/nw15343/20260708/a65eae6b99464aac92152345c3882a35.html",
+            "publisher": "浦东新区人民政府／上海市人民政府网站",
+            "date": "2026-07-07"
+          }
+        ]
+      },
+      {
+        "label": "闲置农宅安居",
+        "text": "青创之家利用村内闲置农宅提供人才居住空间，并与林间办公区、科创小院形成步行联系。居住、独立办公和公共交流分别布置在村内不同载体中，让创业者的工作与日常生活保持空间上的邻近。",
+        "emphasis": [
+          "闲置农宅",
+          "步行联系"
+        ],
+        "source_refs": [
+          {
+            "title": "全国首个森林共享办公社区在浦东张江启航",
+            "url": "https://www.shanghai.gov.cn/nw15343/20260708/a65eae6b99464aac92152345c3882a35.html",
+            "publisher": "浦东新区人民政府／上海市人民政府网站",
+            "date": "2026-07-07"
+          }
+        ]
+      },
+      {
+        "label": "林地用途迭代",
+        "text": "这片林地先后用于菌菇种植、采摘露营和林下服务空间，随着使用需求变化逐步调整经营内容。从农业生产到休闲活动，再到服务科创青年的空间，体现了同一场地在不同阶段的用途转换。",
+        "emphasis": [
+          "菌菇种植",
+          "用途转换"
+        ],
+        "source_refs": [
+          {
+            "title": "创新融合生产生活生态空间 更深度联动体育休闲文创 上海林地“含金量”持续提升",
+            "url": "https://www.shanghai.gov.cn/nw4411/20260822/9337b94d2a094976a69961d72eaa02ce.html",
+            "publisher": "解放日报，记者陈玺撼／上海市人民政府网站",
+            "date": "2026-08-22"
+          }
+        ]
+      },
+      {
+        "label": "产品市集试水",
+        "text": "2026年7月4日启幕活动期间，林下步道举办AI产品市集，创业团队现场展示相关应用，并与参与者交流经验、寻找合作伙伴。步道在这一活动中兼作产品展示与沟通场所，将创业交流带入林间公共空间。",
+        "emphasis": [
+          "AI产品市集",
+          "林下步道"
+        ],
+        "source_refs": [
+          {
+            "title": "全国首个森林共享办公社区在浦东张江启航",
+            "url": "https://www.shanghai.gov.cn/nw15343/20260708/a65eae6b99464aac92152345c3882a35.html",
+            "publisher": "浦东新区人民政府／上海市人民政府网站",
+            "date": "2026-07-07"
+          }
+        ]
+      },
+      {
+        "label": "张江能力接入",
+        "text": "新丰科创小院纳入张江创业空间网络，公布的服务安排涵盖产业场景、算力资源及财税法务支持，建立村内团队对接外部专业服务的渠道。村内 AI 算力服务站截至2026年8月仍在筹建。",
+        "emphasis": [
+          "张江创业空间网络",
+          "仍在筹建"
+        ],
+        "source_refs": [
+          {
+            "title": "三大OPC项目落地浦东张江",
+            "url": "https://www.shanghai.gov.cn/nw15343/20260414/9c9f990ee74f4c10b3933cfe2be2085b.html",
+            "publisher": "浦东新区人民政府／上海市人民政府网站",
+            "date": "2026-04-13"
+          },
+          {
+            "title": "创新融合生产生活生态空间 更深度联动体育休闲文创 上海林地“含金量”持续提升",
+            "url": "https://www.shanghai.gov.cn/nw4411/20260822/9337b94d2a094976a69961d72eaa02ce.html",
+            "publisher": "解放日报，记者陈玺撼／上海市人民政府网站",
+            "date": "2026-08-22"
+          }
+        ]
+      }
     ]
   },
   {
     "id": "jianghai",
     "tags": [
-      "农宅统筹盘活",
-      "场景牵引选址",
-      "技术反哺治理"
+      "农宅分期统筹",
+      "租税联动引企",
+      "村社租金共享",
+      "田野试飞验证",
+      "数字巡查村务",
+      "茶事复合配套"
     ],
     "paragraphs": [
       {
@@ -289,6 +910,104 @@
           2
         ],
         "text": "入驻企业参与村域数字建模和无人机巡查，使专业能力与地方日常管理任务形成联系，拓展了单纯办公室搬迁的意义。可借鉴的是选择需求明确、反复发生且有人接收成果的场景，把技术服务嵌入具体工作流程。数字成果如何更新、由谁处理发现的问题，需要同步落实，才能使合作超出一次性展示。"
+      }
+    ],
+    "tag_details": [
+      {
+        "label": "农宅分期统筹",
+        "text": "江海蜂巢从少量农户房源起步，沿南庄路逐批开展农宅签约和空间统筹，将分散住宅组织为企业可以对接的办公载体。分期整合先协调房源，再逐步安排使用，形成渐进更新的路径。",
+        "emphasis": [
+          "空间统筹",
+          "分期整合"
+        ],
+        "source_refs": [
+          {
+            "title": "美丽乡村推介官：梦回千年，“世外桃源”开放在即",
+            "url": "https://www.fengxian.gov.cn/nqz/nqdzb/20240209/63264/5a37da820f3046a0ac9a8fb4a9403dab.pdf",
+            "publisher": "南桥报，徐平浩／奉贤区人民政府网站",
+            "date": "2024-02-09"
+          }
+        ]
+      },
+      {
+        "label": "租税联动引企",
+        "text": "2024年的报道记载，江海蜂巢曾采用以税抵租、租税联动等方式吸引企业落地，将招商与办公房屋的租赁使用相结合。空间运营和企业引进共同推进，形成当时的一项招商做法。",
+        "emphasis": [
+          "以税抵租",
+          "空间运营"
+        ],
+        "source_refs": [
+          {
+            "title": "奉贤江海村宅基改革绘出乡村发展新图景",
+            "url": "https://www.dfcxb.com/resfile/2024-02-27/02/dfcxb-20240227-002.pdf",
+            "publisher": "东方城乡报，记者陈祈",
+            "date": "2024-02-27"
+          }
+        ]
+      },
+      {
+        "label": "村社租金共享",
+        "text": "村集体统筹整合农宅并开展对外租赁，同时向参与出租的农户支付租金。企业使用空间所产生的收入与农户房屋收益建立联系，村集体承担房源组织和运营角色，让租赁关系延伸到村社与农户之间。",
+        "emphasis": [
+          "对外租赁",
+          "支付租金"
+        ],
+        "source_refs": [
+          {
+            "title": "奉贤江海村宅基改革绘出乡村发展新图景",
+            "url": "https://www.dfcxb.com/resfile/2024-02-27/02/dfcxb-20240227-002.pdf",
+            "publisher": "东方城乡报，记者陈祈",
+            "date": "2024-02-27"
+          }
+        ]
+      },
+      {
+        "label": "田野试飞验证",
+        "text": "翼枭航空因原有园区试飞不便，于2020年迁入江海蜂巢，利用周边开阔田野开展与无人机业务相关的测试。企业选址不仅考虑办公房屋，也考虑研发试验所需的场地环境，体现了乡村空间对特定技术任务的适配。",
+        "emphasis": [
+          "开阔田野",
+          "场地环境"
+        ],
+        "source_refs": [
+          {
+            "title": "奋勇争先实干家｜为乡村振兴插上科技翅膀！上海这家无人机科技企业在田野中“起飞”",
+            "url": "https://www.51ldb.com/shsldb/sz/content/0196e2c27eb1c0010000d7c90f012edc.htm",
+            "publisher": "劳动观察，记者胡玉荣",
+            "date": "2025-05-18"
+          }
+        ]
+      },
+      {
+        "label": "数字巡查村务",
+        "text": "入驻企业将数字建模和无人机巡查用于村内管理，协助发现焚烧等现场问题，再由人员接续处置。技术从企业的研发对象转为村庄的日常工作工具，将现场发现与后续处理连接起来。",
+        "emphasis": [
+          "数字建模",
+          "人员接续处置"
+        ],
+        "source_refs": [
+          {
+            "title": "奋勇争先实干家｜为乡村振兴插上科技翅膀！上海这家无人机科技企业在田野中“起飞”",
+            "url": "https://www.51ldb.com/shsldb/sz/content/0196e2c27eb1c0010000d7c90f012edc.htm",
+            "publisher": "劳动观察，记者胡玉荣",
+            "date": "2025-05-18"
+          }
+        ]
+      },
+      {
+        "label": "茶事复合配套",
+        "text": "村内野沪茶事将咖啡、阅读、会客、餐饮和烘焙体验集中在同一空间，提供多种日常停留选择。复合经营将餐饮消费与阅读交流相结合，为乡村办公和游憩环境补充可供会客与休闲的场所。",
+        "emphasis": [
+          "阅读交流",
+          "会客与休闲"
+        ],
+        "source_refs": [
+          {
+            "title": "沪上咖啡优等生揭晓，来打卡奉贤这几家上榜咖啡馆！",
+            "url": "https://www.shanghai.gov.cn/nw17239/20251120/8f293587f6f5434885e2539102c94aa3.html",
+            "publisher": "奉贤区人民政府／上海市人民政府网站",
+            "date": "2025-11-20"
+          }
+        ]
       }
     ]
   }

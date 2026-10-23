@@ -6,7 +6,7 @@
 
 - [在线深色图阵版](https://visual-library.hylpro.com/)：独立 Cloudflare 站点，限原先指定的六个邮箱通过验证码登录；与 [原案例库](https://library.hylpro.com/) 并存。
 - [案例库入口](index.html)：Hugo Gallery 三列结构，城乡筛选、项目/地点/标签搜索、图集/拼贴排布切换。
-- [陶溪川项目页](cases/taoxichuan.html)：完整矩形图阵、图片放大与来源、四段既定正文、深色特色卡片。
+- [陶溪川项目页](cases/taoxichuan.html)：完整矩形图阵、图片放大与来源、四段既定正文、六色特色卡片。
 - [陶溪川独立 HTML 样例](deliverables/taoxichuan-case-demo.html)：图片与样式内嵌，可单独下载离线查看。
 - [七案文字与标签](docs/project-copy.md)、[素材署名](docs/asset-credits.md)。
 - [设计参考提取与 Open Lovable 仓库](docs/design-reference-extraction.md)。
@@ -20,13 +20,13 @@ GitHub 的代码页面不直接运行 HTML。完整站点可在下载仓库后�
 | --- | --- | --- |
 | 入口 | Hugo Gallery | 桌面三列，圆角矩形图像，名称与标签常显，深色白字 |
 | 单页图库 | nanogallery2 Mosaic | 主图位于左上，完整矩形，直角、无边框、零间距；3/5/7 图版式 |
-| 卡片 | MosaicFolio | `#1c1c1c` 深灰底、`#f5f5f5` 文字、14px 圆角，大小卡片组合 |
+| 卡片 | MosaicFolio | 六种协调深色底、浅色文字与关键词强调、14px 圆角 |
 
 本站以原生 HTML/CSS Grid/JavaScript 实现参考中的设计方式，不同时运行三套框架。公开参考源码的取样、固定 commit、许可与 SHA256 保存在 `research/reference-sources/`。Open Lovable 仅完成查找和资料下载，未安装或运行。
 
 ## 内容与维护
 
-七案共 28 段正文、21 个特色标签，沿用用户暂定稿。本轮使用 39 张原库图像，包括实景、历史记录和图纸；未选择 AI 意向图，原始快照里的 AI 标记保持不变。各图保留来源、作者、许可和转换说明。
+七案保留 28 段既定正文，另有 42 个特色标签及对应说明，每案六项，依据公开资料总结并经网页润色及本地事实复核。详见 [六标签更新与验收](docs/six-tag-update.md)。本轮使用 39 张原库图像，包括实景、历史记录和图纸；未选择 AI 意向图，原始快照里的 AI 标记保持不变。各图保留来源、作者、许可和转换说明。
 
 正式本地仓库：`C:/Users/HYL/Documents/Codex/Projects/019-城乡案例库/hylpro-case-library-visual`。
 
@@ -52,4 +52,4 @@ python scripts/build.py
 python research/check_site.py
 ```
 
-`deliverables/case-library-reference-and-copy-20261022.html` 保留最初选型报告，其推荐和待实施叙述属于当时记录；本轮最终选择与状态以本 README 和 `docs/progress.md` 为准。
+`deliverables/case-library-reference-and-copy-20261022.html` 保留最初选型参考并同步现行文字，其前期推荐属于当时记录；本轮最终选择与状态以本 README 和 `docs/progress.md` 为准。

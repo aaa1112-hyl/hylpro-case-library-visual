@@ -1,0 +1,1977 @@
+{
+  "date": "2026-10-23",
+  "cases": [
+    {
+      "id": "taoxichuan",
+      "width": 1440,
+      "overflow": false,
+      "tagCount": 6,
+      "tagMinHeight": 44,
+      "featureCount": 6,
+      "columns": 3,
+      "backgrounds": [
+        "rgb(48, 44, 34)",
+        "rgb(35, 51, 47)",
+        "rgb(37, 46, 61)",
+        "rgb(56, 41, 44)",
+        "rgb(48, 51, 33)",
+        "rgb(48, 43, 58)"
+      ],
+      "features": [
+        {
+          "rect": {
+            "x": 48,
+            "y": 1233.9124755859375,
+            "w": 430.9250183105469,
+            "h": 226
+          },
+          "strongCount": 2,
+          "bodyContrast": 10.641711466317103,
+          "emphasisContrast": 8.642641288786162
+        },
+        {
+          "rect": {
+            "x": 496.9250183105469,
+            "y": 1233.9124755859375,
+            "w": 430.9375,
+            "h": 226
+          },
+          "strongCount": 2,
+          "bodyContrast": 10.125101860302463,
+          "emphasisContrast": 8.134396845120133
+        },
+        {
+          "rect": {
+            "x": 945.8624877929688,
+            "y": 1233.9124755859375,
+            "w": 430.9375,
+            "h": 226
+          },
+          "strongCount": 2,
+          "bodyContrast": 10.449225933377678,
+          "emphasisContrast": 8.077322826118293
+        },
+        {
+          "rect": {
+            "x": 48,
+            "y": 1477.9124755859375,
+            "w": 430.9250183105469,
+            "h": 226
+          },
+          "strongCount": 2,
+          "bodyContrast": 10.553256276284612,
+          "emphasisContrast": 7.529599960265988
+        },
+        {
+          "rect": {
+            "x": 496.9250183105469,
+            "y": 1477.9124755859375,
+            "w": 430.9375,
+            "h": 226
+          },
+          "strongCount": 2,
+          "bodyContrast": 9.905729026265638,
+          "emphasisContrast": 8.239525065344827
+        },
+        {
+          "rect": {
+            "x": 945.8624877929688,
+            "y": 1477.9124755859375,
+            "w": 430.9375,
+            "h": 226
+          },
+          "strongCount": 2,
+          "bodyContrast": 10.480057198671044,
+          "emphasisContrast": 7.607511711741441
+        }
+      ],
+      "images": true,
+      "paragraphs": 4,
+      "lastAnchor": true,
+      "deepRead": true
+    },
+    {
+      "id": "kendall",
+      "width": 1440,
+      "overflow": false,
+      "tagCount": 6,
+      "tagMinHeight": 44,
+      "featureCount": 6,
+      "columns": 3,
+      "backgrounds": [
+        "rgb(48, 44, 34)",
+        "rgb(35, 51, 47)",
+        "rgb(37, 46, 61)",
+        "rgb(56, 41, 44)",
+        "rgb(48, 51, 33)",
+        "rgb(48, 43, 58)"
+      ],
+      "features": [
+        {
+          "rect": {
+            "x": 48,
+            "y": 1233.9124755859375,
+            "w": 430.9250183105469,
+            "h": 226
+          },
+          "strongCount": 2,
+          "bodyContrast": 10.641711466317103,
+          "emphasisContrast": 8.642641288786162
+        },
+        {
+          "rect": {
+            "x": 496.9250183105469,
+            "y": 1233.9124755859375,
+            "w": 430.9375,
+            "h": 226
+          },
+          "strongCount": 2,
+          "bodyContrast": 10.125101860302463,
+          "emphasisContrast": 8.134396845120133
+        },
+        {
+          "rect": {
+            "x": 945.8624877929688,
+            "y": 1233.9124755859375,
+            "w": 430.9375,
+            "h": 226
+          },
+          "strongCount": 2,
+          "bodyContrast": 10.449225933377678,
+          "emphasisContrast": 8.077322826118293
+        },
+        {
+          "rect": {
+            "x": 48,
+            "y": 1477.9124755859375,
+            "w": 430.9250183105469,
+            "h": 226
+          },
+          "strongCount": 2,
+          "bodyContrast": 10.553256276284612,
+          "emphasisContrast": 7.529599960265988
+        },
+        {
+          "rect": {
+            "x": 496.9250183105469,
+            "y": 1477.9124755859375,
+            "w": 430.9375,
+            "h": 226
+          },
+          "strongCount": 2,
+          "bodyContrast": 9.905729026265638,
+          "emphasisContrast": 8.239525065344827
+        },
+        {
+          "rect": {
+            "x": 945.8624877929688,
+            "y": 1477.9124755859375,
+            "w": 430.9375,
+            "h": 226
+          },
+          "strongCount": 2,
+          "bodyContrast": 10.480057198671044,
+          "emphasisContrast": 7.607511711741441
+        }
+      ],
+      "images": true,
+      "paragraphs": 4,
+      "lastAnchor": true,
+      "deepRead": true
+    },
+    {
+      "id": "htce",
+      "width": 1440,
+      "overflow": false,
+      "tagCount": 6,
+      "tagMinHeight": 44,
+      "featureCount": 6,
+      "columns": 3,
+      "backgrounds": [
+        "rgb(48, 44, 34)",
+        "rgb(35, 51, 47)",
+        "rgb(37, 46, 61)",
+        "rgb(56, 41, 44)",
+        "rgb(48, 51, 33)",
+        "rgb(48, 43, 58)"
+      ],
+      "features": [
+        {
+          "rect": {
+            "x": 48,
+            "y": 1233.9124755859375,
+            "w": 430.9250183105469,
+            "h": 226
+          },
+          "strongCount": 2,
+          "bodyContrast": 10.641711466317103,
+          "emphasisContrast": 8.642641288786162
+        },
+        {
+          "rect": {
+            "x": 496.9250183105469,
+            "y": 1233.9124755859375,
+            "w": 430.9375,
+            "h": 226
+          },
+          "strongCount": 2,
+          "bodyContrast": 10.125101860302463,
+          "emphasisContrast": 8.134396845120133
+        },
+        {
+          "rect": {
+            "x": 945.8624877929688,
+            "y": 1233.9124755859375,
+            "w": 430.9375,
+            "h": 226
+          },
+          "strongCount": 2,
+          "bodyContrast": 10.449225933377678,
+          "emphasisContrast": 8.077322826118293
+        },
+        {
+          "rect": {
+            "x": 48,
+            "y": 1477.9124755859375,
+            "w": 430.9250183105469,
+            "h": 226
+          },
+          "strongCount": 2,
+          "bodyContrast": 10.553256276284612,
+          "emphasisContrast": 7.529599960265988
+        },
+        {
+          "rect": {
+            "x": 496.9250183105469,
+            "y": 1477.9124755859375,
+            "w": 430.9375,
+            "h": 226
+          },
+          "strongCount": 2,
+          "bodyContrast": 9.905729026265638,
+          "emphasisContrast": 8.239525065344827
+        },
+        {
+          "rect": {
+            "x": 945.8624877929688,
+            "y": 1477.9124755859375,
+            "w": 430.9375,
+            "h": 226
+          },
+          "strongCount": 2,
+          "bodyContrast": 10.480057198671044,
+          "emphasisContrast": 7.607511711741441
+        }
+      ],
+      "images": true,
+      "paragraphs": 4,
+      "lastAnchor": true,
+      "deepRead": true
+    },
+    {
+      "id": "one-north",
+      "width": 1440,
+      "overflow": false,
+      "tagCount": 6,
+      "tagMinHeight": 44,
+      "featureCount": 6,
+      "columns": 3,
+      "backgrounds": [
+        "rgb(48, 44, 34)",
+        "rgb(35, 51, 47)",
+        "rgb(37, 46, 61)",
+        "rgb(56, 41, 44)",
+        "rgb(48, 51, 33)",
+        "rgb(48, 43, 58)"
+      ],
+      "features": [
+        {
+          "rect": {
+            "x": 48,
+            "y": 1233.9124755859375,
+            "w": 430.9250183105469,
+            "h": 226
+          },
+          "strongCount": 2,
+          "bodyContrast": 10.641711466317103,
+          "emphasisContrast": 8.642641288786162
+        },
+        {
+          "rect": {
+            "x": 496.9250183105469,
+            "y": 1233.9124755859375,
+            "w": 430.9375,
+            "h": 226
+          },
+          "strongCount": 2,
+          "bodyContrast": 10.125101860302463,
+          "emphasisContrast": 8.134396845120133
+        },
+        {
+          "rect": {
+            "x": 945.8624877929688,
+            "y": 1233.9124755859375,
+            "w": 430.9375,
+            "h": 226
+          },
+          "strongCount": 2,
+          "bodyContrast": 10.449225933377678,
+          "emphasisContrast": 8.077322826118293
+        },
+        {
+          "rect": {
+            "x": 48,
+            "y": 1477.9124755859375,
+            "w": 430.9250183105469,
+            "h": 226
+          },
+          "strongCount": 2,
+          "bodyContrast": 10.553256276284612,
+          "emphasisContrast": 7.529599960265988
+        },
+        {
+          "rect": {
+            "x": 496.9250183105469,
+            "y": 1477.9124755859375,
+            "w": 430.9375,
+            "h": 226
+          },
+          "strongCount": 2,
+          "bodyContrast": 9.905729026265638,
+          "emphasisContrast": 8.239525065344827
+        },
+        {
+          "rect": {
+            "x": 945.8624877929688,
+            "y": 1477.9124755859375,
+            "w": 430.9375,
+            "h": 226
+          },
+          "strongCount": 2,
+          "bodyContrast": 10.480057198671044,
+          "emphasisContrast": 7.607511711741441
+        }
+      ],
+      "images": true,
+      "paragraphs": 4,
+      "lastAnchor": true,
+      "deepRead": true
+    },
+    {
+      "id": "caojing",
+      "width": 1440,
+      "overflow": false,
+      "tagCount": 6,
+      "tagMinHeight": 44,
+      "featureCount": 6,
+      "columns": 3,
+      "backgrounds": [
+        "rgb(48, 44, 34)",
+        "rgb(35, 51, 47)",
+        "rgb(37, 46, 61)",
+        "rgb(56, 41, 44)",
+        "rgb(48, 51, 33)",
+        "rgb(48, 43, 58)"
+      ],
+      "features": [
+        {
+          "rect": {
+            "x": 48,
+            "y": 1233.9124755859375,
+            "w": 430.9250183105469,
+            "h": 226
+          },
+          "strongCount": 2,
+          "bodyContrast": 10.641711466317103,
+          "emphasisContrast": 8.642641288786162
+        },
+        {
+          "rect": {
+            "x": 496.9250183105469,
+            "y": 1233.9124755859375,
+            "w": 430.9375,
+            "h": 226
+          },
+          "strongCount": 2,
+          "bodyContrast": 10.125101860302463,
+          "emphasisContrast": 8.134396845120133
+        },
+        {
+          "rect": {
+            "x": 945.8624877929688,
+            "y": 1233.9124755859375,
+            "w": 430.9375,
+            "h": 226
+          },
+          "strongCount": 2,
+          "bodyContrast": 10.449225933377678,
+          "emphasisContrast": 8.077322826118293
+        },
+        {
+          "rect": {
+            "x": 48,
+            "y": 1477.9124755859375,
+            "w": 430.9250183105469,
+            "h": 226
+          },
+          "strongCount": 2,
+          "bodyContrast": 10.553256276284612,
+          "emphasisContrast": 7.529599960265988
+        },
+        {
+          "rect": {
+            "x": 496.9250183105469,
+            "y": 1477.9124755859375,
+            "w": 430.9375,
+            "h": 226
+          },
+          "strongCount": 2,
+          "bodyContrast": 9.905729026265638,
+          "emphasisContrast": 8.239525065344827
+        },
+        {
+          "rect": {
+            "x": 945.8624877929688,
+            "y": 1477.9124755859375,
+            "w": 430.9375,
+            "h": 226
+          },
+          "strongCount": 2,
+          "bodyContrast": 10.480057198671044,
+          "emphasisContrast": 7.607511711741441
+        }
+      ],
+      "images": true,
+      "paragraphs": 4,
+      "lastAnchor": true,
+      "deepRead": true
+    },
+    {
+      "id": "xinfeng",
+      "width": 1440,
+      "overflow": false,
+      "tagCount": 6,
+      "tagMinHeight": 44,
+      "featureCount": 6,
+      "columns": 3,
+      "backgrounds": [
+        "rgb(48, 44, 34)",
+        "rgb(35, 51, 47)",
+        "rgb(37, 46, 61)",
+        "rgb(56, 41, 44)",
+        "rgb(48, 51, 33)",
+        "rgb(48, 43, 58)"
+      ],
+      "features": [
+        {
+          "rect": {
+            "x": 48,
+            "y": 1233.9124755859375,
+            "w": 430.9250183105469,
+            "h": 226
+          },
+          "strongCount": 2,
+          "bodyContrast": 10.641711466317103,
+          "emphasisContrast": 8.642641288786162
+        },
+        {
+          "rect": {
+            "x": 496.9250183105469,
+            "y": 1233.9124755859375,
+            "w": 430.9375,
+            "h": 226
+          },
+          "strongCount": 2,
+          "bodyContrast": 10.125101860302463,
+          "emphasisContrast": 8.134396845120133
+        },
+        {
+          "rect": {
+            "x": 945.8624877929688,
+            "y": 1233.9124755859375,
+            "w": 430.9375,
+            "h": 226
+          },
+          "strongCount": 2,
+          "bodyContrast": 10.449225933377678,
+          "emphasisContrast": 8.077322826118293
+        },
+        {
+          "rect": {
+            "x": 48,
+            "y": 1477.9124755859375,
+            "w": 430.9250183105469,
+            "h": 226
+          },
+          "strongCount": 2,
+          "bodyContrast": 10.553256276284612,
+          "emphasisContrast": 7.529599960265988
+        },
+        {
+          "rect": {
+            "x": 496.9250183105469,
+            "y": 1477.9124755859375,
+            "w": 430.9375,
+            "h": 226
+          },
+          "strongCount": 2,
+          "bodyContrast": 9.905729026265638,
+          "emphasisContrast": 8.239525065344827
+        },
+        {
+          "rect": {
+            "x": 945.8624877929688,
+            "y": 1477.9124755859375,
+            "w": 430.9375,
+            "h": 226
+          },
+          "strongCount": 2,
+          "bodyContrast": 10.480057198671044,
+          "emphasisContrast": 7.607511711741441
+        }
+      ],
+      "images": true,
+      "paragraphs": 4,
+      "lastAnchor": true,
+      "deepRead": true
+    },
+    {
+      "id": "jianghai",
+      "width": 1440,
+      "overflow": false,
+      "tagCount": 6,
+      "tagMinHeight": 44,
+      "featureCount": 6,
+      "columns": 3,
+      "backgrounds": [
+        "rgb(48, 44, 34)",
+        "rgb(35, 51, 47)",
+        "rgb(37, 46, 61)",
+        "rgb(56, 41, 44)",
+        "rgb(48, 51, 33)",
+        "rgb(48, 43, 58)"
+      ],
+      "features": [
+        {
+          "rect": {
+            "x": 48,
+            "y": 1233.9124755859375,
+            "w": 430.9250183105469,
+            "h": 226
+          },
+          "strongCount": 2,
+          "bodyContrast": 10.641711466317103,
+          "emphasisContrast": 8.642641288786162
+        },
+        {
+          "rect": {
+            "x": 496.9250183105469,
+            "y": 1233.9124755859375,
+            "w": 430.9375,
+            "h": 226
+          },
+          "strongCount": 2,
+          "bodyContrast": 10.125101860302463,
+          "emphasisContrast": 8.134396845120133
+        },
+        {
+          "rect": {
+            "x": 945.8624877929688,
+            "y": 1233.9124755859375,
+            "w": 430.9375,
+            "h": 226
+          },
+          "strongCount": 2,
+          "bodyContrast": 10.449225933377678,
+          "emphasisContrast": 8.077322826118293
+        },
+        {
+          "rect": {
+            "x": 48,
+            "y": 1477.9124755859375,
+            "w": 430.9250183105469,
+            "h": 226
+          },
+          "strongCount": 2,
+          "bodyContrast": 10.553256276284612,
+          "emphasisContrast": 7.529599960265988
+        },
+        {
+          "rect": {
+            "x": 496.9250183105469,
+            "y": 1477.9124755859375,
+            "w": 430.9375,
+            "h": 226
+          },
+          "strongCount": 2,
+          "bodyContrast": 9.905729026265638,
+          "emphasisContrast": 8.239525065344827
+        },
+        {
+          "rect": {
+            "x": 945.8624877929688,
+            "y": 1477.9124755859375,
+            "w": 430.9375,
+            "h": 226
+          },
+          "strongCount": 2,
+          "bodyContrast": 10.480057198671044,
+          "emphasisContrast": 7.607511711741441
+        }
+      ],
+      "images": true,
+      "paragraphs": 4,
+      "lastAnchor": true,
+      "deepRead": true
+    },
+    {
+      "id": "taoxichuan",
+      "width": 768,
+      "overflow": false,
+      "tagCount": 6,
+      "tagMinHeight": 44,
+      "featureCount": 6,
+      "columns": 2,
+      "backgrounds": [
+        "rgb(48, 44, 34)",
+        "rgb(35, 51, 47)",
+        "rgb(37, 46, 61)",
+        "rgb(56, 41, 44)",
+        "rgb(48, 51, 33)",
+        "rgb(48, 43, 58)"
+      ],
+      "features": [
+        {
+          "rect": {
+            "x": 18,
+            "y": 1061.5,
+            "w": 352.3999938964844,
+            "h": 238.75
+          },
+          "strongCount": 2,
+          "bodyContrast": 10.641711466317103,
+          "emphasisContrast": 8.642641288786162
+        },
+        {
+          "rect": {
+            "x": 382.3999938964844,
+            "y": 1061.5,
+            "w": 352.3999938964844,
+            "h": 238.75
+          },
+          "strongCount": 2,
+          "bodyContrast": 10.125101860302463,
+          "emphasisContrast": 8.134396845120133
+        },
+        {
+          "rect": {
+            "x": 18,
+            "y": 1312.25,
+            "w": 352.3999938964844,
+            "h": 238.75
+          },
+          "strongCount": 2,
+          "bodyContrast": 10.449225933377678,
+          "emphasisContrast": 8.077322826118293
+        },
+        {
+          "rect": {
+            "x": 382.3999938964844,
+            "y": 1312.25,
+            "w": 352.3999938964844,
+            "h": 238.75
+          },
+          "strongCount": 2,
+          "bodyContrast": 10.553256276284612,
+          "emphasisContrast": 7.529599960265988
+        },
+        {
+          "rect": {
+            "x": 18,
+            "y": 1563,
+            "w": 352.3999938964844,
+            "h": 238.75
+          },
+          "strongCount": 2,
+          "bodyContrast": 9.905729026265638,
+          "emphasisContrast": 8.239525065344827
+        },
+        {
+          "rect": {
+            "x": 382.3999938964844,
+            "y": 1563,
+            "w": 352.3999938964844,
+            "h": 238.75
+          },
+          "strongCount": 2,
+          "bodyContrast": 10.480057198671044,
+          "emphasisContrast": 7.607511711741441
+        }
+      ],
+      "images": true,
+      "paragraphs": 4,
+      "lastAnchor": true,
+      "deepRead": true
+    },
+    {
+      "id": "kendall",
+      "width": 768,
+      "overflow": false,
+      "tagCount": 6,
+      "tagMinHeight": 44,
+      "featureCount": 6,
+      "columns": 2,
+      "backgrounds": [
+        "rgb(48, 44, 34)",
+        "rgb(35, 51, 47)",
+        "rgb(37, 46, 61)",
+        "rgb(56, 41, 44)",
+        "rgb(48, 51, 33)",
+        "rgb(48, 43, 58)"
+      ],
+      "features": [
+        {
+          "rect": {
+            "x": 18,
+            "y": 1061.5,
+            "w": 352.3999938964844,
+            "h": 209.5
+          },
+          "strongCount": 2,
+          "bodyContrast": 10.641711466317103,
+          "emphasisContrast": 8.642641288786162
+        },
+        {
+          "rect": {
+            "x": 382.3999938964844,
+            "y": 1061.5,
+            "w": 352.3999938964844,
+            "h": 209.5
+          },
+          "strongCount": 2,
+          "bodyContrast": 10.125101860302463,
+          "emphasisContrast": 8.134396845120133
+        },
+        {
+          "rect": {
+            "x": 18,
+            "y": 1283,
+            "w": 352.3999938964844,
+            "h": 238.75
+          },
+          "strongCount": 2,
+          "bodyContrast": 10.449225933377678,
+          "emphasisContrast": 8.077322826118293
+        },
+        {
+          "rect": {
+            "x": 382.3999938964844,
+            "y": 1283,
+            "w": 352.3999938964844,
+            "h": 238.75
+          },
+          "strongCount": 2,
+          "bodyContrast": 10.553256276284612,
+          "emphasisContrast": 7.529599960265988
+        },
+        {
+          "rect": {
+            "x": 18,
+            "y": 1533.75,
+            "w": 352.3999938964844,
+            "h": 238.75
+          },
+          "strongCount": 2,
+          "bodyContrast": 9.905729026265638,
+          "emphasisContrast": 8.239525065344827
+        },
+        {
+          "rect": {
+            "x": 382.3999938964844,
+            "y": 1533.75,
+            "w": 352.3999938964844,
+            "h": 238.75
+          },
+          "strongCount": 2,
+          "bodyContrast": 10.480057198671044,
+          "emphasisContrast": 7.607511711741441
+        }
+      ],
+      "images": true,
+      "paragraphs": 4,
+      "lastAnchor": true,
+      "deepRead": true
+    },
+    {
+      "id": "htce",
+      "width": 768,
+      "overflow": false,
+      "tagCount": 6,
+      "tagMinHeight": 44,
+      "featureCount": 6,
+      "columns": 2,
+      "backgrounds": [
+        "rgb(48, 44, 34)",
+        "rgb(35, 51, 47)",
+        "rgb(37, 46, 61)",
+        "rgb(56, 41, 44)",
+        "rgb(48, 51, 33)",
+        "rgb(48, 43, 58)"
+      ],
+      "features": [
+        {
+          "rect": {
+            "x": 18,
+            "y": 1061.5,
+            "w": 352.3999938964844,
+            "h": 238.75
+          },
+          "strongCount": 2,
+          "bodyContrast": 10.641711466317103,
+          "emphasisContrast": 8.642641288786162
+        },
+        {
+          "rect": {
+            "x": 382.3999938964844,
+            "y": 1061.5,
+            "w": 352.3999938964844,
+            "h": 238.75
+          },
+          "strongCount": 2,
+          "bodyContrast": 10.125101860302463,
+          "emphasisContrast": 8.134396845120133
+        },
+        {
+          "rect": {
+            "x": 18,
+            "y": 1312.25,
+            "w": 352.3999938964844,
+            "h": 209.5
+          },
+          "strongCount": 2,
+          "bodyContrast": 10.449225933377678,
+          "emphasisContrast": 8.077322826118293
+        },
+        {
+          "rect": {
+            "x": 382.3999938964844,
+            "y": 1312.25,
+            "w": 352.3999938964844,
+            "h": 209.5
+          },
+          "strongCount": 2,
+          "bodyContrast": 10.553256276284612,
+          "emphasisContrast": 7.529599960265988
+        },
+        {
+          "rect": {
+            "x": 18,
+            "y": 1533.75,
+            "w": 352.3999938964844,
+            "h": 238.75
+          },
+          "strongCount": 2,
+          "bodyContrast": 9.905729026265638,
+          "emphasisContrast": 8.239525065344827
+        },
+        {
+          "rect": {
+            "x": 382.3999938964844,
+            "y": 1533.75,
+            "w": 352.3999938964844,
+            "h": 238.75
+          },
+          "strongCount": 2,
+          "bodyContrast": 10.480057198671044,
+          "emphasisContrast": 7.607511711741441
+        }
+      ],
+      "images": true,
+      "paragraphs": 4,
+      "lastAnchor": true,
+      "deepRead": true
+    },
+    {
+      "id": "one-north",
+      "width": 768,
+      "overflow": false,
+      "tagCount": 6,
+      "tagMinHeight": 44,
+      "featureCount": 6,
+      "columns": 2,
+      "backgrounds": [
+        "rgb(48, 44, 34)",
+        "rgb(35, 51, 47)",
+        "rgb(37, 46, 61)",
+        "rgb(56, 41, 44)",
+        "rgb(48, 51, 33)",
+        "rgb(48, 43, 58)"
+      ],
+      "features": [
+        {
+          "rect": {
+            "x": 18,
+            "y": 1061.5,
+            "w": 352.3999938964844,
+            "h": 209.5
+          },
+          "strongCount": 2,
+          "bodyContrast": 10.641711466317103,
+          "emphasisContrast": 8.642641288786162
+        },
+        {
+          "rect": {
+            "x": 382.3999938964844,
+            "y": 1061.5,
+            "w": 352.3999938964844,
+            "h": 209.5
+          },
+          "strongCount": 2,
+          "bodyContrast": 10.125101860302463,
+          "emphasisContrast": 8.134396845120133
+        },
+        {
+          "rect": {
+            "x": 18,
+            "y": 1283,
+            "w": 352.3999938964844,
+            "h": 238.75
+          },
+          "strongCount": 2,
+          "bodyContrast": 10.449225933377678,
+          "emphasisContrast": 8.077322826118293
+        },
+        {
+          "rect": {
+            "x": 382.3999938964844,
+            "y": 1283,
+            "w": 352.3999938964844,
+            "h": 238.75
+          },
+          "strongCount": 2,
+          "bodyContrast": 10.553256276284612,
+          "emphasisContrast": 7.529599960265988
+        },
+        {
+          "rect": {
+            "x": 18,
+            "y": 1533.75,
+            "w": 352.3999938964844,
+            "h": 238.75
+          },
+          "strongCount": 2,
+          "bodyContrast": 9.905729026265638,
+          "emphasisContrast": 8.239525065344827
+        },
+        {
+          "rect": {
+            "x": 382.3999938964844,
+            "y": 1533.75,
+            "w": 352.3999938964844,
+            "h": 238.75
+          },
+          "strongCount": 2,
+          "bodyContrast": 10.480057198671044,
+          "emphasisContrast": 7.607511711741441
+        }
+      ],
+      "images": true,
+      "paragraphs": 4,
+      "lastAnchor": true,
+      "deepRead": true
+    },
+    {
+      "id": "caojing",
+      "width": 768,
+      "overflow": false,
+      "tagCount": 6,
+      "tagMinHeight": 44,
+      "featureCount": 6,
+      "columns": 2,
+      "backgrounds": [
+        "rgb(48, 44, 34)",
+        "rgb(35, 51, 47)",
+        "rgb(37, 46, 61)",
+        "rgb(56, 41, 44)",
+        "rgb(48, 51, 33)",
+        "rgb(48, 43, 58)"
+      ],
+      "features": [
+        {
+          "rect": {
+            "x": 18,
+            "y": 1061.5,
+            "w": 352.3999938964844,
+            "h": 238.75
+          },
+          "strongCount": 2,
+          "bodyContrast": 10.641711466317103,
+          "emphasisContrast": 8.642641288786162
+        },
+        {
+          "rect": {
+            "x": 382.3999938964844,
+            "y": 1061.5,
+            "w": 352.3999938964844,
+            "h": 238.75
+          },
+          "strongCount": 2,
+          "bodyContrast": 10.125101860302463,
+          "emphasisContrast": 8.134396845120133
+        },
+        {
+          "rect": {
+            "x": 18,
+            "y": 1312.25,
+            "w": 352.3999938964844,
+            "h": 238.75
+          },
+          "strongCount": 2,
+          "bodyContrast": 10.449225933377678,
+          "emphasisContrast": 8.077322826118293
+        },
+        {
+          "rect": {
+            "x": 382.3999938964844,
+            "y": 1312.25,
+            "w": 352.3999938964844,
+            "h": 238.75
+          },
+          "strongCount": 2,
+          "bodyContrast": 10.553256276284612,
+          "emphasisContrast": 7.529599960265988
+        },
+        {
+          "rect": {
+            "x": 18,
+            "y": 1563,
+            "w": 352.3999938964844,
+            "h": 238.75
+          },
+          "strongCount": 2,
+          "bodyContrast": 9.905729026265638,
+          "emphasisContrast": 8.239525065344827
+        },
+        {
+          "rect": {
+            "x": 382.3999938964844,
+            "y": 1563,
+            "w": 352.3999938964844,
+            "h": 238.75
+          },
+          "strongCount": 2,
+          "bodyContrast": 10.480057198671044,
+          "emphasisContrast": 7.607511711741441
+        }
+      ],
+      "images": true,
+      "paragraphs": 4,
+      "lastAnchor": true,
+      "deepRead": true
+    },
+    {
+      "id": "xinfeng",
+      "width": 768,
+      "overflow": false,
+      "tagCount": 6,
+      "tagMinHeight": 44,
+      "featureCount": 6,
+      "columns": 2,
+      "backgrounds": [
+        "rgb(48, 44, 34)",
+        "rgb(35, 51, 47)",
+        "rgb(37, 46, 61)",
+        "rgb(56, 41, 44)",
+        "rgb(48, 51, 33)",
+        "rgb(48, 43, 58)"
+      ],
+      "features": [
+        {
+          "rect": {
+            "x": 18,
+            "y": 1061.5,
+            "w": 352.3999938964844,
+            "h": 238.75
+          },
+          "strongCount": 2,
+          "bodyContrast": 10.641711466317103,
+          "emphasisContrast": 8.642641288786162
+        },
+        {
+          "rect": {
+            "x": 382.3999938964844,
+            "y": 1061.5,
+            "w": 352.3999938964844,
+            "h": 238.75
+          },
+          "strongCount": 2,
+          "bodyContrast": 10.125101860302463,
+          "emphasisContrast": 8.134396845120133
+        },
+        {
+          "rect": {
+            "x": 18,
+            "y": 1312.25,
+            "w": 352.3999938964844,
+            "h": 238.75
+          },
+          "strongCount": 2,
+          "bodyContrast": 10.449225933377678,
+          "emphasisContrast": 8.077322826118293
+        },
+        {
+          "rect": {
+            "x": 382.3999938964844,
+            "y": 1312.25,
+            "w": 352.3999938964844,
+            "h": 238.75
+          },
+          "strongCount": 2,
+          "bodyContrast": 10.553256276284612,
+          "emphasisContrast": 7.529599960265988
+        },
+        {
+          "rect": {
+            "x": 18,
+            "y": 1563,
+            "w": 352.3999938964844,
+            "h": 238.75
+          },
+          "strongCount": 2,
+          "bodyContrast": 9.905729026265638,
+          "emphasisContrast": 8.239525065344827
+        },
+        {
+          "rect": {
+            "x": 382.3999938964844,
+            "y": 1563,
+            "w": 352.3999938964844,
+            "h": 238.75
+          },
+          "strongCount": 2,
+          "bodyContrast": 10.480057198671044,
+          "emphasisContrast": 7.607511711741441
+        }
+      ],
+      "images": true,
+      "paragraphs": 4,
+      "lastAnchor": true,
+      "deepRead": true
+    },
+    {
+      "id": "jianghai",
+      "width": 768,
+      "overflow": false,
+      "tagCount": 6,
+      "tagMinHeight": 44,
+      "featureCount": 6,
+      "columns": 2,
+      "backgrounds": [
+        "rgb(48, 44, 34)",
+        "rgb(35, 51, 47)",
+        "rgb(37, 46, 61)",
+        "rgb(56, 41, 44)",
+        "rgb(48, 51, 33)",
+        "rgb(48, 43, 58)"
+      ],
+      "features": [
+        {
+          "rect": {
+            "x": 18,
+            "y": 1061.5,
+            "w": 352.3999938964844,
+            "h": 209.5
+          },
+          "strongCount": 2,
+          "bodyContrast": 10.641711466317103,
+          "emphasisContrast": 8.642641288786162
+        },
+        {
+          "rect": {
+            "x": 382.3999938964844,
+            "y": 1061.5,
+            "w": 352.3999938964844,
+            "h": 209.5
+          },
+          "strongCount": 2,
+          "bodyContrast": 10.125101860302463,
+          "emphasisContrast": 8.134396845120133
+        },
+        {
+          "rect": {
+            "x": 18,
+            "y": 1283,
+            "w": 352.3999938964844,
+            "h": 238.75
+          },
+          "strongCount": 2,
+          "bodyContrast": 10.449225933377678,
+          "emphasisContrast": 8.077322826118293
+        },
+        {
+          "rect": {
+            "x": 382.3999938964844,
+            "y": 1283,
+            "w": 352.3999938964844,
+            "h": 238.75
+          },
+          "strongCount": 2,
+          "bodyContrast": 10.553256276284612,
+          "emphasisContrast": 7.529599960265988
+        },
+        {
+          "rect": {
+            "x": 18,
+            "y": 1533.75,
+            "w": 352.3999938964844,
+            "h": 238.75
+          },
+          "strongCount": 2,
+          "bodyContrast": 9.905729026265638,
+          "emphasisContrast": 8.239525065344827
+        },
+        {
+          "rect": {
+            "x": 382.3999938964844,
+            "y": 1533.75,
+            "w": 352.3999938964844,
+            "h": 238.75
+          },
+          "strongCount": 2,
+          "bodyContrast": 10.480057198671044,
+          "emphasisContrast": 7.607511711741441
+        }
+      ],
+      "images": true,
+      "paragraphs": 4,
+      "lastAnchor": true,
+      "deepRead": true
+    },
+    {
+      "id": "taoxichuan",
+      "width": 375,
+      "overflow": false,
+      "tagCount": 6,
+      "tagMinHeight": 44,
+      "featureCount": 6,
+      "columns": 1,
+      "backgrounds": [
+        "rgb(48, 44, 34)",
+        "rgb(35, 51, 47)",
+        "rgb(37, 46, 61)",
+        "rgb(56, 41, 44)",
+        "rgb(48, 51, 33)",
+        "rgb(48, 43, 58)"
+      ],
+      "features": [
+        {
+          "rect": {
+            "x": 18,
+            "y": 1209.5999755859375,
+            "w": 324,
+            "h": 239.75
+          },
+          "strongCount": 2,
+          "bodyContrast": 10.641711466317103,
+          "emphasisContrast": 8.642641288786162
+        },
+        {
+          "rect": {
+            "x": 18,
+            "y": 1461.3499755859375,
+            "w": 324,
+            "h": 269
+          },
+          "strongCount": 2,
+          "bodyContrast": 10.125101860302463,
+          "emphasisContrast": 8.134396845120133
+        },
+        {
+          "rect": {
+            "x": 18,
+            "y": 1742.3499755859375,
+            "w": 324,
+            "h": 239.75
+          },
+          "strongCount": 2,
+          "bodyContrast": 10.449225933377678,
+          "emphasisContrast": 8.077322826118293
+        },
+        {
+          "rect": {
+            "x": 18,
+            "y": 1994.0999755859375,
+            "w": 324,
+            "h": 239.75
+          },
+          "strongCount": 2,
+          "bodyContrast": 10.553256276284612,
+          "emphasisContrast": 7.529599960265988
+        },
+        {
+          "rect": {
+            "x": 18,
+            "y": 2245.85009765625,
+            "w": 324,
+            "h": 269
+          },
+          "strongCount": 2,
+          "bodyContrast": 9.905729026265638,
+          "emphasisContrast": 8.239525065344827
+        },
+        {
+          "rect": {
+            "x": 18,
+            "y": 2526.85009765625,
+            "w": 324,
+            "h": 239.75
+          },
+          "strongCount": 2,
+          "bodyContrast": 10.480057198671044,
+          "emphasisContrast": 7.607511711741441
+        }
+      ],
+      "images": true,
+      "paragraphs": 4,
+      "lastAnchor": true,
+      "deepRead": true
+    },
+    {
+      "id": "kendall",
+      "width": 375,
+      "overflow": false,
+      "tagCount": 6,
+      "tagMinHeight": 44,
+      "featureCount": 6,
+      "columns": 1,
+      "backgrounds": [
+        "rgb(48, 44, 34)",
+        "rgb(35, 51, 47)",
+        "rgb(37, 46, 61)",
+        "rgb(56, 41, 44)",
+        "rgb(48, 51, 33)",
+        "rgb(48, 43, 58)"
+      ],
+      "features": [
+        {
+          "rect": {
+            "x": 18,
+            "y": 1209.5999755859375,
+            "w": 324,
+            "h": 210.5
+          },
+          "strongCount": 2,
+          "bodyContrast": 10.641711466317103,
+          "emphasisContrast": 8.642641288786162
+        },
+        {
+          "rect": {
+            "x": 18,
+            "y": 1432.0999755859375,
+            "w": 324,
+            "h": 239.75
+          },
+          "strongCount": 2,
+          "bodyContrast": 10.125101860302463,
+          "emphasisContrast": 8.134396845120133
+        },
+        {
+          "rect": {
+            "x": 18,
+            "y": 1683.8499755859375,
+            "w": 324,
+            "h": 239.75
+          },
+          "strongCount": 2,
+          "bodyContrast": 10.449225933377678,
+          "emphasisContrast": 8.077322826118293
+        },
+        {
+          "rect": {
+            "x": 18,
+            "y": 1935.5999755859375,
+            "w": 324,
+            "h": 239.75
+          },
+          "strongCount": 2,
+          "bodyContrast": 10.553256276284612,
+          "emphasisContrast": 7.529599960265988
+        },
+        {
+          "rect": {
+            "x": 18,
+            "y": 2187.35009765625,
+            "w": 324,
+            "h": 239.75
+          },
+          "strongCount": 2,
+          "bodyContrast": 9.905729026265638,
+          "emphasisContrast": 8.239525065344827
+        },
+        {
+          "rect": {
+            "x": 18,
+            "y": 2439.10009765625,
+            "w": 324,
+            "h": 239.75
+          },
+          "strongCount": 2,
+          "bodyContrast": 10.480057198671044,
+          "emphasisContrast": 7.607511711741441
+        }
+      ],
+      "images": true,
+      "paragraphs": 4,
+      "lastAnchor": true,
+      "deepRead": true
+    },
+    {
+      "id": "htce",
+      "width": 375,
+      "overflow": false,
+      "tagCount": 6,
+      "tagMinHeight": 44,
+      "featureCount": 6,
+      "columns": 1,
+      "backgrounds": [
+        "rgb(48, 44, 34)",
+        "rgb(35, 51, 47)",
+        "rgb(37, 46, 61)",
+        "rgb(56, 41, 44)",
+        "rgb(48, 51, 33)",
+        "rgb(48, 43, 58)"
+      ],
+      "features": [
+        {
+          "rect": {
+            "x": 18,
+            "y": 1209.5999755859375,
+            "w": 324,
+            "h": 239.75
+          },
+          "strongCount": 2,
+          "bodyContrast": 10.641711466317103,
+          "emphasisContrast": 8.642641288786162
+        },
+        {
+          "rect": {
+            "x": 18,
+            "y": 1461.3499755859375,
+            "w": 324,
+            "h": 239.75
+          },
+          "strongCount": 2,
+          "bodyContrast": 10.125101860302463,
+          "emphasisContrast": 8.134396845120133
+        },
+        {
+          "rect": {
+            "x": 18,
+            "y": 1713.0999755859375,
+            "w": 324,
+            "h": 239.75
+          },
+          "strongCount": 2,
+          "bodyContrast": 10.449225933377678,
+          "emphasisContrast": 8.077322826118293
+        },
+        {
+          "rect": {
+            "x": 18,
+            "y": 1964.8499755859375,
+            "w": 324,
+            "h": 239.75
+          },
+          "strongCount": 2,
+          "bodyContrast": 10.553256276284612,
+          "emphasisContrast": 7.529599960265988
+        },
+        {
+          "rect": {
+            "x": 18,
+            "y": 2216.60009765625,
+            "w": 324,
+            "h": 239.75
+          },
+          "strongCount": 2,
+          "bodyContrast": 9.905729026265638,
+          "emphasisContrast": 8.239525065344827
+        },
+        {
+          "rect": {
+            "x": 18,
+            "y": 2468.35009765625,
+            "w": 324,
+            "h": 239.75
+          },
+          "strongCount": 2,
+          "bodyContrast": 10.480057198671044,
+          "emphasisContrast": 7.607511711741441
+        }
+      ],
+      "images": true,
+      "paragraphs": 4,
+      "lastAnchor": true,
+      "deepRead": true
+    },
+    {
+      "id": "one-north",
+      "width": 375,
+      "overflow": false,
+      "tagCount": 6,
+      "tagMinHeight": 44,
+      "featureCount": 6,
+      "columns": 1,
+      "backgrounds": [
+        "rgb(48, 44, 34)",
+        "rgb(35, 51, 47)",
+        "rgb(37, 46, 61)",
+        "rgb(56, 41, 44)",
+        "rgb(48, 51, 33)",
+        "rgb(48, 43, 58)"
+      ],
+      "features": [
+        {
+          "rect": {
+            "x": 18,
+            "y": 1209.5999755859375,
+            "w": 324,
+            "h": 239.75
+          },
+          "strongCount": 2,
+          "bodyContrast": 10.641711466317103,
+          "emphasisContrast": 8.642641288786162
+        },
+        {
+          "rect": {
+            "x": 18,
+            "y": 1461.3499755859375,
+            "w": 324,
+            "h": 239.75
+          },
+          "strongCount": 2,
+          "bodyContrast": 10.125101860302463,
+          "emphasisContrast": 8.134396845120133
+        },
+        {
+          "rect": {
+            "x": 18,
+            "y": 1713.0999755859375,
+            "w": 324,
+            "h": 239.75
+          },
+          "strongCount": 2,
+          "bodyContrast": 10.449225933377678,
+          "emphasisContrast": 8.077322826118293
+        },
+        {
+          "rect": {
+            "x": 18,
+            "y": 1964.8499755859375,
+            "w": 324,
+            "h": 239.75
+          },
+          "strongCount": 2,
+          "bodyContrast": 10.553256276284612,
+          "emphasisContrast": 7.529599960265988
+        },
+        {
+          "rect": {
+            "x": 18,
+            "y": 2216.60009765625,
+            "w": 324,
+            "h": 239.75
+          },
+          "strongCount": 2,
+          "bodyContrast": 9.905729026265638,
+          "emphasisContrast": 8.239525065344827
+        },
+        {
+          "rect": {
+            "x": 18,
+            "y": 2468.35009765625,
+            "w": 324,
+            "h": 239.75
+          },
+          "strongCount": 2,
+          "bodyContrast": 10.480057198671044,
+          "emphasisContrast": 7.607511711741441
+        }
+      ],
+      "images": true,
+      "paragraphs": 4,
+      "lastAnchor": true,
+      "deepRead": true
+    },
+    {
+      "id": "caojing",
+      "width": 375,
+      "overflow": false,
+      "tagCount": 6,
+      "tagMinHeight": 44,
+      "featureCount": 6,
+      "columns": 1,
+      "backgrounds": [
+        "rgb(48, 44, 34)",
+        "rgb(35, 51, 47)",
+        "rgb(37, 46, 61)",
+        "rgb(56, 41, 44)",
+        "rgb(48, 51, 33)",
+        "rgb(48, 43, 58)"
+      ],
+      "features": [
+        {
+          "rect": {
+            "x": 18,
+            "y": 1128.5999755859375,
+            "w": 324,
+            "h": 239.75
+          },
+          "strongCount": 2,
+          "bodyContrast": 10.641711466317103,
+          "emphasisContrast": 8.642641288786162
+        },
+        {
+          "rect": {
+            "x": 18,
+            "y": 1380.3499755859375,
+            "w": 324,
+            "h": 269
+          },
+          "strongCount": 2,
+          "bodyContrast": 10.125101860302463,
+          "emphasisContrast": 8.134396845120133
+        },
+        {
+          "rect": {
+            "x": 18,
+            "y": 1661.3499755859375,
+            "w": 324,
+            "h": 239.75
+          },
+          "strongCount": 2,
+          "bodyContrast": 10.449225933377678,
+          "emphasisContrast": 8.077322826118293
+        },
+        {
+          "rect": {
+            "x": 18,
+            "y": 1913.0999755859375,
+            "w": 324,
+            "h": 239.75
+          },
+          "strongCount": 2,
+          "bodyContrast": 10.553256276284612,
+          "emphasisContrast": 7.529599960265988
+        },
+        {
+          "rect": {
+            "x": 18,
+            "y": 2164.85009765625,
+            "w": 324,
+            "h": 239.75
+          },
+          "strongCount": 2,
+          "bodyContrast": 9.905729026265638,
+          "emphasisContrast": 8.239525065344827
+        },
+        {
+          "rect": {
+            "x": 18,
+            "y": 2416.60009765625,
+            "w": 324,
+            "h": 239.75
+          },
+          "strongCount": 2,
+          "bodyContrast": 10.480057198671044,
+          "emphasisContrast": 7.607511711741441
+        }
+      ],
+      "images": true,
+      "paragraphs": 4,
+      "lastAnchor": true,
+      "deepRead": true
+    },
+    {
+      "id": "xinfeng",
+      "width": 375,
+      "overflow": false,
+      "tagCount": 6,
+      "tagMinHeight": 44,
+      "featureCount": 6,
+      "columns": 1,
+      "backgrounds": [
+        "rgb(48, 44, 34)",
+        "rgb(35, 51, 47)",
+        "rgb(37, 46, 61)",
+        "rgb(56, 41, 44)",
+        "rgb(48, 51, 33)",
+        "rgb(48, 43, 58)"
+      ],
+      "features": [
+        {
+          "rect": {
+            "x": 18,
+            "y": 966.6000366210938,
+            "w": 324,
+            "h": 239.75
+          },
+          "strongCount": 2,
+          "bodyContrast": 10.641711466317103,
+          "emphasisContrast": 8.642641288786162
+        },
+        {
+          "rect": {
+            "x": 18,
+            "y": 1218.3499755859375,
+            "w": 324,
+            "h": 239.75
+          },
+          "strongCount": 2,
+          "bodyContrast": 10.125101860302463,
+          "emphasisContrast": 8.134396845120133
+        },
+        {
+          "rect": {
+            "x": 18,
+            "y": 1470.0999755859375,
+            "w": 324,
+            "h": 239.75
+          },
+          "strongCount": 2,
+          "bodyContrast": 10.449225933377678,
+          "emphasisContrast": 8.077322826118293
+        },
+        {
+          "rect": {
+            "x": 18,
+            "y": 1721.8499755859375,
+            "w": 324,
+            "h": 239.75
+          },
+          "strongCount": 2,
+          "bodyContrast": 10.553256276284612,
+          "emphasisContrast": 7.529599960265988
+        },
+        {
+          "rect": {
+            "x": 18,
+            "y": 1973.5999755859375,
+            "w": 324,
+            "h": 239.75
+          },
+          "strongCount": 2,
+          "bodyContrast": 9.905729026265638,
+          "emphasisContrast": 8.239525065344827
+        },
+        {
+          "rect": {
+            "x": 18,
+            "y": 2225.35009765625,
+            "w": 324,
+            "h": 239.75
+          },
+          "strongCount": 2,
+          "bodyContrast": 10.480057198671044,
+          "emphasisContrast": 7.607511711741441
+        }
+      ],
+      "images": true,
+      "paragraphs": 4,
+      "lastAnchor": true,
+      "deepRead": true
+    },
+    {
+      "id": "jianghai",
+      "width": 375,
+      "overflow": false,
+      "tagCount": 6,
+      "tagMinHeight": 44,
+      "featureCount": 6,
+      "columns": 1,
+      "backgrounds": [
+        "rgb(48, 44, 34)",
+        "rgb(35, 51, 47)",
+        "rgb(37, 46, 61)",
+        "rgb(56, 41, 44)",
+        "rgb(48, 51, 33)",
+        "rgb(48, 43, 58)"
+      ],
+      "features": [
+        {
+          "rect": {
+            "x": 18,
+            "y": 966.6000366210938,
+            "w": 324,
+            "h": 239.75
+          },
+          "strongCount": 2,
+          "bodyContrast": 10.641711466317103,
+          "emphasisContrast": 8.642641288786162
+        },
+        {
+          "rect": {
+            "x": 18,
+            "y": 1218.3499755859375,
+            "w": 324,
+            "h": 239.75
+          },
+          "strongCount": 2,
+          "bodyContrast": 10.125101860302463,
+          "emphasisContrast": 8.134396845120133
+        },
+        {
+          "rect": {
+            "x": 18,
+            "y": 1470.0999755859375,
+            "w": 324,
+            "h": 239.75
+          },
+          "strongCount": 2,
+          "bodyContrast": 10.449225933377678,
+          "emphasisContrast": 8.077322826118293
+        },
+        {
+          "rect": {
+            "x": 18,
+            "y": 1721.8499755859375,
+            "w": 324,
+            "h": 269
+          },
+          "strongCount": 2,
+          "bodyContrast": 10.553256276284612,
+          "emphasisContrast": 7.529599960265988
+        },
+        {
+          "rect": {
+            "x": 18,
+            "y": 2002.8499755859375,
+            "w": 324,
+            "h": 239.75
+          },
+          "strongCount": 2,
+          "bodyContrast": 9.905729026265638,
+          "emphasisContrast": 8.239525065344827
+        },
+        {
+          "rect": {
+            "x": 18,
+            "y": 2254.60009765625,
+            "w": 324,
+            "h": 239.75
+          },
+          "strongCount": 2,
+          "bodyContrast": 10.480057198671044,
+          "emphasisContrast": 7.607511711741441
+        }
+      ],
+      "images": true,
+      "paragraphs": 4,
+      "lastAnchor": true,
+      "deepRead": true
+    }
+  ],
+  "home": [
+    {
+      "width": 1440,
+      "overflow": false,
+      "cards": 7,
+      "tagCounts": [
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6
+      ],
+      "colors": [
+        "rgb(48, 44, 34)",
+        "rgb(35, 51, 47)",
+        "rgb(37, 46, 61)",
+        "rgb(56, 41, 44)",
+        "rgb(48, 51, 33)",
+        "rgb(48, 43, 58)"
+      ],
+      "sixthTagSearch": true
+    },
+    {
+      "width": 768,
+      "overflow": false,
+      "cards": 7,
+      "tagCounts": [
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6
+      ],
+      "colors": [
+        "rgb(48, 44, 34)",
+        "rgb(35, 51, 47)",
+        "rgb(37, 46, 61)",
+        "rgb(56, 41, 44)",
+        "rgb(48, 51, 33)",
+        "rgb(48, 43, 58)"
+      ],
+      "sixthTagSearch": true
+    },
+    {
+      "width": 375,
+      "overflow": false,
+      "cards": 7,
+      "tagCounts": [
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6
+      ],
+      "colors": [
+        "rgb(48, 44, 34)",
+        "rgb(35, 51, 47)",
+        "rgb(37, 46, 61)",
+        "rgb(56, 41, 44)",
+        "rgb(48, 51, 33)",
+        "rgb(48, 43, 58)"
+      ],
+      "sixthTagSearch": true
+    }
+  ],
+  "errors": [],
+  "screenshots": [
+    "taoxichuan-1440-features.png",
+    "kendall-1440-features.png",
+    "htce-1440-features.png",
+    "one-north-1440-features.png",
+    "caojing-1440-features.png",
+    "xinfeng-1440-features.png",
+    "jianghai-1440-features.png",
+    "home-1440.png",
+    "taoxichuan-768-features.png",
+    "home-768.png",
+    "taoxichuan-375-features.png",
+    "taoxichuan-375-top.png",
+    "kendall-375-features.png",
+    "htce-375-features.png",
+    "one-north-375-features.png",
+    "caojing-375-features.png",
+    "xinfeng-375-features.png",
+    "jianghai-375-features.png",
+    "home-375.png"
+  ],
+  "lightboxOpen": true,
+  "lightboxNext": true,
+  "lightboxClose": true,
+  "visual_review": {
+    "status": "passed",
+    "desktop": "seven cases, homepage, tablet",
+    "mobile": "seven cases and homepage, individually inspected",
+    "capture_method": "fixed viewport; element/fullPage crop artifacts replaced",
+    "minimum_emphasis_contrast": 7.5296
+  }
+}

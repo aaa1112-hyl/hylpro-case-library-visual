@@ -17,7 +17,7 @@ for i, case in enumerate(cases):
     cards.append(f'''<article class="case-card" data-category="{e(case['category'])}" data-search="{e(search)}">
       <a class="case-link" href="cases/{slug}.html" aria-label="查看{e(case['name'])}项目">
         <div class="cover"><img src="{e(photo['asset'])}" alt="{e(photo['caption'])}" width="{photo['size'][0]}" height="{photo['size'][1]}" loading="{'eager' if i < 3 else 'lazy'}" decoding="async"><span class="category">{e(case['category'])}</span><span class="open-arrow" aria-hidden="true">↗</span></div>
-        <div class="card-copy"><div class="card-location">{e(case['location'])}</div><h2>{e(case['name'])}</h2><div class="card-tags">{''.join(f'<span>{e(t)}</span>' for t in tags)}</div></div>
+        <div class="card-copy"><div class="card-location">{e(case['location'])}</div><h2>{e(case['name'])}</h2><div class="card-tags">{''.join(f'<span class="tone-{j + 1}">{e(t)}</span>' for j, t in enumerate(tags))}</div></div>
       </a>
     </article>''')
 template = (ROOT / 'research/templates/home.html').read_text(encoding='utf-8')
@@ -31,5 +31,5 @@ values = {
 }
 for key, value in values.items():
     template = template.replace('{{' + key + '}}', value)
-(ROOT / 'index.html').write_text(template, encoding='utf-8')
+(ROOT / 'index.html').write_text(template, encoding='utf-8', newline='\n')
 print(f'Built entrance: {len(cases)} cases, gallery and mosaic views')

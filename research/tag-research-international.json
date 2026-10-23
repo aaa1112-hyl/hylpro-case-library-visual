@@ -1,0 +1,360 @@
+[
+  {
+    "id": "kendall",
+    "tags": [
+      {
+        "label": "公共空间成网",
+        "text": "肯德尔将新旧公园、广场及公共和私人开放空间纳入同一规划网络，通过连通路径、活动安排与日常管理形成连续公共环境，关注不同人群如何进入、停留和使用街区。",
+        "emphasis": [
+          "同一规划网络",
+          "连续公共环境"
+        ],
+        "sources": [
+          {
+            "url": "https://www.cambridgema.gov/cdd/parks/osplanning/ecambkendallparks",
+            "title": "Eastern Cambridge/Kendall Square Open Space Study",
+            "publisher": "City of Cambridge, Community Development Department",
+            "date": null,
+            "evidence": "官方研究以连接、管理和活动组织统筹新旧开放空间。研究完成不等于所有节点同时建成。",
+            "verified_at": "2026-10-23"
+          }
+        ]
+      },
+      {
+        "label": "细分混合街区",
+        "text": "规划提出以较小街区组织住宅与商业，结合不同建筑体量和共享开放空间，改变地块相互孤立的开发方式。其特色在于调整街区颗粒和功能组合，让日常生活进入研发城区。",
+        "emphasis": [
+          "较小街区",
+          "功能组合"
+        ],
+        "sources": [
+          {
+            "url": "https://www.cbtarchitects.com/project/kendall-square-planning-study",
+            "title": "Kendall Square Planning Study",
+            "publisher": "CBT Architects",
+            "date": null,
+            "evidence": "设计方介绍 Smart Blocks：更小街区、住宅与商业合作、体量差异、共享开放空间。这里描述规划手法，不宣称全片区已完成改造。",
+            "verified_at": "2026-10-23"
+          }
+        ]
+      },
+      {
+        "label": "创业服务集聚",
+        "text": "麻省理工学院在肯德尔既有建筑中设置创新创业中心，集中原先分散的支持机构，配合辅导、会议和灵活活动空间。创业者因而有了较集中的服务入口，空间与人员支持相互配合。",
+        "emphasis": [
+          "支持机构",
+          "服务入口"
+        ],
+        "sources": [
+          {
+            "url": "https://campusplanning.mit.edu/highlights-and-initiatives/a-new-hub-for-mit-innovation-and-entrepreneurship/",
+            "title": "A new hub for MIT innovation and entrepreneurship",
+            "publisher": "MIT Office of Campus Planning",
+            "date": "2021-09-07",
+            "evidence": "2021年启用的 InnovationHQ 位于改造后的 E38，汇集原先分散的六个部门、实验室和中心。服务对象主要为 MIT 相关群体，不能泛化为人人免费使用。",
+            "verified_at": "2026-10-23"
+          }
+        ]
+      },
+      {
+        "label": "科学面向公众",
+        "text": "麻省理工学院博物馆迁入肯德尔后，以互动展览、工作坊和讨论空间连接研究与公众。科学成果不只留在实验室内，也成为可以提问、动手体验与讨论社会影响的街区文化内容。",
+        "emphasis": [
+          "互动展览",
+          "讨论社会影响"
+        ],
+        "sources": [
+          {
+            "url": "https://news.mit.edu/2022/mit-museum-opening-0930",
+            "title": "Reimagined MIT Museum encourages visitors to join MIT’s community",
+            "publisher": "MIT News",
+            "date": "2022-09-30",
+            "evidence": "2022年新馆开幕报道介绍互动展示、Maker Hub、工作坊及围绕科技社会影响的讨论。本文不据此推断实际公众参与量，也不沿用当年票务政策。",
+            "verified_at": "2026-10-23"
+          }
+        ]
+      },
+      {
+        "label": "主街商业激活",
+        "text": "规划把主街走廊作为改善街区识别度、交通组织和零售机会的重点，将沿街日常活动纳入更新。这里关注道路两侧的使用与到达体验，使研发地块之间也有可被公众使用的城市界面。",
+        "emphasis": [
+          "主街走廊",
+          "沿街日常活动"
+        ],
+        "sources": [
+          {
+            "url": "https://www.cbtarchitects.com/project/kendall-square-planning-study",
+            "title": "Kendall Square Planning Study",
+            "publisher": "CBT Architects",
+            "date": null,
+            "evidence": "CBT 将从朗费罗桥至中央广场的 Main Street 走廊整治列为规划重点，涉及识别、交通、道路层级及零售机会；这些是规划方向，不是商业经营结果。",
+            "verified_at": "2026-10-23"
+          }
+        ]
+      },
+      {
+        "label": "社区愿景入规",
+        "text": "设计团队从居民对街区日常的诉求出发，形成可由相关主体共同讨论的整体愿景，并将方案衔接城市规划和区划。社区关注由意见进入空间规则，为后续地块开发提供公共目标。",
+        "emphasis": [
+          "居民",
+          "空间规则"
+        ],
+        "sources": [
+          {
+            "url": "https://www.cbtarchitects.com/project/kendall-square-planning-study",
+            "title": "Kendall Square Planning Study",
+            "publisher": "CBT Architects",
+            "date": null,
+            "evidence": "CBT 记录居民要求以人为先，方案获城市批准并纳入规划和区划。该信息为设计方自述，不据此声称所有诉求已兑现。",
+            "verified_at": "2026-10-23"
+          }
+        ]
+      }
+    ],
+    "overlap_review": [
+      "六个维度分别为公共网络、地块颗粒、创业服务、公众科学文化、主街经营界面和规划规则；不将六项都归入泛泛的创新生态。",
+      "公共空间成网关注跨地块连接，细分混合街区关注地块内部组织，主街商业激活关注沿街活动与经营机会；三个尺度有关联但不重复。",
+      "创业服务集聚面向 MIT 创业群体，科学面向公众面向参观与参与者，两者服务对象和活动机制不同。",
+      "建议沿用原文事实边界；3项来自设计者的规划说明，不写成已经实现的运营成效。"
+    ]
+  },
+  {
+    "id": "htce",
+    "tags": [
+      {
+        "label": "开放研发转型",
+        "text": "园区由飞利浦研发场所转向多机构参与的创新环境，外部企业自二〇〇三年前后陆续进入。共同的技术基础得以连接不同组织，开放发生在合作层面，同时仍需尊重各家研发边界。",
+        "emphasis": [
+          "多机构参与",
+          "研发边界"
+        ],
+        "sources": [
+          {
+            "url": "https://blog.hightechcampus.com/htce/rewind-fast-forward-high-tech-campus-celebrates-25-years-turning-technology-into-business",
+            "title": "Rewind & Fast Forward: High Tech Campus Eindhoven celebrates 25 years of Turning Technology into Business",
+            "publisher": "High Tech Campus Eindhoven",
+            "date": "2024-04-10",
+            "evidence": "运营方历史回顾确认外部企业约在2003年进入、园区随后采用现名；2012年所有权与经营阶段发生变化。开放创新并不表示所有实验室无门槛开放。",
+            "verified_at": "2026-10-23"
+          }
+        ]
+      },
+      {
+        "label": "共享生活中枢",
+        "text": "中央服务带集中餐饮、会议、运动与便利服务，让不同研发楼宇的员工拥有共同的日常目的地。规律发生的午餐、活动和办事需求，为跨机构相遇提供场所与时间基础。",
+        "emphasis": [
+          "中央服务带",
+          "共同的日常目的地"
+        ],
+        "sources": [
+          {
+            "url": "https://www.hightechcampus.com/nl/voorzieningen/",
+            "title": "Voorzieningen op de Campus — Ontmoet, ontspan en laad op",
+            "publisher": "High Tech Campus Eindhoven",
+            "date": null,
+            "evidence": "官方设施页将 The Strip 定义为社交中心，并列出餐饮、会议、运动及便利服务。不把相遇机会直接等同于创新产出。",
+            "verified_at": "2026-10-23"
+          }
+        ]
+      },
+      {
+        "label": "联合研发平台",
+        "text": "霍尔斯特中心由专业研究机构共同设立，以研究团队、技术能力及产业合作连接前沿研究与实际应用。它提供的共同能力超出办公室出租，使园区协作能够进入具体研发任务。",
+        "emphasis": [
+          "共同能力",
+          "具体研发任务"
+        ],
+        "sources": [
+          {
+            "url": "https://holstcentre.com/about/",
+            "title": "About us — Founded to bridge research and reality",
+            "publisher": "Holst Centre",
+            "date": null,
+            "evidence": "官方介绍确认中心于2005年由 imec 与 TNO 联合发起，研究领域包括光子、传感、医疗技术等。不同合作项目的费用、知识产权和准入另行约定，本文不推断。",
+            "verified_at": "2026-10-23"
+          }
+        ]
+      },
+      {
+        "label": "成长空间适配",
+        "text": "园区持续讨论如何改进既有建筑，并按租户成长调整洁净室及其他技术空间。小团队扩展之后需要的面积、设施和使用方式可能改变，空间供给因此跟随研发任务演进。",
+        "emphasis": [
+          "租户成长",
+          "空间供给"
+        ],
+        "sources": [
+          {
+            "url": "https://blog.hightechcampus.com/htce/rewind-fast-forward-high-tech-campus-celebrates-25-years-turning-technology-into-business",
+            "title": "Rewind & Fast Forward: High Tech Campus Eindhoven celebrates 25 years of Turning Technology into Business",
+            "publisher": "High Tech Campus Eindhoven",
+            "date": "2024-04-10",
+            "evidence": "2024年运营方访谈说明持续改造现有建筑，并围绕租户需求增加洁净室等技术空间。这是运营策略，不代表所有租户都能即时获得所需空间。",
+            "verified_at": "2026-10-23"
+          }
+        ]
+      },
+      {
+        "label": "技术主题社群",
+        "text": "人工智能、第五代移动通信等专业节点为相关企业和人员建立联系提供共同入口。围绕具体技术组织交流，比一般社交更贴近研发需求，也与面向所有员工的生活配套形成分工。",
+        "emphasis": [
+          "专业节点",
+          "具体技术"
+        ],
+        "sources": [
+          {
+            "url": "https://blog.hightechcampus.com/htce/rewind-fast-forward-high-tech-campus-celebrates-25-years-turning-technology-into-business",
+            "title": "Rewind & Fast Forward: High Tech Campus Eindhoven celebrates 25 years of Turning Technology into Business",
+            "publisher": "High Tech Campus Eindhoven",
+            "date": "2024-04-10",
+            "evidence": "2024年访谈列出 AI Innovation Center、5G Hub、Workplace Vitality Hub 等主题节点；3EALITY当时仍将启用，候选文案未将其写为当时已建成。",
+            "verified_at": "2026-10-23"
+          }
+        ]
+      },
+      {
+        "label": "生态分期养护",
+        "text": "园区以分期修剪、水环境管理和物种观察维护湖岸、草地与林地，保留不同高度和生境条件。生态景观由持续养护支撑，使研发建筑之间的绿色环境超出一次性的景观营造。",
+        "emphasis": [
+          "分期修剪",
+          "持续养护"
+        ],
+        "sources": [
+          {
+            "url": "https://www.hightechcampus.com/news/overview-nature-high-tech-campus-eindhoven/",
+            "title": "Sustainability and biodiversity at High Tech Campus Eindhoven",
+            "publisher": "High Tech Campus Eindhoven",
+            "date": "2026-09-14",
+            "evidence": "2026年官方记录分期割草、园区水位管理、植物与蜻蜓调查、栖息地维护。内容为运营方记录，不推定已取得未经独立评估的生态增益。",
+            "verified_at": "2026-10-23"
+          }
+        ]
+      }
+    ],
+    "overlap_review": [
+      "六个维度分别为园区开放制度、生活服务、联合研发能力、租户成长空间、技术主题组织和生态维护。",
+      "联合研发平台强调开展研究的机构与技术能力；技术主题社群强调交流入口，不把两者都写成共享实验室。",
+      "成长空间适配关注同一租户需求变化，开放研发转型关注园区从单一企业到多机构的历史演变，时间和对象不同。",
+      "跨案区分：HTCE 的共享生活服务集中于 The Strip，区别于 Kendall 的城市街道更新与 one-north 的多组团城区结构。"
+    ]
+  },
+  {
+    "id": "one-north",
+    "tags": [
+      {
+        "label": "专业组团并置",
+        "text": "纬壹以生命科学、信息通信与工程、媒体等专业组团组织研发机构和企业，各组团保留技术方向与设施特点。不同产业在同一城区框架中邻接，使专业聚集与跨领域联系可以兼容。",
+        "emphasis": [
+          "专业组团",
+          "同一城区框架"
+        ],
+        "sources": [
+          {
+            "url": "https://www.clc.gov.sg/docs/default-source/urban-systems-studies/uss-one-north.pdf",
+            "title": "one-north: Fostering Research, Innovation and Entrepreneurship",
+            "publisher": "Centre for Liveable Cities, Singapore",
+            "date": "2018",
+            "evidence": "CLC 2018年研究分别讨论 Biopolis、Fusionopolis、Mediapolis 的行业定位与发展，不将分区设施泛化为全城通用；仅描述组织结构，不证明跨界创新成果。",
+            "verified_at": "2026-10-23"
+          }
+        ]
+      },
+      {
+        "label": "分期留白生长",
+        "text": "纬壹在既有组团之间保留后续开发空间，并允许总体功能组合随不同阶段的需求调整。长期框架提供连续性，开发留白则为尚未确定的产业与用途留下位置，避免一次填满。",
+        "emphasis": [
+          "后续开发空间",
+          "开发留白"
+        ],
+        "sources": [
+          {
+            "url": "https://www.clc.gov.sg/docs/default-source/urban-systems-studies/uss-one-north.pdf",
+            "title": "one-north: Fostering Research, Innovation and Entrepreneurship",
+            "publisher": "Centre for Liveable Cities, Singapore",
+            "date": "2018",
+            "evidence": "CLC 2018年研究记录组团间预留地块，以及总体混合用途比例按阶段调整的历史机制。这是规划过程经验，不作为现行土地审批规则说明。",
+            "verified_at": "2026-10-23"
+          }
+        ]
+      },
+      {
+        "label": "初创载体集群",
+        "text": "起步谷将创业空间、孵化与加速机构及社群活动集中在相邻楼栋，形成面向初创团队的专门片区。空间供给之外，连接企业与创新伙伴的服务也进入其中，补充大型研发组团的结构。",
+        "emphasis": [
+          "专门片区",
+          "创新伙伴"
+        ],
+        "sources": [
+          {
+            "url": "https://www.jtc.gov.sg/find-land/jtc-key-estates/launchpad/",
+            "title": "LaunchPad",
+            "publisher": "JTC",
+            "date": null,
+            "evidence": "JTC 现页记录 LaunchPad @ One-North 的多栋载体、孵化加速机构和已开放的交流服务。更新规划中的未来设施未作为现有供给写入；不引用累计企业数作为成功率。",
+            "verified_at": "2026-10-23"
+          }
+        ]
+      },
+      {
+        "label": "历史住区延续",
+        "text": "威塞克斯保留二十世纪四十年代形成的住宅环境，以公寓和半独立住宅为纬壹工作人群提供居住选择。绿地中的低层生活尺度，与周边研发楼宇并置，使历史空间继续参与城区日常。",
+        "emphasis": [
+          "住宅环境",
+          "低层生活尺度"
+        ],
+        "sources": [
+          {
+            "url": "https://www.jtc.gov.sg/find-space/wessex",
+            "title": "Wessex",
+            "publisher": "JTC",
+            "date": "2026-10-06",
+            "evidence": "JTC页面明确1940年代建成、walk-up apartments 与 semi-detached houses，并说明纬壹工作人群可能优先申请。未把房源视为普惠保障房，也未使用时变租价。",
+            "verified_at": "2026-10-23"
+          }
+        ]
+      },
+      {
+        "label": "公园串联组团",
+        "text": "纬壹公园由分布在多个组团的绿地节点组成，连接生命科学、信息通信、媒体片区与地铁站。公园因而既是工作间隙的休憩场所，也是联系不同研发片区的自然廊道。",
+        "emphasis": [
+          "绿地节点",
+          "自然廊道"
+        ],
+        "sources": [
+          {
+            "url": "https://www.nparks.gov.sg/visit/parks/park-detail/one-north-park/",
+            "title": "one-north Park",
+            "publisher": "National Parks Board, Singapore",
+            "date": "2026-01-27",
+            "evidence": "NParks将其描述为连接 Biopolis、Fusionopolis、Mediapolis 与纬壹地铁站的自然廊道。页面公园面积不等于整个纬壹全部绿地，文案不作该推算。",
+            "verified_at": "2026-10-23"
+          }
+        ]
+      },
+      {
+        "label": "轨交上盖混合",
+        "text": "纬壹地铁站上方的研发综合体，将办公研究与服务公寓、商业和休闲设施叠合，并设置内部车站连接。工作与日常服务在垂直空间中相邻，形成有别于低层组团的紧凑开发方式。",
+        "emphasis": [
+          "内部车站连接",
+          "垂直空间"
+        ],
+        "sources": [
+          {
+            "url": "https://www.clc.gov.sg/docs/default-source/urban-systems-studies/uss-one-north.pdf",
+            "title": "one-north: Fostering Research, Innovation and Entrepreneurship",
+            "publisher": "Centre for Liveable Cities, Singapore",
+            "date": "2018",
+            "evidence": "CLC 2018年研究描述 Fusionopolis One 位于纬壹站上方且内部连通，含服务公寓、商业及休闲设施。该标签适用于这一具体组团，不泛指所有建筑；现行商户未核查。",
+            "verified_at": "2026-10-23"
+          }
+        ]
+      }
+    ],
+    "overlap_review": [
+      "六个维度分别为产业分区、时间与用地弹性、初创组织、历史住宅、绿地连接、轨交上盖的垂直功能组织。",
+      "专业组团并置关注不同产业间的城区结构；初创载体集群关注企业阶段与支持体系，避免把初创简单列为第四种产业。",
+      "历史住区延续关注存量低层生活环境；轨交上盖混合关注高密度综合体，两者共同解释多尺度城区但空间类型相反。",
+      "公园串联组团与 Kendall 的公共空间成网都有连接含义，但纬壹明确以研发组团间自然廊道为特征；Kendall强调既有城市中公私开放空间的协调。",
+      "CLC为2018年专业回顾，已区分历史机制、建成案例和后续规划；不把书中当时尚待实施内容写成2026年现状。"
+    ]
+  }
+]

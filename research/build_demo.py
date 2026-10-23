@@ -27,6 +27,46 @@ def escaped(value):
     return html.escape(str(value), quote=True)
 
 
+def emphasized(value, phrases=None):
+    """Emphasize exact plain-text phrases without permitting authored HTML."""
+    value = str(value)
+    phrases = phrases or []
+    if not isinstance(phrases, list) or any(not isinstance(p, str) or not p or p not in value for p in phrases):
+        raise ValueError("Every emphasis phrase must occur verbatim in its text")
+    if not phrases:
+        return escaped(value)
+    pattern = re.compile("|".join(re.escape(p) for p in sorted(set(phrases), key=len, reverse=True)))
+    parts, start = [], 0
+    for match in pattern.finditer(value):
+        parts.extend((escaped(value[start:match.start()]), f'<strong>{escaped(match.group())}</strong>'))
+        start = match.end()
+    parts.append(escaped(value[start:]))
+    return ''.join(parts)
+
+
+def tag_details(copy):
+    """Validate the new contract while preserving the former three-tag input."""
+    details = copy.get("tag_details")
+    if details is None:
+        if len(copy["tags"]) != 3:
+            raise ValueError(f"Six tags require six tag_details: {copy['id']}")
+        return None
+    if len(copy["tags"]) != 6 or len(details) != 6:
+        raise ValueError(f"Expected six tags and six tag details: {copy['id']}")
+    if len(set(copy["tags"])) != 6 or [item["label"] for item in details] != copy["tags"]:
+        raise ValueError(f"Tag labels must be distinct and match tag_details order: {copy['id']}")
+    for detail in details:
+        if not isinstance(detail.get("text"), str) or not detail["text"].strip():
+            raise ValueError(f"Missing tag detail text: {copy['id']}")
+        emphasized(detail["text"], detail.get("emphasis"))
+        if not detail.get("source_refs"):
+            raise ValueError(f"Missing tag source references: {copy['id']}")
+        for source in detail["source_refs"]:
+            if not source.get("title") or not str(source.get("url", "")).startswith(("https://", "http://")):
+                raise ValueError(f"Invalid tag source reference: {copy['id']}")
+    return details
+
+
 def link(value, url):
     if not url:
         return escaped(value)
@@ -55,8 +95,12 @@ def image_details(image):
 
 def project_page(case, copy, position, cases, embedded=False):
     case_id = case["id"]
-    if len(copy["paragraphs"]) != 4 or len(copy["tags"]) != 3:
-        raise ValueError(f"Expected four paragraphs and three tags: {case_id}")
+    if len(copy["paragraphs"]) != 4:
+        raise ValueError(f"Expected four accepted paragraphs: {case_id}")
+    details = tag_details(copy)
+    paragraph_emphasis = copy.get("paragraph_emphasis", [[], [], [], []])
+    if not isinstance(paragraph_emphasis, list) or len(paragraph_emphasis) != 4:
+        raise ValueError(f"Expected four paragraph emphasis lists: {case_id}")
     images = [case["gallery"][number - 1] for number in SELECTION[case_id]]
     if any(image.get("generated") or "AI" in image.get("kind", "") for image in images):
         raise ValueError(f"AI image included in photograph selection: {case_id}")
@@ -84,10 +128,16 @@ def project_page(case, copy, position, cases, embedded=False):
 </button>''')
         image_sources.append(f'<li id="image-source-{index + 1}"><p class="source-caption"><span>{index + 1:02d}</span>{caption}</p>{detail}</li>')
     tags = ''.join(
-        f'<a class="tag" href="#feature-{i + 1}">{escaped(tag)}<span aria-hidden="true">↗</span></a>'
+        f'<a class="tag tone-{i + 1}" href="#feature-{i + 1}">{escaped(tag)}<span aria-hidden="true">↗</span></a>'
         for i, tag in enumerate(copy["tags"])
     )
     features = ''.join(
+        f'''<article class="feature tone-{i + 1}" id="feature-{i + 1}" tabindex="-1">
+  <h3>{escaped(detail['label'])}</h3>
+  <p class="feature-text">{emphasized(detail['text'], detail.get('emphasis'))}</p>
+</article>'''
+        for i, detail in enumerate(details)
+    ) if details else ''.join(
         f'''<article class="feature" id="feature-{i + 1}" tabindex="-1">
   <span class="feature-number">{i + 1:02d}</span>
   <h3>{escaped(paragraph['heading'])}</h3>
@@ -95,6 +145,19 @@ def project_page(case, copy, position, cases, embedded=False):
 </article>'''
         for i, paragraph in enumerate(copy["paragraphs"][1:])
     )
+    analysis = ('<details class="analysis-panel"><summary>深入阅读</summary><div class="analysis-content">' + ''.join(
+        f'<section class="analysis-section"><h3>{escaped(paragraph["heading"])}</h3>'
+        f'<p class="case-paragraph">{emphasized(paragraph["text"], paragraph_emphasis[i + 1])}</p></section>'
+        for i, paragraph in enumerate(copy["paragraphs"][1:])
+    ) + '</div></details>') if details else ''
+    tag_sources = ('<h2>特色资料</h2><div class="tag-source-groups">' + ''.join(
+        f'<section class="tag-source-group"><h3>{escaped(detail["label"])}</h3><ul class="source-list">' + ''.join(
+            '<li>' + link(source["title"], source["url"])
+            + (f'<span class="source-publisher">{escaped(source["publisher"])}</span>' if source.get("publisher") else '') + '</li>'
+            for source in detail["source_refs"]
+        ) + '</ul></section>'
+        for detail in details
+    ) + '</div>') if details else ''
     facts = ''.join(f'<div><dt>{escaped(k)}</dt><dd>{escaped(v)}</dd></div>' for k, v in case["facts"])
     sources = ''.join(
         '<li>' + link(source["title"], source.get("url"))
@@ -112,7 +175,8 @@ def project_page(case, copy, position, cases, embedded=False):
         "CASE_TOTAL": f"{len(cases):02d}", "IMAGE_COUNT": str(len(images)),
         "IMAGE_COUNT_PADDED": f"{len(images):02d}", "TAGS": tags,
         "TILES": '\n'.join(tiles), "OVERVIEW_HEADING": escaped(copy["paragraphs"][0]["heading"]),
-        "OVERVIEW": escaped(copy["paragraphs"][0]["text"]), "FEATURES": features,
+        "OVERVIEW": emphasized(copy["paragraphs"][0]["text"], paragraph_emphasis[0]), "FEATURES": features,
+        "ANALYSIS": analysis, "TAG_SOURCES": tag_sources,
         "FACTS": facts, "IMAGE_SOURCES": '\n'.join(image_sources), "SOURCES": sources,
         "PREVIOUS_URL": case_prefix + previous["id"] + ".html", "PREVIOUS_NAME": escaped(previous["name"]),
         "NEXT_URL": case_prefix + following["id"] + ".html", "NEXT_NAME": escaped(following["name"]),
@@ -133,12 +197,12 @@ def main():
     destination.mkdir(exist_ok=True)
     for position, case in enumerate(cases):
         output = destination / f"{case['id']}.html"
-        output.write_text(project_page(case, copies[case["id"]], position, cases), encoding="utf-8")
+        output.write_text(project_page(case, copies[case["id"]], position, cases), encoding="utf-8", newline="\n")
         print(f"Created cases/{output.name}")
     sample = ROOT / "deliverables/taoxichuan-case-demo.html"
     sample.parent.mkdir(exist_ok=True)
     case = next(case for case in cases if case["id"] == "taoxichuan")
-    sample.write_text(project_page(case, copies[case["id"]], cases.index(case), cases, embedded=True), encoding="utf-8")
+    sample.write_text(project_page(case, copies[case["id"]], cases.index(case), cases, embedded=True), encoding="utf-8", newline="\n")
     print("Created deliverables/taoxichuan-case-demo.html (embedded images, CSS and JS)")
 
 

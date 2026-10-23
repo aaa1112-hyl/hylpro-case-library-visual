@@ -200,6 +200,25 @@ class Audit:
         self.check(paragraphs == expected_paragraphs, "exact_paragraphs", f"{label}: body paragraphs differ from accepted copy")
         tags = [n.text(visible=True).strip() for n in doc.by_class("tag")]
         self.check(tags == copy["tags"], "exact_tags", f"{label}: tags differ: {tags!r}")
+        expected_details = copy.get("tag_details", [])
+        features = doc.by_class("feature")
+        self.check(len(features) == len(expected_details) == 6, "feature_count", f"{label}: expected six feature cards")
+        self.check([n.attrs.get("href") for n in doc.by_class("tag")] == [f"#feature-{i}" for i in range(1, 7)], "tag_navigation", f"{label}: tags must target all six feature cards in order")
+        for position, (feature, expected) in enumerate(zip(features, expected_details), 1):
+            self.check(feature.attrs.get("id") == f"feature-{position}", "feature_targets", f"{label}: feature {position} target differs")
+            self.check(feature.has_class(f"tone-{position}"), "feature_tones", f"{label}: feature {position} has the wrong color token")
+            self.check([n.text().strip() for n in feature.walk() if n.tag == "h3"] == [expected["label"]], "feature_labels", f"{label}: feature {position} label differs")
+            self.check([n.text().strip() for n in feature.by_class("feature-text")] == [expected["text"]], "feature_text", f"{label}: feature {position} text differs")
+            strong = [n.text() for n in feature.walk() if n.tag == "strong"]
+            self.check(bool(strong) and set(strong) == set(expected.get("emphasis", [])), "feature_emphasis", f"{label}: feature {position} emphasis differs or is missing")
+            self.check(all(phrase in expected["text"] for phrase in strong), "feature_emphasis", f"{label}: feature {position} emphasis is not verbatim")
+        tag_source_groups = doc.by_class("tag-source-group")
+        self.check(len(tag_source_groups) == 6, "tag_sources", f"{label}: expected six tag source groups")
+        for group, expected in zip(tag_source_groups, expected_details):
+            self.check([n.text().strip() for n in group.walk() if n.tag == "h3"] == [expected["label"]], "tag_sources", f"{label}: source group label differs")
+            rendered = {(n.text().strip(), n.attrs.get("href")) for n in group.walk() if n.tag == "a"}
+            expected_refs = {(r["title"], r["url"]) for r in expected.get("source_refs", [])}
+            self.check(rendered == expected_refs and bool(expected_refs), "tag_sources", f"{label}: source references differ for {expected['label']}")
         titles = [n.text().strip() for n in doc.nodes if n.tag == "h1"]
         self.check(titles == [case["name"]], "case_title", f"{label}: case title differs from source")
         for paragraph in copy["paragraphs"]:
@@ -250,7 +269,17 @@ class Audit:
         self.check(len(case_ids) == 7 and len(set(case_ids)) == 7, "source_contract", "Expected seven distinct source cases")
         self.check(set(case_ids) == set(copy_map) == set(assets["selection"]), "source_contract", "Case IDs disagree between source, copy and asset selection")
         self.check(sum(len(c["paragraphs"]) for c in copies) == 28, "source_contract", "Expected 28 accepted paragraphs")
-        self.check(sum(len(c["tags"]) for c in copies) == 21, "source_contract", "Expected 21 accepted tags")
+        self.check(sum(len(c["tags"]) for c in copies) == 42, "source_contract", "Expected 42 accepted tags")
+        for copy in copies:
+            self.check(len(copy["tags"]) == len(set(copy["tags"])) == 6, "source_contract", f"{copy['id']}: expected six distinct tags")
+            details = copy.get("tag_details", [])
+            self.check(len(details) == 6 and [d["label"] for d in details] == copy["tags"], "source_contract", f"{copy['id']}: tag details must match all six tags in order")
+            self.check(len({d.get('text') for d in details}) == 6, "source_contract", f"{copy['id']}: tag explanations must be distinct")
+            for detail in details:
+                phrases = detail.get("emphasis", [])
+                self.check(isinstance(phrases, list) and bool(phrases) and all(isinstance(p, str) and p and p in detail.get("text", "") for p in phrases), "source_contract", f"{copy['id']}: invalid verbatim emphasis in {detail['label']}")
+                refs = detail.get("source_refs", [])
+                self.check(bool(refs) and all(r.get("title") and urlsplit(r.get("url", "")).scheme in {"http", "https"} for r in refs), "source_contract", f"{copy['id']}: invalid public source in {detail['label']}")
         self.check(len(manifest) == len(assets["files"]) == 39, "source_contract", "Expected 39 unique selected image records")
         selected_by_case = {c["id"]: [c["gallery"][i - 1] for i in assets["selection"][c["id"]]] for c in sources}
         selected_paths = [g["asset"] for selected in selected_by_case.values() for g in selected]
@@ -277,6 +306,9 @@ class Audit:
                 groups = card.by_class("card-tags")
                 tags = [n.text().strip() for group in groups for n in group.children if isinstance(n, Node)]
                 self.check(tags == copy_map[case["id"]]["tags"], "home_case_tags", f"Homepage tags differ: {case['id']}")
+                chips = [n for group in groups for n in group.children if isinstance(n, Node)]
+                self.check(all(chip.has_class(f"tone-{i}") for i, chip in enumerate(chips, 1)), "home_tag_tones", f"Homepage tag colors differ: {case['id']}")
+                self.check(all(tag in card.attrs.get("data-search", "") for tag in tags), "home_tag_search", f"Homepage search omits tags: {case['id']}")
                 images = [n for n in card.walk() if n.tag == "img"]
                 selected = selected_by_case[case["id"]][0]
                 self.check(len(images) == 1 and self.image_digest(home, images[0]) == manifest[selected["asset"]]["sha256"], "home_cover_hashes", f"Homepage cover differs from selected source: {case['id']}")
@@ -294,7 +326,7 @@ class Audit:
             "status": "passed" if not self.errors else "failed",
             "checked_at_utc": datetime.now(timezone.utc).isoformat(),
             "dependencies": "Python standard library only",
-            "scope": {"expected_cases": 7, "expected_case_paragraphs": 28, "expected_case_tags": 21, "expected_selected_images": 39, "html_pages_checked": len(self.docs)},
+            "scope": {"expected_cases": 7, "expected_case_paragraphs": 28, "expected_case_tags": 42, "expected_tag_details": 42, "expected_selected_images": 39, "html_pages_checked": len(self.docs)},
             "limitations": ["Static integrity audit; visual layout and browser behavior require separate acceptance.", "Non-generated provenance is validated against adopted local records, not inferred from image pixels.", "Remote source links are preserved but not fetched by this local-only audit."],
             "checks_executed": dict(sorted(self.checks.items())),
             "failure_count": len(self.errors),
