@@ -9,7 +9,7 @@ selection = json.loads((ROOT / 'research/selected-assets.json').read_text(encodi
 image_count = sum(len(chosen) for chosen in selection.values())
 original_image_count = sum(len(selection[c['id']]) for c in cases if c.get('provenance', {}).get('type') != 'user-document')
 document_cases = [c for c in cases if c.get('provenance', {}).get('type') == 'user-document']
-lines = [f'# {len(cases)} 个项目的文字与标签', '', '每个项目保留四段已采用正文。六个特色标签及说明依据相应资料整理，分别呈现不同维度；后三段保留为深入阅读。各案注明原库资料或新增用户文档来源，项目事实与借鉴分析应分别理解。', '']
+lines = [f'# {len(cases)} 个项目的文字与标签', '', '每个项目保留四段已采用正文。常规案例显示六项特色及深入阅读；用户定稿案例按原文显示三项核心特色，不重复正文。补充关键词单独列示。各案注明原库资料或用户文档来源，项目事实与借鉴分析应分别理解。', '']
 credits = ['# 素材来源与许可', '', f'当前共使用 {image_count} 张资料图像。原案例库的 {original_image_count} 张选图保留原文件，SHA256 与原库 V3 一致；新增图片按各案来源记录单独追溯。文件摘要见 `research/selected-assets.json`，第三方图片不适用统一开源许可。', '']
 for case in document_cases:
     provenance = case['provenance']
@@ -17,14 +17,24 @@ for case in document_cases:
 credits += ['当前选图不含 AI 意向图；原始资料快照中已有的 AI 标记仍保留，未被改写。照片在图阵中按版面裁切，图纸完整显示；点击图片均可查看完整画面。来源、作者和许可同时保留于各项目页。', '']
 for case in cases:
     copy = drafts[case['id']]
-    provenance = case.get('provenance', {})
+    provenance = case.get('copy_provenance', case.get('provenance', {}))
     from_document = provenance.get('type') == 'user-document'
+    image_from_document = case.get('provenance', {}).get('type') == 'user-document'
+    document_mode = copy.get('presentation') == 'document'
     source_label = '资料来源' if from_document else '原库来源'
     lines += ['## ' + case['name'], '', '**标签：** ' + ' · '.join(copy['tags']), '']
+    if copy.get('keywords'):
+        lines += ['**补充关键词：** ' + ' · '.join(copy['keywords']), '']
     if from_document:
-        lines += ['新增材料：用户提供《' + provenance['title'] + '》；收录日期：' + provenance.get('added', '未注明') + '。', '']
-    for tag in copy.get('tag_details', []):
+        lines += ['正文材料：用户提供《' + provenance['title'] + '》；更新日期：' + provenance.get('updated', provenance.get('added', '未注明')) + '。', '']
+    if document_mode:
+        p = copy['paragraphs'][0]
+        lines += ['### ' + p['heading'], '', p['text'], '', '段落依据：' + source_label + ' ' + '、'.join(map(str,p['source_indices'])) + '。', '']
+    for tag_index, tag in enumerate(copy.get('tag_details', [])):
         lines += ['### ' + tag['label'], '', tag['text'], '']
+        if document_mode:
+            p = copy['paragraphs'][tag_index + 1]
+            lines += ['段落依据：' + source_label + ' ' + '、'.join(map(str,p['source_indices'])) + '。', '']
         if tag.get('emphasis'):
             lines += ['关键词：' + '、'.join(tag['emphasis']), '']
         for source in tag['source_refs']:
@@ -32,9 +42,10 @@ for case in cases:
             label = f'[{source["title"]}]({source["url"]})' if source.get('url') else source['title']
             lines.append(f'- {label}{publisher}')
         lines.append('')
-    lines += ['### 已采用正文', '']
-    for p in copy['paragraphs']:
-        lines += ['### ' + p['heading'], '', p['text'], '', '段落依据：' + source_label + ' ' + '、'.join(map(str,p['source_indices'])) + '。', '']
+    if not document_mode:
+        lines += ['### 已采用正文', '']
+        for p in copy['paragraphs']:
+            lines += ['### ' + p['heading'], '', p['text'], '', '段落依据：' + source_label + ' ' + '、'.join(map(str,p['source_indices'])) + '。', '']
     lines += ['### ' + ('资料出处' if from_document else '原库资料出处'), '']
     for i,s in enumerate(case['sources'], 1):
         label = f'[{s["title"]}]({s["url"]})' if s.get('url') else s['title']
@@ -48,7 +59,7 @@ for case in cases:
     for n in selection[case['id']]:
         g = case['gallery'][n-1]
         credits += ['### ' + g['asset'], '', '- 图像性质：' + g['kind'], '- 说明：' + g['caption']]
-        for key,label in [('originLabel','来源标记'),('credit','作者'),('license','许可'),('licenseUrl','许可地址'),('sourceUrl','来源地址'),('modification','处理说明' if from_document else '原库转换说明')]:
+        for key,label in [('originLabel','来源标记'),('credit','作者'),('license','许可'),('licenseUrl','许可地址'),('sourceUrl','来源地址'),('modification','处理说明' if image_from_document else '原库转换说明')]:
             if g.get(key): credits.append(f'- {label}：{g[key]}')
         if not g.get('license'): credits.append('- 许可：原资料未注明，保留原使用边界。')
         credits.append('')

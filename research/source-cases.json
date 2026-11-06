@@ -2714,6 +2714,12 @@
         "title": "上海市政府：水库村生态治理与长效发展",
         "url": "https://www.shanghai.gov.cn/nw4411/20260812/842b44a29a65474ebb31ef9ae2bc8919.html",
         "note": "2026-08-12；村庄整体生态、治理背景；村域指标不归因于单个数字游民项目。"
+      },
+      {
+        "title": "用户文档：漕泾数字游民国际村标签及待入库案例",
+        "type": "user-document",
+        "date": "2026-11-06",
+        "note": "本次漕泾案例概况、三项主题正文及关键词的更新依据。"
       }
     ],
     "updated": "2026-09-27",
@@ -2838,6 +2844,11 @@
     "readingStats": {
       "characters": 3886,
       "minutes": 10
+    },
+    "copy_provenance": {
+      "type": "user-document",
+      "title": "漕泾数字游民国际村标签及待入库案例.docx",
+      "updated": "2026-11-06"
     }
   },
   {

@@ -6,7 +6,7 @@ drafts=json.loads((root/'research/case-copy-draft.json').read_text(encoding='utf
 byid={c['id']:c for c in raw}
 repo='https://github.com/aaa1112-hyl/hylpro-case-library'
 dataurl=repo+'/blob/main/library/%E7%BD%91%E7%AB%99/data/cases.json'
-prepared_on=max(['2026-10-23', *(c.get('provenance', {}).get('added', '2026-10-23') for c in raw)])
+prepared_on=max(['2026-10-23', *(c.get('copy_provenance', {}).get('updated', c.get('provenance', {}).get('added', '2026-10-23')) for c in raw)])
 def e(s): return html.escape(str(s),quote=True)
 def pic(name,alt):
     mime='image/jpeg' if name.endswith('.jpg') else 'image/png'
@@ -15,12 +15,12 @@ def pic(name,alt):
 for c in drafts:
     old=byid[c['id']]
     c['name']=old['name']; c['location']=old['location']; c['category']=old['category']
-    provenance=old.get('provenance', {})
+    provenance=old.get('copy_provenance', old.get('provenance', {}))
     from_document=provenance.get('type')=='user-document'
     c['source_file']=provenance['title'] if from_document else dataurl
     if from_document:
         c['source_provenance']=provenance
-    c['source_material_updated']=old.get('updated', provenance.get('added', '未注明'))
+    c['source_material_updated']=provenance.get('updated', old.get('updated', provenance.get('added', '未注明')))
     c['sources']=old['sources']
     c['gallery_inventory']={'total':len(old['gallery']),'marked_ai':sum(bool(g.get('generated')) for g in old['gallery']), 'hero_label':old.get('heroKind', '图像性质见逐图记录')}
     for i,p in enumerate(c['paragraphs']):
@@ -29,8 +29,12 @@ for c in drafts:
         p['tag']=None if i==0 else p['heading']
         p['character_count']=len(p['text'])
         p['han_character_count']=len(re.findall('[\u4e00-\u9fff]',p['text']))
-        assert 100<=p['han_character_count']<=150,(c['id'],i)
-        assert p['heading']=='项目概况与背景' if i==0 else bool(p['heading'].strip())
+        assert p['text'].strip(),(c['id'],i)
+        if c.get('presentation')!='document':
+            assert 100<=p['han_character_count']<=150,(c['id'],i)
+            assert p['heading']=='项目概况与背景' if i==0 else bool(p['heading'].strip())
+        else:
+            assert p['heading'].strip(),(c['id'],i)
         assert all(1<=n<=len(c['sources']) for n in p['source_indices'])
 payload={'title':'城乡案例库 · 第二种表达','prepared_on':prepared_on,'status':'现行案例文案与前期选型参考；实际发布状态见 docs/deployment-status.md','source_repository':repo,'editorial_basis':'原案例沿用既定文字与来源索引；新增案例单列用户文档和公开资料来源。未把旧报道更新为实时现状；借鉴句为基于案例的分析。','cases':drafts}
 jsontext=json.dumps(payload,ensure_ascii=False,indent=2)
@@ -41,7 +45,7 @@ head='''<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name
 parts=[head,'''<header><div class="eyebrow">CASE LIBRARY / VISUAL RESEARCH &amp; COPY</div><h1>城乡案例库<br>第二种表达</h1><p class="lead">九宫格入口，完整矩形图阵，以及一眼能找到借鉴点的项目文字。</p><p class="muted">__PREPARED_ON__ · 前端选型参考 + 现行案例文字 · __CASE_COUNT__个项目 / __TAG_COUNT__个特色标签 / __PARAGRAPH_COUNT__段正文</p></header><div class="note"><strong>推荐组合：</strong>入口参考 Hugo Gallery 的图片卡片与分类结构；项目页参考 nanogallery2 Mosaic 的紧密拼图视觉；实现图阵优先采用 egjs-grid 的 FrameGrid 固定格框，明确指定左上主图。没有找到无需调整就同时满足全部要求的完整模板。</div><nav class="contents"><a href="#references">现成方案与截图</a><a href="#rules">新库表达规则</a><a href="#copy">案例文案与标签</a><a href="#assets">现有图片盘点</a></nav>''']
 parts.append('''<section id="references" class="box"><h2>现成方案与截图</h2><p>下列图片均从相应 GitHub 仓库取得。网页浏览器访问连续超时，本轮未完成现场页面截取；照片界面为作者提供的预览截图，色块图为官方布局示意。它们用于比较现成方案，并非新案例库的设计成品。</p><div class="table-wrap"><table><thead><tr><th>候选</th><th>可直接借用</th><th>仍需调整</th><th>判断</th></tr></thead><tbody><tr><td>Hugo Gallery</td><td>图片+相册名、分类入口、相册详情、图片放大</td><td>入口固定三列；把标签放到每张项目卡片；替换默认齐行图库</td><td>最贴近入口结构</td></tr><tr><td>nanogallery2</td><td>Mosaic拼图、标签筛选、图库与灯箱</td><td>指定左上唯一主图；增加项目文章层；按图片数量配置版式</td><td>最贴近图阵视觉，代码为GPLv3</td></tr><tr><td>egjs-grid / FrameGrid</td><td>通过二维格框确定图片位置、面积与顺序</td><td>另做项目卡片、标签、图注与正文；适配不同数量图片</td><td>推荐用于图阵排布，MIT</td></tr><tr><td>Airspace Hugo</td><td>三列项目列表、分类筛选、独立项目页</td><td>原有信息在悬停层；需改为常显名称与标签，并替换图库</td><td>可用的完整站点备选，MIT</td></tr><tr><td>MosaicFolio</td><td>大小卡片、标签、开发时可视化编辑、静态导出</td><td>默认偏个人介绍；项目图库与文章需明显改造</td><td>仅作为卡片维护方式参考，MIT</td></tr></tbody></table></div>''')
 refs=[
-('01 · Hugo Gallery：入口结构','hugo-gallery-preview.jpg','https://github.com/nicokaiser/hugo-theme-gallery','https://nicokaiser.github.io/hugo-theme-gallery/','官方相册入口截图。已有三列图片卡片、相册名与分类入口；新库可把相册替换为项目，在项目名下面常显六枚特色标签。分类按钮与卡片标签需要分别处理，不能把顶部分类误当成现成的卡片标签功能。'),
+('01 · Hugo Gallery：入口结构','hugo-gallery-preview.jpg','https://github.com/nicokaiser/hugo-theme-gallery','https://nicokaiser.github.io/hugo-theme-gallery/','官方相册入口截图。已有三列图片卡片、相册名与分类入口；新库可把相册替换为项目，在项目名下面常显特色标签。分类按钮与卡片标签需要分别处理，不能把顶部分类误当成现成的卡片标签功能。'),
 ('02 · nanogallery2：完整矩形图阵','ngy2_mosaic2.jpg','https://github.com/nanostudio-org/nanogallery2','https://nanogallery2.nanostudio.org/demonstration.html','官方Mosaic截图。大小矩形与方形紧密拼接，四边形成完整外框。这是本轮最接近项目图库要求的现成视觉；需进一步把左上主图放大并设为明确焦点。该组件是图库而非完整案例库，正文与项目导航仍需增加。'),
 ('03 · nanogallery2：标签筛选','ngy2_tags.jpg','https://github.com/nanostudio-org/nanogallery2','https://nanogallery2.nanostudio.org/documentation.html','官方标签筛选截图。可借鉴筛选交互，图中每项仍是单张照片；用于本项目时，入口筛选对象应改为整个案例，项目名称与标签保持可见。'),
 ('04 · egjs-grid：固定格框','framegrid-official.png','https://github.com/naver/egjs-grid','https://naver.github.io/egjs-grid/storybook/?path=/story/examples-framegrid--frame-grid-template','官方色块布局示意，不是照片页面截图。源码允许用二维数组指定每一块的形状及顺序，因此可以把最大格放在左上，并让其他格填满固定矩形。当前官方示意的大块位于右上，不能直接照搬，需要配置新格框。'),
@@ -49,13 +53,14 @@ refs=[
 ('06 · MosaicFolio：卡片维护方式','mosaicfolio-preview.png','https://github.com/Nihdao/MosaicFolio','https://adamalet.fr','官方模板截图。可视化调整卡片内容、顺序和大小，对维护较友好，但默认是个人作品与链接集合，信息结构与项目图库需求仍有距离，因此不作为首选完整框架。')]
 for title,name,link,demo,desc in refs:
     parts.append('<div class="reference'+(' diagram' if name=='framegrid-official.png' else '')+'"><h3>'+e(title)+'</h3><p>'+e(desc)+'</p><p class="caption"><a href="'+link+'">GitHub仓库</a> · <a href="'+demo+'">演示 / 文档</a></p>'+pic(name,title)+'</div>')
-parts.append('''<p class="muted">选型说明：以上许可按本轮读取的仓库标注记录；未安装依赖、未构建或部署这些模板，也未做移动端实机验收。Hugo Gallery 的 private 参数仅控制列表与订阅显示，不能代替案例库的访问鉴权。</p></section><section id="rules" class="box"><h2>新库的表达规则</h2><p><strong>入口：</strong>桌面端三列，以九个卡位为一组；每张卡片固定为图片、项目名、六枚特色标签。案例卡片按实际收录数量排列，不为填满格位虚构案例。标签直接描述借鉴方法，地点和城市/乡村类型作为辅助信息。</p><p><strong>项目图阵：</strong>主图固定在左上，面积最大；其他图依照内容和长宽比分配矩形、方形，统一间距并填满外框。避免普通瀑布流造成底部参差。照片可以在缩略图中适当裁切；总平面、剖面和文字图纸应完整显示，点击后查看原图。</p><p><strong>图片数量：</strong>先按真实可用图片配置3、5、7、9图等不同格框。图片多时可以设置首组图阵与完整图库入口，具体数量属于下一阶段版式选择。图片少时直接使用较少的图块，不靠复制图片或AI意向图凑满。</p><p><strong>正文：</strong>每案保留原四段正文。新版另列六个互不重复的特色标签及说明，原段落标题继续保留；六标签与原后三段不再一一对应。正文只保留理解方法所需的事实和分析；来源放在文末，保留历史时点，避免把宣传热度写成经营成效。</p></section>''')
-parts.append('<section id="copy"><h2>案例文案与标签</h2><p class="muted">原有案例保留既定文案，新增案例依据用户文档及所列公开资料整理。段落中的“可借鉴”是案例分析；未重新实地调查。下方可展开每案资料依据，序号对应各案来源列表。</p><div class="table-wrap"><table><thead><tr><th>项目</th><th>六项特色标签（与原四段正文分开）</th></tr></thead><tbody>')
+parts.append('''<p class="muted">选型说明：以上许可按本轮读取的仓库标注记录；未安装依赖、未构建或部署这些模板，也未做移动端实机验收。Hugo Gallery 的 private 参数仅控制列表与订阅显示，不能代替案例库的访问鉴权。</p></section><section id="rules" class="box"><h2>新库的表达规则</h2><p><strong>入口：</strong>桌面端三列，以九个卡位为一组；每张卡片包含图片、项目名和特色标签，补充关键词另行显示。案例卡片按实际收录数量排列，不为填满格位虚构案例。标签直接描述借鉴方法，地点和城市/乡村类型作为辅助信息。</p><p><strong>项目图阵：</strong>主图固定在左上，面积最大；其他图依照内容和长宽比分配矩形、方形，统一间距并填满外框。避免普通瀑布流造成底部参差。照片可以在缩略图中适当裁切；总平面、剖面和文字图纸应完整显示，点击后查看原图。</p><p><strong>图片数量：</strong>先按真实可用图片配置3、5、7、9图等不同格框。图片多时可以设置首组图阵与完整图库入口，具体数量属于下一阶段版式选择。图片少时直接使用较少的图块，不靠复制图片或AI意向图凑满。</p><p><strong>正文：</strong>每案保留原四段正文。常规案例另列六项特色说明；用户定稿案例采用三项核心特色直接承接后三段正文，避免重复显示。正文只保留理解方法所需的事实和分析；来源放在文末，保留历史时点，避免把宣传热度写成经营成效。</p></section>''')
+parts.append('<section id="copy"><h2>案例文案与标签</h2><p class="muted">原有案例保留既定文案，新增案例依据用户文档及所列公开资料整理。段落中的“可借鉴”是案例分析；未重新实地调查。下方可展开每案资料依据，序号对应各案来源列表。</p><div class="table-wrap"><table><thead><tr><th>项目</th><th>特色标签</th></tr></thead><tbody>')
 for c in drafts:
     parts.append('<tr><td><a href="#'+c['id']+'">'+e(c['name'])+'</a></td><td>'+' · '.join(map(e,c['tags']))+'</td></tr>')
 parts.append('</tbody></table></div><a class="export" download="case-copy.json" href="data:application/json;charset=utf-8;base64,'+base64.b64encode(jsontext.encode()).decode()+'">下载全部文案与标签 JSON</a>')
 for n,c in enumerate(drafts,1):
-    parts.append('<article class="case" id="'+c['id']+'"><div class="metadata"><span class="eyebrow">CASE '+str(n).zfill(2)+'</span><span class="muted">'+e(c['location'])+'</span></div><h2>'+e(c['name'])+'</h2><div>'+''.join('<span class="tag">'+e(t)+'</span>' for t in c['tags'])+'</div><div class="copy">')
+    keywords='<p class="muted">补充关键词：'+e(' · '.join(c['keywords']))+'</p>' if c.get('keywords') else ''
+    parts.append('<article class="case" id="'+c['id']+'"><div class="metadata"><span class="eyebrow">CASE '+str(n).zfill(2)+'</span><span class="muted">'+e(c['location'])+'</span></div><h2>'+e(c['name'])+'</h2><div>'+''.join('<span class="tag">'+e(t)+'</span>' for t in c['tags'])+'</div>'+keywords+'<div class="copy">')
     for k,p in enumerate(c['paragraphs'],1):
         parts.append('<h3><span class="num">'+str(k).zfill(2)+'</span>'+e(p['heading'])+'<span class="count">'+str(p['character_count'])+'字符 / '+str(p['han_character_count'])+'汉字</span></h3><p>'+e(p['text'])+'</p>')
     parts.append('</div><details><summary>查看段落依据与资料出处</summary><p class="muted">'+e('；'.join('第'+str(i+1)+'段：来源'+ '、'.join(map(str,p['source_indices'])) for i,p in enumerate(c['paragraphs'])))+'。借鉴方法为基于上述材料的分析，不表示项目已经执行所有建议。</p><ol>')
@@ -64,7 +69,7 @@ for n,c in enumerate(drafts,1):
         parts.append('<li>'+label+'<br><span class="muted">'+e(s.get('note',''))+'</span></li>')
     provenance=c.get('source_provenance', {})
     if provenance.get('type')=='user-document':
-        source_note='新增材料：用户提供《'+e(provenance['title'])+'》；收录日期：'+e(provenance.get('added', '未注明'))+'。各项事实以所列材料及记载时点为准。'
+        source_note='正文材料：用户提供《'+e(provenance['title'])+'》；更新日期：'+e(provenance.get('updated', provenance.get('added', '未注明')))+'。各项事实以所列材料及记载时点为准。'
     else:
         source_note='原库材料：<a href="'+dataurl+'">仓库 cases.json 快照</a>。以上外部来源沿用原库索引，不代表本次逐一重新访问。'
     parts.append('</ol><p class="muted">'+source_note+'</p></details></article>')

@@ -1,0 +1,35 @@
+{
+  "case_id": "caojing",
+  "updated_on": "2026-11-06",
+  "source_document": {
+    "title": "漕泾数字游民国际村标签及待入库案例.docx",
+    "sha256": "c70d906558f7bc04895f589ee89d92781fa7097d8a41fc62b6bd7a14925ced33",
+    "original_uploaded_to_repository": false
+  },
+  "scope": "Update existing Caojing copy only; no new cases or image changes.",
+  "adopted_body_child_indices": [
+    0,
+    2,
+    4,
+    6
+  ],
+  "body_text_preserved_verbatim": true,
+  "label_correction": {
+    "from": "青银共具",
+    "to": "青银共融",
+    "basis": "The supplied third theme explicitly uses 青银共融 in its body."
+  },
+  "keywords": [
+    "乡村产业",
+    "新业态",
+    "AI",
+    "数字候鸟"
+  ],
+  "pending_case_names_retained_in_source_document_only": [
+    "浙江杭州永安村——品牌化和片区化经营",
+    "成都市蒲江县甘溪镇明月村——文创赋能·新老村民共创",
+    "重庆市涪陵区江北街道二渡村——龙头带动·榨菜全产业链",
+    "重庆市沙坪坝区丰文街道三河村——艺术家村落"
+  ],
+  "fact_verification": "Text adopted from the user-supplied document for this requested edit; no independent fresh verification of numerical or policy claims in this update. Existing external-source records remain separate historical references."
+}

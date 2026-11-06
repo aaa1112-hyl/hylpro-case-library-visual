@@ -13,11 +13,13 @@ for i, case in enumerate(cases):
     slug = case['id']
     photo = case['gallery'][selection[slug][0] - 1]
     tags = copy[slug]['tags']
-    search = ' '.join([case['name'], case['en'], case['location'], case['category'], *tags])
+    keywords = copy[slug].get('keywords', [])
+    keyword_chips = ('<div class="card-keywords" aria-label="补充关键词">' + ''.join(f'<span>{e(word)}</span>' for word in keywords) + '</div>') if keywords else ''
+    search = ' '.join([case['name'], case['en'], case['location'], case['category'], *tags, *keywords])
     cards.append(f'''<article class="case-card" data-category="{e(case['category'])}" data-search="{e(search)}">
       <a class="case-link" href="cases/{slug}.html" aria-label="查看{e(case['name'])}项目">
         <div class="cover"><img src="{e(photo['asset'])}" alt="{e(photo['caption'])}" width="{photo['size'][0]}" height="{photo['size'][1]}" loading="{'eager' if i < 3 else 'lazy'}" decoding="async"><span class="category">{e(case['category'])}</span><span class="open-arrow" aria-hidden="true">↗</span></div>
-        <div class="card-copy"><div class="card-location">{e(case['location'])}</div><h2>{e(case['name'])}</h2><div class="card-tags">{''.join(f'<span class="tone-{j + 1}">{e(t)}</span>' for j, t in enumerate(tags))}</div></div>
+        <div class="card-copy"><div class="card-location">{e(case['location'])}</div><h2>{e(case['name'])}</h2><div class="card-tags">{''.join(f'<span class="tone-{j + 1}">{e(t)}</span>' for j, t in enumerate(tags))}</div>{keyword_chips}</div>
       </a>
     </article>''')
 template = (ROOT / 'research/templates/home.html').read_text(encoding='utf-8')

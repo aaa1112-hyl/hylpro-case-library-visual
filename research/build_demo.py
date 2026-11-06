@@ -37,16 +37,16 @@ def emphasized(value, phrases=None):
 
 
 def tag_details(copy):
-    """Validate the new contract while preserving the former three-tag input."""
+    """Validate standard features or the three-part user document layout."""
     details = copy.get("tag_details")
-    if details is None:
-        if len(copy["tags"]) != 3:
-            raise ValueError(f"Six tags require six tag_details: {copy['id']}")
-        return None
-    if len(copy["tags"]) != 6 or len(details) != 6:
-        raise ValueError(f"Expected six tags and six tag details: {copy['id']}")
-    if len(set(copy["tags"])) != 6 or [item["label"] for item in details] != copy["tags"]:
+    document_mode = copy.get("presentation") == "document"
+    count = 3 if document_mode else 6
+    if not isinstance(details, list) or len(copy["tags"]) != count or len(details) != count:
+        raise ValueError(f"Expected {count} tags and tag details: {copy['id']}")
+    if len(set(copy["tags"])) != count or [item["label"] for item in details] != copy["tags"]:
         raise ValueError(f"Tag labels must be distinct and match tag_details order: {copy['id']}")
+    if document_mode and [item["text"] for item in details] != [p["text"] for p in copy["paragraphs"][1:]]:
+        raise ValueError(f"Document feature text must match the three body paragraphs: {copy['id']}")
     for detail in details:
         if not isinstance(detail.get("text"), str) or not detail["text"].strip():
             raise ValueError(f"Missing tag detail text: {copy['id']}")
@@ -92,6 +92,13 @@ def project_page(case, copy, position, cases, embedded=False):
     if len(copy["paragraphs"]) != 4:
         raise ValueError(f"Expected four accepted paragraphs: {case_id}")
     details = tag_details(copy)
+    document_mode = copy.get("presentation") == "document"
+    keywords = copy.get("keywords", [])
+    if not isinstance(keywords, list) or any(not isinstance(word, str) or not word.strip() for word in keywords) or len(set(keywords)) != len(keywords):
+        raise ValueError(f"Keywords must be distinct non-empty text: {case_id}")
+    keyword_chips = ('<div class="project-keywords" aria-label="补充关键词"><span class="keywords-label">补充关键词</span>' + ''.join(
+        f'<span class="keyword-chip">{escaped(word)}</span>' for word in keywords
+    ) + '</div>') if keywords else ''
     paragraph_emphasis = copy.get("paragraph_emphasis", [[], [], [], []])
     if not isinstance(paragraph_emphasis, list) or len(paragraph_emphasis) != 4:
         raise ValueError(f"Expected four paragraph emphasis lists: {case_id}")
@@ -128,7 +135,7 @@ def project_page(case, copy, position, cases, embedded=False):
     features = ''.join(
         f'''<article class="feature tone-{i + 1}" id="feature-{i + 1}" tabindex="-1">
   <h3>{escaped(detail['label'])}</h3>
-  <p class="feature-text">{emphasized(detail['text'], detail.get('emphasis'))}</p>
+  <p class="feature-text{' case-paragraph' if document_mode else ''}">{emphasized(detail['text'], detail.get('emphasis'))}</p>
 </article>'''
         for i, detail in enumerate(details)
     ) if details else ''.join(
@@ -143,7 +150,7 @@ def project_page(case, copy, position, cases, embedded=False):
         f'<section class="analysis-section"><h3>{escaped(paragraph["heading"])}</h3>'
         f'<p class="case-paragraph">{emphasized(paragraph["text"], paragraph_emphasis[i + 1])}</p></section>'
         for i, paragraph in enumerate(copy["paragraphs"][1:])
-    ) + '</div></details>') if details else ''
+    ) + '</div></details>') if details and not document_mode else ''
     tag_sources = ('<h2>特色资料</h2><div class="tag-source-groups">' + ''.join(
         f'<section class="tag-source-group"><h3>{escaped(detail["label"])}</h3><ul class="source-list">' + ''.join(
             '<li>' + link(source["title"], source.get("url"))
@@ -170,7 +177,8 @@ def project_page(case, copy, position, cases, embedded=False):
         "IMAGE_COUNT_PADDED": f"{len(images):02d}", "TAGS": tags,
         "TILES": '\n'.join(tiles), "OVERVIEW_HEADING": escaped(copy["paragraphs"][0]["heading"]),
         "OVERVIEW": emphasized(copy["paragraphs"][0]["text"], paragraph_emphasis[0]), "FEATURES": features,
-        "ANALYSIS": analysis, "TAG_SOURCES": tag_sources,
+        "ANALYSIS": analysis, "TAG_SOURCES": tag_sources, "KEYWORDS": keyword_chips,
+        "FEATURE_LAYOUT": " features-document" if document_mode else "",
         "FACTS": facts, "IMAGE_SOURCES": '\n'.join(image_sources), "SOURCES": sources,
         "PREVIOUS_URL": case_prefix + previous["id"] + ".html", "PREVIOUS_NAME": escaped(previous["name"]),
         "NEXT_URL": case_prefix + following["id"] + ".html", "NEXT_NAME": escaped(following["name"]),
@@ -179,7 +187,7 @@ def project_page(case, copy, position, cases, embedded=False):
     result = re.sub(r"\{\{([A-Z_]+)\}\}", lambda match: values[match[1]], template)
     if re.search(r"\{\{[A-Z_]+\}\}", result):
         raise ValueError("Unfilled project template token")
-    return result
+    return re.sub(r"(?m)^[ \t]+$", "", result)
 
 
 def main():

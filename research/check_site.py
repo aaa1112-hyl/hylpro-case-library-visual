@@ -195,6 +195,8 @@ class Audit:
 
     def check_case(self, doc, case, copy, selected, manifest, standalone=False):
         label = self.display(doc.path)
+        document_mode = copy.get("presentation") == "document"
+        feature_count = 3 if document_mode else 6
         paragraphs = [n.text().strip() for n in doc.by_class("case-paragraph")]
         expected_paragraphs = [p["text"] for p in copy["paragraphs"]]
         self.check(paragraphs == expected_paragraphs, "exact_paragraphs", f"{label}: body paragraphs differ from accepted copy")
@@ -202,18 +204,20 @@ class Audit:
         self.check(tags == copy["tags"], "exact_tags", f"{label}: tags differ: {tags!r}")
         expected_details = copy.get("tag_details", [])
         features = doc.by_class("feature")
-        self.check(len(features) == len(expected_details) == 6, "feature_count", f"{label}: expected six feature cards")
-        self.check([n.attrs.get("href") for n in doc.by_class("tag")] == [f"#feature-{i}" for i in range(1, 7)], "tag_navigation", f"{label}: tags must target all six feature cards in order")
+        self.check(len(features) == len(expected_details) == feature_count, "feature_count", f"{label}: expected {feature_count} feature cards")
+        self.check([n.attrs.get("href") for n in doc.by_class("tag")] == [f"#feature-{i}" for i in range(1, feature_count + 1)], "tag_navigation", f"{label}: tags must target all feature cards in order")
+        self.check(bool(doc.by_class("analysis-panel")) != document_mode, "reading_layout", f"{label}: unexpected deep-reading panel for presentation mode")
+        self.check([n.text().strip() for n in doc.by_class("keyword-chip")] == copy.get("keywords", []), "exact_keywords", f"{label}: supplementary keywords differ")
         for position, (feature, expected) in enumerate(zip(features, expected_details), 1):
             self.check(feature.attrs.get("id") == f"feature-{position}", "feature_targets", f"{label}: feature {position} target differs")
             self.check(feature.has_class(f"tone-{position}"), "feature_tones", f"{label}: feature {position} has the wrong color token")
             self.check([n.text().strip() for n in feature.walk() if n.tag == "h3"] == [expected["label"]], "feature_labels", f"{label}: feature {position} label differs")
             self.check([n.text().strip() for n in feature.by_class("feature-text")] == [expected["text"]], "feature_text", f"{label}: feature {position} text differs")
             strong = [n.text() for n in feature.walk() if n.tag == "strong"]
-            self.check(bool(strong) and set(strong) == set(expected.get("emphasis", [])), "feature_emphasis", f"{label}: feature {position} emphasis differs or is missing")
+            self.check((document_mode or bool(strong)) and set(strong) == set(expected.get("emphasis", [])), "feature_emphasis", f"{label}: feature {position} emphasis differs or is missing")
             self.check(all(phrase in expected["text"] for phrase in strong), "feature_emphasis", f"{label}: feature {position} emphasis is not verbatim")
         tag_source_groups = doc.by_class("tag-source-group")
-        self.check(len(tag_source_groups) == 6, "tag_sources", f"{label}: expected six tag source groups")
+        self.check(len(tag_source_groups) == feature_count, "tag_sources", f"{label}: expected {feature_count} tag source groups")
         for group, expected in zip(tag_source_groups, expected_details):
             self.check([n.text().strip() for n in group.walk() if n.tag == "h3"] == [expected["label"]], "tag_sources", f"{label}: source group label differs")
             rendered = {(n.text().strip(), n.attrs.get("href")) for n in group.walk() if n.tag == "a"}
@@ -270,20 +274,29 @@ class Audit:
         manifest = {item["asset"]: item for item in assets["files"]}
         case_count = len(case_ids)
         image_count = sum(len(chosen) for chosen in assets["selection"].values())
+        tag_count = sum(3 if c.get("presentation") == "document" else 6 for c in copies)
         self.check(case_count > 0 and len(set(case_ids)) == case_count, "source_contract", "Expected non-empty distinct source cases")
         self.check(len(copy_map) == len(copies), "source_contract", "Duplicate case copy IDs")
         self.check(set(case_ids) == set(copy_map) == set(assets["selection"]), "source_contract", "Case IDs disagree between source, copy and asset selection")
         self.check(sum(len(c["paragraphs"]) for c in copies) == case_count * 4, "source_contract", "Expected four accepted paragraphs per case")
-        self.check(sum(len(c["tags"]) for c in copies) == case_count * 6, "source_contract", "Expected six accepted tags per case")
+        self.check(sum(len(c["tags"]) for c in copies) == tag_count, "source_contract", "Accepted tag count differs from presentation modes")
         for copy in copies:
+            document_mode = copy.get("presentation") == "document"
+            feature_count = 3 if document_mode else 6
             self.check(len(copy["paragraphs"]) == 4, "source_contract", f"{copy['id']}: expected four paragraphs")
-            self.check(len(copy["tags"]) == len(set(copy["tags"])) == 6, "source_contract", f"{copy['id']}: expected six distinct tags")
+            self.check(all(isinstance(p.get("text"), str) and p["text"].strip() for p in copy["paragraphs"]), "source_contract", f"{copy['id']}: empty body paragraph")
+            self.check(len(copy["tags"]) == len(set(copy["tags"])) == feature_count, "source_contract", f"{copy['id']}: expected {feature_count} distinct tags")
             details = copy.get("tag_details", [])
-            self.check(len(details) == 6 and [d["label"] for d in details] == copy["tags"], "source_contract", f"{copy['id']}: tag details must match all six tags in order")
-            self.check(len({d.get('text') for d in details}) == 6, "source_contract", f"{copy['id']}: tag explanations must be distinct")
+            self.check(len(details) == feature_count and [d["label"] for d in details] == copy["tags"], "source_contract", f"{copy['id']}: tag details must match all tags in order")
+            self.check(len({d.get('text') for d in details}) == feature_count, "source_contract", f"{copy['id']}: tag explanations must be distinct")
+            if document_mode:
+                self.check([d.get("text") for d in details] == [p["text"] for p in copy["paragraphs"][1:]], "document_copy_fidelity", f"{copy['id']}: feature text must match body paragraphs")
+            keywords = copy.get("keywords", [])
+            valid_keywords = isinstance(keywords, list) and all(isinstance(word, str) and word.strip() for word in keywords)
+            self.check(valid_keywords and len(set(keywords)) == len(keywords), "source_contract", f"{copy['id']}: keywords must be distinct non-empty text")
             for detail in details:
                 phrases = detail.get("emphasis", [])
-                self.check(isinstance(phrases, list) and bool(phrases) and all(isinstance(p, str) and p and p in detail.get("text", "") for p in phrases), "source_contract", f"{copy['id']}: invalid verbatim emphasis in {detail['label']}")
+                self.check(isinstance(phrases, list) and (document_mode or bool(phrases)) and all(isinstance(p, str) and p and p in detail.get("text", "") for p in phrases), "source_contract", f"{copy['id']}: invalid verbatim emphasis in {detail['label']}")
                 refs = detail.get("source_refs", [])
                 self.check(bool(refs) and all(r.get("title") and (urlsplit(r.get("url", "")).scheme in {"http", "https"} or (r.get("type") == "user-document" and not r.get("url"))) for r in refs), "source_contract", f"{copy['id']}: invalid source in {detail['label']}")
         self.check(len(manifest) == len(assets["files"]) == image_count, "source_contract", "Expected one unique manifest record per selected image")
@@ -319,6 +332,11 @@ class Audit:
                 chips = [n for group in groups for n in group.children if isinstance(n, Node)]
                 self.check(all(chip.has_class(f"tone-{i}") for i, chip in enumerate(chips, 1)), "home_tag_tones", f"Homepage tag colors differ: {case['id']}")
                 self.check(all(tag in card.attrs.get("data-search", "") for tag in tags), "home_tag_search", f"Homepage search omits tags: {case['id']}")
+                expected_keywords = copy_map[case["id"]].get("keywords", [])
+                keyword_groups = card.by_class("card-keywords")
+                keywords = [n.text().strip() for group in keyword_groups for n in group.children if isinstance(n, Node)]
+                self.check(keywords == expected_keywords, "home_keywords", f"Homepage supplementary keywords differ: {case['id']}")
+                self.check(all(word in card.attrs.get("data-search", "") for word in expected_keywords), "home_keyword_search", f"Homepage search omits supplementary keywords: {case['id']}")
                 images = [n for n in card.walk() if n.tag == "img"]
                 selected = selected_by_case[case["id"]][0]
                 self.check(len(images) == 1 and self.image_digest(home, images[0]) == manifest[selected["asset"]]["sha256"], "home_cover_hashes", f"Homepage cover differs from selected source: {case['id']}")
@@ -336,7 +354,7 @@ class Audit:
             "status": "passed" if not self.errors else "failed",
             "checked_at_utc": datetime.now(timezone.utc).isoformat(),
             "dependencies": "Python standard library only",
-            "scope": {"expected_cases": case_count, "expected_case_paragraphs": case_count * 4, "expected_case_tags": case_count * 6, "expected_tag_details": case_count * 6, "expected_selected_images": image_count, "html_pages_checked": len(self.docs)},
+            "scope": {"expected_cases": case_count, "expected_case_paragraphs": case_count * 4, "expected_case_tags": tag_count, "expected_tag_details": tag_count, "expected_supplementary_keywords": sum(len(c.get("keywords", [])) for c in copies), "expected_selected_images": image_count, "html_pages_checked": len(self.docs)},
             "limitations": ["Static integrity audit; visual layout and browser behavior require separate acceptance.", "Non-generated provenance is validated against adopted local records, not inferred from image pixels.", "Remote source links are preserved but not fetched by this local-only audit."],
             "checks_executed": dict(sorted(self.checks.items())),
             "failure_count": len(self.errors),
