@@ -1,0 +1,104 @@
+{
+  "checked_on": "2026-11-06",
+  "source_commit": "6f55a60",
+  "brand": "城市设计小组案例库",
+  "production": {
+    "id": "c9115f39-706a-480d-8fb7-caaaa78a87e9",
+    "status": "success",
+    "created_on": "2026-11-06T09:07:24.280446Z"
+  },
+  "release_sha256": "222a766f98a5e0197edac3c930179d39d26c6f88d69e0561dc94d66646521b99",
+  "policy_sha256": "2041bb83e1c9ae2f37a0463febb0125da3898c1c6d3fa6d6e58716a597b5c4e4",
+  "local": {
+    "viewports": [
+      1440,
+      390,
+      320
+    ],
+    "pages": [
+      "index.html",
+      "cases/kunshan-chain.html"
+    ],
+    "overflow": false,
+    "header_overlap": false
+  },
+  "live": {
+    "fileCount": 55,
+    "matched": 55,
+    "mismatches": [],
+    "pages": [
+      {
+        "path": "cases/caojing.html",
+        "status": 200,
+        "matches": true,
+        "brand": "城市设计小组案例库",
+        "caseCount": 0
+      },
+      {
+        "path": "cases/htce.html",
+        "status": 200,
+        "matches": true,
+        "brand": "城市设计小组案例库",
+        "caseCount": 0
+      },
+      {
+        "path": "cases/jianghai.html",
+        "status": 200,
+        "matches": true,
+        "brand": "城市设计小组案例库",
+        "caseCount": 0
+      },
+      {
+        "path": "cases/kendall.html",
+        "status": 200,
+        "matches": true,
+        "brand": "城市设计小组案例库",
+        "caseCount": 0
+      },
+      {
+        "path": "cases/kunshan-chain.html",
+        "status": 200,
+        "matches": true,
+        "brand": "城市设计小组案例库",
+        "caseCount": 0
+      },
+      {
+        "path": "cases/one-north.html",
+        "status": 200,
+        "matches": true,
+        "brand": "城市设计小组案例库",
+        "caseCount": 0
+      },
+      {
+        "path": "cases/taoxichuan.html",
+        "status": 200,
+        "matches": true,
+        "brand": "城市设计小组案例库",
+        "caseCount": 0
+      },
+      {
+        "path": "cases/xinfeng.html",
+        "status": 200,
+        "matches": true,
+        "brand": "城市设计小组案例库",
+        "caseCount": 0
+      },
+      {
+        "path": "index.html",
+        "status": 200,
+        "matches": true,
+        "brand": "城市设计小组案例库",
+        "caseCount": 8
+      }
+    ],
+    "homeBrand": "城市设计小组案例库",
+    "homeCaseCount": 8
+  },
+  "kunshan_live_interaction": {
+    "search": true,
+    "images_loaded": 7,
+    "lightbox_open_next_escape": true,
+    "mobile_overflow": false,
+    "page_errors": []
+  }
+}
