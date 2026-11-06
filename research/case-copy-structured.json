@@ -424,161 +424,449 @@
     },
     {
       "id": "htce",
+      "presentation": "report",
       "tags": [
-        "开放研发转型",
-        "共享生活中枢",
-        "联合研发平台",
-        "成长空间适配",
-        "技术主题社群",
-        "生态分期养护"
+        "项目概览",
+        "开发历程",
+        "设计理念",
+        "功能布局",
+        "开放空间",
+        "运营模式",
+        "产业生态",
+        "借鉴启示"
       ],
-      "paragraphs": [
+      "paragraphs": [],
+      "tag_details": [],
+      "report_metadata": {
+        "subtitle": "High Tech Campus Eindhoven（HTCE）\n欧洲最智慧的一平方公里",
+        "location_scale": "荷兰 · 埃因霍温 · 占地约 100 公顷 · 距市中心约 10 分钟车程",
+        "data_as_of": " 2026 年"
+      },
+      "sections": [
         {
-          "heading": "项目概况与背景",
-          "source_indices": [
-            1,
-            4
-          ],
-          "text": "埃因霍温高科技园位于荷兰，由飞利浦研发园区逐步转向多机构共享的开放创新环境，2003年开始向外部企业开放。项目回应传统研发园区各楼独立、配套重复和机构联系不足的问题，在保留企业研发边界的同时，以公共服务、专业平台和景观网络组织共同使用的园区日常。",
-          "tag": null,
-          "character_count": 123,
-          "han_character_count": 111
+          "id": "overview",
+          "heading": "项目概览",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "埃因霍温高科技园区是欧洲密度最高、体系最完整的开放式创新园区。它的前身是飞利浦的核心研发基地 NatLab，2003 年起向外部企业开放，逐步演化为一个由跨国公司、研究机构、初创及成长型企业、中小企业与服务商共同构成的协同创新生态。",
+              "source_body_index": 15
+            },
+            {
+              "type": "table",
+              "rows": [
+                [
+                  "300+入驻企业与机构",
+                  "12,500+研究人员与专业人才",
+                  "40%荷兰全国专利由园区企业贡献",
+                  "27 年开放创新实践积累"
+                ]
+              ],
+              "header": false,
+              "source_body_index": 16
+            },
+            {
+              "type": "table",
+              "rows": [
+                [
+                  "维度",
+                  "关键信息"
+                ],
+                [
+                  "区位",
+                  "荷兰第五大城市埃因霍温城市边缘，紧邻高速公路与机场，距市中心约 10 分钟车程"
+                ],
+                [
+                  "规模",
+                  "约 100 公顷（1 平方公里）；300+ 企业机构、12,500+ 研发人员、100+ 初创企业"
+                ],
+                [
+                  "本质",
+                  "一个大型研发中心（净化厂房、实验室、测试区、高端设备、高速 ICT 网络），而非工业中心"
+                ],
+                [
+                  "产出",
+                  "贡献荷兰约 40% 的专利；2025 年园区企业融资约 2.44 亿欧元"
+                ],
+                [
+                  "地位",
+                  "Brainport Eindhoven（智慧港）区域创新的“跳动心脏”"
+                ]
+              ],
+              "header": true,
+              "source_body_index": 18
+            },
+            {
+              "type": "paragraph",
+              "text": "一句话看懂：它用“1 平方公里”的物理密度，加上“强制交流”的空间设计与“共享设施”的运营机制，把飞利浦一家公司的研发园做成了整个荷兰高科技产业的公共创新底座。",
+              "source_body_index": 20,
+              "source_element": "single-cell-table"
+            }
+          ]
         },
         {
-          "heading": "共享服务中枢",
-          "source_indices": [
-            3
-          ],
-          "text": "园区以中央服务带集中布置餐饮、会议和生活服务，使原本分散在不同楼宇的员工拥有共同的日常目的地。可借鉴的是把高频配套放到共享路径上，以稳定使用需求支撑交流节点，并通过步行系统连接研发单元。空间提供的是相遇机会，仍需活动与运营配合，不能把人员相遇直接等同于创新成果。",
-          "tag": "共享服务中枢",
-          "character_count": 131,
-          "han_character_count": 122
+          "id": "development",
+          "heading": "开发历程",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "从一家公司自用的封闭研发园，到向全社会开放的创新平台，埃因霍温园区的关键转折不在换牌子，而在把研发设施当作可共享的公共基础设施来运营。",
+              "source_body_index": 22
+            },
+            {
+              "type": "table",
+              "rows": [
+                [
+                  "时间",
+                  "关键事件"
+                ],
+                [
+                  "1998 年",
+                  "飞利浦意识到知识经济需要“开放式创新”与跨领域人才交流，决心改造旧园区，把散布全城的多个研究机构集中到一处。"
+                ],
+                [
+                  "1998–2003 年",
+                  "Philips High Tech Campus 诞生，由荷兰 Inbo 公司、JHK 建筑事务所与 Juurlink+Geluk 景观事务所联合完成规划与设计。"
+                ],
+                [
+                  "2001 年",
+                  "飞利浦总部迁往阿姆斯特丹，但埃因霍温保留大量研发力量，园区定位转向开放。"
+                ],
+                [
+                  "2003 年",
+                  "更名埃因霍温高科技园区（HTCE），向其他科技企业与研究机构开放，并向中小企业、初创企业提供研发设施。"
+                ],
+                [
+                  "2012 年",
+                  "飞利浦将园区出售给专业运营开发商（当年荷兰年度最大交易），资产与运营分离，国际化企业大量入驻。"
+                ],
+                [
+                  "至今",
+                  "形成 300+ 企业、12,500+ 人才、4 大技术集群的成熟生态；2025 年启动光子芯片中试工厂建设。"
+                ]
+              ],
+              "header": true,
+              "source_body_index": 23
+            }
+          ]
         },
         {
-          "heading": "专业研发平台",
-          "source_indices": [
-            5
-          ],
-          "text": "园区内的霍尔斯特中心由专业研究机构共同设立，通过研究团队、技术能力与产业合作组织支撑研发任务。它展示了共享平台超出工位出租的专业价值。可借鉴的是先明确企业需要哪些共同能力，再组织设备、技术人员和合作服务；平台是否有效，应看实际可获得的支持，不能只用共享空间的面积判断。",
-          "tag": "专业研发平台",
-          "character_count": 134,
-          "han_character_count": 124
+          "id": "design",
+          "heading": "设计理念",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "园区设计的出发点只有两条：“开放式创新（Open Innovation）”与“创造交流的空间”，并让建筑融入优美景观。这不是口号，而是落到每一部电梯、每一级台阶的强制机制。",
+              "source_body_index": 25
+            },
+            {
+              "type": "paragraph",
+              "text": "开放式创新源自 Chesbrough 的理论，飞利浦是主要实践者——企业不再把好人才、好知识据为己有，而是开放共享，通过接触“此前未知的高端科技”造出更先进的产品。创造交流的空间则让不同领域、不同背景的研发人员“不期而遇”，创新的种子在走廊、楼梯、湖边、餐厅的偶遇中萌发。",
+              "source_body_index": 26
+            },
+            {
+              "type": "subheading",
+              "text": "“制造偶遇”的设计手段",
+              "source_body_index": 27
+            },
+            {
+              "type": "paragraph",
+              "text": "电梯藏角落——鼓励走楼梯，上下楼时与同事不期而遇，还能看到别人在做什么。",
+              "source_body_index": 28
+            },
+            {
+              "type": "paragraph",
+              "text": "楼梯窄到两人不能并排——相遇必须侧身打个招呼（极端但典型的例子）。",
+              "source_body_index": 29
+            },
+            {
+              "type": "paragraph",
+              "text": "楼楼相连、连廊无处不在——不同公司分布在不同楼，用连廊硬性串联，放大偶遇概率。",
+              "source_body_index": 30
+            },
+            {
+              "type": "paragraph",
+              "text": "办公楼下不设公共服务——设计师“强硬”规定公共服务全部集中到交流街，迫使人们走出办公楼去偶遇。",
+              "source_body_index": 31
+            },
+            {
+              "type": "paragraph",
+              "text": "大量“可停留”空间——随时停下聊一个课题、碰撞思想。",
+              "source_body_index": 32
+            },
+            {
+              "type": "paragraph",
+              "text": "通透玻璃与开放中庭——视线穿透，看到别人在做什么，中庭即灵活工作空间。",
+              "source_body_index": 33
+            },
+            {
+              "type": "paragraph",
+              "text": "“我们要做的是建设一个开放创新的园区……创造更多人与人面对面交流的机会。”—— 园区方 / Inbo 规划师 冯婧",
+              "source_body_index": 34,
+              "source_element": "single-cell-table"
+            }
+          ]
         },
         {
-          "heading": "生态景观运维",
-          "source_indices": [
-            1,
-            6
-          ],
-          "text": "园区湖区、树林、草地与步行路径构成建筑之间的公共环境，相关资料还记录水位管理、分期修剪和生物多样性监测。可借鉴的是把景观设计与长期维护一起安排，使生态空间持续承担通行、休息和环境调节功能。绿化因此需要明确养护方式和责任，而不只是建设完成时的一组景观照片。",
-          "tag": "生态景观运维",
-          "character_count": 127,
-          "han_character_count": 117
+          "id": "layout",
+          "heading": "功能布局",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "园区整体为步行空间，机动车被“赶”到南北两侧的停车楼；所有公共服务设施集中到中央一条 400 米长的交流街（The Strip），办公与研究建筑围绕湖景与绿带展开。园区不是“办公楼加一点配套”，而是“高密度公共交流空间加共享研发设施”主导。",
+              "source_body_index": 36
+            },
+            {
+              "type": "table",
+              "rows": [
+                [
+                  "功能区",
+                  "内容",
+                  "作用"
+                ],
+                [
+                  "The Strip（核心）",
+                  "400 米长中央公共带，8 个主题餐厅、会议中心、健身中心、超市、商店、服务",
+                  "园区“跳动的心脏”，集中全部公共服务"
+                ],
+                [
+                  "研发办公区（主体）",
+                  "跨国公司总部、实验室、洁净室、原型空间、创新中心",
+                  "围绕湖景绿带布局，全步行可达"
+                ],
+                [
+                  "停车楼（南北两端）",
+                  "机动车全部外置，绿盒子造型",
+                  "园区内部“去车化”，把地面还给人与交流"
+                ],
+                [
+                  "湖泊与绿带",
+                  "湖、树林、草坪、亲水栈道",
+                  "自然景观主导，构成公共客厅与休闲带"
+                ]
+              ],
+              "header": true,
+              "source_body_index": 37
+            }
+          ]
+        },
+        {
+          "id": "open-space",
+          "heading": "开放空间",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "埃因霍温园区最大的空间特征是以自然景观为主导、建筑退居其次。这是它与传统“楼群加大道”式园区的本质差异。",
+              "source_body_index": 39
+            },
+            {
+              "type": "paragraph",
+              "text": "硬性限高：所有新建筑高度不超过树冠，保证园区空间意象始终由自然主导；办公楼之间是大片绿地与树林，即便停车楼也建成“绿盒子”，外墙爬满藤蔓。",
+              "source_body_index": 40
+            },
+            {
+              "type": "paragraph",
+              "text": "全步行园区：机动车停在南北两侧，园区内部遍布步行与骑行小径，楼间放有自行车供快速通勤。",
+              "source_body_index": 41
+            },
+            {
+              "type": "paragraph",
+              "text": "通透与简约：建筑大面积运用透明玻璃，通透、简约、凝练的科技感；开放中庭既是视觉通道，也是灵活工作空间。",
+              "source_body_index": 42
+            },
+            {
+              "type": "paragraph",
+              "text": "亲水与四季活动：湖是园区的公共客厅，午间湖边散步看天鹅，附近居民也来休闲；冬季湖面结冰可办滑冰比赛。",
+              "source_body_index": 43
+            },
+            {
+              "type": "paragraph",
+              "text": "“午饭时，人们在园区湖边散步，看湖里自由游动的白天鹅……园区建设以自然景观为主导。”—— 经济日报记者现场记录",
+              "source_body_index": 44,
+              "source_element": "single-cell-table"
+            }
+          ]
+        },
+        {
+          "id": "operations",
+          "heading": "运营模式",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "园区由 HTCE Site Management B.V.（约 45 人团队）负责日常开发、管理与生态运营。其商业模式的核心是与入驻企业共同投资建最好的设施与环境，让企业专心于创新。",
+              "source_body_index": 46
+            },
+            {
+              "type": "subheading",
+              "text": "运营团队四大职责",
+              "source_body_index": 47
+            },
+            {
+              "type": "paragraph",
+              "text": "设施与基础设施——房屋、工作场所、公共区域、能源系统、工业配套的高标准运维。",
+              "source_body_index": 48
+            },
+            {
+              "type": "paragraph",
+              "text": "服务卸负——入住、门禁、会议、后勤一条龙，让企业只做核心业务。",
+              "source_body_index": 49
+            },
+            {
+              "type": "paragraph",
+              "text": "共享研发设施——实验室、洁净室、原型制作空间、高速 ICT，按需租用，降低中小企业门槛。",
+              "source_body_index": 50
+            },
+            {
+              "type": "paragraph",
+              "text": "生态营造——伙伴关系、活动组织（每周技术研讨会）、创新中心社区管理，连接入驻者、激发协作。",
+              "source_body_index": 51
+            },
+            {
+              "type": "paragraph",
+              "text": "关键运营抓手包括两类：一是创新中心（Innovation Hubs），针对 AI、空间计算、数字孪生、MedTech、BioTech 等领域设立实体共位空间，让协作“可触碰”；二是会议与活动体系，The Strip 设 300 人礼堂与多间会议室，承接技术会议、音乐会、网络活动，是园区的社交引擎。",
+              "source_body_index": 52
+            },
+            {
+              "type": "paragraph",
+              "text": "“我们与入驻企业共同投资，创造最好的设施与环境，帮助他们吸引全球顶尖人才、更快开发技术。”—— Otto van den Boogaard，HTCE CEO",
+              "source_body_index": 53,
+              "source_element": "single-cell-table"
+            }
+          ]
+        },
+        {
+          "id": "ecosystem",
+          "heading": "产业生态",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "园区把创新收敛到 4 个关键技术集群，并依托“距离的力量”（Power of Proximity），让跨国公司、研究机构、初创、中小企业、服务商在一平方公里内高频碰撞。",
+              "source_body_index": 55
+            },
+            {
+              "type": "table",
+              "rows": [
+                [
+                  "技术集群",
+                  "重点方向"
+                ],
+                [
+                  "Health&MedTech",
+                  "医疗器械、数字健康、诊断与生命科学；配套 GMP 洁净室、BioTech 实验室。"
+                ],
+                [
+                  "CleanTech&Energy",
+                  "可持续能源、电池技术、碳捕集、智能软件；独立能源系统支撑。"
+                ],
+                [
+                  "Semicon&Photonics",
+                  "先进芯片设计、集成光子学、设备制造；2025 年启动光子芯片中试工厂。"
+                ],
+                [
+                  "Software&AI",
+                  "欧洲 AI 战略热点，连接下一代 AI 硬件与软件公司。"
+                ]
+              ],
+              "header": true,
+              "source_body_index": 56
+            },
+            {
+              "type": "subheading",
+              "text": "生态主体构成",
+              "source_body_index": 57
+            },
+            {
+              "type": "paragraph",
+              "text": "研究机构——TNO、imec、Holst Centre 及邻近的 TU/e（埃因霍温理工大学）提供基础研究与临床验证。",
+              "source_body_index": 58
+            },
+            {
+              "type": "paragraph",
+              "text": "全球企业——飞利浦、IBM、英特尔、ABB、Signify 等提供规模、经验与技术纵深。",
+              "source_body_index": 59
+            },
+            {
+              "type": "paragraph",
+              "text": "初创与成长型企业——100+ 家，把突破性技术推向市场。",
+              "source_body_index": 60
+            },
+            {
+              "type": "paragraph",
+              "text": "中小企业与服务商——提供专业能力、灵活性与利基解决方案，连接产业。",
+              "source_body_index": 61
+            },
+            {
+              "type": "paragraph",
+              "text": "生态本质：它不是“招商集合”，而是按技术集群物理共位、共享昂贵设施、运营团队主动组局的有机协作体——这正是“距离的力量”。",
+              "source_body_index": 62,
+              "source_element": "single-cell-table"
+            }
+          ]
+        },
+        {
+          "id": "lessons",
+          "heading": "借鉴启示",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "埃因霍温与张江科学城一样“崛起于阡陌之地”，其蜕变之路对国内高科技园区（尤其集成电路、生物医药、人工智能等先导产业园区）有直接参照价值。",
+              "source_body_index": 64
+            },
+            {
+              "type": "paragraph",
+              "text": "把“交流空间”当基础设施来投——一条集中所有公共服务的“交流街”比散点商业更有活力，公共服务强制集中、办公区刻意“去配套”，才能形成人流。",
+              "source_body_index": 65
+            },
+            {
+              "type": "paragraph",
+              "text": "共享昂贵研发设施，降低创新门槛——洁净室、实验室、中试线、高速网络按需租用，让中小企业“买不起的设备租得起”。",
+              "source_body_index": 66
+            },
+            {
+              "type": "paragraph",
+              "text": "资产与运营分离，专业团队做生态——开发主体专注资产，运营主体专注“组局”（活动、社区、伙伴），是可持续运营的关键。",
+              "source_body_index": 67
+            },
+            {
+              "type": "paragraph",
+              "text": "限高让位自然，用环境留人才——顶级研发人才用“环境加生活便利”留人，园区品质即人才竞争力。",
+              "source_body_index": 68
+            },
+            {
+              "type": "paragraph",
+              "text": "按技术集群物理共位——让上下游与竞合者在步行距离内，放大“不期而遇”的创新红利。",
+              "source_body_index": 69
+            },
+            {
+              "type": "paragraph",
+              "text": "一句话总结：埃因霍温的启示不在“建了多少楼”，而在如何用空间设计加运营机制，让知识与人才在一个小范围内流动起来——这是所有科创园区最难复制、也最有价值的部分。",
+              "source_body_index": 70,
+              "source_element": "single-cell-table"
+            }
+          ]
         }
       ],
-      "tag_details": [
+      "source_refs": [
         {
-          "label": "开放研发转型",
-          "text": "园区由飞利浦研发场所逐步转向多机构参与的创新园区，外部企业自2003年前后陆续进入。原有技术基础与新进入的研发主体在此集聚，形成跨机构合作，同时各方保留自身研发边界。",
-          "emphasis": [
-            "多机构参与",
-            "研发边界"
-          ],
-          "source_refs": [
-            {
-              "title": "Rewind & Fast Forward: High Tech Campus Eindhoven celebrates 25 years of Turning Technology into Business",
-              "url": "https://blog.hightechcampus.com/htce/rewind-fast-forward-high-tech-campus-celebrates-25-years-turning-technology-into-business",
-              "publisher": "High Tech Campus Eindhoven",
-              "date": "2024-04-10"
-            }
-          ]
-        },
-        {
-          "label": "共享生活中枢",
-          "text": "中央服务带 The Strip 集中布置餐饮、会议、运动和便利服务，成为不同研发楼宇员工共同使用的生活与社交场所。午餐、会议和日常办事在此交汇，为跨机构人员提供面对面接触的机会。",
-          "emphasis": [
-            "中央服务带",
-            "面对面接触"
-          ],
-          "source_refs": [
-            {
-              "title": "Voorzieningen op de Campus — Ontmoet, ontspan en laad op",
-              "url": "https://www.hightechcampus.com/nl/voorzieningen/",
-              "publisher": "High Tech Campus Eindhoven",
-              "date": null
-            }
-          ]
-        },
-        {
-          "label": "联合研发平台",
-          "text": "霍尔斯特中心由两家专业研究机构联合发起，围绕传感、医疗技术等方向开展研究与产业合作。中心以研究团队和技术能力承接具体研发任务，为园区企业合作提供专业技术平台。",
-          "emphasis": [
-            "联合发起",
-            "专业技术平台"
-          ],
-          "source_refs": [
-            {
-              "title": "About us — Founded to bridge research and reality",
-              "url": "https://holstcentre.com/about/",
-              "publisher": "Holst Centre",
-              "date": null
-            }
-          ]
-        },
-        {
-          "label": "成长空间适配",
-          "text": "园区运营方持续改进既有建筑，根据租户成长及研发任务变化，调整洁净室等专业技术空间。空间供给随团队发展而改变，回应实验条件、设施配置和使用方式带来的实际需求。",
-          "emphasis": [
-            "租户成长",
-            "洁净室"
-          ],
-          "source_refs": [
-            {
-              "title": "Rewind & Fast Forward: High Tech Campus Eindhoven celebrates 25 years of Turning Technology into Business",
-              "url": "https://blog.hightechcampus.com/htce/rewind-fast-forward-high-tech-campus-celebrates-25-years-turning-technology-into-business",
-              "publisher": "High Tech Campus Eindhoven",
-              "date": "2024-04-10"
-            }
-          ]
-        },
-        {
-          "label": "技术主题社群",
-          "text": "人工智能创新中心、5G Hub 等技术主题节点，为相关企业和研发人员提供专业交流入口。交流围绕技术问题和行业合作展开，与面向全体员工的日常生活服务各有侧重。",
-          "emphasis": [
-            "技术主题节点",
-            "行业合作"
-          ],
-          "source_refs": [
-            {
-              "title": "Rewind & Fast Forward: High Tech Campus Eindhoven celebrates 25 years of Turning Technology into Business",
-              "url": "https://blog.hightechcampus.com/htce/rewind-fast-forward-high-tech-campus-celebrates-25-years-turning-technology-into-business",
-              "publisher": "High Tech Campus Eindhoven",
-              "date": "2024-04-10"
-            }
-          ]
-        },
-        {
-          "label": "生态分期养护",
-          "text": "园区通过草地分期修剪、水位管理及植物、蜻蜓等物种观察，持续维护湖岸、林地和不同高度的植被环境。生态管理不只依赖景观建成时的设计，还落实到日常养护、栖息地维护和环境变化记录之中。",
-          "emphasis": [
-            "草地分期修剪",
-            "物种观察"
-          ],
-          "source_refs": [
-            {
-              "title": "Sustainability and biodiversity at High Tech Campus Eindhoven",
-              "url": "https://www.hightechcampus.com/news/overview-nature-high-tech-campus-eindhoven/",
-              "publisher": "High Tech Campus Eindhoven",
-              "date": "2026-09-14"
-            }
-          ]
+          "title": "用户文档：埃因霍温高科技园区案例分析",
+          "type": "user-document",
+          "date": "2026-11-06"
         }
       ],
-      "name": "埃因霍温高科技园",
+      "source_indices": [
+        7
+      ],
+      "source_note": "本案例资料来源于园区官网 hightechcampus.com、澎湃新闻、经济日报、同济大学城市设计资料、AESOP 学术评审等公开渠道整理，数据截至 2026 年。功能布局为概念性描述，非测绘成果。",
+      "name": "埃因霍温高科技园区",
       "location": "荷兰 · 埃因霍温",
       "category": "城市",
-      "source_file": "https://github.com/aaa1112-hyl/hylpro-case-library/blob/main/library/%E7%BD%91%E7%AB%99/data/cases.json",
-      "source_material_updated": "2026-09-27",
+      "source_file": "埃因霍温高科技园区案例分析.docx",
+      "source_provenance": {
+        "type": "user-document",
+        "title": "埃因霍温高科技园区案例分析.docx",
+        "updated": "2026-11-06"
+      },
+      "source_material_updated": "2026-11-06",
       "sources": [
         {
           "title": "用户材料：埃因霍温高科技产业园",
@@ -615,12 +903,25 @@
           "title": "HTCE：Overview Nature on High Tech Campus Eindhoven",
           "url": "https://www.hightechcampus.com/news/overview-nature-high-tech-campus-eindhoven/",
           "note": "2026-09-14；生态网络、水管理、植被维护与生物多样性监测。"
+        },
+        {
+          "title": "用户文档：埃因霍温高科技园区案例分析",
+          "type": "user-document",
+          "date": "2026-11-06",
+          "note": "本次八章案例正文与表格依据；文档称数据截至2026年。“27年开放创新实践积累”的起算年份未注明，沿用文档原文。"
         }
       ],
       "gallery_inventory": {
         "total": 15,
         "marked_ai": 0,
         "hero_label": "概念示意，非项目原始效果图"
+      },
+      "report_stats": {
+        "sections": 8,
+        "paragraphs": 39,
+        "subheadings": 3,
+        "tables": 5,
+        "table_cells": 55
       }
     },
     {

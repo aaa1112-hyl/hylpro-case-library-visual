@@ -1,5 +1,6 @@
-import json, base64, html, pathlib, re
+import json, base64, html, pathlib, re, runpy
 root=pathlib.Path(__file__).resolve().parents[1]
+REPORT=runpy.run_path(str(root/'research/report_content.py'))
 out=root/'deliverables'
 raw=json.loads((root/'research/source-cases.json').read_text(encoding='utf-8'))
 drafts=json.loads((root/'research/case-copy-draft.json').read_text(encoding='utf-8'))
@@ -23,6 +24,10 @@ for c in drafts:
     c['source_material_updated']=provenance.get('updated', old.get('updated', provenance.get('added', '未注明')))
     c['sources']=old['sources']
     c['gallery_inventory']={'total':len(old['gallery']),'marked_ai':sum(bool(g.get('generated')) for g in old['gallery']), 'hero_label':old.get('heroKind', '图像性质见逐图记录')}
+    if c.get('presentation')=='report':
+        REPORT['validate_report'](c)
+        assert all(1<=n<=len(c['sources']) for n in c.get('source_indices', []))
+        c['report_stats']=REPORT['report_stats'](c)
     for i,p in enumerate(c['paragraphs']):
         # The retained four-paragraph analysis has its own headings. The six
         # current feature labels are a separate layer, not paragraph aliases.
@@ -53,7 +58,7 @@ refs=[
 ('06 · MosaicFolio：卡片维护方式','mosaicfolio-preview.png','https://github.com/Nihdao/MosaicFolio','https://adamalet.fr','官方模板截图。可视化调整卡片内容、顺序和大小，对维护较友好，但默认是个人作品与链接集合，信息结构与项目图库需求仍有距离，因此不作为首选完整框架。')]
 for title,name,link,demo,desc in refs:
     parts.append('<div class="reference'+(' diagram' if name=='framegrid-official.png' else '')+'"><h3>'+e(title)+'</h3><p>'+e(desc)+'</p><p class="caption"><a href="'+link+'">GitHub仓库</a> · <a href="'+demo+'">演示 / 文档</a></p>'+pic(name,title)+'</div>')
-parts.append('''<p class="muted">选型说明：以上许可按本轮读取的仓库标注记录；未安装依赖、未构建或部署这些模板，也未做移动端实机验收。Hugo Gallery 的 private 参数仅控制列表与订阅显示，不能代替案例库的访问鉴权。</p></section><section id="rules" class="box"><h2>新库的表达规则</h2><p><strong>入口：</strong>桌面端三列，以九个卡位为一组；每张卡片包含图片、项目名和特色标签，补充关键词另行显示。案例卡片按实际收录数量排列，不为填满格位虚构案例。标签直接描述借鉴方法，地点和城市/乡村类型作为辅助信息。</p><p><strong>项目图阵：</strong>主图固定在左上，面积最大；其他图依照内容和长宽比分配矩形、方形，统一间距并填满外框。避免普通瀑布流造成底部参差。照片可以在缩略图中适当裁切；总平面、剖面和文字图纸应完整显示，点击后查看原图。</p><p><strong>图片数量：</strong>先按真实可用图片配置3、5、7、9图等不同格框。图片多时可以设置首组图阵与完整图库入口，具体数量属于下一阶段版式选择。图片少时直接使用较少的图块，不靠复制图片或AI意向图凑满。</p><p><strong>正文：</strong>每案保留原四段正文。常规案例另列六项特色说明；用户定稿案例采用三项核心特色直接承接后三段正文，避免重复显示。正文只保留理解方法所需的事实和分析；来源放在文末，保留历史时点，避免把宣传热度写成经营成效。</p></section>''')
+parts.append('''<p class="muted">选型说明：以上许可按本轮读取的仓库标注记录；未安装依赖、未构建或部署这些模板，也未做移动端实机验收。Hugo Gallery 的 private 参数仅控制列表与订阅显示，不能代替案例库的访问鉴权。</p></section><section id="rules" class="box"><h2>新库的表达规则</h2><p><strong>入口：</strong>桌面端三列，以九个卡位为一组；每张卡片包含图片、项目名和特色标签，补充关键词另行显示。案例卡片按实际收录数量排列，不为填满格位虚构案例。标签直接描述借鉴方法，地点和城市/乡村类型作为辅助信息。</p><p><strong>项目图阵：</strong>主图固定在左上，面积最大；其他图依照内容和长宽比分配矩形、方形，统一间距并填满外框。避免普通瀑布流造成底部参差。照片可以在缩略图中适当裁切；总平面、剖面和文字图纸应完整显示，点击后查看原图。</p><p><strong>图片数量：</strong>先按真实可用图片配置3、5、7、9图等不同格框。图片多时可以设置首组图阵与完整图库入口，具体数量属于下一阶段版式选择。图片少时直接使用较少的图块，不靠复制图片或AI意向图凑满。</p><p><strong>正文：</strong>常规案例保留四段正文与六项特色；三主题定稿直接承接完整正文；长篇报告按原章节保留段落、表格与来源，不压缩成摘要卡。正文只保留理解方法所需的事实和分析；来源放在文末，保留历史时点，避免把宣传热度写成经营成效。</p></section>''')
 parts.append('<section id="copy"><h2>案例文案与标签</h2><p class="muted">原有案例保留既定文案，新增案例依据用户文档及所列公开资料整理。段落中的“可借鉴”是案例分析；未重新实地调查。下方可展开每案资料依据，序号对应各案来源列表。</p><div class="table-wrap"><table><thead><tr><th>项目</th><th>特色标签</th></tr></thead><tbody>')
 for c in drafts:
     parts.append('<tr><td><a href="#'+c['id']+'">'+e(c['name'])+'</a></td><td>'+' · '.join(map(e,c['tags']))+'</td></tr>')
@@ -61,9 +66,12 @@ parts.append('</tbody></table></div><a class="export" download="case-copy.json" 
 for n,c in enumerate(drafts,1):
     keywords='<p class="muted">补充关键词：'+e(' · '.join(c['keywords']))+'</p>' if c.get('keywords') else ''
     parts.append('<article class="case" id="'+c['id']+'"><div class="metadata"><span class="eyebrow">CASE '+str(n).zfill(2)+'</span><span class="muted">'+e(c['location'])+'</span></div><h2>'+e(c['name'])+'</h2><div>'+''.join('<span class="tag">'+e(t)+'</span>' for t in c['tags'])+'</div>'+keywords+'<div class="copy">')
+    if c.get('presentation')=='report':
+        parts.append('<div class="report-reference">'+REPORT['render_report_html'](c)+'</div>')
     for k,p in enumerate(c['paragraphs'],1):
         parts.append('<h3><span class="num">'+str(k).zfill(2)+'</span>'+e(p['heading'])+'<span class="count">'+str(p['character_count'])+'字符 / '+str(p['han_character_count'])+'汉字</span></h3><p>'+e(p['text'])+'</p>')
-    parts.append('</div><details><summary>查看段落依据与资料出处</summary><p class="muted">'+e('；'.join('第'+str(i+1)+'段：来源'+ '、'.join(map(str,p['source_indices'])) for i,p in enumerate(c['paragraphs'])))+'。借鉴方法为基于上述材料的分析，不表示项目已经执行所有建议。</p><ol>')
+    basis=('完整报告：来源'+'、'.join(map(str,c.get('source_indices', [])))) if c.get('presentation')=='report' else '；'.join('第'+str(i+1)+'段：来源'+ '、'.join(map(str,p['source_indices'])) for i,p in enumerate(c['paragraphs']))
+    parts.append('</div><details><summary>查看段落依据与资料出处</summary><p class="muted">'+e(basis)+'。借鉴方法为基于上述材料的分析，不表示项目已经执行所有建议。</p><ol>')
     for s in c['sources']:
         label='<a href="'+e(s['url'])+'">'+e(s['title'])+'</a>' if s.get('url') else e(s['title'])
         parts.append('<li>'+label+'<br><span class="muted">'+e(s.get('note',''))+'</span></li>')
@@ -78,7 +86,10 @@ for c in drafts:
     g=c['gallery_inventory']; parts.append('<tr><td>'+e(c['name'])+'</td><td>'+str(g['total'])+'</td><td>'+str(g['marked_ai'])+'</td><td>'+str(g['total']-g['marked_ai'])+'</td></tr>')
 parts.append('''</tbody></table></div><p class="muted">“其余资料图”包括实景、历史照片或图纸，并不等于全部适合作封面。新丰村、江海村各只有三张非AI图库资料，需要逐图检视再决定图阵，不预设一定能选出合适的标志性效果图。图片来源、作者、许可及AI标记随素材保留。</p></section><p class="footer">本轮交付：参考方案、官方截图与布局示意、现行案例标签和正文、可下载的结构化内容。独立私有仓库与图阵站已建立；本页保留前期选型记录，现行内容以项目页面及 docs/project-copy.md 为准。</p></main></body></html>''')
 target=out/'case-library-reference-and-copy-20261022.html'
-document=''.join(parts).replace('__PREPARED_ON__', prepared_on).replace('__CASE_COUNT__', str(len(drafts))).replace('__TAG_COUNT__', str(sum(len(c['tags']) for c in drafts))).replace('__PARAGRAPH_COUNT__', str(sum(len(c['paragraphs']) for c in drafts)))
+paragraph_count=sum(REPORT['report_stats'](c)['paragraphs'] if c.get('presentation')=='report' else len(c['paragraphs']) for c in drafts)
+document=''.join(parts).replace('__PREPARED_ON__', prepared_on).replace('__CASE_COUNT__', str(len(drafts))).replace('__TAG_COUNT__', str(sum(len(c['tags']) for c in drafts))).replace('__PARAGRAPH_COUNT__', str(paragraph_count))
+if any(c.get('presentation')=='report' for c in drafts):
+    document=document.replace('</style>', '.report-reference .report-section{padding:26px 0;border-top:1px solid #dce3db}.report-reference .report-heading>span{color:#65746c;font-size:12px}.report-reference .report-meta,.report-reference .report-paragraph,.report-reference .report-source-note{white-space:pre-line}.report-reference .report-table-wrap{overflow-x:auto}.report-reference .report-table-wrap table{min-width:440px}.report-reference .report-table-wrap td,.report-reference .report-table-wrap th{white-space:pre-line}.report-reference .report-subheading{font-size:17px;margin:22px 0 10px}.report-reference .report-document-sources{border-top:1px solid #dce3db;padding-top:20px}</style>',1)
 document= document.replace('本轮交付：参考方案、官方截图与布局示意、现行案例标签和正文', '资料内容：前期参考方案、官方截图与布局示意、现行案例标签和正文')
 target.write_text(document,encoding='utf-8', newline='\n')
-print(json.dumps({'file':str(target),'bytes':target.stat().st_size,'cases':len(drafts),'paragraphs':sum(len(c['paragraphs']) for c in drafts),'character_range':[min(p['character_count'] for c in drafts for p in c['paragraphs']),max(p['character_count'] for c in drafts for p in c['paragraphs'])],'han_range':[min(p['han_character_count'] for c in drafts for p in c['paragraphs']),max(p['han_character_count'] for c in drafts for p in c['paragraphs'])]},ensure_ascii=False))
+print(json.dumps({'file':str(target),'bytes':target.stat().st_size,'cases':len(drafts),'paragraphs':paragraph_count,'reports':{c['id']:REPORT['report_stats'](c) for c in drafts if c.get('presentation')=='report'},'character_range':[min(p['character_count'] for c in drafts for p in c['paragraphs']),max(p['character_count'] for c in drafts for p in c['paragraphs'])],'han_range':[min(p['han_character_count'] for c in drafts for p in c['paragraphs']),max(p['han_character_count'] for c in drafts for p in c['paragraphs'])]},ensure_ascii=False))

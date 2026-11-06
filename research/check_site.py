@@ -13,6 +13,7 @@ import base64
 import hashlib
 import json
 import re
+import runpy
 import sys
 from collections import Counter
 from dataclasses import dataclass, field
@@ -20,6 +21,8 @@ from datetime import datetime, timezone
 from html.parser import HTMLParser
 from pathlib import Path
 from urllib.parse import unquote, urlsplit
+
+REPORT = runpy.run_path(str(Path(__file__).resolve().parent / "report_content.py"))
 
 
 VOID = set("area base br col embed hr img input link meta param source track wbr".split())
@@ -193,42 +196,99 @@ class Audit:
         path = self.resolve(doc.path, src)
         return hashlib.sha256(path.read_bytes()).hexdigest() if path.is_file() else None
 
+    def check_report_content(self, doc, copy):
+        label = self.display(doc.path)
+        sections = copy["sections"]
+        rendered_sections = doc.by_class("report-section")
+        self.check(len(rendered_sections) == len(sections) == 8, "report_section_count", f"{label}: expected eight complete sections")
+        tags = doc.by_class("tag")
+        self.check([n.text(visible=True).strip() for n in tags] == copy["tags"], "exact_tags", f"{label}: report tags differ")
+        self.check([n.attrs.get("href") for n in tags] == ["#section-" + s["id"] for s in sections], "tag_navigation", f"{label}: report tags must target all sections")
+        self.check(all(n.has_class(f"tone-{i % 6 + 1}") for i, n in enumerate(tags)), "report_tag_tones", f"{label}: report tag colors differ")
+        self.check(not doc.by_class("feature") and not doc.by_class("analysis-panel") and not doc.by_class("case-paragraph"), "report_no_duplicate_summary", f"{label}: legacy summaries must not duplicate the complete report")
+        self.check([n.text().strip() for n in doc.by_class("keyword-chip")] == copy.get("keywords", []), "exact_keywords", f"{label}: supplementary keywords differ")
+        for key, prefix in (("subtitle", ""), ("location_scale", ""), ("data_as_of", "资料时点：")):
+            value = copy.get("report_metadata", {}).get(key, "").strip()
+            expected = [prefix + value] if value else []
+            self.check([n.text() for n in doc.by_class("report-meta-" + key)] == expected, "report_metadata", f"{label}: report metadata differs: {key}")
+        for section, expected in zip(rendered_sections, sections):
+            section_label = f"{label}: {expected['id']}"
+            self.check(section.attrs.get("id") == "section-" + expected["id"] and section.attrs.get("tabindex") == "-1", "report_section_targets", f"{section_label}: invalid section target")
+            headings = [n.text() for group in section.by_class("report-heading") for n in group.walk() if n.tag == "h3"]
+            self.check(headings == [expected["heading"]], "report_section_headings", f"{section_label}: heading differs")
+            blocks = section.by_class("report-block")
+            self.check(len(blocks) == len(expected["blocks"]), "report_block_count", f"{section_label}: block count differs")
+            for index, (block, source) in enumerate(zip(blocks, expected["blocks"])):
+                block_label = f"{section_label}: block {index}"
+                kind = source["type"]
+                self.check(block.attrs.get("data-block-type") == kind and block.attrs.get("data-block-index") == str(index), "report_block_order", f"{block_label}: block type/order differs")
+                if "source_body_index" in source:
+                    self.check(block.attrs.get("data-source-body-index") == str(source["source_body_index"]), "report_source_indices", f"{block_label}: source body index differs")
+                if kind in {"paragraph", "subheading"}:
+                    self.check(block.text() == source["text"], "report_exact_text", f"{block_label}: text differs from document")
+                    self.check(block.tag == ("p" if kind == "paragraph" else "h4"), "report_text_structure", f"{block_label}: wrong semantic element")
+                else:
+                    tables = [n for n in block.walk() if n.tag == "table"]
+                    self.check(len(tables) == 1, "report_table_structure", f"{block_label}: expected one table")
+                    rows = [n for n in block.walk() if n.tag == "tr"]
+                    cells = [[n for n in row.children if isinstance(n, Node) and n.tag in {"td", "th"}] for row in rows]
+                    self.check([[n.text() for n in row] for row in cells] == source["rows"], "report_exact_table_cells", f"{block_label}: table cells/order differ from document")
+                    self.check(all(all(cell.tag == ("th" if i == 0 and source["header"] else "td") for cell in row) for i, row in enumerate(cells)), "report_table_headers", f"{block_label}: header cells differ")
+                    self.check(len([n for n in block.walk() if n.tag == "thead"]) == int(source["header"]), "report_table_headers", f"{block_label}: table header grouping differs")
+                    self.check(all(cell.attrs.get("scope") == "col" for row in cells for cell in row if cell.tag == "th"), "report_table_headers", f"{block_label}: missing column header scope")
+                    self.check(block.has_class("report-table-wrap") and block.attrs.get("tabindex") == "0" and block.attrs.get("role") == "region", "report_table_access", f"{block_label}: table scroll region is not keyboard-accessible")
+        self.check([n.text() for n in doc.by_class("report-source-note")] == [copy["source_note"]], "report_source_note", f"{label}: original source note differs")
+        source_groups = doc.by_class("report-source-refs")
+        self.check(len(source_groups) == 1, "report_sources", f"{label}: expected report source references")
+        if source_groups:
+            group = source_groups[0]
+            refs = copy["source_refs"]
+            self.check(all(ref["title"] in group.text() for ref in refs), "report_sources", f"{label}: missing report source title")
+            self.check({(n.text(), n.attrs.get("href")) for n in group.walk() if n.tag == "a"} == {(ref["title"], ref["url"]) for ref in refs if ref.get("url")}, "report_sources", f"{label}: report source links differ")
+
     def check_case(self, doc, case, copy, selected, manifest, standalone=False):
         label = self.display(doc.path)
-        document_mode = copy.get("presentation") == "document"
-        feature_count = 3 if document_mode else 6
-        paragraphs = [n.text().strip() for n in doc.by_class("case-paragraph")]
-        expected_paragraphs = [p["text"] for p in copy["paragraphs"]]
-        self.check(paragraphs == expected_paragraphs, "exact_paragraphs", f"{label}: body paragraphs differ from accepted copy")
-        tags = [n.text(visible=True).strip() for n in doc.by_class("tag")]
-        self.check(tags == copy["tags"], "exact_tags", f"{label}: tags differ: {tags!r}")
-        expected_details = copy.get("tag_details", [])
-        features = doc.by_class("feature")
-        self.check(len(features) == len(expected_details) == feature_count, "feature_count", f"{label}: expected {feature_count} feature cards")
-        self.check([n.attrs.get("href") for n in doc.by_class("tag")] == [f"#feature-{i}" for i in range(1, feature_count + 1)], "tag_navigation", f"{label}: tags must target all feature cards in order")
-        self.check(bool(doc.by_class("analysis-panel")) != document_mode, "reading_layout", f"{label}: unexpected deep-reading panel for presentation mode")
-        self.check([n.text().strip() for n in doc.by_class("keyword-chip")] == copy.get("keywords", []), "exact_keywords", f"{label}: supplementary keywords differ")
-        for position, (feature, expected) in enumerate(zip(features, expected_details), 1):
-            self.check(feature.attrs.get("id") == f"feature-{position}", "feature_targets", f"{label}: feature {position} target differs")
-            self.check(feature.has_class(f"tone-{position}"), "feature_tones", f"{label}: feature {position} has the wrong color token")
-            self.check([n.text().strip() for n in feature.walk() if n.tag == "h3"] == [expected["label"]], "feature_labels", f"{label}: feature {position} label differs")
-            self.check([n.text().strip() for n in feature.by_class("feature-text")] == [expected["text"]], "feature_text", f"{label}: feature {position} text differs")
-            strong = [n.text() for n in feature.walk() if n.tag == "strong"]
-            self.check((document_mode or bool(strong)) and set(strong) == set(expected.get("emphasis", [])), "feature_emphasis", f"{label}: feature {position} emphasis differs or is missing")
-            self.check(all(phrase in expected["text"] for phrase in strong), "feature_emphasis", f"{label}: feature {position} emphasis is not verbatim")
-        tag_source_groups = doc.by_class("tag-source-group")
-        self.check(len(tag_source_groups) == feature_count, "tag_sources", f"{label}: expected {feature_count} tag source groups")
-        for group, expected in zip(tag_source_groups, expected_details):
-            self.check([n.text().strip() for n in group.walk() if n.tag == "h3"] == [expected["label"]], "tag_sources", f"{label}: source group label differs")
-            rendered = {(n.text().strip(), n.attrs.get("href")) for n in group.walk() if n.tag == "a"}
-            refs = expected.get("source_refs", [])
-            expected_refs = {(r["title"], r["url"]) for r in refs if r.get("url")}
-            self.check(rendered == expected_refs and bool(refs), "tag_sources", f"{label}: source references differ for {expected['label']}")
-            self.check(all(r["title"] in group.text() for r in refs), "tag_sources", f"{label}: source title missing for {expected['label']}")
-        titles = [n.text().strip() for n in doc.nodes if n.tag == "h1"]
-        self.check(titles == [case["name"]], "case_title", f"{label}: case title differs from source")
-        for paragraph in copy["paragraphs"]:
-            self.check(paragraph["heading"] in doc.root.text(visible=True), "copy_headings", f"{label}: missing heading {paragraph['heading']}")
+        report_mode = copy.get("presentation") == "report"
+        if report_mode:
+            self.check_report_content(doc, copy)
+            paragraphs = [n.text() for n in doc.by_class("report-paragraph")]
+            tags = [n.text(visible=True).strip() for n in doc.by_class("tag")]
+            self.check([n.text().strip() for n in doc.nodes if n.tag == "h1"] == [case["name"]], "case_title", f"{label}: case title differs from source")
+        else:
+            document_mode = copy.get("presentation") == "document"
+            feature_count = 3 if document_mode else 6
+            paragraphs = [n.text().strip() for n in doc.by_class("case-paragraph")]
+            expected_paragraphs = [p["text"] for p in copy["paragraphs"]]
+            self.check(paragraphs == expected_paragraphs, "exact_paragraphs", f"{label}: body paragraphs differ from accepted copy")
+            tags = [n.text(visible=True).strip() for n in doc.by_class("tag")]
+            self.check(tags == copy["tags"], "exact_tags", f"{label}: tags differ: {tags!r}")
+            expected_details = copy.get("tag_details", [])
+            features = doc.by_class("feature")
+            self.check(len(features) == len(expected_details) == feature_count, "feature_count", f"{label}: expected {feature_count} feature cards")
+            self.check([n.attrs.get("href") for n in doc.by_class("tag")] == [f"#feature-{i}" for i in range(1, feature_count + 1)], "tag_navigation", f"{label}: tags must target all feature cards in order")
+            self.check(bool(doc.by_class("analysis-panel")) != document_mode, "reading_layout", f"{label}: unexpected deep-reading panel for presentation mode")
+            self.check([n.text().strip() for n in doc.by_class("keyword-chip")] == copy.get("keywords", []), "exact_keywords", f"{label}: supplementary keywords differ")
+            for position, (feature, expected) in enumerate(zip(features, expected_details), 1):
+                self.check(feature.attrs.get("id") == f"feature-{position}", "feature_targets", f"{label}: feature {position} target differs")
+                self.check(feature.has_class(f"tone-{position}"), "feature_tones", f"{label}: feature {position} has the wrong color token")
+                self.check([n.text().strip() for n in feature.walk() if n.tag == "h3"] == [expected["label"]], "feature_labels", f"{label}: feature {position} label differs")
+                self.check([n.text().strip() for n in feature.by_class("feature-text")] == [expected["text"]], "feature_text", f"{label}: feature {position} text differs")
+                strong = [n.text() for n in feature.walk() if n.tag == "strong"]
+                self.check((document_mode or bool(strong)) and set(strong) == set(expected.get("emphasis", [])), "feature_emphasis", f"{label}: feature {position} emphasis differs or is missing")
+                self.check(all(phrase in expected["text"] for phrase in strong), "feature_emphasis", f"{label}: feature {position} emphasis is not verbatim")
+            tag_source_groups = doc.by_class("tag-source-group")
+            self.check(len(tag_source_groups) == feature_count, "tag_sources", f"{label}: expected {feature_count} tag source groups")
+            for group, expected in zip(tag_source_groups, expected_details):
+                self.check([n.text().strip() for n in group.walk() if n.tag == "h3"] == [expected["label"]], "tag_sources", f"{label}: source group label differs")
+                rendered = {(n.text().strip(), n.attrs.get("href")) for n in group.walk() if n.tag == "a"}
+                refs = expected.get("source_refs", [])
+                expected_refs = {(r["title"], r["url"]) for r in refs if r.get("url")}
+                self.check(rendered == expected_refs and bool(refs), "tag_sources", f"{label}: source references differ for {expected['label']}")
+                self.check(all(r["title"] in group.text() for r in refs), "tag_sources", f"{label}: source title missing for {expected['label']}")
+            titles = [n.text().strip() for n in doc.nodes if n.tag == "h1"]
+            self.check(titles == [case["name"]], "case_title", f"{label}: case title differs from source")
+            for paragraph in copy["paragraphs"]:
+                self.check(paragraph["heading"] in doc.root.text(visible=True), "copy_headings", f"{label}: missing heading {paragraph['heading']}")
         gallery = doc.by_class("photo")
         gallery_images = [n for tile in gallery for n in tile.walk() if n.tag == "img"]
         self.check(len(gallery_images) == len(selected), "gallery_count", f"{label}: expected {len(selected)} gallery images, found {len(gallery_images)}")
@@ -263,7 +323,7 @@ class Audit:
             if source.get("url"):
                 self.check(source["url"].rstrip("/") in hrefs, "case_sources", f"{label}: missing source link {source['url']}")
         self.check(bool(re.search(r"非\s*AI\s*生成|不是\s*AI\s*生成|未使用\s*AI\s*生成", doc.root.text(visible=True), re.I)), "ai_disclosure", f"{label}: missing non-AI image disclosure")
-        self.page_reports.append({"page": label, "case_id": case["id"], "paragraph_count": len(paragraphs), "tag_count": len(tags), "gallery_count": len(gallery_images), "standalone": standalone, "images": image_records})
+        self.page_reports.append({"page": label, "case_id": case["id"], "paragraph_count": len(paragraphs), "tag_count": len(tags), "gallery_count": len(gallery_images), "standalone": standalone, "images": image_records, **({"report": REPORT["report_stats"](copy)} if report_mode else {})})
 
     def run(self):
         sources = json.loads((self.root / "research/source-cases.json").read_text(encoding="utf-8"))
@@ -274,13 +334,28 @@ class Audit:
         manifest = {item["asset"]: item for item in assets["files"]}
         case_count = len(case_ids)
         image_count = sum(len(chosen) for chosen in assets["selection"].values())
-        tag_count = sum(3 if c.get("presentation") == "document" else 6 for c in copies)
+        report_copies = [c for c in copies if c.get("presentation") == "report"]
+        legacy_copies = [c for c in copies if c.get("presentation") != "report"]
+        report_stats = {c["id"]: REPORT["report_stats"](c) for c in report_copies}
+        paragraph_count = len(legacy_copies) * 4 + sum(stats["paragraphs"] for stats in report_stats.values())
+        tag_count = sum(len(c["sections"]) if c.get("presentation") == "report" else (3 if c.get("presentation") == "document" else 6) for c in copies)
+        detail_count = sum(3 if c.get("presentation") == "document" else 6 for c in legacy_copies)
         self.check(case_count > 0 and len(set(case_ids)) == case_count, "source_contract", "Expected non-empty distinct source cases")
         self.check(len(copy_map) == len(copies), "source_contract", "Duplicate case copy IDs")
         self.check(set(case_ids) == set(copy_map) == set(assets["selection"]), "source_contract", "Case IDs disagree between source, copy and asset selection")
-        self.check(sum(len(c["paragraphs"]) for c in copies) == case_count * 4, "source_contract", "Expected four accepted paragraphs per case")
+        self.check(sum(len(c["paragraphs"]) for c in legacy_copies) == len(legacy_copies) * 4, "source_contract", "Expected four accepted paragraphs per standard/document case")
         self.check(sum(len(c["tags"]) for c in copies) == tag_count, "source_contract", "Accepted tag count differs from presentation modes")
         for copy in copies:
+            if copy.get("presentation") == "report":
+                try:
+                    REPORT["validate_report"](copy)
+                    self.check(True, "report_contract", "")
+                except ValueError as exc:
+                    self.check(False, "report_contract", f"{copy['id']}: {exc}")
+                source_case = next(c for c in sources if c["id"] == copy["id"])
+                indices = copy.get("source_indices", [])
+                self.check(bool(indices) and all(isinstance(n, int) and 1 <= n <= len(source_case["sources"]) for n in indices), "report_source_indices", f"{copy['id']}: report source indices are invalid")
+                continue
             document_mode = copy.get("presentation") == "document"
             feature_count = 3 if document_mode else 6
             self.check(len(copy["paragraphs"]) == 4, "source_contract", f"{copy['id']}: expected four paragraphs")
@@ -330,7 +405,8 @@ class Audit:
                 tags = [n.text().strip() for group in groups for n in group.children if isinstance(n, Node)]
                 self.check(tags == copy_map[case["id"]]["tags"], "home_case_tags", f"Homepage tags differ: {case['id']}")
                 chips = [n for group in groups for n in group.children if isinstance(n, Node)]
-                self.check(all(chip.has_class(f"tone-{i}") for i, chip in enumerate(chips, 1)), "home_tag_tones", f"Homepage tag colors differ: {case['id']}")
+                report_mode = copy_map[case["id"]].get("presentation") == "report"
+                self.check(all(chip.has_class(f"tone-{(i - 1) % 6 + 1 if report_mode else i}") for i, chip in enumerate(chips, 1)), "home_tag_tones", f"Homepage tag colors differ: {case['id']}")
                 self.check(all(tag in card.attrs.get("data-search", "") for tag in tags), "home_tag_search", f"Homepage search omits tags: {case['id']}")
                 expected_keywords = copy_map[case["id"]].get("keywords", [])
                 keyword_groups = card.by_class("card-keywords")
@@ -354,7 +430,7 @@ class Audit:
             "status": "passed" if not self.errors else "failed",
             "checked_at_utc": datetime.now(timezone.utc).isoformat(),
             "dependencies": "Python standard library only",
-            "scope": {"expected_cases": case_count, "expected_case_paragraphs": case_count * 4, "expected_case_tags": tag_count, "expected_tag_details": tag_count, "expected_supplementary_keywords": sum(len(c.get("keywords", [])) for c in copies), "expected_selected_images": image_count, "html_pages_checked": len(self.docs)},
+            "scope": {"expected_cases": case_count, "expected_case_paragraphs": paragraph_count, "expected_case_tags": tag_count, "expected_tag_details": detail_count, "expected_report_sections": sum(s["sections"] for s in report_stats.values()), "expected_report_tables": sum(s["tables"] for s in report_stats.values()), "expected_report_table_cells": sum(s["table_cells"] for s in report_stats.values()), "expected_supplementary_keywords": sum(len(c.get("keywords", [])) for c in copies), "expected_selected_images": image_count, "html_pages_checked": len(self.docs)},
             "limitations": ["Static integrity audit; visual layout and browser behavior require separate acceptance.", "Non-generated provenance is validated against adopted local records, not inferred from image pixels.", "Remote source links are preserved but not fetched by this local-only audit."],
             "checks_executed": dict(sorted(self.checks.items())),
             "failure_count": len(self.errors),

@@ -1232,7 +1232,7 @@
   },
   {
     "id": "htce",
-    "name": "埃因霍温高科技园",
+    "name": "埃因霍温高科技园区",
     "en": "HIGH TECH CAMPUS EINDHOVEN",
     "category": "城市",
     "location": "荷兰 · 埃因霍温",
@@ -1602,6 +1602,12 @@
         "title": "HTCE：Overview Nature on High Tech Campus Eindhoven",
         "url": "https://www.hightechcampus.com/news/overview-nature-high-tech-campus-eindhoven/",
         "note": "2026-09-14；生态网络、水管理、植被维护与生物多样性监测。"
+      },
+      {
+        "title": "用户文档：埃因霍温高科技园区案例分析",
+        "type": "user-document",
+        "date": "2026-11-06",
+        "note": "本次八章案例正文与表格依据；文档称数据截至2026年。“27年开放创新实践积累”的起算年份未注明，沿用文档原文。"
       }
     ],
     "updated": "2026-09-27",
@@ -1726,6 +1732,11 @@
     "readingStats": {
       "characters": 3925,
       "minutes": 10
+    },
+    "copy_provenance": {
+      "type": "user-document",
+      "title": "埃因霍温高科技园区案例分析.docx",
+      "updated": "2026-11-06"
     }
   },
   {

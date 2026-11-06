@@ -8,11 +8,13 @@ import base64
 import html
 import json
 import re
+import runpy
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 TEMPLATES = ROOT / "research/templates"
 SELECTION = json.loads((ROOT / "research/selected-assets.json").read_text(encoding="utf-8"))["selection"]
+REPORT = runpy.run_path(str(ROOT / "research/report_content.py"))
 
 
 def escaped(value):
@@ -89,9 +91,12 @@ def image_details(image):
 
 def project_page(case, copy, position, cases, embedded=False):
     case_id = case["id"]
-    if len(copy["paragraphs"]) != 4:
+    report_mode = copy.get("presentation") == "report"
+    if report_mode:
+        REPORT["validate_report"](copy)
+    elif len(copy["paragraphs"]) != 4:
         raise ValueError(f"Expected four accepted paragraphs: {case_id}")
-    details = tag_details(copy)
+    details = [] if report_mode else tag_details(copy)
     document_mode = copy.get("presentation") == "document"
     keywords = copy.get("keywords", [])
     if not isinstance(keywords, list) or any(not isinstance(word, str) or not word.strip() for word in keywords) or len(set(keywords)) != len(keywords):
@@ -100,7 +105,7 @@ def project_page(case, copy, position, cases, embedded=False):
         f'<span class="keyword-chip">{escaped(word)}</span>' for word in keywords
     ) + '</div>') if keywords else ''
     paragraph_emphasis = copy.get("paragraph_emphasis", [[], [], [], []])
-    if not isinstance(paragraph_emphasis, list) or len(paragraph_emphasis) != 4:
+    if not report_mode and (not isinstance(paragraph_emphasis, list) or len(paragraph_emphasis) != 4):
         raise ValueError(f"Expected four paragraph emphasis lists: {case_id}")
     images = [case["gallery"][number - 1] for number in SELECTION[case_id]]
     if any(image.get("generated") or "AI" in image.get("kind", "") for image in images):
@@ -129,7 +134,7 @@ def project_page(case, copy, position, cases, embedded=False):
 </button>''')
         image_sources.append(f'<li id="image-source-{index + 1}"><p class="source-caption"><span>{index + 1:02d}</span>{caption}</p>{detail}</li>')
     tags = ''.join(
-        f'<a class="tag tone-{i + 1}" href="#feature-{i + 1}">{escaped(tag)}<span aria-hidden="true">↗</span></a>'
+        f'<a class="tag tone-{i % 6 + 1 if report_mode else i + 1}" href="#{"section-" + copy["sections"][i]["id"] if report_mode else "feature-" + str(i + 1)}">{escaped(tag)}<span aria-hidden="true">↗</span></a>'
         for i, tag in enumerate(copy["tags"])
     )
     features = ''.join(
@@ -159,6 +164,13 @@ def project_page(case, copy, position, cases, embedded=False):
         ) + '</ul></section>'
         for detail in details
     ) + '</div>') if details else ''
+    if report_mode:
+        features = REPORT["render_report_html"](copy)
+        tag_sources = REPORT["render_report_sources"](copy)
+    overview_block = '' if report_mode else (
+        '<div class="overview"><h2 id="notes-title">' + escaped(copy["paragraphs"][0]["heading"])
+        + '</h2><p class="case-paragraph">' + emphasized(copy["paragraphs"][0]["text"], paragraph_emphasis[0]) + '</p></div>'
+    )
     facts = ''.join(f'<div><dt>{escaped(k)}</dt><dd>{escaped(v)}</dd></div>' for k, v in case["facts"])
     sources = ''.join(
         '<li>' + link(source["title"], source.get("url"))
@@ -168,17 +180,16 @@ def project_page(case, copy, position, cases, embedded=False):
     previous, following = cases[(position - 1) % len(cases)], cases[(position + 1) % len(cases)]
     case_prefix = "../cases/" if embedded else ""
     values = {
-        "CSS": (TEMPLATES / "project.css").read_text(encoding="utf-8"),
+        "CSS": (TEMPLATES / "project.css").read_text(encoding="utf-8") + ('\n' + (TEMPLATES / "report.css").read_text(encoding="utf-8") if report_mode else ''),
         "JS": (TEMPLATES / "project.js").read_text(encoding="utf-8"),
         "NAME": escaped(case["name"]), "ENGLISH": escaped(case["en"]),
         "LOCATION": escaped(case["location"]), "THEME": escaped(case["theme"]),
         "CASE_ID": escaped(case_id), "CASE_NUMBER": f"{position + 1:02d}",
         "CASE_TOTAL": f"{len(cases):02d}", "IMAGE_COUNT": str(len(images)),
         "IMAGE_COUNT_PADDED": f"{len(images):02d}", "TAGS": tags,
-        "TILES": '\n'.join(tiles), "OVERVIEW_HEADING": escaped(copy["paragraphs"][0]["heading"]),
-        "OVERVIEW": emphasized(copy["paragraphs"][0]["text"], paragraph_emphasis[0]), "FEATURES": features,
+        "TILES": '\n'.join(tiles), "OVERVIEW_BLOCK": overview_block, "FEATURES": features,
         "ANALYSIS": analysis, "TAG_SOURCES": tag_sources, "KEYWORDS": keyword_chips,
-        "FEATURE_LAYOUT": " features-document" if document_mode else "",
+        "FEATURE_LAYOUT": " report-sections" if report_mode else (" features-document" if document_mode else ""),
         "FACTS": facts, "IMAGE_SOURCES": '\n'.join(image_sources), "SOURCES": sources,
         "PREVIOUS_URL": case_prefix + previous["id"] + ".html", "PREVIOUS_NAME": escaped(previous["name"]),
         "NEXT_URL": case_prefix + following["id"] + ".html", "NEXT_NAME": escaped(following["name"]),

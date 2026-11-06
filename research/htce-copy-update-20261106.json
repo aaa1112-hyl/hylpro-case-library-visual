@@ -1,0 +1,93 @@
+{
+  "case_id": "htce",
+  "updated_on": "2026-11-06",
+  "source_document": {
+    "title": "埃因霍温高科技园区案例分析.docx",
+    "sha256": "f80aa985c983b884a9614ad798497b964bedd5d5c1d1f2e97a27a6284d13b88f",
+    "original_uploaded_to_repository": false
+  },
+  "scope": "Replace the existing HTCE case with all eight supplied chapters and table content; preserve images and other cases.",
+  "body_text_preserved_verbatim": true,
+  "chapter_heading_body_indices": [
+    14,
+    21,
+    24,
+    35,
+    38,
+    45,
+    54,
+    63
+  ],
+  "adopted_content_body_indices": [
+    15,
+    16,
+    18,
+    20,
+    22,
+    23,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    36,
+    37,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70
+  ],
+  "source_note_body_index": 72,
+  "tables": {
+    "original_count": 11,
+    "data_tables": 5,
+    "single_cell_tables_as_paragraphs": 6,
+    "header_body_indices": [
+      18,
+      23,
+      37,
+      56
+    ]
+  },
+  "formatting_changes": [
+    "Remove repeated automatic table of contents and its page numbers; use eight chapter links.",
+    "Keep eight chapters in the original order; chapter numbering is rendered by the page.",
+    "Render six single-cell explanatory/quotation tables as paragraphs without dropping text.",
+    "Display project name as 埃因霍温高科技园区."
+  ],
+  "retained_source_uncertainties": [
+    "The document states 27 years of open innovation but does not specify its starting year; the 1998 and 2003 timeline anchors do not yield 27 years by 2026. Retained verbatim and noted in the source record.",
+    "The two 12,500+ labels refer to researchers/professionals and R&D staff respectively; both retained as supplied."
+  ],
+  "fact_verification": "Content adopted from the supplied document; no independent fresh verification of numerical, historical, policy, or quotation claims. Existing external-source records remain separate historical references."
+}

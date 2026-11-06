@@ -1,15 +1,17 @@
 """Keep accepted copy and selected image credits synchronized with site sources."""
 import json
+import runpy
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
+REPORT = runpy.run_path(str(ROOT / 'research/report_content.py'))
 cases = json.loads((ROOT / 'research/source-cases.json').read_text(encoding='utf-8'))
 drafts = {c['id']: c for c in json.loads((ROOT / 'research/case-copy-draft.json').read_text(encoding='utf-8'))}
 selection = json.loads((ROOT / 'research/selected-assets.json').read_text(encoding='utf-8'))['selection']
 image_count = sum(len(chosen) for chosen in selection.values())
 original_image_count = sum(len(selection[c['id']]) for c in cases if c.get('provenance', {}).get('type') != 'user-document')
 document_cases = [c for c in cases if c.get('provenance', {}).get('type') == 'user-document']
-lines = [f'# {len(cases)} 个项目的文字与标签', '', '每个项目保留四段已采用正文。常规案例显示六项特色及深入阅读；用户定稿案例按原文显示三项核心特色，不重复正文。补充关键词单独列示。各案注明原库资料或用户文档来源，项目事实与借鉴分析应分别理解。', '']
+lines = [f'# {len(cases)} 个项目的文字与标签', '', '常规案例保留四段正文、六项特色及深入阅读；三主题定稿按原文显示核心特色；完整报告按章节保留全部段落与表格。补充关键词单独列示。各案注明原库资料或用户文档来源，项目事实与借鉴分析应分别理解。', '']
 credits = ['# 素材来源与许可', '', f'当前共使用 {image_count} 张资料图像。原案例库的 {original_image_count} 张选图保留原文件，SHA256 与原库 V3 一致；新增图片按各案来源记录单独追溯。文件摘要见 `research/selected-assets.json`，第三方图片不适用统一开源许可。', '']
 for case in document_cases:
     provenance = case['provenance']
@@ -21,12 +23,15 @@ for case in cases:
     from_document = provenance.get('type') == 'user-document'
     image_from_document = case.get('provenance', {}).get('type') == 'user-document'
     document_mode = copy.get('presentation') == 'document'
+    report_mode = copy.get('presentation') == 'report'
     source_label = '资料来源' if from_document else '原库来源'
     lines += ['## ' + case['name'], '', '**标签：** ' + ' · '.join(copy['tags']), '']
     if copy.get('keywords'):
         lines += ['**补充关键词：** ' + ' · '.join(copy['keywords']), '']
     if from_document:
         lines += ['正文材料：用户提供《' + provenance['title'] + '》；更新日期：' + provenance.get('updated', provenance.get('added', '未注明')) + '。', '']
+    if report_mode:
+        lines += REPORT['render_report_markdown'](copy)
     if document_mode:
         p = copy['paragraphs'][0]
         lines += ['### ' + p['heading'], '', p['text'], '', '段落依据：' + source_label + ' ' + '、'.join(map(str,p['source_indices'])) + '。', '']
@@ -42,7 +47,7 @@ for case in cases:
             label = f'[{source["title"]}]({source["url"]})' if source.get('url') else source['title']
             lines.append(f'- {label}{publisher}')
         lines.append('')
-    if not document_mode:
+    if not document_mode and not report_mode:
         lines += ['### 已采用正文', '']
         for p in copy['paragraphs']:
             lines += ['### ' + p['heading'], '', p['text'], '', '段落依据：' + source_label + ' ' + '、'.join(map(str,p['source_indices'])) + '。', '']
