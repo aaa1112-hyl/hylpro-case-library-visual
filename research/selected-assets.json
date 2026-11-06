@@ -52,6 +52,15 @@
       1,
       2,
       3
+    ],
+    "kunshan-chain": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
     ]
   },
   "files": [
@@ -326,6 +335,55 @@
       "sha256": "8d020efc0754a96c6eb7aa76d6dfc3ac5fa0e99c75f5ce238cf7a585a06d909c",
       "kind": "项目实景",
       "source": "original-library-v3",
+      "generated": false
+    },
+    {
+      "asset": "assets/kunshan-chain/figure-1.png",
+      "sha256": "8473250e41f2f38393ae668f89af12505833c29a665789fa81d2683f85772d1f",
+      "kind": "项目实景（原文标注）",
+      "source": "user-document-20261106",
+      "generated": false
+    },
+    {
+      "asset": "assets/kunshan-chain/figure-2.jpeg",
+      "sha256": "aef884c249ecb14914688a8a8e61b82877d74d29937747f1691c2f4fba103854",
+      "kind": "项目实景（原文标注）",
+      "source": "user-document-20261106",
+      "generated": false
+    },
+    {
+      "asset": "assets/kunshan-chain/figure-3.jpeg",
+      "sha256": "f02295ee221e9a7c23712d3fb549bed9200e6dd15de5c65bdd49f86e53633111",
+      "kind": "项目实景（原文标注）",
+      "source": "user-document-20261106",
+      "generated": false
+    },
+    {
+      "asset": "assets/kunshan-chain/figure-4.jpg",
+      "sha256": "f36418df5bff97adc0f991bbc166ccbe83434bbfd203608f685cb75733b10b32",
+      "kind": "规划示意图",
+      "source": "user-document-20261106",
+      "generated": false
+    },
+    {
+      "asset": "assets/kunshan-chain/figure-5.png",
+      "sha256": "efbf7c554cf283d74c35f3a60bb23b600776316c4e5a24171065ec69a17df833",
+      "kind": "项目实景（原文标注）",
+      "source": "user-document-20261106",
+      "generated": false
+    },
+    {
+      "asset": "assets/kunshan-chain/figure-6.png",
+      "sha256": "18a57dec783ceb9757b2518974bfb29c391b2da8bc589867e4683bd5dc165022",
+      "kind": "项目实景（原文标注）",
+      "source": "user-document-20261106",
+      "generated": false
+    },
+    {
+      "asset": "assets/kunshan-chain/figure-7.png",
+      "sha256": "adb96517123799f5758890a10a23e71390aa29fa48c0fcf391456d5ac7ad2e44",
+      "kind": "项目实景（原文标注）",
+      "source": "user-document-20261106",
       "generated": false
     }
   ]

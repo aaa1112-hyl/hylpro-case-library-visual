@@ -3505,5 +3505,203 @@
       "characters": 3864,
       "minutes": 10
     }
+  },
+  {
+    "id": "kunshan-chain",
+    "name": "昆山之链",
+    "en": "KUNSHAN CHAIN",
+    "category": "乡村",
+    "location": "中国 · 江苏昆山",
+    "theme": "水乡慢行",
+    "tags": [
+      "蓝绿串联城乡",
+      "低干预保底色",
+      "三道六线衔接",
+      "闲置设施再用",
+      "驻村回应需求",
+      "驿站串联游线"
+    ],
+    "title": "以慢行连接水乡生活",
+    "summary": "以低干预的慢行网络串联湖荡、田园与村落，盘活沿线闲置设施。",
+    "facts": [
+      [
+        "项目类型",
+        "水乡生态慢行网络 / 存量空间更新"
+      ],
+      [
+        "所在地区",
+        "江苏省昆山市"
+      ],
+      [
+        "主链规划",
+        "2025年完成约430公里选线方案"
+      ],
+      [
+        "首链尺度",
+        "首链48公里；缘甸段10公里环线"
+      ],
+      [
+        "启动建设",
+        "首链2022年6月启动"
+      ],
+      [
+        "专业荣誉",
+        "首链缘甸段获2024年亚洲都市景观奖"
+      ]
+    ],
+    "gallery": [
+      {
+        "file": "image9.png",
+        "asset": "assets/kunshan-chain/figure-1.png",
+        "size": [
+          841,
+          557
+        ],
+        "kind": "项目实景（原文标注）",
+        "caption": "江南水乡村落与田园湖荡的航拍景观。",
+        "originLabel": "用户提供《11月例会-案例.docx》内嵌图像",
+        "credit": "原文未注明摄影者或制图者",
+        "license": "原文未注明许可；保留既有私有案例库使用边界",
+        "modification": "从DOCX提取原始图像字节，未重编码；照片缩略图随版面裁切，点击查看完整图像。",
+        "generated": false
+      },
+      {
+        "file": "image10.jpeg",
+        "asset": "assets/kunshan-chain/figure-2.jpeg",
+        "size": [
+          1080,
+          608
+        ],
+        "kind": "项目实景（原文标注）",
+        "caption": "昆恋咖啡驿站航拍，滨水平台承接休憩活动。",
+        "originLabel": "用户提供《11月例会-案例.docx》内嵌图像",
+        "credit": "原文未注明摄影者或制图者",
+        "license": "原文未注明许可；保留既有私有案例库使用边界",
+        "modification": "从DOCX提取原始图像字节，未重编码；照片缩略图随版面裁切，点击查看完整图像。",
+        "generated": false
+      },
+      {
+        "file": "image11.jpeg",
+        "asset": "assets/kunshan-chain/figure-3.jpeg",
+        "size": [
+          1080,
+          608
+        ],
+        "kind": "项目实景（原文标注）",
+        "caption": "昆山之链局部桥梁节点与水面空间。",
+        "originLabel": "用户提供《11月例会-案例.docx》内嵌图像",
+        "credit": "原文未注明摄影者或制图者",
+        "license": "原文未注明许可；保留既有私有案例库使用边界",
+        "modification": "从DOCX提取原始图像字节，未重编码；照片缩略图随版面裁切，点击查看完整图像。",
+        "generated": false
+      },
+      {
+        "file": "image6.jpg",
+        "asset": "assets/kunshan-chain/figure-4.jpg",
+        "size": [
+          1088,
+          699
+        ],
+        "kind": "规划示意图",
+        "caption": "首链空间示意图，展示六个分段与水乡资源的关系。",
+        "originLabel": "用户提供《11月例会-案例.docx》内嵌图像",
+        "credit": "原文未注明摄影者或制图者",
+        "license": "原文未注明许可；保留既有私有案例库使用边界",
+        "modification": "从DOCX提取原始图像字节，未重编码；照片缩略图随版面裁切，点击查看完整图像。",
+        "generated": false
+      },
+      {
+        "file": "image13.png",
+        "asset": "assets/kunshan-chain/figure-5.png",
+        "size": [
+          829,
+          459
+        ],
+        "kind": "项目实景（原文标注）",
+        "caption": "滨水岸线与生态步道的空间关系。",
+        "originLabel": "用户提供《11月例会-案例.docx》内嵌图像",
+        "credit": "原文未注明摄影者或制图者",
+        "license": "原文未注明许可；保留既有私有案例库使用边界",
+        "modification": "从DOCX提取原始图像字节，未重编码；照片缩略图随版面裁切，点击查看完整图像。",
+        "generated": false
+      },
+      {
+        "file": "image14.png",
+        "asset": "assets/kunshan-chain/figure-6.png",
+        "size": [
+          617,
+          432
+        ],
+        "kind": "项目实景（原文标注）",
+        "caption": "林荫与田园之间的步道。",
+        "originLabel": "用户提供《11月例会-案例.docx》内嵌图像",
+        "credit": "原文未注明摄影者或制图者",
+        "license": "原文未注明许可；保留既有私有案例库使用边界",
+        "modification": "从DOCX提取原始图像字节，未重编码；照片缩略图随版面裁切，点击查看完整图像。",
+        "generated": false
+      },
+      {
+        "file": "image15.png",
+        "asset": "assets/kunshan-chain/figure-7.png",
+        "size": [
+          1080,
+          743
+        ],
+        "kind": "项目实景（原文标注）",
+        "caption": "沿湖慢行步道与既有道路并行组织。",
+        "originLabel": "用户提供《11月例会-案例.docx》内嵌图像",
+        "credit": "原文未注明摄影者或制图者",
+        "license": "原文未注明许可；保留既有私有案例库使用边界",
+        "modification": "从DOCX提取原始图像字节，未重编码；照片缩略图随版面裁切，点击查看完整图像。",
+        "generated": false
+      }
+    ],
+    "sources": [
+      {
+        "title": "11月例会-案例.docx · 昆山之链案例分析",
+        "type": "user-document",
+        "note": "用户提供的文字与内嵌图像；本次提炼入库，文末其他案例清单不纳入。"
+      },
+      {
+        "title": "现代化人民城市，让生活更美好！",
+        "url": "https://www.ksrmtzx.com/news/detail/292316",
+        "publisher": "昆山市融媒体中心",
+        "note": "430公里为2025年完成的主链选线方案；吴淞江以南段贯通进度不能外推为全链进度。"
+      },
+      {
+        "title": "“昆山之链—首链缘甸段”获评2024年“亚洲都市景观奖”",
+        "url": "https://www.suzhou.gov.cn/szsrmzf/qxkx/202409/48011eb163434ae1a9f41a2225b998bd.shtml",
+        "publisher": "苏州市人民政府",
+        "date": "2024-09-13",
+        "note": "核对首链2022年6月启动、缘甸段10公里环线、生态建设措施、获奖对象及EOD组成项目范围。"
+      },
+      {
+        "title": "昆山之链设计师访谈与驻村设计实践",
+        "url": "https://www.ksrmtzx.com/news/detail/229852",
+        "publisher": "昆山市融媒体中心",
+        "note": "核对低冲击低干预、驻村设计、二低三园与三道六线。"
+      },
+      {
+        "title": "昆山之链首链工程与六段空间组织",
+        "url": "https://www.ksrmtzx.com/wap/news/133402",
+        "publisher": "昆山市融媒体中心",
+        "date": "2022-12-09",
+        "note": "核对首链48公里及缘甸、淀湖、尚明、莲湖、孟堤、锦溪六段；与市年度建设计划范围有别。"
+      },
+      {
+        "title": "锦淀周一体化生态提升与青葵自然乐园",
+        "url": "https://www.ksrmtzx.com/news/detail/235617",
+        "publisher": "昆山市融媒体中心",
+        "note": "超118亿元属于锦淀周一体化生态提升EOD整体项目，不作为昆山之链独立投资额；核对废弃砖窑更新。"
+      }
+    ],
+    "updated": "2026-11-06",
+    "heroKind": "项目实景（原文标注）",
+    "provenance": {
+      "type": "user-document",
+      "title": "11月例会-案例.docx",
+      "added": "2026-11-06",
+      "verified_at": "2026-11-06"
+    }
   }
 ]

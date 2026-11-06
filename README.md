@@ -1,6 +1,6 @@
 # HYL 案例库 · 深色图阵版
 
-七个真实项目的独立案例库：深色入口、白色文字、圆角项目卡片，以及直角无边框的完整矩形项目图阵。原始资料来自私有仓库 `aaa1112-hyl/hylpro-case-library`；本仓库独立维护，不修改原库。
+八个真实项目的独立案例库：深色入口、白色文字、圆角项目卡片，以及直角无边框的完整矩形项目图阵。原始资料来自私有仓库 `aaa1112-hyl/hylpro-case-library`；本仓库独立维护，不修改原库。
 
 ## 查看页面
 
@@ -8,7 +8,7 @@
 - [案例库入口](index.html)：Hugo Gallery 三列结构，城乡筛选、项目/地点/标签搜索、图集/拼贴排布切换。
 - [陶溪川项目页](cases/taoxichuan.html)：完整矩形图阵、图片放大与来源、四段既定正文、六色特色卡片。
 - [陶溪川独立 HTML 样例](deliverables/taoxichuan-case-demo.html)：图片与样式内嵌，可单独下载离线查看。
-- [七案文字与标签](docs/project-copy.md)、[素材署名](docs/asset-credits.md)。
+- [八案文字与标签](docs/project-copy.md)、[素材署名](docs/asset-credits.md)。
 - [设计参考提取与 Open Lovable 仓库](docs/design-reference-extraction.md)。
 - [当前进度与验证记录](docs/progress.md)。
 
@@ -26,7 +26,7 @@ GitHub 的代码页面不直接运行 HTML。完整站点可在下载仓库后�
 
 ## 内容与维护
 
-七案保留 28 段既定正文，另有 42 个特色标签及对应说明，每案六项，依据公开资料总结并经网页润色及本地事实复核。详见 [六标签更新与验收](docs/six-tag-update.md)。本轮使用 39 张原库图像，包括实景、历史记录和图纸；未选择 AI 意向图，原始快照里的 AI 标记保持不变。各图保留来源、作者、许可和转换说明。
+原七案保留 28 段既定正文与 42 项特色。2026-11-06依据用户提供的《11月例会-案例.docx》增补昆山之链，现共八案、32段正文与48项特色；新案按公开政府与项目报道核对关键事实。原七案详见 [六标签更新与验收](docs/six-tag-update.md)，新增案例见 [昆山之链更新记录](docs/kunshan-chain-update.md)。现使用46张图像：39张原库实景、历史记录和图纸，以及新增材料内的6张实景标注照片、1张规划示意图；新增7图保留DOCX内嵌原始字节及原文图像属性，未选择意向图。原始快照里的AI标记保持不变。各图保留来源、作者、许可和转换说明。
 
 正式本地仓库：`C:/Users/HYL/Documents/Codex/Projects/019-城乡案例库/hylpro-case-library-visual`。
 
@@ -34,12 +34,12 @@ GitHub 的代码页面不直接运行 HTML。完整站点可在下载仓库后�
 
 | 修改入口 | 用途 |
 | --- | --- |
-| `research/case-copy-draft.json` | 七案正文与标签的唯一编辑源 |
-| `research/source-cases.json` | 原库资料快照及来源索引 |
-| `research/build_demo.py`、`research/templates/project.*` | 七案详情与独立样例 |
+| `research/case-copy-draft.json` | 案例正文与标签的唯一编辑源 |
+| `research/source-cases.json` | 原库资料快照、新增案例及来源索引 |
+| `research/build_demo.py`、`research/templates/project.*` | 案例详情与独立样例 |
 | `research/build_home.py`、`research/templates/home.*` | 首页、筛选、搜索与卡片排布 |
 | `research/build_docs.py` | 同步可读文案与素材署名 |
-| `research/selected-assets.json` | 39 张选图与原文件校验摘要 |
+| `research/selected-assets.json` | 46张选图与原文件校验摘要 |
 | `research/check_site.py` | 原文、图片、链接与运行依赖检查 |
 | `scripts/build_release.py` | 生成并校验最小 Cloudflare 发布包 |
 

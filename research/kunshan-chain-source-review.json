@@ -1,0 +1,130 @@
+{
+  "case_id": "kunshan-chain",
+  "reviewed_on": "2026-11-06",
+  "source_document": {
+    "title": "11月例会-案例.docx",
+    "sha256": "ced41f3207306fd0bf1391db388abc47e8635e466faa3cc2adcbdf5c7ebad80f",
+    "published_original": false
+  },
+  "media": [
+    {
+      "asset": "assets/kunshan-chain/figure-1.png",
+      "docx_member": "word/media/image9.png",
+      "caption_body_child_index": 75,
+      "sha256": "8473250e41f2f38393ae668f89af12505833c29a665789fa81d2683f85772d1f",
+      "byte_exact": true
+    },
+    {
+      "asset": "assets/kunshan-chain/figure-2.jpeg",
+      "docx_member": "word/media/image10.jpeg",
+      "caption_body_child_index": 79,
+      "sha256": "aef884c249ecb14914688a8a8e61b82877d74d29937747f1691c2f4fba103854",
+      "byte_exact": true
+    },
+    {
+      "asset": "assets/kunshan-chain/figure-3.jpeg",
+      "docx_member": "word/media/image11.jpeg",
+      "caption_body_child_index": 81,
+      "sha256": "f02295ee221e9a7c23712d3fb549bed9200e6dd15de5c65bdd49f86e53633111",
+      "byte_exact": true
+    },
+    {
+      "asset": "assets/kunshan-chain/figure-4.jpg",
+      "docx_member": "word/media/image6.jpg",
+      "caption_body_child_index": 52,
+      "sha256": "f36418df5bff97adc0f991bbc166ccbe83434bbfd203608f685cb75733b10b32",
+      "byte_exact": true
+    },
+    {
+      "asset": "assets/kunshan-chain/figure-5.png",
+      "docx_member": "word/media/image13.png",
+      "caption_body_child_index": 90,
+      "sha256": "efbf7c554cf283d74c35f3a60bb23b600776316c4e5a24171065ec69a17df833",
+      "byte_exact": true
+    },
+    {
+      "asset": "assets/kunshan-chain/figure-6.png",
+      "docx_member": "word/media/image14.png",
+      "caption_body_child_index": 93,
+      "sha256": "18a57dec783ceb9757b2518974bfb29c391b2da8bc589867e4683bd5dc165022",
+      "byte_exact": true
+    },
+    {
+      "asset": "assets/kunshan-chain/figure-7.png",
+      "docx_member": "word/media/image15.png",
+      "caption_body_child_index": 96,
+      "sha256": "adb96517123799f5758890a10a23e71390aa29fa48c0fcf391456d5ac7ad2e44",
+      "byte_exact": true
+    }
+  ],
+  "editorial_decisions": [
+    {
+      "claim": "430公里",
+      "decision": "仅作为2025年主链选线方案长度，不写成已建成里程。",
+      "source": "https://www.ksrmtzx.com/news/detail/292316"
+    },
+    {
+      "claim": "贯通率超80%",
+      "decision": "缺少本轮可核实的官方原始证据，不采用；局部超95%不外推全链。",
+      "source": "https://www.ksrmtzx.com/news/detail/292316"
+    },
+    {
+      "claim": "EOD投资超118亿元",
+      "decision": "属于锦淀周一体化EOD整体项目，不列为昆山之链独立投资。",
+      "source": "https://www.ksrmtzx.com/news/detail/235617"
+    },
+    {
+      "claim": "2025游客超1300万人次及增长28%",
+      "decision": "1300万人次为昆山市乡村休闲旅游整体口径，增长率未核实；均不作为本案例经营成效。",
+      "source": "https://www.suzhou.gov.cn/szsrmzf/wtly/202602/ac7f87ec8229480086a75164aeec69ef.shtml"
+    },
+    {
+      "claim": "亚洲都市景观奖",
+      "decision": "保留获奖年份2024及完整对象首链缘甸段。",
+      "source": "https://www.suzhou.gov.cn/szsrmzf/qxkx/202409/48011eb163434ae1a9f41a2225b998bd.shtml"
+    },
+    {
+      "claim": "实景/图纸/AI属性",
+      "decision": "采用原文标为实景的6图与1张首链空间示意图；未使用意向图、重新绘制示意图或运营数据图。图像属性依据原文标注，未独立核验摄影者或制图者；不声称取得公开再分发许可。"
+    }
+  ],
+  "source_refs": [
+    {
+      "title": "11月例会-案例.docx · 昆山之链案例分析",
+      "type": "user-document",
+      "note": "用户提供的文字与内嵌图像；本次提炼入库，文末其他案例清单不纳入。"
+    },
+    {
+      "title": "现代化人民城市，让生活更美好！",
+      "url": "https://www.ksrmtzx.com/news/detail/292316",
+      "publisher": "昆山市融媒体中心",
+      "note": "430公里为2025年完成的主链选线方案；吴淞江以南段贯通进度不能外推为全链进度。"
+    },
+    {
+      "title": "“昆山之链—首链缘甸段”获评2024年“亚洲都市景观奖”",
+      "url": "https://www.suzhou.gov.cn/szsrmzf/qxkx/202409/48011eb163434ae1a9f41a2225b998bd.shtml",
+      "publisher": "苏州市人民政府",
+      "date": "2024-09-13",
+      "note": "核对首链2022年6月启动、缘甸段10公里环线、生态建设措施、获奖对象及EOD组成项目范围。"
+    },
+    {
+      "title": "昆山之链设计师访谈与驻村设计实践",
+      "url": "https://www.ksrmtzx.com/news/detail/229852",
+      "publisher": "昆山市融媒体中心",
+      "note": "核对低冲击低干预、驻村设计、二低三园与三道六线。"
+    },
+    {
+      "title": "昆山之链首链工程与六段空间组织",
+      "url": "https://www.ksrmtzx.com/wap/news/133402",
+      "publisher": "昆山市融媒体中心",
+      "date": "2022-12-09",
+      "note": "核对首链48公里及缘甸、淀湖、尚明、莲湖、孟堤、锦溪六段；与市年度建设计划范围有别。"
+    },
+    {
+      "title": "锦淀周一体化生态提升与青葵自然乐园",
+      "url": "https://www.ksrmtzx.com/news/detail/235617",
+      "publisher": "昆山市融媒体中心",
+      "note": "超118亿元属于锦淀周一体化生态提升EOD整体项目，不作为昆山之链独立投资额；核对废弃砖窑更新。"
+    }
+  ]
+}

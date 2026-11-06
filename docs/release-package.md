@@ -1,6 +1,6 @@
 # 图阵版最小静态发布包
 
-运行 `python scripts/build_release.py`。脚本仅使用 Python 标准库，从当前已生成的网页和 `research/selected-assets.json` 生成发布包，不重新生成或改写七案正文。
+运行 `python scripts/build_release.py`。脚本仅使用 Python 标准库，从当前已生成的网页和 `research/selected-assets.json` 生成发布包，不重新生成或改写案例正文。
 
 ## 输出
 
@@ -8,7 +8,7 @@
 - `release/hylpro-case-library-visual.zip`：等价上传压缩包；`index.html` 位于 ZIP 根层，没有外套目录。
 - `release/manifest.json`：本地核对清单，含每个上传文件的相对路径、字节数和 SHA-256；此文件不进入上传目录和 ZIP。
 
-发布包采用允许清单，仅包含首页、七个项目单页、选择清单中的 39 张图片及生成的 `_headers`。研究资料、文案源数据、文档、参考源码、截图、其他图片及 Git 元数据均不进入发布包。`release/` 已忽略，不提交生成副本。
+发布包采用允许清单，仅包含首页、八个项目单页、选择清单中的46张图片及生成的 `_headers`。研究资料、文案源数据、文档、参考源码、截图、其他图片及 Git 元数据均不进入发布包。`release/` 已忽略，不提交生成副本。
 
 脚本验证所有本地链接和锚点、图片来源清单哈希、引用图片数量、每个文件不超过 25 MiB、复制与 ZIP 内容一致，并确认打包前后 `case-copy-draft.json` 哈希一致。ZIP 文件顺序和时间固定，输入内容相同则结果相同。
 

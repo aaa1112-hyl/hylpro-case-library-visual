@@ -1,4 +1,4 @@
-"""Build seven project pages and the portable Taoxichuan sample.
+"""Build project pages and the portable Taoxichuan sample.
 
 Native CSS/JS implementation inspired by nanogallery2's rectangular mosaic
 and MosaicFolio's portfolio cards; no third-party runtime or copied source.
@@ -12,15 +12,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 TEMPLATES = ROOT / "research/templates"
-SELECTION = {
-    "taoxichuan": [3, 4, 2, 6, 5, 7, 1],
-    "kendall": [1, 4, 7, 2, 3, 5, 6],
-    "htce": [1, 2, 3, 4, 5, 6, 7],
-    "one-north": [3, 4, 5, 7, 1, 2, 6],
-    "caojing": [1, 3, 4, 5, 2],
-    "xinfeng": [3, 2, 1],
-    "jianghai": [1, 2, 3],
-}
+SELECTION = json.loads((ROOT / "research/selected-assets.json").read_text(encoding="utf-8"))["selection"]
 
 
 def escaped(value):
@@ -62,7 +54,9 @@ def tag_details(copy):
         if not detail.get("source_refs"):
             raise ValueError(f"Missing tag source references: {copy['id']}")
         for source in detail["source_refs"]:
-            if not source.get("title") or not str(source.get("url", "")).startswith(("https://", "http://")):
+            url = source.get("url", "")
+            local_document = source.get("type") == "user-document" and not url
+            if not source.get("title") or not (local_document or str(url).startswith(("https://", "http://"))):
                 raise ValueError(f"Invalid tag source reference: {copy['id']}")
     return details
 
@@ -152,7 +146,7 @@ def project_page(case, copy, position, cases, embedded=False):
     ) + '</div></details>') if details else ''
     tag_sources = ('<h2>特色资料</h2><div class="tag-source-groups">' + ''.join(
         f'<section class="tag-source-group"><h3>{escaped(detail["label"])}</h3><ul class="source-list">' + ''.join(
-            '<li>' + link(source["title"], source["url"])
+            '<li>' + link(source["title"], source.get("url"))
             + (f'<span class="source-publisher">{escaped(source["publisher"])}</span>' if source.get("publisher") else '') + '</li>'
             for source in detail["source_refs"]
         ) + '</ul></section>'
@@ -193,6 +187,12 @@ def main():
     copies = {item["id"]: item for item in json.loads((ROOT / "research/case-copy-draft.json").read_text(encoding="utf-8"))}
     if set(SELECTION) != {case["id"] for case in cases}:
         raise ValueError("Case selection does not match source cases")
+    for case in cases:
+        chosen = SELECTION[case["id"]]
+        if len(chosen) not in {3, 5, 7} or len(set(chosen)) != len(chosen):
+            raise ValueError(f"Expected 3, 5 or 7 distinct selected images: {case['id']}")
+        if any(not isinstance(n, int) or not 1 <= n <= len(case["gallery"]) for n in chosen):
+            raise ValueError(f"Selected image index is outside gallery: {case['id']}")
     destination = ROOT / "cases"
     destination.mkdir(exist_ok=True)
     for position, case in enumerate(cases):

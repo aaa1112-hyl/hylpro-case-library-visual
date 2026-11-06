@@ -1,4 +1,4 @@
-"""Read-only integrity audit of the generated seven-case site (stdlib only).
+"""Read-only integrity audit of the generated case site (stdlib only).
 
 Run ``python research/check_site.py`` after build_demo.py and build_home.py.
 Prints a machine-readable JSON report; exit code 1 means an integrity failure.
@@ -217,8 +217,10 @@ class Audit:
         for group, expected in zip(tag_source_groups, expected_details):
             self.check([n.text().strip() for n in group.walk() if n.tag == "h3"] == [expected["label"]], "tag_sources", f"{label}: source group label differs")
             rendered = {(n.text().strip(), n.attrs.get("href")) for n in group.walk() if n.tag == "a"}
-            expected_refs = {(r["title"], r["url"]) for r in expected.get("source_refs", [])}
-            self.check(rendered == expected_refs and bool(expected_refs), "tag_sources", f"{label}: source references differ for {expected['label']}")
+            refs = expected.get("source_refs", [])
+            expected_refs = {(r["title"], r["url"]) for r in refs if r.get("url")}
+            self.check(rendered == expected_refs and bool(refs), "tag_sources", f"{label}: source references differ for {expected['label']}")
+            self.check(all(r["title"] in group.text() for r in refs), "tag_sources", f"{label}: source title missing for {expected['label']}")
         titles = [n.text().strip() for n in doc.nodes if n.tag == "h1"]
         self.check(titles == [case["name"]], "case_title", f"{label}: case title differs from source")
         for paragraph in copy["paragraphs"]:
@@ -266,11 +268,15 @@ class Audit:
         case_ids = [c["id"] for c in sources]
         copy_map = {c["id"]: c for c in copies}
         manifest = {item["asset"]: item for item in assets["files"]}
-        self.check(len(case_ids) == 7 and len(set(case_ids)) == 7, "source_contract", "Expected seven distinct source cases")
+        case_count = len(case_ids)
+        image_count = sum(len(chosen) for chosen in assets["selection"].values())
+        self.check(case_count > 0 and len(set(case_ids)) == case_count, "source_contract", "Expected non-empty distinct source cases")
+        self.check(len(copy_map) == len(copies), "source_contract", "Duplicate case copy IDs")
         self.check(set(case_ids) == set(copy_map) == set(assets["selection"]), "source_contract", "Case IDs disagree between source, copy and asset selection")
-        self.check(sum(len(c["paragraphs"]) for c in copies) == 28, "source_contract", "Expected 28 accepted paragraphs")
-        self.check(sum(len(c["tags"]) for c in copies) == 42, "source_contract", "Expected 42 accepted tags")
+        self.check(sum(len(c["paragraphs"]) for c in copies) == case_count * 4, "source_contract", "Expected four accepted paragraphs per case")
+        self.check(sum(len(c["tags"]) for c in copies) == case_count * 6, "source_contract", "Expected six accepted tags per case")
         for copy in copies:
+            self.check(len(copy["paragraphs"]) == 4, "source_contract", f"{copy['id']}: expected four paragraphs")
             self.check(len(copy["tags"]) == len(set(copy["tags"])) == 6, "source_contract", f"{copy['id']}: expected six distinct tags")
             details = copy.get("tag_details", [])
             self.check(len(details) == 6 and [d["label"] for d in details] == copy["tags"], "source_contract", f"{copy['id']}: tag details must match all six tags in order")
@@ -279,8 +285,12 @@ class Audit:
                 phrases = detail.get("emphasis", [])
                 self.check(isinstance(phrases, list) and bool(phrases) and all(isinstance(p, str) and p and p in detail.get("text", "") for p in phrases), "source_contract", f"{copy['id']}: invalid verbatim emphasis in {detail['label']}")
                 refs = detail.get("source_refs", [])
-                self.check(bool(refs) and all(r.get("title") and urlsplit(r.get("url", "")).scheme in {"http", "https"} for r in refs), "source_contract", f"{copy['id']}: invalid public source in {detail['label']}")
-        self.check(len(manifest) == len(assets["files"]) == 39, "source_contract", "Expected 39 unique selected image records")
+                self.check(bool(refs) and all(r.get("title") and (urlsplit(r.get("url", "")).scheme in {"http", "https"} or (r.get("type") == "user-document" and not r.get("url"))) for r in refs), "source_contract", f"{copy['id']}: invalid source in {detail['label']}")
+        self.check(len(manifest) == len(assets["files"]) == image_count, "source_contract", "Expected one unique manifest record per selected image")
+        for case in sources:
+            chosen = assets["selection"][case["id"]]
+            self.check(len(chosen) in {3, 5, 7} and len(set(chosen)) == len(chosen), "source_contract", f"{case['id']}: expected 3, 5 or 7 distinct selected images")
+            self.check(all(isinstance(n, int) and 1 <= n <= len(case["gallery"]) for n in chosen), "source_contract", f"{case['id']}: selected image index is outside gallery")
         selected_by_case = {c["id"]: [c["gallery"][i - 1] for i in assets["selection"][c["id"]]] for c in sources}
         selected_paths = [g["asset"] for selected in selected_by_case.values() for g in selected]
         self.check(Counter(selected_paths) == Counter(manifest.keys()), "source_contract", "Selected gallery assets and asset manifest differ")
@@ -300,7 +310,7 @@ class Audit:
         if home:
             links = home.by_class("case-link")
             expected_links = [f"cases/{slug}.html" for slug in case_ids]
-            self.check([n.attrs.get("href") for n in links] == expected_links, "home_case_navigation", "Homepage seven-case navigation differs from source order/IDs")
+            self.check([n.attrs.get("href") for n in links] == expected_links, "home_case_navigation", "Homepage case navigation differs from source order/IDs")
             for card, case in zip(home.by_class("case-card"), sources):
                 self.check([n.text().strip() for n in card.walk() if n.tag == "h2"] == [case["name"]], "home_case_titles", f"Homepage title differs: {case['id']}")
                 groups = card.by_class("card-tags")
@@ -326,7 +336,7 @@ class Audit:
             "status": "passed" if not self.errors else "failed",
             "checked_at_utc": datetime.now(timezone.utc).isoformat(),
             "dependencies": "Python standard library only",
-            "scope": {"expected_cases": 7, "expected_case_paragraphs": 28, "expected_case_tags": 42, "expected_tag_details": 42, "expected_selected_images": 39, "html_pages_checked": len(self.docs)},
+            "scope": {"expected_cases": case_count, "expected_case_paragraphs": case_count * 4, "expected_case_tags": case_count * 6, "expected_tag_details": case_count * 6, "expected_selected_images": image_count, "html_pages_checked": len(self.docs)},
             "limitations": ["Static integrity audit; visual layout and browser behavior require separate acceptance.", "Non-generated provenance is validated against adopted local records, not inferred from image pixels.", "Remote source links are preserved but not fetched by this local-only audit."],
             "checks_executed": dict(sorted(self.checks.items())),
             "failure_count": len(self.errors),

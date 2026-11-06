@@ -1,0 +1,91 @@
+{
+  "status": "passed",
+  "scope": {
+    "expected_cases": 8,
+    "expected_case_paragraphs": 32,
+    "expected_case_tags": 48,
+    "expected_tag_details": 48,
+    "expected_selected_images": 46,
+    "html_pages_checked": 10
+  },
+  "failure_count": 0,
+  "failures": [],
+  "checks_executed": {
+    "ai_disclosure": 9,
+    "anchors": 93,
+    "asset_hashes": 46,
+    "asset_source_records": 92,
+    "case_sources": 95,
+    "case_title": 9,
+    "copy_headings": 36,
+    "exact_paragraphs": 9,
+    "exact_tags": 9,
+    "feature_count": 9,
+    "feature_emphasis": 108,
+    "feature_labels": 54,
+    "feature_targets": 54,
+    "feature_text": 54,
+    "feature_tones": 54,
+    "gallery_count": 9,
+    "gallery_image_hashes": 53,
+    "gallery_image_paths": 46,
+    "home_case_navigation": 1,
+    "home_case_tags": 8,
+    "home_case_titles": 8,
+    "home_cover_hashes": 8,
+    "home_tag_search": 8,
+    "home_tag_tones": 8,
+    "image_attribution": 130,
+    "image_captions": 53,
+    "image_format": 7,
+    "image_nature": 53,
+    "image_source_links": 10,
+    "image_source_number": 53,
+    "local_references": 201,
+    "no_external_runtime": 152,
+    "no_network_code": 20,
+    "no_placeholders": 10,
+    "non_generated_assets": 92,
+    "only_selected_images": 9,
+    "page_exists": 10,
+    "source_contract": 151,
+    "standalone_images": 7,
+    "tag_navigation": 9,
+    "tag_sources": 171,
+    "unique_ids": 10
+  },
+  "checked_on": "2026-11-06",
+  "browser": {
+    "viewports": [
+      [
+        1440,
+        1000
+      ],
+      [
+        390,
+        844
+      ]
+    ],
+    "search_sixth_tag": [
+      "昆山之链"
+    ],
+    "rural_case_count": 4,
+    "mosaic_last_fills_row": true,
+    "feature_count": 6,
+    "visible_paragraph_count_after_expand": 4,
+    "new_images_loaded": 7,
+    "lightbox_open_next_escape": true,
+    "sixth_tag_target": "#feature-6",
+    "desktop_horizontal_overflow": false,
+    "mobile_horizontal_overflow": false,
+    "mobile_home_horizontal_overflow": false,
+    "page_errors": [],
+    "visual_review": "Desktop and mobile case screenshots inspected; no clipping or overlap observed."
+  },
+  "preservation": {
+    "original_seven_case_records_equal_to_previous_commit": true,
+    "original_seven_copy_records_equal_to_previous_commit": true,
+    "original_39_image_manifest_records_unchanged": true,
+    "new_images_byte_equal_to_docx_members": true
+  }
+}
