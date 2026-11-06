@@ -1,0 +1,136 @@
+{
+  "checked_on": "2026-11-06",
+  "source_commit": "47b3afb2b6469c6e268eebba7c8c003da6b6f9c8",
+  "repository_visibility": "private",
+  "repository_local_remote_equal": true,
+  "deployment": {
+    "project": "hylpro-case-library-visual",
+    "project_id": "473d9334-2d22-4cc3-b7c8-711ac4977efa",
+    "id": "8da83a9e-85bc-4dc2-ab09-4c10e00bfc17",
+    "environment": "production",
+    "status": "success",
+    "created_on": "2026-11-06T08:54:39.718048Z",
+    "domain": "visual-library.hylpro.com",
+    "domain_status": "active",
+    "upload_ui": "56/56 files uploaded; Success"
+  },
+  "release": {
+    "file_count": 56,
+    "html_count": 9,
+    "image_count": 46,
+    "total_bytes": 10712097,
+    "largest_file_bytes": 1586849,
+    "zip_bytes": 10477510,
+    "zip_sha256": "d85aa579bdc28ba31efa9df9383d225f7c020cc96df209d2b76534fb6b7e26fb",
+    "csp_script_hash_count": 2,
+    "csp_style_hash_count": 2,
+    "case_copy_sha256": "07c0a34067083daa17942a3bd9b06b93c1959ded1c8b90e49dbec9b1209b2b67",
+    "selected_assets_sha256": "5d26b637084c6d00c0439ab6f02b4a5b5ed1a2532824e97485e7ad46360c0051",
+    "checks": {
+      "local_links_checked": 186,
+      "external_reference_links_preserved": 109,
+      "data_image_links": 9,
+      "referenced_image_files": 46
+    }
+  },
+  "access": {
+    "email_count": 6,
+    "policy_count": 1,
+    "decision": "allow",
+    "extra_require_rules": 0,
+    "extra_exclude_rules": 0,
+    "policy_sha256_before": "2041bb83e1c9ae2f37a0463febb0125da3898c1c6d3fa6d6e58716a597b5c4e4",
+    "policy_sha256_after": "2041bb83e1c9ae2f37a0463febb0125da3898c1c6d3fa6d6e58716a597b5c4e4",
+    "protected_domains": [
+      "visual-library.hylpro.com",
+      "hylpro-case-library-visual.pages.dev",
+      "*.hylpro-case-library-visual.pages.dev"
+    ],
+    "anonymous_checks": [
+      {
+        "host": "visual-library.hylpro.com",
+        "path": "/",
+        "status": 302,
+        "access_redirect": true
+      },
+      {
+        "host": "visual-library.hylpro.com",
+        "path": "/cases/kunshan-chain.html",
+        "status": 302,
+        "access_redirect": true
+      },
+      {
+        "host": "visual-library.hylpro.com",
+        "path": "/assets/kunshan-chain/figure-1.png",
+        "status": 302,
+        "access_redirect": true
+      },
+      {
+        "host": "hylpro-case-library-visual.pages.dev",
+        "path": "/",
+        "status": 302,
+        "access_redirect": true
+      },
+      {
+        "host": "hylpro-case-library-visual.pages.dev",
+        "path": "/cases/kunshan-chain.html",
+        "status": 302,
+        "access_redirect": true
+      },
+      {
+        "host": "hylpro-case-library-visual.pages.dev",
+        "path": "/assets/kunshan-chain/figure-1.png",
+        "status": 302,
+        "access_redirect": true
+      },
+      {
+        "host": "8da83a9e.hylpro-case-library-visual.pages.dev",
+        "path": "/",
+        "status": 302,
+        "access_redirect": true
+      },
+      {
+        "host": "8da83a9e.hylpro-case-library-visual.pages.dev",
+        "path": "/cases/kunshan-chain.html",
+        "status": 302,
+        "access_redirect": true
+      },
+      {
+        "host": "8da83a9e.hylpro-case-library-visual.pages.dev",
+        "path": "/assets/kunshan-chain/figure-1.png",
+        "status": 302,
+        "access_redirect": true
+      },
+      {
+        "host": "main.hylpro-case-library-visual.pages.dev",
+        "path": "/",
+        "status": 302,
+        "access_redirect": true
+      },
+      {
+        "host": "main.hylpro-case-library-visual.pages.dev",
+        "path": "/cases/kunshan-chain.html",
+        "status": 302,
+        "access_redirect": true
+      },
+      {
+        "host": "main.hylpro-case-library-visual.pages.dev",
+        "path": "/assets/kunshan-chain/figure-1.png",
+        "status": 302,
+        "access_redirect": true
+      }
+    ]
+  },
+  "original_project": {
+    "project": "hylpro-library",
+    "sha256_before": "e8f052a95d8f39deb70ccb45bcce0dff96ef17d6e6d169fc3b0db5e62677c28b",
+    "sha256_after": "e8f052a95d8f39deb70ccb45bcce0dff96ef17d6e6d169fc3b0db5e62677c28b"
+  },
+  "authenticated_live_content": {
+    "status": "not_completed",
+    "user_reported_login_complete": true,
+    "browser_status_observed_url": "https://visual-library.hylpro.com/",
+    "reason": "The shared Playwright controller blocked further operations after another session timed out with unknown effects. Native Computer Use then stopped because it could not confidently determine the browser URL. No browser policy or controller state was bypassed or reset.",
+    "limitations": "No authenticated production file-hash comparison or online interaction acceptance is claimed. Local content/layout/interaction checks passed; upload success, production deployment, domain and unchanged Access policy were independently verified."
+  }
+}
