@@ -1,0 +1,257 @@
+{
+  "checked_on": "2026-11-06",
+  "source_commit": "a4a2183",
+  "case_id": "htce",
+  "production": {
+    "id": "24e012b5-e1d3-4829-bf65-40a2861322b0",
+    "status": "success",
+    "environment": "production",
+    "created_on": "2026-11-06T13:28:07.388452Z",
+    "url": "https://24e012b5.hylpro-case-library-visual.pages.dev"
+  },
+  "release_sha256": "5b13a81ef70b8d6c12e0d8435bb477d05ef77245f1e8718d7aee267cc5b01be7",
+  "content": {
+    "source_document_sha256": "f80aa985c983b884a9614ad798497b964bedd5d5c1d1f2e97a27a6284d13b88f",
+    "chapters": 8,
+    "blocks": 47,
+    "paragraphs": 39,
+    "subheadings": 3,
+    "tables": 5,
+    "table_cells": 55,
+    "single_cell_tables_preserved_as_paragraphs": 6,
+    "body_and_cells_verbatim": true,
+    "source_note_verbatim": true,
+    "other_case_copy_unchanged": 7,
+    "image_files_unchanged": 46,
+    "fact_verification": "Adopted from the supplied document; no independent fresh external verification. The original 27-year claim is retained and the unspecified starting year noted in the source record."
+  },
+  "local": {
+    "static": {
+      "status": "passed",
+      "scope": {
+        "expected_cases": 8,
+        "expected_case_paragraphs": 67,
+        "expected_case_tags": 47,
+        "expected_tag_details": 39,
+        "expected_report_sections": 8,
+        "expected_report_tables": 5,
+        "expected_report_table_cells": 55,
+        "expected_supplementary_keywords": 4,
+        "expected_selected_images": 46,
+        "html_pages_checked": 10
+      },
+      "failure_count": 0
+    },
+    "browser": {
+      "allBlocksMatch": true,
+      "blockCount": 47,
+      "headings": [
+        "项目概览",
+        "开发历程",
+        "设计理念",
+        "功能布局",
+        "开放空间",
+        "运营模式",
+        "产业生态",
+        "借鉴启示"
+      ],
+      "images": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "desktopOverflow": false,
+      "mobile": {
+        "overflow": false,
+        "tables": [
+          {
+            "overflow": true,
+            "reachable": true
+          },
+          {
+            "overflow": true,
+            "reachable": true
+          },
+          {
+            "overflow": true,
+            "reachable": true
+          },
+          {
+            "overflow": true,
+            "reachable": true
+          },
+          {
+            "overflow": true,
+            "reachable": true
+          }
+        ]
+      },
+      "narrowOverflow": false,
+      "navigation": "#section-lessons",
+      "pageErrors": []
+    },
+    "visual_review": {
+      "desktop": true,
+      "mobile": true,
+      "viewports": [
+        1440,
+        390,
+        320
+      ],
+      "note": "Reviewed desktop overview/layout and mobile viewport. Added a minimum first-column width to retain readable table labels. Tables scroll internally on narrow screens."
+    }
+  },
+  "live": {
+    "files": {
+      "fileCount": 16,
+      "matched": 16,
+      "mismatches": [],
+      "files": [
+        {
+          "path": "assets/htce/figure-1.webp",
+          "status": 200,
+          "matches": true
+        },
+        {
+          "path": "assets/htce/figure-2.webp",
+          "status": 200,
+          "matches": true
+        },
+        {
+          "path": "assets/htce/figure-3.webp",
+          "status": 200,
+          "matches": true
+        },
+        {
+          "path": "assets/htce/figure-4.webp",
+          "status": 200,
+          "matches": true
+        },
+        {
+          "path": "assets/htce/figure-5.webp",
+          "status": 200,
+          "matches": true
+        },
+        {
+          "path": "assets/htce/figure-6.webp",
+          "status": 200,
+          "matches": true
+        },
+        {
+          "path": "assets/htce/figure-7.webp",
+          "status": 200,
+          "matches": true
+        },
+        {
+          "path": "cases/caojing.html",
+          "status": 200,
+          "matches": true
+        },
+        {
+          "path": "cases/htce.html",
+          "status": 200,
+          "matches": true
+        },
+        {
+          "path": "cases/jianghai.html",
+          "status": 200,
+          "matches": true
+        },
+        {
+          "path": "cases/kendall.html",
+          "status": 200,
+          "matches": true
+        },
+        {
+          "path": "cases/kunshan-chain.html",
+          "status": 200,
+          "matches": true
+        },
+        {
+          "path": "cases/one-north.html",
+          "status": 200,
+          "matches": true
+        },
+        {
+          "path": "cases/taoxichuan.html",
+          "status": 200,
+          "matches": true
+        },
+        {
+          "path": "cases/xinfeng.html",
+          "status": 200,
+          "matches": true
+        },
+        {
+          "path": "index.html",
+          "status": 200,
+          "matches": true
+        }
+      ]
+    },
+    "browser": {
+      "allBlocksMatch": true,
+      "blockCount": 47,
+      "images": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "desktopOverflow": false,
+      "reportCss": "grid",
+      "chapterNavigation": "#section-lessons",
+      "mobile": {
+        "overflow": false,
+        "tableScroll": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      "searchResults": [
+        "埃因霍温高科技园区"
+      ],
+      "searchNavigation": "https://visual-library.hylpro.com/cases/htce"
+    },
+    "anonymous_access": [
+      {
+        "url": "https://visual-library.hylpro.com/cases/htce",
+        "status": 302,
+        "accessRedirect": true
+      },
+      {
+        "url": "https://hylpro-case-library-visual.pages.dev/cases/htce",
+        "status": 302,
+        "accessRedirect": true
+      },
+      {
+        "url": "https://24e012b5.hylpro-case-library-visual.pages.dev/cases/htce",
+        "status": 302,
+        "accessRedirect": true
+      }
+    ],
+    "access_configuration": {
+      "success": true,
+      "policies": [
+        {
+          "id": "d24d9c02-fab6-483a-9c07-676a1a7e4c4b",
+          "decision": "allow",
+          "includes": 6,
+          "emailRules": 6,
+          "excludes": 0,
+          "requires": 0
+        }
+      ]
+    }
+  }
+}
