@@ -1,0 +1,177 @@
+{
+  "checked_on": "2026-11-06",
+  "source_commit": "13daf76",
+  "case_id": "caojing",
+  "production": {
+    "id": "e1bba4f3-2385-42b8-9a1a-14e7f1a70ff8",
+    "status": "success",
+    "environment": "production",
+    "created_on": "2026-11-06T11:45:48.720967Z",
+    "url": "https://e1bba4f3.hylpro-case-library-visual.pages.dev"
+  },
+  "release_sha256": "8cca93a0ab51439cd8dd53d835ed595089d67448a8a88833a80f6624d17a334b",
+  "content": {
+    "body_verbatim": true,
+    "corrected_heading": "青银共具 → 青银共融",
+    "core_features": 3,
+    "supplementary_keywords": 4,
+    "other_case_copy_unchanged": 7,
+    "image_files_unchanged": 46,
+    "pending_cases_not_added": 4,
+    "independent_fact_verification": false
+  },
+  "local": {
+    "static_status": "passed",
+    "failures": 0,
+    "cases": 8,
+    "paragraphs": 32,
+    "core_features": 45,
+    "supplementary_keywords": 4,
+    "images": 46,
+    "html_pages_audited": 10,
+    "viewports": [
+      1440,
+      390
+    ],
+    "visual_review": "Desktop and mobile screenshots inspected; full text visible without overlap or horizontal overflow."
+  },
+  "live": {
+    "files": {
+      "fileCount": 55,
+      "matched": 55,
+      "mismatches": [],
+      "html": [
+        {
+          "path": "cases/caojing.html",
+          "status": 200,
+          "matches": true
+        },
+        {
+          "path": "cases/htce.html",
+          "status": 200,
+          "matches": true
+        },
+        {
+          "path": "cases/jianghai.html",
+          "status": 200,
+          "matches": true
+        },
+        {
+          "path": "cases/kendall.html",
+          "status": 200,
+          "matches": true
+        },
+        {
+          "path": "cases/kunshan-chain.html",
+          "status": 200,
+          "matches": true
+        },
+        {
+          "path": "cases/one-north.html",
+          "status": 200,
+          "matches": true
+        },
+        {
+          "path": "cases/taoxichuan.html",
+          "status": 200,
+          "matches": true
+        },
+        {
+          "path": "cases/xinfeng.html",
+          "status": 200,
+          "matches": true
+        },
+        {
+          "path": "index.html",
+          "status": 200,
+          "matches": true
+        }
+      ]
+    },
+    "browser": {
+      "desktop": {
+        "headings": [
+          "公园里工作生活",
+          "OPC·数字创业",
+          "青银共融"
+        ],
+        "keywords": [
+          "乡村产业",
+          "新业态",
+          "AI",
+          "数字候鸟"
+        ],
+        "analysisCount": 0,
+        "images": [
+          {
+            "loaded": true
+          },
+          {
+            "loaded": true
+          },
+          {
+            "loaded": true
+          },
+          {
+            "loaded": true
+          },
+          {
+            "loaded": true
+          }
+        ],
+        "overflow": false,
+        "bodyVerbatim": true
+      },
+      "mobile": {
+        "width": 390,
+        "overflow": false
+      },
+      "tagHash": "#feature-3"
+    },
+    "search": {
+      "keyword": "数字候鸟",
+      "results": [
+        "漕泾数字游民国际村"
+      ],
+      "homepageMobileOverflow": false,
+      "href": "cases/caojing.html",
+      "caseNavigation": "https://visual-library.hylpro.com/cases/caojing"
+    },
+    "access": {
+      "success": true,
+      "policies": [
+        {
+          "id": "d24d9c02-fab6-483a-9c07-676a1a7e4c4b",
+          "decision": "allow",
+          "includes": 6,
+          "emailRules": 6,
+          "excludes": 0,
+          "requires": 0
+        }
+      ]
+    },
+    "anonymous": [
+      {
+        "url": "https://visual-library.hylpro.com/cases/caojing",
+        "status": 302,
+        "accessRedirect": true
+      },
+      {
+        "url": "https://hylpro-case-library-visual.pages.dev/cases/caojing",
+        "status": 302,
+        "accessRedirect": true
+      },
+      {
+        "url": "https://e1bba4f3.hylpro-case-library-visual.pages.dev/cases/caojing",
+        "status": 302,
+        "accessRedirect": true
+      }
+    ]
+  },
+  "notes": [
+    "Copy adopted from the supplied document; numeric and policy claims were not independently re-researched.",
+    "A homepage navigation timed out waiting for the load event; the document was loaded and subsequent search and case navigation passed.",
+    "The only current console error is the existing optional Cloudflare analytics beacon blocked by CSP.",
+    "Direct shell anonymous requests returned 403; explicit empty-Cookie browser request checks returned 302 Access on all three domains."
+  ]
+}
