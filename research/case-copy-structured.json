@@ -426,14 +426,14 @@
       "id": "htce",
       "presentation": "report",
       "tags": [
-        "项目概览",
-        "开发历程",
-        "设计理念",
-        "功能布局",
-        "开放空间",
-        "运营模式",
-        "产业生态",
-        "借鉴启示"
+        "科技园区",
+        "开放式创新",
+        "创造交流的空间",
+        "集中式交流街",
+        "自然景观主导",
+        "共享研发设施",
+        "专业生态运营",
+        "技术集群共位"
       ],
       "paragraphs": [],
       "tag_details": [],
@@ -857,6 +857,16 @@
         7
       ],
       "source_note": "本案例资料来源于园区官网 hightechcampus.com、澎湃新闻、经济日报、同济大学城市设计资料、AESOP 学术评审等公开渠道整理，数据截至 2026 年。功能布局为概念性描述，非测绘成果。",
+      "tag_targets": [
+        "overview",
+        "development",
+        "design",
+        "layout",
+        "open-space",
+        "operations",
+        "operations",
+        "ecosystem"
+      ],
       "name": "埃因霍温高科技园区",
       "location": "荷兰 · 埃因霍温",
       "category": "城市",

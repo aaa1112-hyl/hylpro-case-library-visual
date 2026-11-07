@@ -134,7 +134,7 @@ def project_page(case, copy, position, cases, embedded=False):
 </button>''')
         image_sources.append(f'<li id="image-source-{index + 1}"><p class="source-caption"><span>{index + 1:02d}</span>{caption}</p>{detail}</li>')
     tags = ''.join(
-        f'<a class="tag tone-{i % 6 + 1 if report_mode else i + 1}" href="#{"section-" + copy["sections"][i]["id"] if report_mode else "feature-" + str(i + 1)}">{escaped(tag)}<span aria-hidden="true">↗</span></a>'
+        f'<a class="tag tone-{i % 6 + 1 if report_mode else i + 1}" href="#{"section-" + copy["tag_targets"][i] if report_mode else "feature-" + str(i + 1)}">{escaped(tag)}<span aria-hidden="true">↗</span></a>'
         for i, tag in enumerate(copy["tags"])
     )
     features = ''.join(

@@ -203,7 +203,10 @@ class Audit:
         self.check(len(rendered_sections) == len(sections) == 8, "report_section_count", f"{label}: expected eight complete sections")
         tags = doc.by_class("tag")
         self.check([n.text(visible=True).strip() for n in tags] == copy["tags"], "exact_tags", f"{label}: report tags differ")
-        self.check([n.attrs.get("href") for n in tags] == ["#section-" + s["id"] for s in sections], "tag_navigation", f"{label}: report tags must target all sections")
+        self.check([n.attrs.get("href") for n in tags] == ["#section-" + target for target in copy["tag_targets"]], "tag_navigation", f"{label}: report tag targets differ")
+        contents = doc.by_class("report-contents")[0]
+        contents_links = [n for n in contents.walk() if n.tag == "a"]
+        self.check([(n.text(), n.attrs.get("href")) for n in contents_links] == [(s["heading"], "#section-" + s["id"]) for s in sections], "chapter_navigation", f"{label}: reading contents differ")
         self.check(all(n.has_class(f"tone-{i % 6 + 1}") for i, n in enumerate(tags)), "report_tag_tones", f"{label}: report tag colors differ")
         self.check(not doc.by_class("feature") and not doc.by_class("analysis-panel") and not doc.by_class("case-paragraph"), "report_no_duplicate_summary", f"{label}: legacy summaries must not duplicate the complete report")
         self.check([n.text().strip() for n in doc.by_class("keyword-chip")] == copy.get("keywords", []), "exact_keywords", f"{label}: supplementary keywords differ")
@@ -338,7 +341,7 @@ class Audit:
         legacy_copies = [c for c in copies if c.get("presentation") != "report"]
         report_stats = {c["id"]: REPORT["report_stats"](c) for c in report_copies}
         paragraph_count = len(legacy_copies) * 4 + sum(stats["paragraphs"] for stats in report_stats.values())
-        tag_count = sum(len(c["sections"]) if c.get("presentation") == "report" else (3 if c.get("presentation") == "document" else 6) for c in copies)
+        tag_count = sum(len(c["tags"]) if c.get("presentation") == "report" else (3 if c.get("presentation") == "document" else 6) for c in copies)
         detail_count = sum(3 if c.get("presentation") == "document" else 6 for c in legacy_copies)
         self.check(case_count > 0 and len(set(case_ids)) == case_count, "source_contract", "Expected non-empty distinct source cases")
         self.check(len(copy_map) == len(copies), "source_contract", "Duplicate case copy IDs")
@@ -346,6 +349,8 @@ class Audit:
         self.check(sum(len(c["paragraphs"]) for c in legacy_copies) == len(legacy_copies) * 4, "source_contract", "Expected four accepted paragraphs per standard/document case")
         self.check(sum(len(c["tags"]) for c in copies) == tag_count, "source_contract", "Accepted tag count differs from presentation modes")
         for copy in copies:
+            generic_tags = {"项目概览", "项目概况", "开发历程", "设计理念", "功能布局", "开放空间", "运营模式", "产业生态", "借鉴启示"}
+            self.check(not generic_tags.intersection(copy["tags"]), "semantic_tags", f"{copy['id']}: chapter headings used as tags")
             if copy.get("presentation") == "report":
                 try:
                     REPORT["validate_report"](copy)

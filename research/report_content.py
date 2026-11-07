@@ -15,8 +15,13 @@ def validate_report(copy):
     if any(not isinstance(value, str) or not re.fullmatch(r"[a-z][a-z0-9-]*", value) for value in ids) or len(set(ids)) != len(ids):
         raise ValueError("Report section IDs must be distinct URL-safe text")
     headings = [section.get("heading") for section in sections]
-    if any(not isinstance(value, str) or not value.strip() for value in headings) or copy.get("tags") != headings:
-        raise ValueError("Report tags must match section headings in order")
+    if any(not isinstance(value, str) or not value.strip() for value in headings):
+        raise ValueError("Report section headings must contain text")
+    tags, targets = copy.get("tags", []), copy.get("tag_targets", [])
+    if not tags or any(not isinstance(t, str) or not t.strip() for t in tags) or len(set(tags)) != len(tags):
+        raise ValueError("Report tags must be distinct descriptive text")
+    if len(targets) != len(tags) or any(target not in ids for target in targets):
+        raise ValueError("Every report tag must target an existing section")
     for section in sections:
         blocks = section.get("blocks")
         if not isinstance(blocks, list) or not blocks:
@@ -71,6 +76,9 @@ def render_report_html(copy):
         if metadata.get(key, "").strip():
             parts.append(f'<p class="report-meta report-meta-{key}">{e(label + metadata[key].strip())}</p>')
     parts.append('</header>')
+    parts.append('<nav class="report-contents" aria-label="阅读目录"><span>阅读目录</span>' + ''.join(
+        f'<a href="#section-{e(section["id"])}">{e(section["heading"])}</a>' for section in sections
+    ) + '</nav>')
     for position, section in enumerate(sections, 1):
         parts.append(f'<section class="report-section" id="section-{e(section["id"])}" tabindex="-1"><div class="report-heading"><span aria-hidden="true">{position:02d}</span><h3>{e(section["heading"])}</h3></div><div class="report-blocks">')
         for index, block in enumerate(section["blocks"]):
