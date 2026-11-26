@@ -1,0 +1,158 @@
+{
+  "version": 2,
+  "design": "option-d",
+  "cases": [
+    {
+      "id": "taoxichuan",
+      "name": "陶溪川",
+      "location": "中国 · 江西景德镇",
+      "cover": "assets/taoxichuan/figure-3.webp",
+      "slides": 4,
+      "files": {
+        "html": {
+          "path": "downloads/taoxichuan.html",
+          "size": 1737928,
+          "sha256": "6504b67c88fcd5001c17fa023b89066b5a5169ea02812e2b46dd6ffdf1edc272"
+        },
+        "pptx": {
+          "path": "downloads/taoxichuan.pptx",
+          "size": 8505589,
+          "sha256": "cd8f90aefc75b346bcbeaab854ecc6f30603e6a294f18d348274b5f8b09ce22f"
+        }
+      }
+    },
+    {
+      "id": "kendall",
+      "name": "肯德尔创新区",
+      "location": "美国 · 马萨诸塞州剑桥",
+      "cover": "assets/kendall/figure-1.webp",
+      "slides": 4,
+      "files": {
+        "html": {
+          "path": "downloads/kendall.html",
+          "size": 1563795,
+          "sha256": "4032c939b214eff12ed3db34a52710cfbd535bd2e76ffdfeb8ee3228b595af82"
+        },
+        "pptx": {
+          "path": "downloads/kendall.pptx",
+          "size": 7859753,
+          "sha256": "de69feaff8543afd59c61c14335acc605974b15a1f00bafed47ebaa56f38962b"
+        }
+      }
+    },
+    {
+      "id": "htce",
+      "name": "埃因霍温高科技园区",
+      "location": "荷兰 · 埃因霍温",
+      "cover": "assets/htce/figure-1.webp",
+      "slides": 5,
+      "files": {
+        "html": {
+          "path": "downloads/htce.html",
+          "size": 2246689,
+          "sha256": "aa22de674aa634bf005aac3f0a69344b21590ccf7f21a50d57f6b5fb7fb8de4c"
+        },
+        "pptx": {
+          "path": "downloads/htce.pptx",
+          "size": 10566713,
+          "sha256": "423ad7dd1211cf1d53d90cbb91d61935bbecf49a211430dd976b70dab2e3577a"
+        }
+      }
+    },
+    {
+      "id": "one-north",
+      "name": "新加坡纬壹科技城",
+      "location": "新加坡 · 波那维斯达",
+      "cover": "assets/one-north/figure-3.webp",
+      "slides": 4,
+      "files": {
+        "html": {
+          "path": "downloads/one-north.html",
+          "size": 1474816,
+          "sha256": "0d2e774cd18c8e7f2d83c13fbf1adc9cf18b60e534d8fe24b3676de0d0adf5df"
+        },
+        "pptx": {
+          "path": "downloads/one-north.pptx",
+          "size": 7273450,
+          "sha256": "afb9fbe10d90908ef62fd26f1205db539a335c8083a9a7c5200a18f492ebac97"
+        }
+      }
+    },
+    {
+      "id": "caojing",
+      "name": "漕泾数字游民国际村",
+      "location": "中国 · 上海金山",
+      "cover": "assets/caojing/figure-1.webp",
+      "slides": 3,
+      "files": {
+        "html": {
+          "path": "downloads/caojing.html",
+          "size": 856748,
+          "sha256": "65ab1a9a4937e41d14669fe35c1b99a79d5b05b5dc57505755766dddaf78e802"
+        },
+        "pptx": {
+          "path": "downloads/caojing.pptx",
+          "size": 4302703,
+          "sha256": "2aa28b8da9478c7ee69c040fa5436e7ef0eccfcf3acee0154c8d9488e016deb5"
+        }
+      }
+    },
+    {
+      "id": "xinfeng",
+      "name": "张江新丰村",
+      "location": "中国 · 上海浦东",
+      "cover": "assets/xinfeng/figure-3.webp",
+      "slides": 3,
+      "files": {
+        "html": {
+          "path": "downloads/xinfeng.html",
+          "size": 629973,
+          "sha256": "55f90181def65806e190de4afc6e215a929ead234cb069a51ea87498a36e8593"
+        },
+        "pptx": {
+          "path": "downloads/xinfeng.pptx",
+          "size": 3171901,
+          "sha256": "623d0f61ec2f8933e357f46bfc57f90739cfb8b275794759631af0d3f2c1ba14"
+        }
+      }
+    },
+    {
+      "id": "jianghai",
+      "name": "南桥江海村",
+      "location": "中国 · 上海奉贤",
+      "cover": "assets/jianghai/figure-1.webp",
+      "slides": 3,
+      "files": {
+        "html": {
+          "path": "downloads/jianghai.html",
+          "size": 710926,
+          "sha256": "49930adf59570987318240d687c52ac345902c553f6a15e2f9b5b43c214198e4"
+        },
+        "pptx": {
+          "path": "downloads/jianghai.pptx",
+          "size": 3738847,
+          "sha256": "99c4b1377224f75c934a9c814451f245afdc3c0763d7596199807e03f2a2b07e"
+        }
+      }
+    },
+    {
+      "id": "kunshan-chain",
+      "name": "昆山之链",
+      "location": "中国 · 江苏昆山",
+      "cover": "assets/kunshan-chain/figure-1.png",
+      "slides": 4,
+      "files": {
+        "html": {
+          "path": "downloads/kunshan-chain.html",
+          "size": 5260286,
+          "sha256": "479a03d696de0822d3fda068b10e00614b7276ad0c543f6cf7f70ca44f6c0329"
+        },
+        "pptx": {
+          "path": "downloads/kunshan-chain.pptx",
+          "size": 6006177,
+          "sha256": "9bcef2e1654a065d3ec34a2ce89fa6156b10aff71ecdde10e31aa3ab454cfc9e"
+        }
+      }
+    }
+  ]
+}

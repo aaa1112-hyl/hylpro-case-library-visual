@@ -168,7 +168,14 @@ class Audit:
                 for value in values:
                     self.check_url(doc, node, "srcset", value)
             if node.tag == "script":
-                self.check(not NETWORK_JS.search(node.text()), "no_network_code", f"{label}: network-capable call in inline script")
+                script = node.text()
+                # Download code may read only the generated, same-origin files.
+                download_js = (self.root / 'research/templates/download.js').read_text(encoding='utf-8')
+                if download_js in script:
+                    audited = download_js.replace("fetch(file.path, {signal: active.signal, credentials: 'same-origin', cache: 'no-store'})", '')
+                    self.check(not NETWORK_JS.search(audited), 'download_network_scope', f'{label}: unexpected network call in download module')
+                    script = script.replace(download_js, '')
+                self.check(not NETWORK_JS.search(script), "no_network_code", f"{label}: unexpected network-capable call in inline script")
                 self.check(not re.search(r"['\"`](?:https?:)?//[^'\"`\s]+", node.text()), "no_network_code", f"{label}: remote URL literal in inline script")
             css = node.text() if node.tag == "style" else node.attrs.get("style", "")
             if css:
@@ -296,7 +303,16 @@ class Audit:
         gallery_images = [n for tile in gallery for n in tile.walk() if n.tag == "img"]
         self.check(len(gallery_images) == len(selected), "gallery_count", f"{label}: expected {len(selected)} gallery images, found {len(gallery_images)}")
         static_images = [n for n in doc.nodes if n.tag == "img" and n.attrs.get("src")]
-        self.check(static_images == gallery_images, "only_selected_images", f"{label}: image exists outside selected project gallery")
+        picker_images = [n for row in doc.by_class('download-case') for n in row.walk() if n.tag == 'img']
+        self.check(static_images == gallery_images + picker_images, "only_selected_images", f"{label}: image exists outside gallery/download picker")
+        if not standalone:
+            downloads = json.loads((self.root / 'downloads/manifest.json').read_text(encoding='utf-8'))
+            self.check([n.attrs.get('src') for n in picker_images] == ['../' + c['cover'] for c in downloads['cases']], 'download_covers', f'{label}: download cover differs from manifest')
+            choices = [n for n in doc.nodes if n.tag == 'input' and n.attrs.get('name') == 'download-case']
+            self.check(len(choices) == len(downloads['cases']), 'download_choices', f'{label}: missing download choices')
+            for choice, item in zip(choices, downloads['cases']):
+                for fmt, file in item['files'].items():
+                    self.check(all(choice.attrs.get(f'data-{fmt}-{key}') == str(file[key]) for key in ('path', 'size', 'sha256')), 'download_files', f'{label}: stale download metadata')
         image_records = []
         for position, (image, expected) in enumerate(zip(gallery_images, selected), 1):
             tile = gallery[position - 1]

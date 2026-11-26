@@ -9,6 +9,7 @@
 - [陶溪川项目页](cases/taoxichuan.html)：完整矩形图阵、图片放大与来源、四段既定正文、六色特色卡片。
 - [陶溪川独立 HTML 样例](deliverables/taoxichuan-case-demo.html)：图片与样式内嵌，可单独下载离线查看。
 - [八案文字与标签](docs/project-copy.md)、[素材署名](docs/asset-credits.md)。
+- 首页和案例页提供“下载案例”：多选案例，选择 HTML / PPT（`.pptx`）；多个文件自动打包 ZIP。HTML 内嵌图片，可离线阅读；HTML / PPT 采用已选方案 D，16:9，每案 3–5 页；保留可编辑文字、表格单元格文字与图片。详见 [方案 D 下载与验收](docs/download-d.md)。
 - [设计参考提取与 Open Lovable 仓库](docs/design-reference-extraction.md)。
 - [当前进度与验证记录](docs/progress.md)。
 
@@ -42,14 +43,24 @@ GitHub 的代码页面不直接运行 HTML。完整站点可在下载仓库后�
 | `research/selected-assets.json` | 46张选图与原文件校验摘要 |
 | `research/check_site.py` | 原文、图片、链接与运行依赖检查 |
 | `scripts/build_release.py` | 生成并校验最小 Cloudflare 发布包 |
+| `research/build_downloads.py` | 从同一正文和选图生成八案离线 HTML、PPTX 与校验清单 |
+| `research/download_ui.py`、`research/templates/download.*` | 共享下载窗口、选案、格式选择及 ZIP 打包 |
+| `research/check_downloads.py` | 验证导出正文、可编辑表格、内嵌图片和署名完整性 |
+
+方案 D 本地成果：[八案下载入口](deliverables/frontend-d/index.html)。PowerPoint 已逐页实测；网站是否更新以 [发布状态](docs/deployment-status.md) 为准。
 
 ## 本地生成
 
-只需 Python 3，生成无需第三方依赖：
+页面运行无需第三方前端依赖；完整构建增加 PPT 导出所需的 Python 依赖：
 
 ```sh
+python -m pip install -r requirements-build.txt
 python scripts/build.py
 python research/check_site.py
+python research/check_downloads.py
+python scripts/build_release.py
 ```
+
+`downloads/` 与页面同步生成并纳入发布包，不需下载时调用在线服务。网站下载功能通过同源 HTTP(S) 读取文件；直接双击本地 `index.html` 仍可浏览，下载功能请从网站或本地 HTTP 服务使用。导出的 HTML 自身可直接双击离线打开。
 
 `deliverables/case-library-reference-and-copy-20261022.html` 保留最初选型参考并同步现行文字，其前期推荐属于当时记录；本轮最终选择与状态以本 README 和 `docs/progress.md` 为准。

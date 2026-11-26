@@ -1,0 +1,79 @@
+{
+  "date": "2026-11-26",
+  "status": "option_d_eight_cases_converted_native_rendered_downloads_integrated",
+  "requirements": {
+    "maximum_pages_per_case": 5,
+    "layout": "compact and rich",
+    "shared_html_ppt_design": true,
+    "text_editable": true,
+    "whole_page_raster_ppt_forbidden": true,
+    "fidelity": "Preserve identical content, images and fonts; match layout as closely as possible, verify actual rendering"
+  },
+  "handoff": {
+    "tool": "Agent HUD start_session",
+    "client": "antigravity",
+    "session_id": "7bad98aa-5215-4174-9704-ad2230f64aca",
+    "hud_session_id": "antigravity:7bad98aa-5215-4174-9704-ad2230f64aca",
+    "title": "城乡案例库前端重设计",
+    "delivered": true,
+    "last_observed_state": "idle",
+    "require_reply": true,
+    "brief": "research/frontend-v2/BRIEF.md",
+    "expected_result": "research/frontend-v2/OUT.md",
+    "received_result": "research/frontend-v2/OUT.md"
+  },
+  "codex_preparation": {
+    "capture": "research/ppt-conversion/capture.js",
+    "converter": "research/ppt-conversion/build_artifact.mjs",
+    "finalizer": "research/ppt-conversion/finalize_artifact.mjs",
+    "native_rendering": "PowerPoint 16.0 successfully exported all 30 final slides; full-size visual review complete",
+    "offline_package": "research/ppt-conversion/package_d.py"
+  },
+  "integration": "Local downloads/ and site build now use validated option-D HTML/PPTX; stale source hashes stop builds.",
+  "publication": "Local release and download payload verified; see Git history for source synchronization. Website deployment not performed.",
+  "conversion": {
+    "design": "option-d",
+    "cases": 8,
+    "pages": 30,
+    "editable_text_fragments": 1853,
+    "independent_images": 46,
+    "table_cells": 55,
+    "entry": "deliverables/frontend-d/index.html",
+    "archive": "deliverables/case-downloads-D.zip",
+    "qa": "docs/download-d-conversion-qa.json",
+    "browser_qa": "docs/download-d-browser-qa.json",
+    "native_rendering": "All 30 slides exported by PowerPoint 16.0; individually reviewed; text blocks checked for off-slide bounds and inter-block overlap"
+  },
+  "selected_design": {
+    "option": "D",
+    "name": "编辑式案例档案",
+    "confirmed_by": "用户：选方案D",
+    "reference": "research/frontend-options-20261126/option-d/",
+    "target": "research/frontend-d-final/",
+    "scope": "全部八案；每案最多5页；保留既定正文、选图、来源和可编辑PPT要求"
+  },
+  "current_handoff": {
+    "client": "antigravity",
+    "hud_session_id": "antigravity:7bad98aa-5215-4174-9704-ad2230f64aca",
+    "delivered": true,
+    "require_reply": true,
+    "expected_result": "research/frontend-d-final/OUT.md",
+    "state": "received",
+    "received_result": "research/frontend-d-final/OUT.md"
+  },
+  "previous_conversion": {
+    "cases": 8,
+    "pages": 30,
+    "editable_text_fragments": 1407,
+    "independent_images": 46,
+    "entry": "deliverables/frontend-v2/index.html",
+    "archive": "deliverables/case-downloads-v2-review.zip",
+    "qa": "docs/download-v2-conversion-qa.json"
+  },
+  "previous_codex_preparation": {
+    "capture": "research/ppt-conversion/capture.js",
+    "converter": "research/ppt-conversion/build_editable.py",
+    "calibration": "12 native editable text fragments and 2 shapes; exact text round-trip passed",
+    "native_rendering": "PowerPoint COM E_ACCESSDENIED; UI opened taoxichuan but product unlicensed; WPS app approval timed out; full native rendering comparison incomplete"
+  }
+}

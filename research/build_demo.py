@@ -195,6 +195,9 @@ def project_page(case, copy, position, cases, embedded=False):
         "NEXT_URL": case_prefix + following["id"] + ".html", "NEXT_NAME": escaped(following["name"]),
     }
     template = (TEMPLATES / "project.html").read_text(encoding="utf-8")
+    values.update({f'DOWNLOAD_{key}': '' for key in ('BUTTON', 'DIALOG', 'CSS', 'JS')})
+    if not embedded:
+        values.update(runpy.run_path(str(ROOT / 'research/download_ui.py'))['download_ui']('../', case_id))
     result = re.sub(r"\{\{([A-Z_]+)\}\}", lambda match: values[match[1]], template)
     if re.search(r"\{\{[A-Z_]+\}\}", result):
         raise ValueError("Unfilled project template token")

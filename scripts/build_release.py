@@ -133,6 +133,19 @@ def main():
         raise ValueError("Case HTML files do not match selected case IDs")
     names = ["index.html", *(path.relative_to(ROOT).as_posix() for path in cases)]
     names.extend(item["asset"] for item in assets)
+    downloads = json.loads((ROOT / 'downloads/manifest.json').read_text(encoding='utf-8'))
+    if {case['id'] for case in downloads['cases']} != set(selected['selection']):
+        raise ValueError('Download manifest does not match current cases')
+    names.append('downloads/manifest.json')
+    for case in downloads['cases']:
+        for fmt in ('html', 'pptx'):
+            item = case['files'][fmt]
+            if item['path'] != f"downloads/{case['id']}.{fmt}":
+                raise ValueError('Unexpected download path')
+            content = within_root(ROOT / item['path'], ROOT).read_bytes()
+            if len(content) != item['size'] or sha256(content) != item['sha256']:
+                raise ValueError(f"Stale download manifest: {item['path']}")
+            names.append(item['path'])
     if len(names) != len(set(names)):
         raise ValueError("Duplicate files in release allowlist")
     payloads: dict[str, bytes] = {}

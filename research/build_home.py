@@ -1,6 +1,7 @@
 """Build the local, dependency-free case-library entrance from accepted content."""
 import html
 import json
+import runpy
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -33,6 +34,8 @@ values = {
     'RURAL_COUNT': str(sum(c['category'] == '乡村' for c in cases)),
 }
 for key, value in values.items():
+    template = template.replace('{{' + key + '}}', value)
+for key, value in runpy.run_path(str(ROOT / 'research/download_ui.py'))['download_ui']().items():
     template = template.replace('{{' + key + '}}', value)
 (ROOT / 'index.html').write_text(template, encoding='utf-8', newline='\n')
 print(f'Built entrance: {len(cases)} cases, gallery and mosaic views')

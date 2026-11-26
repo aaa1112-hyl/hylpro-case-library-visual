@@ -1,0 +1,305 @@
+{
+  "version": "option-d",
+  "status": "structural_and_native_render_checks_passed",
+  "cases": [
+    {
+      "id": "taoxichuan",
+      "name": "陶溪川",
+      "pages": 4,
+      "images": 7,
+      "editable_text_fragments": 229,
+      "complete_copy": true,
+      "original_pixels": true,
+      "source_notes": true,
+      "native_text_outside_slide": 0,
+      "native_max_delta_px": {
+        "x": 0.0,
+        "y": 0.0,
+        "w": 30.804,
+        "h": 5.6
+      },
+      "files": {
+        "html": {
+          "path": "deliverables/frontend-d/taoxichuan.html",
+          "size": 1737928,
+          "sha256": "6504b67c88fcd5001c17fa023b89066b5a5169ea02812e2b46dd6ffdf1edc272"
+        },
+        "pptx": {
+          "path": "deliverables/frontend-d/taoxichuan.pptx",
+          "size": 8505589,
+          "sha256": "cd8f90aefc75b346bcbeaab854ecc6f30603e6a294f18d348274b5f8b09ce22f"
+        }
+      }
+    },
+    {
+      "id": "kendall",
+      "name": "肯德尔创新区",
+      "pages": 4,
+      "images": 7,
+      "editable_text_fragments": 226,
+      "complete_copy": true,
+      "original_pixels": true,
+      "source_notes": true,
+      "native_text_outside_slide": 0,
+      "native_max_delta_px": {
+        "x": 0.0,
+        "y": 0.0,
+        "w": 27.621,
+        "h": 5.6
+      },
+      "files": {
+        "html": {
+          "path": "deliverables/frontend-d/kendall.html",
+          "size": 1563795,
+          "sha256": "4032c939b214eff12ed3db34a52710cfbd535bd2e76ffdfeb8ee3228b595af82"
+        },
+        "pptx": {
+          "path": "deliverables/frontend-d/kendall.pptx",
+          "size": 7859753,
+          "sha256": "de69feaff8543afd59c61c14335acc605974b15a1f00bafed47ebaa56f38962b"
+        }
+      }
+    },
+    {
+      "id": "htce",
+      "name": "埃因霍温高科技园区",
+      "pages": 5,
+      "images": 7,
+      "editable_text_fragments": 375,
+      "complete_copy": true,
+      "original_pixels": true,
+      "source_notes": true,
+      "native_text_outside_slide": 0,
+      "native_max_delta_px": {
+        "x": 0.0,
+        "y": 0.0,
+        "w": 23.425,
+        "h": 3.2
+      },
+      "files": {
+        "html": {
+          "path": "deliverables/frontend-d/htce.html",
+          "size": 2246689,
+          "sha256": "aa22de674aa634bf005aac3f0a69344b21590ccf7f21a50d57f6b5fb7fb8de4c"
+        },
+        "pptx": {
+          "path": "deliverables/frontend-d/htce.pptx",
+          "size": 10566713,
+          "sha256": "423ad7dd1211cf1d53d90cbb91d61935bbecf49a211430dd976b70dab2e3577a"
+        }
+      }
+    },
+    {
+      "id": "one-north",
+      "name": "新加坡纬壹科技城",
+      "pages": 4,
+      "images": 7,
+      "editable_text_fragments": 228,
+      "complete_copy": true,
+      "original_pixels": true,
+      "source_notes": true,
+      "native_text_outside_slide": 0,
+      "native_max_delta_px": {
+        "x": 0.0,
+        "y": 0.0,
+        "w": 30.417,
+        "h": 5.6
+      },
+      "files": {
+        "html": {
+          "path": "deliverables/frontend-d/one-north.html",
+          "size": 1474816,
+          "sha256": "0d2e774cd18c8e7f2d83c13fbf1adc9cf18b60e534d8fe24b3676de0d0adf5df"
+        },
+        "pptx": {
+          "path": "deliverables/frontend-d/one-north.pptx",
+          "size": 7273450,
+          "sha256": "afb9fbe10d90908ef62fd26f1205db539a335c8083a9a7c5200a18f492ebac97"
+        }
+      }
+    },
+    {
+      "id": "caojing",
+      "name": "漕泾数字游民国际村",
+      "pages": 3,
+      "images": 5,
+      "editable_text_fragments": 159,
+      "complete_copy": true,
+      "original_pixels": true,
+      "source_notes": true,
+      "native_text_outside_slide": 0,
+      "native_max_delta_px": {
+        "x": 0.0,
+        "y": 0.0,
+        "w": 32.971,
+        "h": 5.6
+      },
+      "files": {
+        "html": {
+          "path": "deliverables/frontend-d/caojing.html",
+          "size": 856748,
+          "sha256": "65ab1a9a4937e41d14669fe35c1b99a79d5b05b5dc57505755766dddaf78e802"
+        },
+        "pptx": {
+          "path": "deliverables/frontend-d/caojing.pptx",
+          "size": 4302703,
+          "sha256": "2aa28b8da9478c7ee69c040fa5436e7ef0eccfcf3acee0154c8d9488e016deb5"
+        }
+      }
+    },
+    {
+      "id": "xinfeng",
+      "name": "张江新丰村",
+      "pages": 3,
+      "images": 3,
+      "editable_text_fragments": 196,
+      "complete_copy": true,
+      "original_pixels": true,
+      "source_notes": true,
+      "native_text_outside_slide": 0,
+      "native_max_delta_px": {
+        "x": 0.0,
+        "y": 0.0,
+        "w": 30.054,
+        "h": 5.6
+      },
+      "files": {
+        "html": {
+          "path": "deliverables/frontend-d/xinfeng.html",
+          "size": 629973,
+          "sha256": "55f90181def65806e190de4afc6e215a929ead234cb069a51ea87498a36e8593"
+        },
+        "pptx": {
+          "path": "deliverables/frontend-d/xinfeng.pptx",
+          "size": 3171901,
+          "sha256": "623d0f61ec2f8933e357f46bfc57f90739cfb8b275794759631af0d3f2c1ba14"
+        }
+      }
+    },
+    {
+      "id": "jianghai",
+      "name": "南桥江海村",
+      "pages": 3,
+      "images": 3,
+      "editable_text_fragments": 193,
+      "complete_copy": true,
+      "original_pixels": true,
+      "source_notes": true,
+      "native_text_outside_slide": 0,
+      "native_max_delta_px": {
+        "x": 0.0,
+        "y": 0.0,
+        "w": 28.863,
+        "h": 5.6
+      },
+      "files": {
+        "html": {
+          "path": "deliverables/frontend-d/jianghai.html",
+          "size": 710926,
+          "sha256": "49930adf59570987318240d687c52ac345902c553f6a15e2f9b5b43c214198e4"
+        },
+        "pptx": {
+          "path": "deliverables/frontend-d/jianghai.pptx",
+          "size": 3738847,
+          "sha256": "99c4b1377224f75c934a9c814451f245afdc3c0763d7596199807e03f2a2b07e"
+        }
+      }
+    },
+    {
+      "id": "kunshan-chain",
+      "name": "昆山之链",
+      "pages": 4,
+      "images": 7,
+      "editable_text_fragments": 247,
+      "complete_copy": true,
+      "original_pixels": true,
+      "source_notes": true,
+      "native_text_outside_slide": 0,
+      "native_max_delta_px": {
+        "x": 0.0,
+        "y": 0.0,
+        "w": 35.712,
+        "h": 5.6
+      },
+      "files": {
+        "html": {
+          "path": "deliverables/frontend-d/kunshan-chain.html",
+          "size": 5260286,
+          "sha256": "479a03d696de0822d3fda068b10e00614b7276ad0c543f6cf7f70ca44f6c0329"
+        },
+        "pptx": {
+          "path": "deliverables/frontend-d/kunshan-chain.pptx",
+          "size": 6006177,
+          "sha256": "9bcef2e1654a065d3ec34a2ce89fa6156b10aff71ecdde10e31aa3ab454cfc9e"
+        }
+      }
+    }
+  ],
+  "rendering": "Microsoft PowerPoint 16.0; 30 slides exported; text bounds checked against captured HTML",
+  "table_representation": "Editable cell text and native shapes; not PowerPoint table objects",
+  "publication": "Local download artifacts; website deployment tracked separately",
+  "source_sha256": {
+    "assets/caojing/figure-1.webp": "6a33d83623b95b8f4cc97255eff673888e852b562ff306b32a44843d666197d3",
+    "assets/caojing/figure-2.webp": "efbe118a867b90bef7b97a797f9f31e333d408c96ae1b41f6363f6651c368c21",
+    "assets/caojing/figure-3.webp": "c3a5b9260d62dc42c483f06bf1b3461adc0add46f583042820692eeb23a72000",
+    "assets/caojing/figure-4.webp": "3571110afe67e7dd167fb054e5351c80c7986c9f67498c35c1f9ce91ef7c1771",
+    "assets/caojing/figure-5.webp": "b5e966fbb0f04b232c1a374d3ec3e547a359ac53d0147aeb0f6037ce16fda9c2",
+    "assets/htce/figure-1.webp": "db3e881a3e53ef87e7320a40ad550b490c47c1572b66ddbe5f1a7021e7876b7b",
+    "assets/htce/figure-2.webp": "3131f58a6229e529f00cf061f184b7a1993cf8d977eee000e4a12bdbef9fd8e0",
+    "assets/htce/figure-3.webp": "9010c2641cf6038986857aa8485d9bba6add5035e879e00d9330ac5ef696165c",
+    "assets/htce/figure-4.webp": "787c15364fcd8fa5d2d3e3f74c5d90f5b216920a0de729aac5d5301dc6ca7c17",
+    "assets/htce/figure-5.webp": "858f0c8356290053dd9a01c2dcb6d39425f3d4d891cbbac4c220056c5590eb48",
+    "assets/htce/figure-6.webp": "71fbb7df3ca758304e30a3fc2db62e71837b35ab3d812e6b2ab4cd2324bfe5f5",
+    "assets/htce/figure-7.webp": "1c8fd87511f5cbac2df49137b1db9e8a3f050970b29479ce9d72c36ff8566638",
+    "assets/jianghai/figure-1.webp": "29a945b785a2c206e44b8939af0bbf893ec15d1470f82b85186a8ea6284282d8",
+    "assets/jianghai/figure-2.webp": "1a5652b84a895bed7636d3805b573fcbe88366368b8a7598f3e6fe651a3842ec",
+    "assets/jianghai/figure-3.webp": "8d020efc0754a96c6eb7aa76d6dfc3ac5fa0e99c75f5ce238cf7a585a06d909c",
+    "assets/kendall/figure-1.webp": "0a1ef9cc368e5676f70609080fa59dec4884205196a33890dd0b303305db676d",
+    "assets/kendall/figure-2.webp": "96a0358b7f090f2473e813e69b8e0c7b4a6702351faf06eb3640b4feb10aa315",
+    "assets/kendall/figure-3.webp": "3b810067d026ece61e32440642729c0236ae93c1671acd97eea5462745572362",
+    "assets/kendall/figure-4.webp": "249e5b11a5700d8c56842b789694c0afbba866206a00a5a71983c7c303983554",
+    "assets/kendall/figure-5.webp": "0bafc67aa7da3c81a9895d1db503d98ce1f9f5eecadb3defc6eb82b81c43de82",
+    "assets/kendall/figure-6.webp": "1a0dd5b16a63ddf3a5e2b695dac690ba900a8729876b816dd2a563a9343b584c",
+    "assets/kendall/figure-7.webp": "511413cf6cf528b9ca228bd4854f0ef4500c9614c466e99222697ea54ca95393",
+    "assets/kunshan-chain/figure-1.png": "8473250e41f2f38393ae668f89af12505833c29a665789fa81d2683f85772d1f",
+    "assets/kunshan-chain/figure-2.jpeg": "aef884c249ecb14914688a8a8e61b82877d74d29937747f1691c2f4fba103854",
+    "assets/kunshan-chain/figure-3.jpeg": "f02295ee221e9a7c23712d3fb549bed9200e6dd15de5c65bdd49f86e53633111",
+    "assets/kunshan-chain/figure-4.jpg": "f36418df5bff97adc0f991bbc166ccbe83434bbfd203608f685cb75733b10b32",
+    "assets/kunshan-chain/figure-5.png": "efbf7c554cf283d74c35f3a60bb23b600776316c4e5a24171065ec69a17df833",
+    "assets/kunshan-chain/figure-6.png": "18a57dec783ceb9757b2518974bfb29c391b2da8bc589867e4683bd5dc165022",
+    "assets/kunshan-chain/figure-7.png": "adb96517123799f5758890a10a23e71390aa29fa48c0fcf391456d5ac7ad2e44",
+    "assets/one-north/figure-1.webp": "5291df9715fa13c254cb23be5dc3c1b6ad9950001ab70b70df4c90a54a9052ba",
+    "assets/one-north/figure-2.webp": "149190084fd7a9d17938c540e016d26b674de596769583c8ae1498225d0e24ab",
+    "assets/one-north/figure-3.webp": "35170c86f5e13e374da82135b6e196cff34fe05b77a7cabbac7edf523c23f405",
+    "assets/one-north/figure-4.webp": "2ad19b147492ae17a37c7b6248703c15a3a4a9897d76ade0a24fb4326f454c65",
+    "assets/one-north/figure-5.webp": "86e55481aad7845af21a81104afc9eb3415543ddf45a08a894cc8607d23c8e42",
+    "assets/one-north/figure-6.webp": "952a47e69488d05b46ffbb5cfb8a14f6a697857ea791511c506a34f3143ce814",
+    "assets/one-north/figure-7.webp": "89bb13fa946608135b73e34c8b512721a0f5b07b471d3d4de78b3d32564580d3",
+    "assets/taoxichuan/figure-1.webp": "2900866f9a28a1302eb498662550efa2428d5d206875aafc0aaf4f8b9138b72b",
+    "assets/taoxichuan/figure-2.webp": "b736b1efd20b94efcd006d715184b260bebcb510d31246f17951e16d6e5ba332",
+    "assets/taoxichuan/figure-3.webp": "7a81b939482da50fed04bed02ca648da94682194fb67977a37515d3480a00f57",
+    "assets/taoxichuan/figure-4.webp": "deeb1fb2116e226eb2595871942eba023814c679fd082af1017c35cd8304708e",
+    "assets/taoxichuan/figure-5.webp": "d17fb2581062735798a9cc97c7e4a665d3272a2ac835a4ec640cc9d64be2c07e",
+    "assets/taoxichuan/figure-6.webp": "4193386e0448a2074855dfee7adb59a6d3013887cc7969ebe96035c221fa88ca",
+    "assets/taoxichuan/figure-7.webp": "3fa1ea6622f71287d422107923ddc4cbe315ff27a3ce4c80874faf63f6a7764c",
+    "assets/xinfeng/figure-1.webp": "7dbc8cf19dff76eab4bcf7f6bc363eb36e76c95752be99344dc626ab5c4f4374",
+    "assets/xinfeng/figure-2.webp": "a31342bf4d30b56a13fb4804d94437f90a8980718ea55a8049116e4def352b84",
+    "assets/xinfeng/figure-3.webp": "71317f5f54e23b5d5282c8518e19c8a7e5b5d3a761a4a9c2ebbf7a1ad5ccde4b",
+    "research/case-copy-draft.json": "5e639753436b89a0e92625c337593e183deed453df3974b347f78c6444e69e88",
+    "research/frontend-d-final/generate.py": "506e4ea27f7313e2fafc9754c76dcf4b73b366d25659848a2106a43bfafe9dc8",
+    "research/frontend-d-final/manifest.json": "f143f73dd610ae313bfcbc109c415a38e308c44116ba6ee90ba21cbe91ac2079",
+    "research/frontend-d-final/pages/caojing.html": "c3ceec006156495f351846af5d2cca939cfa3284ed6565243b256876d47f3694",
+    "research/frontend-d-final/pages/htce.html": "0f10144f2f6254892e784b4f9157b33a83f125da6ad339a91a558d02c4cf1b66",
+    "research/frontend-d-final/pages/jianghai.html": "039584bb3a89b748ce7d385da1b5a05728071f0045030adcfa8bcdbb715fadbc",
+    "research/frontend-d-final/pages/kendall.html": "d1652ce387b5928d4ca6bf829c05e6a42acfa9226e9a33611f7fc54de8cd1f12",
+    "research/frontend-d-final/pages/kunshan-chain.html": "8f17239e0f0167d46917f3b23454a9ebdd14cb1824cc3ed702fabadfc418eed1",
+    "research/frontend-d-final/pages/one-north.html": "644d212c6b454427121d8e46b19611ec28a984ef66371cba1c6be18dd38997a0",
+    "research/frontend-d-final/pages/taoxichuan.html": "e98b75731321188f6c42887c7a0fe8f4cab5b5876636a3bcd287911e7f3e9b99",
+    "research/frontend-d-final/pages/xinfeng.html": "cfd773fe81e3b403aa57222842b0f46edc02b770609de5ad73e19c5215344fc8",
+    "research/frontend-d-final/styles.css": "d30fbd7f73f3220cbca30f861d3722a8ffabd087b7bd2a949f5f90f10c7efccc",
+    "research/ppt-conversion/build_artifact.mjs": "ba5ce265e67a3c4f070b6c6f9d13aee00ef2a8ad52062fb2cd86307e60013ee0",
+    "research/ppt-conversion/capture.js": "811d293cb42c785bb0861b6cdae280e4c03c7fbc2a004fafa39a42a506a9356b",
+    "research/selected-assets.json": "60ac9931af9efc2c72b5886de18c59d2c6ffcafb12673993d856b7bd5cb6e1a6",
+    "research/source-cases.json": "10e4e6db4bd1a50dc7afe5380ebeb2fe669a9452eb1f7627eb8712fdb2fab02c"
+  }
+}

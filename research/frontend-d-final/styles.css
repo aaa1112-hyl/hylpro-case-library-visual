@@ -1,0 +1,199 @@
+/* ==========================================================================
+   HYL 城乡案例库 · 方案 D 编辑式案例档案（正式下载版前端 frontend-d-final）
+   固定 1600×900 横版 · 左侧常驻深墨绿目录索引边栏 + 右侧纯白研究画布
+   原生可编辑 PPT 转换契约：零伪元素内容、零渐变、零阴影、零滤镜、零圆角、零溢出裁剪
+   ========================================================================== */
+
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  --font-cn: 'Microsoft YaHei', Arial, sans-serif;
+  --font-en: Arial, 'Microsoft YaHei', sans-serif;
+  --d-bg: #FFFFFF;
+  --d-rail: #1C2B26;
+  --d-rail-card: #263933;
+  --d-rail-line: #364F47;
+  --d-rail-active: #3B7A63;
+  --d-accent: #24634D;
+  --d-accent-soft: #E8F2EE;
+  --d-stone: #F3F1EC;
+  --d-ink: #17211E;
+  --d-ink-2: #485651;
+  --d-muted: #6C7974;
+  --d-line: #D4DDD8;
+}
+
+html, body {
+  font-family: var(--font-cn);
+  background-color: #191E1C;
+  color: var(--d-ink);
+  -webkit-font-smoothing: antialiased;
+}
+
+/* ---------- Preview Toolbar (hidden in ?capture=1) ---------- */
+.preview-toolbar {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  padding: 10px 24px;
+  background-color: #131B18;
+  border-bottom: 1px solid #2A3D36;
+  color: #E6EFEA;
+  font-size: 13px;
+}
+
+.preview-toolbar .tb-left,
+.preview-toolbar .tb-right {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.preview-toolbar .tb-badge {
+  padding: 3px 9px;
+  font-weight: 700;
+  background-color: #24634D;
+  color: #FFFFFF;
+}
+
+.preview-toolbar .tb-title {
+  font-weight: 700;
+  font-size: 14px;
+  color: #FFFFFF;
+}
+
+.preview-toolbar a {
+  color: #C7D9D1;
+  text-decoration: none;
+  padding: 4px 10px;
+  border: 1px solid #354E45;
+  font-size: 13px;
+}
+
+.preview-toolbar a.active {
+  background-color: #3B7A63;
+  border-color: #3B7A63;
+  color: #FFFFFF;
+  font-weight: 700;
+}
+
+.deck-stage {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 28px;
+  padding: 28px 24px 56px;
+}
+
+.slide-frame {
+  width: 1600px;
+  height: 900px;
+  flex: 0 0 auto;
+}
+
+/* ---------- Capture Mode (?capture=1) ---------- */
+html.capture-mode,
+html.capture-mode body {
+  background-color: #FFFFFF;
+  margin: 0;
+  padding: 0;
+  width: 1600px;
+  overflow-x: hidden;
+}
+
+html.capture-mode .preview-toolbar {
+  display: none !important;
+}
+
+html.capture-mode .deck-stage {
+  display: block;
+  padding: 0;
+  gap: 0;
+  margin: 0;
+}
+
+html.capture-mode .slide-frame {
+  width: 1600px;
+  height: 900px;
+  margin: 0;
+  padding: 0;
+  transform: none !important;
+}
+
+/* ---------- Exact 1600x900 Option D Slide ---------- */
+.slide {
+  position: relative;
+  width: 1600px;
+  height: 900px;
+  background-color: var(--d-bg);
+  color: var(--d-ink);
+  font-family: var(--font-cn);
+  display: flex;
+  flex-direction: row;
+  padding: 0;
+}
+
+/* ---------- PPT Shape Layer Primitives ---------- */
+.box {
+  position: relative;
+}
+
+.shape-bg {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+}
+
+.box > :not(.shape-bg) {
+  position: relative;
+  z-index: 1;
+}
+
+.d-bg-rail { background-color: var(--d-rail); }
+.d-bg-rail-card { background-color: var(--d-rail-card); border: 1px solid var(--d-rail-line); }
+.d-bg-rail-active { background-color: var(--d-rail-active); }
+.d-bg-stone { background-color: var(--d-stone); border: 1px solid var(--d-line); }
+.d-bg-accent { background-color: var(--d-accent); }
+.d-bg-accent-soft { background-color: var(--d-accent-soft); border: 1px solid #BDD6CC; }
+.d-bg-white-border { background-color: #FFFFFF; border: 1px solid var(--d-line); }
+
+.d-rule { width: 100%; height: 1px; background-color: var(--d-line); flex: 0 0 auto; }
+.d-rule-rail { width: 100%; height: 1px; background-color: var(--d-rail-line); flex: 0 0 auto; }
+.d-rule-accent { width: 100%; height: 3px; background-color: var(--d-accent); flex: 0 0 auto; }
+.d-vaccent { width: 4px; align-self: stretch; background-color: var(--d-accent); flex: 0 0 4px; }
+
+/* ---------- Typography ---------- */
+.d-rail-kicker { font-family: var(--font-en); font-size: 12px; font-weight: 700; letter-spacing: 0.12em; color: #8AC4AD; line-height: 1.2; }
+.d-rail-title { font-size: 24px; font-weight: 700; line-height: 1.25; color: #FFFFFF; }
+.d-rail-text { font-size: 13px; font-weight: 400; line-height: 1.35; color: #D3E0DB; }
+
+.d-display { font-size: 42px; font-weight: 700; line-height: 1.24; color: var(--d-ink); }
+.d-sub { font-size: 24px; font-weight: 700; line-height: 1.3; color: var(--d-accent); }
+.d-h2 { font-size: 25px; font-weight: 700; line-height: 1.25; color: var(--d-ink); }
+.d-body { font-size: 24px; font-weight: 400; line-height: 1.4; color: var(--d-ink); }
+.d-body-22 { font-size: 22px; font-weight: 400; line-height: 1.34; color: var(--d-ink); }
+.d-quote { font-size: 19px; font-weight: 700; line-height: 1.32; color: #FFFFFF; }
+.d-em { font-weight: 700; color: var(--d-accent); }
+
+/* ---------- Figures ---------- */
+.fig { display: flex; flex-direction: column; gap: 5px; }
+.fig-img { display: block; object-fit: cover; object-position: center; }
+.fig-img-contain { display: block; object-fit: contain; object-position: center; }
+.fig-row { display: flex; align-items: baseline; justify-content: space-between; gap: 8px; }
+.fig-cap { font-size: 13px; font-weight: 400; line-height: 1.3; color: var(--d-ink-2); }
+.fig-kind { font-size: 12px; font-weight: 700; line-height: 1.25; color: var(--d-accent); white-space: nowrap; flex: 0 0 auto; }
+.fig-cred { font-size: 11px; font-weight: 400; line-height: 1.25; color: var(--d-muted); }
+
+/* ---------- Table Grid Primitive ---------- */
+.ppt-table { display: grid; gap: 0; }
+.ppt-cell { position: relative; display: flex; align-items: center; }
