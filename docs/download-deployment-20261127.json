@@ -1,0 +1,296 @@
+{
+  "date": "2026-11-27",
+  "source_commit": "e7cad0c",
+  "release": {
+    "file_count": 73,
+    "html_count": 17,
+    "image_count": 46,
+    "total_bytes": 76459732,
+    "largest_file_bytes": 10566390,
+    "zip_bytes": 72515827,
+    "zip_sha256": "44ce2dd3f0f865f640030ff5fe424e5d316b8563d12c7ed229329298812c5660",
+    "csp_script_hash_count": 3,
+    "csp_style_hash_count": 12,
+    "case_copy_sha256": "5e639753436b89a0e92625c337593e183deed453df3974b347f78c6444e69e88",
+    "selected_assets_sha256": "60ac9931af9efc2c72b5886de18c59d2c6ffcafb12673993d856b7bd5cb6e1a6",
+    "checks": {
+      "local_links_checked": 265,
+      "external_reference_links_preserved": 167,
+      "data_image_links": 55,
+      "referenced_image_files": 46
+    }
+  },
+  "before": {
+    "accessHash": "906d11c5c6b03f7313c9124f1c674ac2a952dcf96ba8883f16502293100a40ab",
+    "domains": [
+      "visual-library.hylpro.com",
+      "hylpro-case-library-visual.pages.dev",
+      "*.hylpro-case-library-visual.pages.dev"
+    ],
+    "policyHash": "2041bb83e1c9ae2f37a0463febb0125da3898c1c6d3fa6d6e58716a597b5c4e4",
+    "policies": [
+      {
+        "decision": "allow",
+        "includeTypes": [
+          [
+            "email"
+          ],
+          [
+            "email"
+          ],
+          [
+            "email"
+          ],
+          [
+            "email"
+          ],
+          [
+            "email"
+          ],
+          [
+            "email"
+          ]
+        ],
+        "emailCount": 6,
+        "requires": 0,
+        "excludes": 0
+      }
+    ],
+    "oldProjectHash": "e8f052a95d8f39deb70ccb45bcce0dff96ef17d6e6d169fc3b0db5e62677c28b"
+  },
+  "after": {
+    "accessHash": "906d11c5c6b03f7313c9124f1c674ac2a952dcf96ba8883f16502293100a40ab",
+    "policyHash": "2041bb83e1c9ae2f37a0463febb0125da3898c1c6d3fa6d6e58716a597b5c4e4",
+    "oldProjectHash": "e8f052a95d8f39deb70ccb45bcce0dff96ef17d6e6d169fc3b0db5e62677c28b",
+    "domains": [
+      "visual-library.hylpro.com",
+      "hylpro-case-library-visual.pages.dev",
+      "*.hylpro-case-library-visual.pages.dev"
+    ],
+    "policies": [
+      {
+        "decision": "allow",
+        "emailCount": 6,
+        "requires": 0,
+        "excludes": 0
+      }
+    ],
+    "deployment": {
+      "id": "148b86de-205d-4622-bef0-5570da2b7ac7",
+      "url": "https://148b86de.hylpro-case-library-visual.pages.dev",
+      "created_on": "2026-11-27T13:09:18.39894Z",
+      "status": "success",
+      "environment": "production"
+    }
+  },
+  "authenticated_verification": {
+    "method": "Native Chrome on https://visual-library.hylpro.com: open download dialog, select all eight cases and both formats, download ZIP; inspect CRC, size and SHA-256 of every member",
+    "status": "passed",
+    "file_count": 16,
+    "archive_size": 65569613,
+    "archive_sha256": "445e5c5eb78a866721d5985661773e698700bbb79f72a2d7c3ddae38b0796f80",
+    "files": [
+      {
+        "path": "downloads/taoxichuan.html",
+        "size": 1693913,
+        "sha256": "267cf8ca29b08ee4bb711c5291b8cf0e21c5b940d1392435281991caec59383e",
+        "match": true
+      },
+      {
+        "path": "downloads/taoxichuan.pptx",
+        "size": 8503857,
+        "sha256": "038f0729c63c095aaae90ed0353096edd211ff772cd480368e0427e98da7575d",
+        "match": true
+      },
+      {
+        "path": "downloads/kendall.html",
+        "size": 1520048,
+        "sha256": "d39cb7ca14afa845ac6d9edc609cc2dd126236b592e227f202daca887ade1669",
+        "match": true
+      },
+      {
+        "path": "downloads/kendall.pptx",
+        "size": 7858945,
+        "sha256": "18116d5f0a39ef0910dc64c7b301231e51cf831cffd7a8e42ac89ab57592d0fb",
+        "match": true
+      },
+      {
+        "path": "downloads/htce.html",
+        "size": 2176148,
+        "sha256": "eb3d867ff112da74d348e737269b228d8fafbef5ae86c4ee4ebf20f6aed938a6",
+        "match": true
+      },
+      {
+        "path": "downloads/htce.pptx",
+        "size": 10566390,
+        "sha256": "62ca463d64ab1e7953b2c5a3d8af056cff1f396fbe543aafdb625f3ebf38d42c",
+        "match": true
+      },
+      {
+        "path": "downloads/one-north.html",
+        "size": 1431104,
+        "sha256": "da2a84e321dfdd975a19abb51c48fd63f33500303fee48046bcad55b8b9fc630",
+        "match": true
+      },
+      {
+        "path": "downloads/one-north.pptx",
+        "size": 7272318,
+        "sha256": "e4c0e856a29585012f68a699353353f5e8af03257b9883bb9c831a4784827fea",
+        "match": true
+      },
+      {
+        "path": "downloads/caojing.html",
+        "size": 830841,
+        "sha256": "03cc02def27306de700731e2dff17ef42c459585176e199f4c8e81fa12c959c2",
+        "match": true
+      },
+      {
+        "path": "downloads/caojing.pptx",
+        "size": 4302656,
+        "sha256": "3b9bb75fdef0c10d02a5fc6807e839f514f924886c3977e416ae5fda8c8ddc0b",
+        "match": true
+      },
+      {
+        "path": "downloads/xinfeng.html",
+        "size": 600029,
+        "sha256": "4670f0663b163832544716770ac46fa43153a6b76433fc35c3115319cf6631c3",
+        "match": true
+      },
+      {
+        "path": "downloads/xinfeng.pptx",
+        "size": 3171577,
+        "sha256": "fe74e4a06fb7c1e6970072288b9955ae8a8bdb2cb0494477748202df1c227caf",
+        "match": true
+      },
+      {
+        "path": "downloads/jianghai.html",
+        "size": 682716,
+        "sha256": "7ea98c04f0d64c4b6a7dada919b240c668cdc31d0f1591395a7c25926364cb48",
+        "match": true
+      },
+      {
+        "path": "downloads/jianghai.pptx",
+        "size": 3738775,
+        "sha256": "500972f4f67d5cc067e1593f56900c9f939451f607b52f9e85a8750aab678eb5",
+        "match": true
+      },
+      {
+        "path": "downloads/kunshan-chain.html",
+        "size": 5212263,
+        "sha256": "579684fe7d0813a77947f5cd38c32e01b6e5872aa58158e2448ae4c1c84c5bc1",
+        "match": true
+      },
+      {
+        "path": "downloads/kunshan-chain.pptx",
+        "size": 6006047,
+        "sha256": "234a094838e020cb867afbdbd0902cb18269c2259958a9473b1ac832bfa7e057",
+        "match": true
+      }
+    ],
+    "limits": "The earlier 72-file full-site batch timed out; only the 16 download payloads are claimed as fully hash-verified live. Homepage and download UI observed live."
+  },
+  "anonymous_access_checks": [
+    {
+      "host": "visual-library.hylpro.com",
+      "path": "/",
+      "status": 302,
+      "access_redirect": true
+    },
+    {
+      "host": "visual-library.hylpro.com",
+      "path": "/cases/htce.html",
+      "status": 302,
+      "access_redirect": true
+    },
+    {
+      "host": "visual-library.hylpro.com",
+      "path": "/downloads/htce.html",
+      "status": 302,
+      "access_redirect": true
+    },
+    {
+      "host": "visual-library.hylpro.com",
+      "path": "/downloads/htce.pptx",
+      "status": 302,
+      "access_redirect": true
+    },
+    {
+      "host": "hylpro-case-library-visual.pages.dev",
+      "path": "/",
+      "status": 302,
+      "access_redirect": true
+    },
+    {
+      "host": "hylpro-case-library-visual.pages.dev",
+      "path": "/cases/htce.html",
+      "status": 302,
+      "access_redirect": true
+    },
+    {
+      "host": "hylpro-case-library-visual.pages.dev",
+      "path": "/downloads/htce.html",
+      "status": 302,
+      "access_redirect": true
+    },
+    {
+      "host": "hylpro-case-library-visual.pages.dev",
+      "path": "/downloads/htce.pptx",
+      "status": 302,
+      "access_redirect": true
+    },
+    {
+      "host": "fa218bf5.hylpro-case-library-visual.pages.dev",
+      "path": "/",
+      "status": 302,
+      "access_redirect": true
+    },
+    {
+      "host": "fa218bf5.hylpro-case-library-visual.pages.dev",
+      "path": "/cases/htce.html",
+      "status": 302,
+      "access_redirect": true
+    },
+    {
+      "host": "fa218bf5.hylpro-case-library-visual.pages.dev",
+      "path": "/downloads/htce.html",
+      "status": 302,
+      "access_redirect": true
+    },
+    {
+      "host": "fa218bf5.hylpro-case-library-visual.pages.dev",
+      "path": "/downloads/htce.pptx",
+      "status": 302,
+      "access_redirect": true
+    }
+  ],
+  "privacy_unchanged": true,
+  "initial_deployment": {
+    "id": "148b86de-205d-4622-bef0-5570da2b7ac7",
+    "url": "https://148b86de.hylpro-case-library-visual.pages.dev",
+    "created_on": "2026-11-27T13:09:18.39894Z",
+    "status": "success",
+    "environment": "production"
+  },
+  "deployment": {
+    "id": "fa218bf5-ac27-4ec8-83ae-c3d4e2b3b476",
+    "url": "https://fa218bf5.hylpro-case-library-visual.pages.dev",
+    "status": "success",
+    "environment": "production",
+    "created_local": "2026-11-27 21:25 Asia/Shanghai",
+    "evidence": "Cloudflare deployment details UI; alias visual-library.hylpro.com; 72 assets plus _headers rules"
+  },
+  "production_fixes": [
+    "Accept exact same-origin HTML canonical URL without .html, while rejecting authentication and unrelated redirects",
+    "Cache-Control no-transform preserves payload bytes against injected analytics"
+  ],
+  "references": [
+    "https://developers.cloudflare.com/pages/configuration/serving-pages/",
+    "https://developers.cloudflare.com/web-analytics/faq/"
+  ],
+  "cleanup": {
+    "files": 21,
+    "bytes": 565945255,
+    "report": "docs/download-cleanup-20261127.json",
+    "includes_final_live_archive": true
+  }
+}

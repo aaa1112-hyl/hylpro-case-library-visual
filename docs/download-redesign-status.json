@@ -1,6 +1,6 @@
 {
   "date": "2026-11-27",
-  "status": "html_and_editable_ppt_deep_blue_integrated_locally_verified",
+  "status": "html_and_editable_ppt_deep_blue_deployed_live_download_verified",
   "requirements": {
     "maximum_pages_per_case": 5,
     "layout": "compact and rich",
@@ -31,7 +31,7 @@
     "offline_package": "research/ppt-conversion/package_d.py"
   },
   "integration": "All eight HTML/PPTX downloads use deep cobalt; 30 native PPT slides rendered; text geometry, editable objects, images and notes preserved.",
-  "publication": "Local release verified; source synchronization tracked in Git. Production website not deployed.",
+  "publication": "Production deployment fa218bf5-ac27-4ec8-83ae-c3d4e2b3b476 succeeded on 2026-11-27 21:25 Asia/Shanghai. All 16 live browser ZIP payloads match formal hashes; Access remains enforced. See docs/download-deployment-20261127.json.",
   "conversion": {
     "design": "option-d",
     "cases": 8,

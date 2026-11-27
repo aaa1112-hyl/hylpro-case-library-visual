@@ -1,0 +1,135 @@
+{
+  "date": "2026-11-27",
+  "count": 21,
+  "bytes": 565945255,
+  "formal_and_source_files_unchanged": true,
+  "preserved": "Formal downloads, current deliveries, old D editable masters used by build, source HTML and QA JSON",
+  "removed": [
+    {
+      "path": "C:\\Users\\HYL\\Documents\\Codex\\Projects\\019-城乡案例库\\hylpro-case-library-visual\\release\\deep-blue-both-browser.zip",
+      "bytes": 65569613,
+      "sha256": "445e5c5eb78a866721d5985661773e698700bbb79f72a2d7c3ddae38b0796f80",
+      "reason": "Browser test download or PPT conversion/calibration intermediate"
+    },
+    {
+      "path": "C:\\Users\\HYL\\Documents\\Codex\\Projects\\019-城乡案例库\\hylpro-case-library-visual\\release\\editorial-blue-browser-download.zip",
+      "bytes": 14148066,
+      "sha256": "013a26d6786934e968f0d020a1ffc37e72639630e37faa7c1b7067c80ebd6731",
+      "reason": "Browser test download or PPT conversion/calibration intermediate"
+    },
+    {
+      "path": "C:\\Users\\HYL\\Documents\\Codex\\Projects\\019-城乡案例库\\hylpro-case-library-visual\\release\\editorial-browser-download.zip",
+      "bytes": 14137450,
+      "sha256": "f1d288511903903ad6e50fef59e5b472bfb2ea98ebc5b8d596dcbea91c5ed348",
+      "reason": "Browser test download or PPT conversion/calibration intermediate"
+    },
+    {
+      "path": "C:\\Users\\HYL\\Documents\\Codex\\Projects\\019-城乡案例库\\hylpro-case-library-visual\\release\\frontend-d-qa\\browser-all-cases.zip",
+      "bytes": 65908280,
+      "sha256": "faa8a2b0d6357043e1b6f87204f0bd0c6fb7f8fb717eec194d5e6aea4c9df016",
+      "reason": "Browser test download or PPT conversion/calibration intermediate"
+    },
+    {
+      "path": "C:\\Users\\HYL\\Documents\\Codex\\Projects\\019-城乡案例库\\hylpro-case-library-visual\\release\\ppt-qa\\calibration.pptx",
+      "bytes": 34656,
+      "sha256": "acef764279e8bd98b16a118fd329bad62cf0ad3691d8776de018fd7abf747d7e",
+      "reason": "Browser test download or PPT conversion/calibration intermediate"
+    },
+    {
+      "path": "C:\\Users\\HYL\\.codex\\tools\\playwright-mcp\\artifacts\\sessions\\14cb12f24ae55eb81c3d283af22e7a68\\陶溪川.html",
+      "bytes": 1696151,
+      "sha256": "60506b0cd2d512d85926db32c26cd87cf45da5f0289681568091002a6ac5267e",
+      "reason": "Browser test download or PPT conversion/calibration intermediate"
+    },
+    {
+      "path": "C:\\Users\\HYL\\.codex\\tools\\playwright-mcp\\artifacts\\sessions\\14cb12f24ae55eb81c3d283af22e7a68\\埃因霍温高科技园区.pptx",
+      "bytes": 10698282,
+      "sha256": "a0a2bf8d0f1f5b408e0461f8cfa51324fa92b32e146881cd5470be7a0886db2a",
+      "reason": "Browser test download or PPT conversion/calibration intermediate"
+    },
+    {
+      "path": "C:\\Users\\HYL\\.codex\\tools\\playwright-mcp\\artifacts\\sessions\\14cb12f24ae55eb81c3d283af22e7a68\\案例资料-8案.zip",
+      "bytes": 65562439,
+      "sha256": "80804c31f3a0486cb3fefd4d9044dfb9119900f5e370b1d3226e842b733d2441",
+      "reason": "Browser test download or PPT conversion/calibration intermediate"
+    },
+    {
+      "path": "C:\\Users\\HYL\\.codex\\tools\\playwright-mcp\\artifacts\\sessions\\5f111223b4ab5d5e02d0a46a242f7822\\案例资料-8案.zip",
+      "bytes": 65908280,
+      "sha256": "faa8a2b0d6357043e1b6f87204f0bd0c6fb7f8fb717eec194d5e6aea4c9df016",
+      "reason": "Browser test download or PPT conversion/calibration intermediate"
+    },
+    {
+      "path": "C:\\Users\\HYL\\.codex\\tools\\playwright-mcp\\artifacts\\sessions\\6d23782dd3d78190cc551567e41e8fdb\\案例资料-8案.zip",
+      "bytes": 65569613,
+      "sha256": "445e5c5eb78a866721d5985661773e698700bbb79f72a2d7c3ddae38b0796f80",
+      "reason": "Browser test download or PPT conversion/calibration intermediate"
+    },
+    {
+      "path": "C:\\Users\\HYL\\Documents\\Codex\\Projects\\019-城乡案例库\\hylpro-case-library-visual\\release\\frontend-d-draft\\taoxichuan.pptx",
+      "bytes": 8505589,
+      "sha256": "cd8f90aefc75b346bcbeaab854ecc6f30603e6a294f18d348274b5f8b09ce22f",
+      "reason": "Browser test download or PPT conversion/calibration intermediate"
+    },
+    {
+      "path": "C:\\Users\\HYL\\Documents\\Codex\\Projects\\019-城乡案例库\\hylpro-case-library-visual\\release\\frontend-d-draft\\kendall.pptx",
+      "bytes": 7859753,
+      "sha256": "de69feaff8543afd59c61c14335acc605974b15a1f00bafed47ebaa56f38962b",
+      "reason": "Browser test download or PPT conversion/calibration intermediate"
+    },
+    {
+      "path": "C:\\Users\\HYL\\Documents\\Codex\\Projects\\019-城乡案例库\\hylpro-case-library-visual\\release\\frontend-d-draft\\htce.pptx",
+      "bytes": 10566713,
+      "sha256": "423ad7dd1211cf1d53d90cbb91d61935bbecf49a211430dd976b70dab2e3577a",
+      "reason": "Browser test download or PPT conversion/calibration intermediate"
+    },
+    {
+      "path": "C:\\Users\\HYL\\Documents\\Codex\\Projects\\019-城乡案例库\\hylpro-case-library-visual\\release\\frontend-d-draft\\one-north.pptx",
+      "bytes": 7273450,
+      "sha256": "afb9fbe10d90908ef62fd26f1205db539a335c8083a9a7c5200a18f492ebac97",
+      "reason": "Browser test download or PPT conversion/calibration intermediate"
+    },
+    {
+      "path": "C:\\Users\\HYL\\Documents\\Codex\\Projects\\019-城乡案例库\\hylpro-case-library-visual\\release\\frontend-d-draft\\caojing.pptx",
+      "bytes": 4302703,
+      "sha256": "2aa28b8da9478c7ee69c040fa5436e7ef0eccfcf3acee0154c8d9488e016deb5",
+      "reason": "Browser test download or PPT conversion/calibration intermediate"
+    },
+    {
+      "path": "C:\\Users\\HYL\\Documents\\Codex\\Projects\\019-城乡案例库\\hylpro-case-library-visual\\release\\frontend-d-draft\\xinfeng.pptx",
+      "bytes": 3171901,
+      "sha256": "623d0f61ec2f8933e357f46bfc57f90739cfb8b275794759631af0d3f2c1ba14",
+      "reason": "Browser test download or PPT conversion/calibration intermediate"
+    },
+    {
+      "path": "C:\\Users\\HYL\\Documents\\Codex\\Projects\\019-城乡案例库\\hylpro-case-library-visual\\release\\frontend-d-draft\\jianghai.pptx",
+      "bytes": 3738847,
+      "sha256": "99c4b1377224f75c934a9c814451f245afdc3c0763d7596199807e03f2a2b07e",
+      "reason": "Browser test download or PPT conversion/calibration intermediate"
+    },
+    {
+      "path": "C:\\Users\\HYL\\Documents\\Codex\\Projects\\019-城乡案例库\\hylpro-case-library-visual\\release\\frontend-d-draft\\kunshan-chain.pptx",
+      "bytes": 6006177,
+      "sha256": "9bcef2e1654a065d3ec34a2ce89fa6156b10aff71ecdde10e31aa3ab454cfc9e",
+      "reason": "Browser test download or PPT conversion/calibration intermediate"
+    },
+    {
+      "path": "C:\\Users\\HYL\\AppData\\Local\\Temp\\playwright-artifacts-tRv3CX\\54b06d26-3a47-4fbe-9468-fb6c4a0fda42",
+      "bytes": 65569613,
+      "sha256": "445e5c5eb78a866721d5985661773e698700bbb79f72a2d7c3ddae38b0796f80",
+      "reason": "Verified duplicate browser temporary download, including final live ZIP test"
+    },
+    {
+      "path": "C:\\Users\\HYL\\AppData\\Local\\Temp\\playwright-artifacts-tRv3CX\\5726bcb0-813e-4425-8cb2-14ddbc831bcc",
+      "bytes": 65569613,
+      "sha256": "445e5c5eb78a866721d5985661773e698700bbb79f72a2d7c3ddae38b0796f80",
+      "reason": "Verified duplicate browser temporary download, including final live ZIP test"
+    },
+    {
+      "path": "C:\\Users\\HYL\\AppData\\Local\\Temp\\playwright-artifacts-tRv3CX\\580396a8-1190-4add-8d37-1a7a46f7240c",
+      "bytes": 14148066,
+      "sha256": "013a26d6786934e968f0d020a1ffc37e72639630e37faa7c1b7067c80ebd6731",
+      "reason": "Verified duplicate browser temporary download, including final live ZIP test"
+    }
+  ]
+}

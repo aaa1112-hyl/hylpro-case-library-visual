@@ -25,4 +25,4 @@
 3. `python research/ppt-conversion/recolor_deep_blue.py --verify-render`
 4. `python scripts/build.py`，`python research/check_downloads.py`，`python scripts/build_release.py`。
 
-配色脚本保留原稿，输出独立目录；正式下载构建会检查来源、配色脚本及主题文件摘要，拒绝未经复核的变更。本轮未部署生产站。
+配色脚本保留原稿，输出独立目录；正式下载构建会检查来源、配色脚本及主题文件摘要，拒绝未经复核的变更。2026-11-27 已随下载功能部署生产站，最新发布和线上验收状态见 [发布状态](deployment-status.md)。
