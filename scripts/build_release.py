@@ -186,7 +186,7 @@ def main():
     ])
     headers = "\n".join([
         "/*",
-        "  Cache-Control: private, no-store, max-age=0",
+        "  Cache-Control: private, no-store, max-age=0, no-transform",
         "  X-Robots-Tag: noindex, nofollow, noarchive, nosnippet",
         "  X-Content-Type-Options: nosniff",
         "  Referrer-Policy: same-origin",

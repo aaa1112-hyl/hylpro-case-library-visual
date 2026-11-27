@@ -1,0 +1,17 @@
+const assert = require('node:assert/strict');
+const fs = require('node:fs');
+const vm = require('node:vm');
+const source = fs.readFileSync(__dirname + '/templates/download.js', 'utf8');
+const helper = source.match(/function isDownloadResponse\(response, requestedURL\) \{[\s\S]*?\n  \}/)[0];
+const allowed = vm.runInNewContext(`(${helper})`, { URL });
+const request = new URL('https://visual-library.hylpro.com/downloads/htce.html');
+assert(allowed({ok:true,url:request.href}, request));
+assert(allowed({ok:true,url:request.href.replace('.html','')}, request));
+assert(!allowed({ok:true,url:'https://red-butterfly-5aa8.cloudflareaccess.com/login'}, request));
+assert(!allowed({ok:true,url:'https://visual-library.hylpro.com/login'}, request));
+assert(!allowed({ok:true,url:'https://visual-library.hylpro.com/downloads/taoxichuan'}, request));
+assert(!allowed({ok:false,url:request.href}, request));
+const ppt = new URL('https://visual-library.hylpro.com/downloads/htce.pptx');
+assert(allowed({ok:true,url:ppt.href}, ppt));
+assert(!allowed({ok:true,url:ppt.href.replace('.pptx','')}, ppt));
+console.log('8 download redirect cases passed');

@@ -379,6 +379,13 @@ dialog{width:min(96vw,1600px);max-height:96dvh;padding:0;border:0;border-radius:
   const start = document.getElementById('download-start');
   const status = document.getElementById('download-status');
   let controller = null;
+  // Pages redirects .html to the same resource without its extension.
+  function isDownloadResponse(response, requestedURL) {
+    const finalURL = new URL(response.url);
+    return response.ok && finalURL.origin === requestedURL.origin &&
+      (finalURL.pathname === requestedURL.pathname ||
+       (requestedURL.pathname.endsWith('.html') && finalURL.pathname === requestedURL.pathname.slice(0, -5)));
+  }
   const selectedFiles = () => cases.filter(c => c.checked).flatMap(c => formats.filter(f => f.checked).map(f => ({
     path: dialog.dataset.prefix + c.dataset[f.value + 'Path'],
     size: Number(c.dataset[f.value + 'Size']), hash: c.dataset[f.value + 'Sha256'],
@@ -442,7 +449,7 @@ dialog{width:min(96vw,1600px);max-height:96dvh;padding:0;border:0;border-radius:
       for (const [index, file] of files.entries()) {
         status.textContent = `正在准备 ${index + 1} / ${files.length}：${file.name}`;
         const response = await fetch(file.path, {signal: active.signal, credentials: 'same-origin', cache: 'no-store'});
-        if (!response.ok || response.redirected) throw new Error('文件读取失败，请刷新页面确认登录后重试。');
+        if (!isDownloadResponse(response, new URL(file.path, location.href))) throw new Error('文件读取失败，请刷新页面确认登录后重试。');
         file.bytes = new Uint8Array(await response.arrayBuffer());
         if (file.bytes.length !== file.size) throw new Error('文件版本已更新或登录已过期，请刷新页面后重试。');
         if (crypto.subtle) {
