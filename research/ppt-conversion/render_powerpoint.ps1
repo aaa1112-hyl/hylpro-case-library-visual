@@ -1,8 +1,8 @@
-param([string]$DeckDirectory = 'deliverables/frontend-d')
+param([string]$DeckDirectory = 'deliverables/frontend-d', [string]$RenderDirectory = 'release/frontend-d-qa/powerpoint-final')
 $ErrorActionPreference = 'Stop'
 $projectRoot = (Resolve-Path (Join-Path $PSScriptRoot '../..')).Path
 $manifestD = Get-Content -LiteralPath (Join-Path $projectRoot 'research/frontend-d-final/manifest.json') -Raw -Encoding utf8 | ConvertFrom-Json
-$renderRoot = Join-Path $projectRoot 'release/frontend-d-qa/powerpoint-final'
+$renderRoot = Join-Path $projectRoot $RenderDirectory
 New-Item -ItemType Directory -Path $renderRoot -Force | Out-Null
 $reportD = @()
 $powerpointD = New-Object -ComObject PowerPoint.Application

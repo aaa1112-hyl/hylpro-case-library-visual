@@ -1,6 +1,6 @@
 {
   "date": "2026-11-27",
-  "status": "editorial_deep_cobalt_integrated_locally_verified",
+  "status": "html_and_editable_ppt_deep_blue_integrated_locally_verified",
   "requirements": {
     "maximum_pages_per_case": 5,
     "layout": "compact and rich",
@@ -30,7 +30,7 @@
     "native_rendering": "PowerPoint 16.0 successfully exported all 30 final slides; full-size visual review complete",
     "offline_package": "research/ppt-conversion/package_d.py"
   },
-  "integration": "Eight deep-cobalt editorial HTML downloads and local release integrated; existing option-D PPT hashes unchanged.",
+  "integration": "All eight HTML/PPTX downloads use deep cobalt; 30 native PPT slides rendered; text geometry, editable objects, images and notes preserved.",
   "publication": "Local release verified; source synchronization tracked in Git. Production website not deployed.",
   "conversion": {
     "design": "option-d",
@@ -51,8 +51,8 @@
     "confirmed_by": "用户：采用方案四",
     "reference": "research/html-options-bolt-20261127/opt4-editorial/",
     "target": "research/html-editorial-blue-final/",
-    "scope": "全部八案自包含离线HTML；章节化纵向阅读；保留正文、选图、表格及来源标记；现有PPT本轮不转换",
-    "current_acceptance": "用户确认蓝色加深；全八案已独立验收并接入本地正式HTML下载。",
+    "scope": "全八案HTML与可编辑PPT统一加深蓝配色；PPT保留现有16:9分页",
+    "current_acceptance": "用户确认的加深蓝主题已同步至HTML及PPT，完成本地下载集成和PowerPoint渲染验收",
     "color_theme": "deep-cobalt #1644C4 / #0F35A3"
   },
   "current_handoff": {
@@ -80,7 +80,7 @@
     "calibration": "12 native editable text fragments and 2 shapes; exact text round-trip passed",
     "native_rendering": "PowerPoint COM E_ACCESSDENIED; UI opened taoxichuan but product unlicensed; WPS app approval timed out; full native rendering comparison incomplete"
   },
-  "latest_user_feedback": "采用蓝色，但是蓝色要再重一些",
+  "latest_user_feedback": "把PPT也同步改成这个加深蓝色的风格",
   "editorial_html": {
     "cases": 8,
     "chapters": 30,
@@ -88,5 +88,13 @@
     "entry": "deliverables/html-editorial/index.html",
     "archive": "deliverables/case-downloads-editorial-html.zip",
     "qa": "docs/download-editorial-blue-qa.json"
+  },
+  "ppt_deep_blue": {
+    "cases": 8,
+    "pages": 30,
+    "entry": "deliverables/deep-blue/index.html",
+    "archive": "deliverables/case-downloads-deep-blue.zip",
+    "qa": "deliverables/ppt-deep-blue/qa-report.json",
+    "browser_zip_payloads_verified": 16
   }
 }

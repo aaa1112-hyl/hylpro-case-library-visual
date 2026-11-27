@@ -113,9 +113,10 @@ def main():
                     assert normalize(image[key]) in ppt_text or normalize(image[key]) in body_text or normalize(image[key]) in note_text, f'{slug}: missing PPT {key}'
         assert pictures >= len(expected_images)
         ppt_design = manifest.get('pptx_design', manifest.get('design'))
-        assert len(prs.slides) <= 5 if ppt_design == 'option-d' else True
+        uses_native_shapes = ppt_design in ('option-d', 'option-d-deep-cobalt')
+        assert len(prs.slides) <= 5 if uses_native_shapes else True
         editable_cells = sum(len(row) for section in copy.get('sections', []) for block in section['blocks'] if block['type'] == 'table' for row in block['rows'])
-        reports.append({'id': slug, 'slides': len(prs.slides), 'embedded_html_images': len(page.images), 'editable_table_cells': editable_cells, 'table_representation': 'text and shapes' if ppt_design == 'option-d' else 'native table', 'complete_copy_and_credits': True})
+        reports.append({'id': slug, 'slides': len(prs.slides), 'embedded_html_images': len(page.images), 'editable_table_cells': editable_cells, 'table_representation': 'text and shapes' if uses_native_shapes else 'native table', 'complete_copy_and_credits': True})
     print(json.dumps({'status': 'passed', 'cases': reports}, ensure_ascii=False, indent=2))
 
 

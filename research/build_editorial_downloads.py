@@ -1,4 +1,4 @@
-"""Package the selected editorial HTML; retain the validated option-D PPTX."""
+"""Package the selected editorial HTML and matching editable deep-blue PPTX."""
 import hashlib
 import html
 import json
@@ -38,9 +38,9 @@ def site_compatible(content):
 
 
 def main():
-    ppt_report = json.loads((ROOT / 'deliverables/frontend-d/qa-report.json').read_text(encoding='utf-8'))
-    assert ppt_report['status'] == 'structural_and_native_render_checks_passed'
-    for rel, expected in ppt_report['source_sha256'].items():
+    ppt_report = json.loads((ROOT / 'deliverables/ppt-deep-blue/qa-report.json').read_text(encoding='utf-8'))
+    assert ppt_report['status'] == 'color_only_and_native_render_checks_passed'
+    for rel, expected in {**ppt_report['source_sha256'], **ppt_report['style_source_sha256']}.items():
         if digest(ROOT / rel) != expected:
             raise ValueError(f'Existing PPT source changed; revalidate before packaging: {rel}')
     ppts = {c['id']: c for c in ppt_report['cases']}
@@ -49,10 +49,10 @@ def main():
     cases = builder['load_all_cases']()
     selected = json.loads((ROOT / 'research/selected-assets.json').read_text(encoding='utf-8'))['selection']
     manifest = {'version': 3, 'design': 'opt4-editorial', 'html_design': 'opt4-editorial',
-                'pptx_design': 'option-d', 'theme': theme['id'], 'cases': []}
+                'pptx_design': 'option-d-deep-cobalt', 'theme': theme['id'], 'cases': []}
     report = {'status': 'packaged', 'html_design': 'opt4-editorial', 'theme': theme['id'],
               'primary_accent': theme['tokens']['--accent'],
-              'pptx_design': 'option-d', 'cases': []}
+              'pptx_design': 'option-d-deep-cobalt', 'cases': []}
     prepared = []
     # Validate all inputs before replacing any formal download.
     for slug in builder['CASE_ORDER']:
@@ -90,7 +90,7 @@ def main():
             'chapters': chapters, 'files': files})
         report['cases'].append({'id': slug, 'chapters': chapters, 'images': len(case['figs_ordered']),
             'candidate_sha256': digest(SOURCE / 'cases' / f'{slug}.html'),
-            'html_sha256': digest(target), 'pptx_unchanged_sha256': digest(ppt_target)})
+            'html_sha256': digest(target), 'pptx_sha256': digest(ppt_target)})
     (downloads / 'manifest.json').write_text(json.dumps(manifest, ensure_ascii=False, indent=2)+'\n', encoding='utf-8')
     rows = ''.join(f'<li><a href="cases/{c["id"]}.html">{html.escape(c["name"])}</a><span>{c["chapters"]} 节</span><a href="cases/{c["id"]}.html" download>下载 HTML</a></li>' for c in manifest['cases'])
     index = '<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>城乡案例库 · 数字特刊</title><style>body{max-width:960px;margin:64px auto;padding:0 24px;background:#F5F7FA;color:#111827;font:17px/1.8 Microsoft YaHei,sans-serif}h1{font-size:36px}ul{padding:0}li{display:flex;flex-wrap:wrap;gap:20px;padding:22px 0;border-bottom:1px solid #DCE3EE}li>a:first-child{flex:1;min-width:210px}a{color:#1644C4}span{color:#526071}</style></head><body><p>城市设计小组 · 案例库</p><h1>沉浸式数字特刊</h1><p>八个案例，完整图文与来源。点击案例阅读，或下载单文件离线打开。</p><ul>'+rows+'</ul></body></html>'
@@ -102,8 +102,30 @@ def main():
             info.compress_type = zipfile.ZIP_DEFLATED
             z.writestr(info, path.read_bytes())
     report['archive_sha256'] = digest(archive)
+    combined = ROOT / 'deliverables/deep-blue'
+    combined.mkdir(exist_ok=True)
+    both_rows = []
+    combined_files = []
+    for c in manifest['cases']:
+        for fmt in ('html', 'pptx'):
+            p = combined / f'{c["id"]}.{fmt}'
+            shutil.copyfile(ROOT / c['files'][fmt]['path'], p)
+            combined_files.append(p)
+        both_rows.append(f'<li><span>{html.escape(c["name"])}</span><a href="{c["id"]}.html">阅读 HTML</a><a href="{c["id"]}.pptx" download>下载 PPT</a></li>')
+    combined_index = index.replace(rows, ''.join(both_rows)).replace('点击案例阅读，或下载单文件离线打开。', 'HTML 与可编辑 PPT 采用统一加深蓝配色，PPT 保留演示分页。')
+    combined_index = combined_index.replace('</body>', '<h2>PPT 实际渲染总览</h2><a href="powerpoint-overview.jpg">查看全部 30 页</a></body>')
+    (combined / 'index.html').write_text(combined_index, encoding='utf-8')
+    shutil.copyfile(ROOT / 'deliverables/ppt-deep-blue/powerpoint-overview.jpg', combined / 'powerpoint-overview.jpg')
+    combined_files += [combined / 'index.html', combined / 'powerpoint-overview.jpg']
+    bundle = ROOT / 'deliverables/case-downloads-deep-blue.zip'
+    with zipfile.ZipFile(bundle, 'w', zipfile.ZIP_DEFLATED) as z:
+        for p in combined_files:
+            info = zipfile.ZipInfo(p.name, date_time=(2026, 11, 27, 0, 0, 0))
+            info.compress_type = zipfile.ZIP_DEFLATED
+            z.writestr(info, p.read_bytes())
+    report['combined_archive_sha256'] = digest(bundle)
     (ROOT / 'docs/download-editorial-package-qa.json').write_text(json.dumps(report, ensure_ascii=False, indent=2)+'\n', encoding='utf-8')
-    print(f'Packaged {len(prepared)} editorial HTML files; retained validated option-D PPTX.')
+    print(f'Packaged {len(prepared)} editorial HTML and matching deep-blue PPTX files.')
 
 
 if __name__ == '__main__':

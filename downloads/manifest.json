@@ -2,7 +2,7 @@
   "version": 3,
   "design": "opt4-editorial",
   "html_design": "opt4-editorial",
-  "pptx_design": "option-d",
+  "pptx_design": "option-d-deep-cobalt",
   "theme": "deep-cobalt",
   "cases": [
     {
@@ -20,8 +20,8 @@
         },
         "pptx": {
           "path": "downloads/taoxichuan.pptx",
-          "size": 8505589,
-          "sha256": "cd8f90aefc75b346bcbeaab854ecc6f30603e6a294f18d348274b5f8b09ce22f"
+          "size": 8503857,
+          "sha256": "038f0729c63c095aaae90ed0353096edd211ff772cd480368e0427e98da7575d"
         }
       }
     },
@@ -40,8 +40,8 @@
         },
         "pptx": {
           "path": "downloads/kendall.pptx",
-          "size": 7859753,
-          "sha256": "de69feaff8543afd59c61c14335acc605974b15a1f00bafed47ebaa56f38962b"
+          "size": 7858945,
+          "sha256": "18116d5f0a39ef0910dc64c7b301231e51cf831cffd7a8e42ac89ab57592d0fb"
         }
       }
     },
@@ -60,8 +60,8 @@
         },
         "pptx": {
           "path": "downloads/htce.pptx",
-          "size": 10566713,
-          "sha256": "423ad7dd1211cf1d53d90cbb91d61935bbecf49a211430dd976b70dab2e3577a"
+          "size": 10566390,
+          "sha256": "62ca463d64ab1e7953b2c5a3d8af056cff1f396fbe543aafdb625f3ebf38d42c"
         }
       }
     },
@@ -80,8 +80,8 @@
         },
         "pptx": {
           "path": "downloads/one-north.pptx",
-          "size": 7273450,
-          "sha256": "afb9fbe10d90908ef62fd26f1205db539a335c8083a9a7c5200a18f492ebac97"
+          "size": 7272318,
+          "sha256": "e4c0e856a29585012f68a699353353f5e8af03257b9883bb9c831a4784827fea"
         }
       }
     },
@@ -100,8 +100,8 @@
         },
         "pptx": {
           "path": "downloads/caojing.pptx",
-          "size": 4302703,
-          "sha256": "2aa28b8da9478c7ee69c040fa5436e7ef0eccfcf3acee0154c8d9488e016deb5"
+          "size": 4302656,
+          "sha256": "3b9bb75fdef0c10d02a5fc6807e839f514f924886c3977e416ae5fda8c8ddc0b"
         }
       }
     },
@@ -120,8 +120,8 @@
         },
         "pptx": {
           "path": "downloads/xinfeng.pptx",
-          "size": 3171901,
-          "sha256": "623d0f61ec2f8933e357f46bfc57f90739cfb8b275794759631af0d3f2c1ba14"
+          "size": 3171577,
+          "sha256": "fe74e4a06fb7c1e6970072288b9955ae8a8bdb2cb0494477748202df1c227caf"
         }
       }
     },
@@ -140,8 +140,8 @@
         },
         "pptx": {
           "path": "downloads/jianghai.pptx",
-          "size": 3738847,
-          "sha256": "99c4b1377224f75c934a9c814451f245afdc3c0763d7596199807e03f2a2b07e"
+          "size": 3738775,
+          "sha256": "500972f4f67d5cc067e1593f56900c9f939451f607b52f9e85a8750aab678eb5"
         }
       }
     },
@@ -160,8 +160,8 @@
         },
         "pptx": {
           "path": "downloads/kunshan-chain.pptx",
-          "size": 6006177,
-          "sha256": "9bcef2e1654a065d3ec34a2ce89fa6156b10aff71ecdde10e31aa3ab454cfc9e"
+          "size": 6006047,
+          "sha256": "234a094838e020cb867afbdbd0902cb18269c2259958a9473b1ac832bfa7e057"
         }
       }
     }

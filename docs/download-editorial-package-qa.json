@@ -3,7 +3,7 @@
   "html_design": "opt4-editorial",
   "theme": "deep-cobalt",
   "primary_accent": "#1644C4",
-  "pptx_design": "option-d",
+  "pptx_design": "option-d-deep-cobalt",
   "cases": [
     {
       "id": "taoxichuan",
@@ -11,7 +11,7 @@
       "images": 7,
       "candidate_sha256": "b315653a8730bec3220880f474714fae22bfe9150d4410380a1d6049539723fe",
       "html_sha256": "267cf8ca29b08ee4bb711c5291b8cf0e21c5b940d1392435281991caec59383e",
-      "pptx_unchanged_sha256": "cd8f90aefc75b346bcbeaab854ecc6f30603e6a294f18d348274b5f8b09ce22f"
+      "pptx_sha256": "038f0729c63c095aaae90ed0353096edd211ff772cd480368e0427e98da7575d"
     },
     {
       "id": "kendall",
@@ -19,7 +19,7 @@
       "images": 7,
       "candidate_sha256": "acd9bb067b14946e7601afd83222c41a6b5d27246df200430f771af496919bcf",
       "html_sha256": "d39cb7ca14afa845ac6d9edc609cc2dd126236b592e227f202daca887ade1669",
-      "pptx_unchanged_sha256": "de69feaff8543afd59c61c14335acc605974b15a1f00bafed47ebaa56f38962b"
+      "pptx_sha256": "18116d5f0a39ef0910dc64c7b301231e51cf831cffd7a8e42ac89ab57592d0fb"
     },
     {
       "id": "htce",
@@ -27,7 +27,7 @@
       "images": 7,
       "candidate_sha256": "b6e40e5a1e1bd1d3b00c2bba4b0d633a2814342853920e733a8e99cc7a705ee3",
       "html_sha256": "eb3d867ff112da74d348e737269b228d8fafbef5ae86c4ee4ebf20f6aed938a6",
-      "pptx_unchanged_sha256": "423ad7dd1211cf1d53d90cbb91d61935bbecf49a211430dd976b70dab2e3577a"
+      "pptx_sha256": "62ca463d64ab1e7953b2c5a3d8af056cff1f396fbe543aafdb625f3ebf38d42c"
     },
     {
       "id": "one-north",
@@ -35,7 +35,7 @@
       "images": 7,
       "candidate_sha256": "1caaf60c8319e286054faf58f470dccb798c977a976fde255e08757f8e4ddeec",
       "html_sha256": "da2a84e321dfdd975a19abb51c48fd63f33500303fee48046bcad55b8b9fc630",
-      "pptx_unchanged_sha256": "afb9fbe10d90908ef62fd26f1205db539a335c8083a9a7c5200a18f492ebac97"
+      "pptx_sha256": "e4c0e856a29585012f68a699353353f5e8af03257b9883bb9c831a4784827fea"
     },
     {
       "id": "caojing",
@@ -43,7 +43,7 @@
       "images": 5,
       "candidate_sha256": "19ec218068214a691a28d67023d3b6c192cceab2930a0270fa8d727a4b60597b",
       "html_sha256": "03cc02def27306de700731e2dff17ef42c459585176e199f4c8e81fa12c959c2",
-      "pptx_unchanged_sha256": "2aa28b8da9478c7ee69c040fa5436e7ef0eccfcf3acee0154c8d9488e016deb5"
+      "pptx_sha256": "3b9bb75fdef0c10d02a5fc6807e839f514f924886c3977e416ae5fda8c8ddc0b"
     },
     {
       "id": "xinfeng",
@@ -51,7 +51,7 @@
       "images": 3,
       "candidate_sha256": "9280ea3c866ea3cfef1335f54e5bcdbbb568aa8325d6fc8511f7558e40cb0084",
       "html_sha256": "4670f0663b163832544716770ac46fa43153a6b76433fc35c3115319cf6631c3",
-      "pptx_unchanged_sha256": "623d0f61ec2f8933e357f46bfc57f90739cfb8b275794759631af0d3f2c1ba14"
+      "pptx_sha256": "fe74e4a06fb7c1e6970072288b9955ae8a8bdb2cb0494477748202df1c227caf"
     },
     {
       "id": "jianghai",
@@ -59,7 +59,7 @@
       "images": 3,
       "candidate_sha256": "5ad35c97af51391f2954391eb572d327bc70191bc8c53f1aa24f51f626d2017f",
       "html_sha256": "7ea98c04f0d64c4b6a7dada919b240c668cdc31d0f1591395a7c25926364cb48",
-      "pptx_unchanged_sha256": "99c4b1377224f75c934a9c814451f245afdc3c0763d7596199807e03f2a2b07e"
+      "pptx_sha256": "500972f4f67d5cc067e1593f56900c9f939451f607b52f9e85a8750aab678eb5"
     },
     {
       "id": "kunshan-chain",
@@ -67,8 +67,9 @@
       "images": 7,
       "candidate_sha256": "88ce9b4200e164a25c9a51697f1109173addc658878f1c0aa638b2c9a1701f53",
       "html_sha256": "579684fe7d0813a77947f5cd38c32e01b6e5872aa58158e2448ae4c1c84c5bc1",
-      "pptx_unchanged_sha256": "9bcef2e1654a065d3ec34a2ce89fa6156b10aff71ecdde10e31aa3ab454cfc9e"
+      "pptx_sha256": "234a094838e020cb867afbdbd0902cb18269c2259958a9473b1ac832bfa7e057"
     }
   ],
-  "archive_sha256": "787a1fccc2ad9fc355addd2581fd6ad2d7c9f8cb84ceee457f760169de1c187b"
+  "archive_sha256": "787a1fccc2ad9fc355addd2581fd6ad2d7c9f8cb84ceee457f760169de1c187b",
+  "combined_archive_sha256": "a6f148f3d11eb660ee69dc70044e968c0ae0f0ab708496228e6417fdcbe7d40f"
 }

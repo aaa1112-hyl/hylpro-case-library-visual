@@ -1,0 +1,21 @@
+{
+  "status": "passed",
+  "cases": 8,
+  "pages": 30,
+  "editable_text_fragments": 1853,
+  "images": 46,
+  "max_native_text_bounds_delta_px": 0,
+  "browser_zip_payload_hashes_matched": 16,
+  "offline_zip_payload_hashes_matched": 16,
+  "pptx_hashes": {
+    "taoxichuan": "038f0729c63c095aaae90ed0353096edd211ff772cd480368e0427e98da7575d",
+    "kendall": "18116d5f0a39ef0910dc64c7b301231e51cf831cffd7a8e42ac89ab57592d0fb",
+    "htce": "62ca463d64ab1e7953b2c5a3d8af056cff1f396fbe543aafdb625f3ebf38d42c",
+    "one-north": "e4c0e856a29585012f68a699353353f5e8af03257b9883bb9c831a4784827fea",
+    "caojing": "3b9bb75fdef0c10d02a5fc6807e839f514f924886c3977e416ae5fda8c8ddc0b",
+    "xinfeng": "fe74e4a06fb7c1e6970072288b9955ae8a8bdb2cb0494477748202df1c227caf",
+    "jianghai": "500972f4f67d5cc067e1593f56900c9f939451f607b52f9e85a8750aab678eb5",
+    "kunshan-chain": "234a094838e020cb867afbdbd0902cb18269c2259958a9473b1ac832bfa7e057"
+  },
+  "publication": "Not deployed"
+}
