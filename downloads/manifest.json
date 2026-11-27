@@ -1,6 +1,8 @@
 {
-  "version": 2,
-  "design": "option-d",
+  "version": 3,
+  "design": "opt4-editorial",
+  "html_design": "opt4-editorial",
+  "pptx_design": "option-d",
   "cases": [
     {
       "id": "taoxichuan",
@@ -8,11 +10,12 @@
       "location": "中国 · 江西景德镇",
       "cover": "assets/taoxichuan/figure-3.webp",
       "slides": 4,
+      "chapters": 4,
       "files": {
         "html": {
           "path": "downloads/taoxichuan.html",
-          "size": 1737928,
-          "sha256": "6504b67c88fcd5001c17fa023b89066b5a5169ea02812e2b46dd6ffdf1edc272"
+          "size": 1692512,
+          "sha256": "90c74692f5ebc6a1fcff3ddbf49e053012be0f1086e088f459b42eeab6bc101d"
         },
         "pptx": {
           "path": "downloads/taoxichuan.pptx",
@@ -27,11 +30,12 @@
       "location": "美国 · 马萨诸塞州剑桥",
       "cover": "assets/kendall/figure-1.webp",
       "slides": 4,
+      "chapters": 4,
       "files": {
         "html": {
           "path": "downloads/kendall.html",
-          "size": 1563795,
-          "sha256": "4032c939b214eff12ed3db34a52710cfbd535bd2e76ffdfeb8ee3228b595af82"
+          "size": 1518561,
+          "sha256": "bacd29377d4ff3362ed27ab925b3e58bcbd4c174bca4f771a93e24cba3729b4a"
         },
         "pptx": {
           "path": "downloads/kendall.pptx",
@@ -46,11 +50,12 @@
       "location": "荷兰 · 埃因霍温",
       "cover": "assets/htce/figure-1.webp",
       "slides": 5,
+      "chapters": 5,
       "files": {
         "html": {
           "path": "downloads/htce.html",
-          "size": 2246689,
-          "sha256": "aa22de674aa634bf005aac3f0a69344b21590ccf7f21a50d57f6b5fb7fb8de4c"
+          "size": 2174953,
+          "sha256": "0b532d15d0ae714c701c74a4be691b0616a9a51b2d89d1e4bc5ddedfef8ac07d"
         },
         "pptx": {
           "path": "downloads/htce.pptx",
@@ -65,11 +70,12 @@
       "location": "新加坡 · 波那维斯达",
       "cover": "assets/one-north/figure-3.webp",
       "slides": 4,
+      "chapters": 4,
       "files": {
         "html": {
           "path": "downloads/one-north.html",
-          "size": 1474816,
-          "sha256": "0d2e774cd18c8e7f2d83c13fbf1adc9cf18b60e534d8fe24b3676de0d0adf5df"
+          "size": 1429663,
+          "sha256": "4a5fe179f859237e8c547bdbb6ae346ac7153fe6c5f76396d8b864c4631f7b26"
         },
         "pptx": {
           "path": "downloads/one-north.pptx",
@@ -84,11 +90,12 @@
       "location": "中国 · 上海金山",
       "cover": "assets/caojing/figure-1.webp",
       "slides": 3,
+      "chapters": 3,
       "files": {
         "html": {
           "path": "downloads/caojing.html",
-          "size": 856748,
-          "sha256": "65ab1a9a4937e41d14669fe35c1b99a79d5b05b5dc57505755766dddaf78e802"
+          "size": 829540,
+          "sha256": "d1d7d51ff98a74bc43066db330524fb50c02d5aa7754edce1cd04ee039703e5d"
         },
         "pptx": {
           "path": "downloads/caojing.pptx",
@@ -103,11 +110,12 @@
       "location": "中国 · 上海浦东",
       "cover": "assets/xinfeng/figure-3.webp",
       "slides": 3,
+      "chapters": 3,
       "files": {
         "html": {
           "path": "downloads/xinfeng.html",
-          "size": 629973,
-          "sha256": "55f90181def65806e190de4afc6e215a929ead234cb069a51ea87498a36e8593"
+          "size": 598846,
+          "sha256": "d9083712bb9405a1751cac9b2a3275e6bdcbf67e8c9b5455034c3d6a019cbdc3"
         },
         "pptx": {
           "path": "downloads/xinfeng.pptx",
@@ -122,11 +130,12 @@
       "location": "中国 · 上海奉贤",
       "cover": "assets/jianghai/figure-1.webp",
       "slides": 3,
+      "chapters": 3,
       "files": {
         "html": {
           "path": "downloads/jianghai.html",
-          "size": 710926,
-          "sha256": "49930adf59570987318240d687c52ac345902c553f6a15e2f9b5b43c214198e4"
+          "size": 681529,
+          "sha256": "a033c27890183d8d8faab473580fbbee26b2a66fa7f5b983ab3431493bc49a29"
         },
         "pptx": {
           "path": "downloads/jianghai.pptx",
@@ -141,11 +150,12 @@
       "location": "中国 · 江苏昆山",
       "cover": "assets/kunshan-chain/figure-1.png",
       "slides": 4,
+      "chapters": 4,
       "files": {
         "html": {
           "path": "downloads/kunshan-chain.html",
-          "size": 5260286,
-          "sha256": "479a03d696de0822d3fda068b10e00614b7276ad0c543f6cf7f70ca44f6c0329"
+          "size": 5210842,
+          "sha256": "ed64b5c110f929633a4eff4140d43644336b2ba668c4f7e57f9118875cd53dba"
         },
         "pptx": {
           "path": "downloads/kunshan-chain.pptx",

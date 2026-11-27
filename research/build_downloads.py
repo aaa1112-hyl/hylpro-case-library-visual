@@ -255,9 +255,8 @@ def build_deck(case, copy, images, path):
 
 
 def main():
-    # The selected design is now option D. Its validated files and source hashes
-    # are maintained by the browser-to-editable-PPT conversion workflow.
-    runpy.run_path(str(ROOT / 'research/build_d_downloads.py'), run_name='__main__')
+    # Editorial HTML is the selected download design; existing PPT stays option D.
+    runpy.run_path(str(ROOT / 'research/build_editorial_downloads.py'), run_name='__main__')
     return
 
 def build_legacy_downloads():

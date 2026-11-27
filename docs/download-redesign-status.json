@@ -1,13 +1,14 @@
 {
-  "date": "2026-11-26",
-  "status": "option_d_eight_cases_converted_native_rendered_downloads_integrated",
+  "date": "2026-11-27",
+  "status": "editorial_html_integrated_locally_verified",
   "requirements": {
     "maximum_pages_per_case": 5,
     "layout": "compact and rich",
     "shared_html_ppt_design": true,
     "text_editable": true,
     "whole_page_raster_ppt_forbidden": true,
-    "fidelity": "Preserve identical content, images and fonts; match layout as closely as possible, verify actual rendering"
+    "fidelity": "Preserve identical content, images and fonts; match layout as closely as possible, verify actual rendering",
+    "current_html_override": "用户选定方案四纵向长卷，HTML不强制固定屏高；历史PPT要求保留记录，本轮不宣称HTML与PPT同版式。"
   },
   "handoff": {
     "tool": "Agent HUD start_session",
@@ -29,8 +30,8 @@
     "native_rendering": "PowerPoint 16.0 successfully exported all 30 final slides; full-size visual review complete",
     "offline_package": "research/ppt-conversion/package_d.py"
   },
-  "integration": "Local downloads/ and site build now use validated option-D HTML/PPTX; stale source hashes stop builds.",
-  "publication": "Local release and download payload verified; see Git history for source synchronization. Website deployment not performed.",
+  "integration": "Eight editorial HTML downloads and local release integrated; existing option-D PPT hashes unchanged.",
+  "publication": "Local release verified; source synchronization tracked in Git. Production website not deployed.",
   "conversion": {
     "design": "option-d",
     "cases": 8,
@@ -45,21 +46,22 @@
     "native_rendering": "All 30 slides exported by PowerPoint 16.0; individually reviewed; text blocks checked for off-slide bounds and inter-block overlap"
   },
   "selected_design": {
-    "option": "D",
-    "name": "编辑式案例档案",
-    "confirmed_by": "用户：选方案D",
-    "reference": "research/frontend-options-20261126/option-d/",
-    "target": "research/frontend-d-final/",
-    "scope": "全部八案；每案最多5页；保留既定正文、选图、来源和可编辑PPT要求"
+    "option": "opt4-editorial",
+    "name": "沉浸式数字特刊长卷",
+    "confirmed_by": "用户：采用方案四",
+    "reference": "research/html-options-bolt-20261127/opt4-editorial/",
+    "target": "research/html-editorial-final/",
+    "scope": "全部八案自包含离线HTML；章节化纵向阅读；保留正文、选图、表格及来源标记；现有PPT本轮不转换",
+    "current_acceptance": "方案四已扩展八案，Codex独立验收并接入本地正式HTML下载；PPT保留D"
   },
   "current_handoff": {
     "client": "antigravity",
     "hud_session_id": "antigravity:7bad98aa-5215-4174-9704-ad2230f64aca",
-    "delivered": true,
     "require_reply": true,
-    "expected_result": "research/frontend-d-final/OUT.md",
-    "state": "received",
-    "received_result": "research/frontend-d-final/OUT.md"
+    "expected_result": "research/html-editorial-final/OUT.md",
+    "state": "received_and_integrated",
+    "scope": "方案四全部八案HTML；Antigravity只写新独立目录，Codex验收后集成正式HTML下载",
+    "received_result": "research/html-editorial-final/OUT.md"
   },
   "previous_conversion": {
     "cases": 8,
@@ -75,5 +77,14 @@
     "converter": "research/ppt-conversion/build_editable.py",
     "calibration": "12 native editable text fragments and 2 shapes; exact text round-trip passed",
     "native_rendering": "PowerPoint COM E_ACCESSDENIED; UI opened taoxichuan but product unlicensed; WPS app approval timed out; full native rendering comparison incomplete"
+  },
+  "latest_user_feedback": "采用方案四",
+  "editorial_html": {
+    "cases": 8,
+    "chapters": 30,
+    "images": 46,
+    "entry": "deliverables/html-editorial/index.html",
+    "archive": "deliverables/case-downloads-editorial-html.zip",
+    "qa": "docs/download-editorial-browser-qa.json"
   }
 }

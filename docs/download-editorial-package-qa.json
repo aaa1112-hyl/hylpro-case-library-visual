@@ -1,0 +1,72 @@
+{
+  "status": "packaged",
+  "html_design": "opt4-editorial",
+  "pptx_design": "option-d",
+  "cases": [
+    {
+      "id": "taoxichuan",
+      "chapters": 4,
+      "images": 7,
+      "candidate_sha256": "6dcd3bcaa2276cc987303071a70170d81f2bf2846e7e04802600fbb7e9f8dc24",
+      "html_sha256": "90c74692f5ebc6a1fcff3ddbf49e053012be0f1086e088f459b42eeab6bc101d",
+      "pptx_unchanged_sha256": "cd8f90aefc75b346bcbeaab854ecc6f30603e6a294f18d348274b5f8b09ce22f"
+    },
+    {
+      "id": "kendall",
+      "chapters": 4,
+      "images": 7,
+      "candidate_sha256": "68b5fb13e1d8111a4ccf3423a28ac0adfeca896cab27297048305d082c90b78e",
+      "html_sha256": "bacd29377d4ff3362ed27ab925b3e58bcbd4c174bca4f771a93e24cba3729b4a",
+      "pptx_unchanged_sha256": "de69feaff8543afd59c61c14335acc605974b15a1f00bafed47ebaa56f38962b"
+    },
+    {
+      "id": "htce",
+      "chapters": 5,
+      "images": 7,
+      "candidate_sha256": "c42d49cd4b24075376e6b5c9b22cfc8fac6310bf4c851f1c7426c89a104c0144",
+      "html_sha256": "0b532d15d0ae714c701c74a4be691b0616a9a51b2d89d1e4bc5ddedfef8ac07d",
+      "pptx_unchanged_sha256": "423ad7dd1211cf1d53d90cbb91d61935bbecf49a211430dd976b70dab2e3577a"
+    },
+    {
+      "id": "one-north",
+      "chapters": 4,
+      "images": 7,
+      "candidate_sha256": "5474b09913170a3bd62b88de38b1f2ff63e5b446282de47c40409b225d99bea9",
+      "html_sha256": "4a5fe179f859237e8c547bdbb6ae346ac7153fe6c5f76396d8b864c4631f7b26",
+      "pptx_unchanged_sha256": "afb9fbe10d90908ef62fd26f1205db539a335c8083a9a7c5200a18f492ebac97"
+    },
+    {
+      "id": "caojing",
+      "chapters": 3,
+      "images": 5,
+      "candidate_sha256": "d91330b73a9df16695c61d407d81d8cb7fe288c7c5f1ac59cb538b6e7997c455",
+      "html_sha256": "d1d7d51ff98a74bc43066db330524fb50c02d5aa7754edce1cd04ee039703e5d",
+      "pptx_unchanged_sha256": "2aa28b8da9478c7ee69c040fa5436e7ef0eccfcf3acee0154c8d9488e016deb5"
+    },
+    {
+      "id": "xinfeng",
+      "chapters": 3,
+      "images": 3,
+      "candidate_sha256": "fff55fed7619c69c37ab0bdd4fb35e9c04c96261f43cbbeec31b3f18d0ca57ef",
+      "html_sha256": "d9083712bb9405a1751cac9b2a3275e6bdcbf67e8c9b5455034c3d6a019cbdc3",
+      "pptx_unchanged_sha256": "623d0f61ec2f8933e357f46bfc57f90739cfb8b275794759631af0d3f2c1ba14"
+    },
+    {
+      "id": "jianghai",
+      "chapters": 3,
+      "images": 3,
+      "candidate_sha256": "c3cc54fb78279c8a8f5abd6909b8ef91513cc0b3711e4fc3c4df68477a6ad7cc",
+      "html_sha256": "a033c27890183d8d8faab473580fbbee26b2a66fa7f5b983ab3431493bc49a29",
+      "pptx_unchanged_sha256": "99c4b1377224f75c934a9c814451f245afdc3c0763d7596199807e03f2a2b07e"
+    },
+    {
+      "id": "kunshan-chain",
+      "chapters": 4,
+      "images": 7,
+      "candidate_sha256": "a1b30c94c07c9f65d9fcf57205adab09357888b8fb701ad5eba38be335faf624",
+      "html_sha256": "ed64b5c110f929633a4eff4140d43644336b2ba668c4f7e57f9118875cd53dba",
+      "pptx_unchanged_sha256": "9bcef2e1654a065d3ec34a2ce89fa6156b10aff71ecdde10e31aa3ab454cfc9e"
+    }
+  ],
+  "archive_sha256": "7ce12f1d1ecc6a6bf15c692960decb56692266fc22158530eaaecf7ff5c508f8"
+}

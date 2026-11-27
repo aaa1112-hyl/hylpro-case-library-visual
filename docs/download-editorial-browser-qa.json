@@ -1,0 +1,46 @@
+{
+  "date": "2026-11-27",
+  "status": "passed",
+  "cases": 8,
+  "images": 46,
+  "viewports": [
+    [
+      1440,
+      900
+    ],
+    [
+      768,
+      1024
+    ],
+    [
+      390,
+      844
+    ]
+  ],
+  "file_protocol_checks": 24,
+  "horizontal_overflow": 0,
+  "broken_images": 0,
+  "nonembedded_images": 0,
+  "external_runtime_dependencies": 0,
+  "htce_interactions_under_release_csp": {
+    "directory": true,
+    "sources": true,
+    "image_lightbox": true,
+    "next_chapter": true
+  },
+  "browser_download": "8-case HTML ZIP from local release site with actual production CSP headers",
+  "browser_zip_payloads_matching_manifest": 8,
+  "offline_bundle_payloads_matching_manifest": 8,
+  "pptx": "Existing option-D hashes retained; no PPT conversion performed",
+  "publication": "Local only; production deployment not performed",
+  "verified_html_sha256": {
+    "taoxichuan": "90c74692f5ebc6a1fcff3ddbf49e053012be0f1086e088f459b42eeab6bc101d",
+    "kendall": "bacd29377d4ff3362ed27ab925b3e58bcbd4c174bca4f771a93e24cba3729b4a",
+    "htce": "0b532d15d0ae714c701c74a4be691b0616a9a51b2d89d1e4bc5ddedfef8ac07d",
+    "one-north": "4a5fe179f859237e8c547bdbb6ae346ac7153fe6c5f76396d8b864c4631f7b26",
+    "caojing": "d1d7d51ff98a74bc43066db330524fb50c02d5aa7754edce1cd04ee039703e5d",
+    "xinfeng": "d9083712bb9405a1751cac9b2a3275e6bdcbf67e8c9b5455034c3d6a019cbdc3",
+    "jianghai": "a033c27890183d8d8faab473580fbbee26b2a66fa7f5b983ab3431493bc49a29",
+    "kunshan-chain": "ed64b5c110f929633a4eff4140d43644336b2ba668c4f7e57f9118875cd53dba"
+  }
+}
