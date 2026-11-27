@@ -2,13 +2,15 @@
 
 用户于 2026-11-27 选定方案四。八案共 30 个纵向章节、46 张原图，自包含单文件 HTML；PPT 保留已验证的方案 D，与新 HTML 版式不同。
 
+同日用户选定 T2 蓝色并要求加深，现正式 HTML 已改为深钴蓝 `#1644C4`、重点蓝字 `#0F35A3`，保留冷白底与原照片色彩。八案桌面/手机 file 协议实测通过；蓝色版核验记录见 `docs/download-editorial-blue-qa.json`。此前绿色版保留在 Git 历史及独立研究目录。
+
 ## 入口与构建
 
 - 交付入口：`deliverables/html-editorial/index.html`
 - 离线合集：`deliverables/case-downloads-editorial-html.zip`
 - 正式下载：`downloads/*.html`；首页和案例页下载窗口沿用原入口。
-- 制作入口：`research/html-editorial-final/build.py`。
-- 重新生成：`python research/html-editorial-final/build.py`，再运行 `python scripts/build.py` 与 `python scripts/build_release.py`。
+- 制作入口：`research/html-editorial-blue-final/build.py`；配色入口为同目录 `tokens.json`。
+- 重新生成：`python research/html-editorial-blue-final/build.py`，再运行 `python scripts/build.py` 与 `python scripts/build_release.py`。
 - `research/build_editorial_downloads.py` 核对候选与生成源码一致，保留原 PPT 来源及摘要检查，将 HTML 静态行内样式转为样式表规则，兼容网站原有严格 CSP。
 
 ## 本轮验收

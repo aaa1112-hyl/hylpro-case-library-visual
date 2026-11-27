@@ -1,6 +1,6 @@
 {
   "date": "2026-11-27",
-  "status": "editorial_html_integrated_locally_verified",
+  "status": "editorial_deep_cobalt_integrated_locally_verified",
   "requirements": {
     "maximum_pages_per_case": 5,
     "layout": "compact and rich",
@@ -30,7 +30,7 @@
     "native_rendering": "PowerPoint 16.0 successfully exported all 30 final slides; full-size visual review complete",
     "offline_package": "research/ppt-conversion/package_d.py"
   },
-  "integration": "Eight editorial HTML downloads and local release integrated; existing option-D PPT hashes unchanged.",
+  "integration": "Eight deep-cobalt editorial HTML downloads and local release integrated; existing option-D PPT hashes unchanged.",
   "publication": "Local release verified; source synchronization tracked in Git. Production website not deployed.",
   "conversion": {
     "design": "option-d",
@@ -50,18 +50,20 @@
     "name": "沉浸式数字特刊长卷",
     "confirmed_by": "用户：采用方案四",
     "reference": "research/html-options-bolt-20261127/opt4-editorial/",
-    "target": "research/html-editorial-final/",
+    "target": "research/html-editorial-blue-final/",
     "scope": "全部八案自包含离线HTML；章节化纵向阅读；保留正文、选图、表格及来源标记；现有PPT本轮不转换",
-    "current_acceptance": "方案四已扩展八案，Codex独立验收并接入本地正式HTML下载；PPT保留D"
+    "current_acceptance": "用户确认蓝色加深；全八案已独立验收并接入本地正式HTML下载。",
+    "color_theme": "deep-cobalt #1644C4 / #0F35A3"
   },
   "current_handoff": {
     "client": "antigravity",
     "hud_session_id": "antigravity:7bad98aa-5215-4174-9704-ad2230f64aca",
+    "delivered": true,
     "require_reply": true,
-    "expected_result": "research/html-editorial-final/OUT.md",
+    "expected_result": "research/html-editorial-blue-final/OUT.md",
     "state": "received_and_integrated",
-    "scope": "方案四全部八案HTML；Antigravity只写新独立目录，Codex验收后集成正式HTML下载",
-    "received_result": "research/html-editorial-final/OUT.md"
+    "scope": "全八案T2加深蓝色HTML，保留方案四版式及完整内容来源；Codex验收后集成正式下载",
+    "received_result": "research/html-editorial-blue-final/OUT.md"
   },
   "previous_conversion": {
     "cases": 8,
@@ -78,13 +80,13 @@
     "calibration": "12 native editable text fragments and 2 shapes; exact text round-trip passed",
     "native_rendering": "PowerPoint COM E_ACCESSDENIED; UI opened taoxichuan but product unlicensed; WPS app approval timed out; full native rendering comparison incomplete"
   },
-  "latest_user_feedback": "采用方案四",
+  "latest_user_feedback": "采用蓝色，但是蓝色要再重一些",
   "editorial_html": {
     "cases": 8,
     "chapters": 30,
     "images": 46,
     "entry": "deliverables/html-editorial/index.html",
     "archive": "deliverables/case-downloads-editorial-html.zip",
-    "qa": "docs/download-editorial-browser-qa.json"
+    "qa": "docs/download-editorial-blue-qa.json"
   }
 }

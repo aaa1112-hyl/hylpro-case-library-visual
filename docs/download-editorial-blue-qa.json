@@ -1,0 +1,181 @@
+{
+  "date": "2026-11-27",
+  "theme": "deep-cobalt",
+  "accent": "#1644C4",
+  "accent_text": "#0F35A3",
+  "status": "passed",
+  "offline_browser_checks": [
+    {
+      "slug": "taoxichuan",
+      "width": 1440,
+      "overflow": false,
+      "images": 7,
+      "broken": 0,
+      "nonembedded": 0,
+      "external": 0,
+      "accent": "#1644C4"
+    },
+    {
+      "slug": "kendall",
+      "width": 1440,
+      "overflow": false,
+      "images": 7,
+      "broken": 0,
+      "nonembedded": 0,
+      "external": 0,
+      "accent": "#1644C4"
+    },
+    {
+      "slug": "htce",
+      "width": 1440,
+      "overflow": false,
+      "images": 7,
+      "broken": 0,
+      "nonembedded": 0,
+      "external": 0,
+      "accent": "#1644C4"
+    },
+    {
+      "slug": "one-north",
+      "width": 1440,
+      "overflow": false,
+      "images": 7,
+      "broken": 0,
+      "nonembedded": 0,
+      "external": 0,
+      "accent": "#1644C4"
+    },
+    {
+      "slug": "caojing",
+      "width": 1440,
+      "overflow": false,
+      "images": 5,
+      "broken": 0,
+      "nonembedded": 0,
+      "external": 0,
+      "accent": "#1644C4"
+    },
+    {
+      "slug": "xinfeng",
+      "width": 1440,
+      "overflow": false,
+      "images": 3,
+      "broken": 0,
+      "nonembedded": 0,
+      "external": 0,
+      "accent": "#1644C4"
+    },
+    {
+      "slug": "jianghai",
+      "width": 1440,
+      "overflow": false,
+      "images": 3,
+      "broken": 0,
+      "nonembedded": 0,
+      "external": 0,
+      "accent": "#1644C4"
+    },
+    {
+      "slug": "kunshan-chain",
+      "width": 1440,
+      "overflow": false,
+      "images": 7,
+      "broken": 0,
+      "nonembedded": 0,
+      "external": 0,
+      "accent": "#1644C4"
+    },
+    {
+      "slug": "taoxichuan",
+      "width": 390,
+      "overflow": false,
+      "images": 7,
+      "broken": 0,
+      "nonembedded": 0,
+      "external": 0,
+      "accent": "#1644C4"
+    },
+    {
+      "slug": "kendall",
+      "width": 390,
+      "overflow": false,
+      "images": 7,
+      "broken": 0,
+      "nonembedded": 0,
+      "external": 0,
+      "accent": "#1644C4"
+    },
+    {
+      "slug": "htce",
+      "width": 390,
+      "overflow": false,
+      "images": 7,
+      "broken": 0,
+      "nonembedded": 0,
+      "external": 0,
+      "accent": "#1644C4"
+    },
+    {
+      "slug": "one-north",
+      "width": 390,
+      "overflow": false,
+      "images": 7,
+      "broken": 0,
+      "nonembedded": 0,
+      "external": 0,
+      "accent": "#1644C4"
+    },
+    {
+      "slug": "caojing",
+      "width": 390,
+      "overflow": false,
+      "images": 5,
+      "broken": 0,
+      "nonembedded": 0,
+      "external": 0,
+      "accent": "#1644C4"
+    },
+    {
+      "slug": "xinfeng",
+      "width": 390,
+      "overflow": false,
+      "images": 3,
+      "broken": 0,
+      "nonembedded": 0,
+      "external": 0,
+      "accent": "#1644C4"
+    },
+    {
+      "slug": "jianghai",
+      "width": 390,
+      "overflow": false,
+      "images": 3,
+      "broken": 0,
+      "nonembedded": 0,
+      "external": 0,
+      "accent": "#1644C4"
+    },
+    {
+      "slug": "kunshan-chain",
+      "width": 390,
+      "overflow": false,
+      "images": 7,
+      "broken": 0,
+      "nonembedded": 0,
+      "external": 0,
+      "accent": "#1644C4"
+    }
+  ],
+  "http_release_csp_interactions": {
+    "rail": true,
+    "sources": true,
+    "chapter": 2,
+    "lightbox": true,
+    "download": "案例资料_8案.zip",
+    "failure": null
+  },
+  "browser_zip_matching_html_files": 8,
+  "offline_bundle_matching_html_files": 8,
+  "pptx": "Existing option-D files unchanged",
+  "publication": "Local release only; production not deployed"
+}
