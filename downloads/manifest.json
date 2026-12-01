@@ -89,19 +89,19 @@
       "id": "caojing",
       "name": "漕泾数字游民国际村",
       "location": "中国 · 上海金山",
-      "cover": "assets/caojing/figure-1.webp",
-      "slides": 3,
-      "chapters": 3,
+      "cover": "assets/caojing/opc-20261201-01.jpeg",
+      "slides": 4,
+      "chapters": 4,
       "files": {
         "html": {
           "path": "downloads/caojing.html",
-          "size": 830841,
-          "sha256": "03cc02def27306de700731e2dff17ef42c459585176e199f4c8e81fa12c959c2"
+          "size": 7326002,
+          "sha256": "531df65e536f919489e4c2e72d9ffc1e47661ba242670b9704599efb1d19a02d"
         },
         "pptx": {
           "path": "downloads/caojing.pptx",
-          "size": 4302656,
-          "sha256": "3b9bb75fdef0c10d02a5fc6807e839f514f924886c3977e416ae5fda8c8ddc0b"
+          "size": 5508713,
+          "sha256": "3f9f10927a220152e4f8823f95dbfeaac9746b13c4f8c00da2a0cbadfb18629a"
         }
       }
     },
@@ -109,19 +109,19 @@
       "id": "xinfeng",
       "name": "张江新丰村",
       "location": "中国 · 上海浦东",
-      "cover": "assets/xinfeng/figure-3.webp",
-      "slides": 3,
-      "chapters": 3,
+      "cover": "assets/xinfeng/opc-20261201-11.jpeg",
+      "slides": 4,
+      "chapters": 4,
       "files": {
         "html": {
           "path": "downloads/xinfeng.html",
-          "size": 600029,
-          "sha256": "4670f0663b163832544716770ac46fa43153a6b76433fc35c3115319cf6631c3"
+          "size": 1942758,
+          "sha256": "49801c52730afa71dbdce60d0475d19492921fc05742878696b3878595f4366d"
         },
         "pptx": {
           "path": "downloads/xinfeng.pptx",
-          "size": 3171577,
-          "sha256": "fe74e4a06fb7c1e6970072288b9955ae8a8bdb2cb0494477748202df1c227caf"
+          "size": 1473985,
+          "sha256": "ea4d5314368e7c3bb2a8ee0d51d4c0a8873c55204e555b2a412a255f68fa1363"
         }
       }
     },

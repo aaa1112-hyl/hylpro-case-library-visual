@@ -2475,8 +2475,8 @@
       "存量空间",
       "社群运营"
     ],
-    "title": "从封闭厂房，到水岸共创生活。",
-    "summary": "以水乡景观、存量建筑和社群服务，把旅居、远程办公与公共生活组织在同一个场所。",
+    "title": "远郊水乡型 OPC 社区",
+    "summary": "水库村以岛屿分区组织驻留生活",
     "facts": [
       [
         "项目类型",
@@ -2487,16 +2487,12 @@
         "金山区漕泾镇水库村"
       ],
       [
-        "公开开村时点",
-        "2024 年 8 月 31 日"
+        "共享厂房",
+        "约600平方米"
       ],
       [
-        "协作主体",
-        "漕泾镇与原乡映客"
-      ],
-      [
-        "主要资源",
-        "水乡环境与存量建筑"
+        "居住配套",
+        "6栋、23间客房"
       ],
       [
         "研究重点",
@@ -2693,6 +2689,156 @@
           1672,
           941
         ]
+      },
+      {
+        "asset": "assets/caojing/opc-20261201-01.jpeg",
+        "file": "image1.jpeg",
+        "caption": "水库村河道、岛屿与田园航拍",
+        "size": [
+          1080,
+          720
+        ],
+        "kind": "项目实景",
+        "originLabel": "《支撑乡村新业态的空间利用案例20261201》配图 1",
+        "credit": "原文未注明摄影者或制图者",
+        "license": "原文未注明转载许可",
+        "modification": "保留 Word 内嵌原图",
+        "ai_label": "原文未标注 AI 生成"
+      },
+      {
+        "asset": "assets/caojing/opc-20261201-02.png",
+        "file": "image2.png",
+        "caption": "水库村片区导览图",
+        "size": [
+          1163,
+          1341
+        ],
+        "kind": "导览图",
+        "originLabel": "《支撑乡村新业态的空间利用案例20261201》配图 2",
+        "credit": "原文未注明摄影者或制图者",
+        "license": "原文未注明转载许可",
+        "modification": "保留 Word 内嵌原图",
+        "ai_label": "原文未标注 AI 生成"
+      },
+      {
+        "asset": "assets/caojing/opc-20261201-03.png",
+        "file": "image3.png",
+        "caption": "办公、生活与休闲分区示意",
+        "size": [
+          212,
+          247
+        ],
+        "kind": "研究图解",
+        "originLabel": "《支撑乡村新业态的空间利用案例20261201》配图 3",
+        "credit": "原文未注明摄影者或制图者",
+        "license": "原文未注明转载许可",
+        "modification": "保留 Word 内嵌原图",
+        "ai_label": "原文未标注 AI 生成"
+      },
+      {
+        "asset": "assets/caojing/opc-20261201-04.png",
+        "file": "image4.png",
+        "caption": "数字游民国际村区位及共享办公区示意",
+        "size": [
+          768,
+          493
+        ],
+        "kind": "研究图解",
+        "originLabel": "《支撑乡村新业态的空间利用案例20261201》配图 4",
+        "credit": "原文未注明摄影者或制图者",
+        "license": "原文未注明转载许可",
+        "modification": "保留 Word 内嵌原图",
+        "ai_label": "原文未标注 AI 生成"
+      },
+      {
+        "asset": "assets/caojing/opc-20261201-05.jpeg",
+        "file": "image5.jpeg",
+        "caption": "数字游民国际村共享办公建筑外观",
+        "size": [
+          1080,
+          720
+        ],
+        "kind": "项目实景",
+        "originLabel": "《支撑乡村新业态的空间利用案例20261201》配图 5",
+        "credit": "原文未注明摄影者或制图者",
+        "license": "原文未注明转载许可",
+        "modification": "保留 Word 内嵌原图",
+        "ai_label": "原文未标注 AI 生成"
+      },
+      {
+        "asset": "assets/caojing/opc-20261201-06.jpeg",
+        "file": "image6.jpeg",
+        "caption": "图书馆的临窗座位与书架",
+        "size": [
+          900,
+          675
+        ],
+        "kind": "项目实景",
+        "originLabel": "《支撑乡村新业态的空间利用案例20261201》配图 6",
+        "credit": "原文未注明摄影者或制图者",
+        "license": "原文未注明转载许可",
+        "modification": "保留 Word 内嵌原图",
+        "ai_label": "原文未标注 AI 生成"
+      },
+      {
+        "asset": "assets/caojing/opc-20261201-07.jpeg",
+        "file": "image7.jpeg",
+        "caption": "水库村服务站建筑入口",
+        "size": [
+          1080,
+          720
+        ],
+        "kind": "项目实景",
+        "originLabel": "《支撑乡村新业态的空间利用案例20261201》配图 7",
+        "credit": "原文未注明摄影者或制图者",
+        "license": "原文未注明转载许可",
+        "modification": "保留 Word 内嵌原图",
+        "ai_label": "原文未标注 AI 生成"
+      },
+      {
+        "asset": "assets/caojing/opc-20261201-08.png",
+        "file": "image8.png",
+        "caption": "水上移动工位体验",
+        "size": [
+          640,
+          480
+        ],
+        "kind": "项目实景",
+        "originLabel": "《支撑乡村新业态的空间利用案例20261201》配图 8",
+        "credit": "原文未注明摄影者或制图者",
+        "license": "原文未注明转载许可",
+        "modification": "保留 Word 内嵌原图",
+        "ai_label": "原文未标注 AI 生成"
+      },
+      {
+        "asset": "assets/caojing/opc-20261201-09.jpeg",
+        "file": "image9.jpeg",
+        "caption": "数字游民之家民宅外观",
+        "size": [
+          1267,
+          846
+        ],
+        "kind": "项目实景",
+        "originLabel": "《支撑乡村新业态的空间利用案例20261201》配图 9",
+        "credit": "原文未注明摄影者或制图者",
+        "license": "原文未注明转载许可",
+        "modification": "保留 Word 内嵌原图",
+        "ai_label": "原文未标注 AI 生成"
+      },
+      {
+        "asset": "assets/caojing/opc-20261201-10.png",
+        "file": "image10.png",
+        "caption": "在水一方休闲服务中心与周边水系",
+        "size": [
+          1080,
+          612
+        ],
+        "kind": "项目实景",
+        "originLabel": "《支撑乡村新业态的空间利用案例20261201》配图 10",
+        "credit": "原文未注明摄影者或制图者",
+        "license": "原文未注明转载许可",
+        "modification": "保留 Word 内嵌原图",
+        "ai_label": "原文未标注 AI 生成"
       }
     ],
     "sources": [
@@ -2731,6 +2877,12 @@
         "type": "user-document",
         "date": "2026-11-06",
         "note": "本次漕泾案例概况、三项主题正文及关键词的更新依据。"
+      },
+      {
+        "title": "支撑乡村新业态的空间利用案例20261201.docx",
+        "type": "user-document",
+        "date": "2026-12-01",
+        "note": "本次两个OPC社区的空间利用资料及随文配图。"
       }
     ],
     "updated": "2026-09-27",
@@ -2858,8 +3010,15 @@
     },
     "copy_provenance": {
       "type": "user-document",
-      "title": "漕泾数字游民国际村标签及待入库案例.docx",
-      "updated": "2026-11-06"
+      "title": "支撑乡村新业态的空间利用案例20261201.docx",
+      "updated": "2026-12-01",
+      "added": "2026-12-01"
+    },
+    "provenance": {
+      "type": "user-document",
+      "title": "支撑乡村新业态的空间利用案例20261201.docx",
+      "updated": "2026-12-01",
+      "added": "2026-12-01"
     }
   },
   {
@@ -2874,8 +3033,8 @@
       "生态景观",
       "社群运营"
     ],
-    "title": "让林间的一天，容纳工作与生活。",
-    "summary": "以林下办公、科创小院和人才居住三个载体，连接张江的创新资源与乡村日常。",
+    "title": "近郊科创型 OPC 社区",
+    "summary": "三处步行可达的节点连接林下办公与居住",
     "facts": [
       [
         "项目类型",
@@ -2886,16 +3045,12 @@
         "浦东新区张江镇新丰村"
       ],
       [
-        "社区启幕",
-        "2026 年 7 月 4 日"
+        "科创小院",
+        "240平方米、22个共享工位"
       ],
       [
-        "主要载体",
-        "模力森林 / 科创小院 / 青创之家"
-      ],
-      [
-        "运营方",
-        "原乡映客"
+        "居住配套",
+        "青创之家35间公寓"
       ],
       [
         "研究重点",
@@ -3040,6 +3195,126 @@
           1672,
           941
         ]
+      },
+      {
+        "asset": "assets/xinfeng/opc-20261201-11.jpeg",
+        "file": "image11.jpeg",
+        "caption": "模力森林林下步道入口",
+        "size": [
+          1080,
+          712
+        ],
+        "kind": "项目实景",
+        "originLabel": "《支撑乡村新业态的空间利用案例20261201》配图 11",
+        "credit": "原文未注明摄影者或制图者",
+        "license": "原文未注明转载许可",
+        "modification": "保留 Word 内嵌原图",
+        "ai_label": "原文未标注 AI 生成"
+      },
+      {
+        "asset": "assets/xinfeng/opc-20261201-12.jpeg",
+        "file": "image12.jpeg",
+        "caption": "模力森林临水标识与林地",
+        "size": [
+          1080,
+          716
+        ],
+        "kind": "项目实景",
+        "originLabel": "《支撑乡村新业态的空间利用案例20261201》配图 12",
+        "credit": "原文未注明摄影者或制图者",
+        "license": "原文未注明转载许可",
+        "modification": "保留 Word 内嵌原图",
+        "ai_label": "原文未标注 AI 生成"
+      },
+      {
+        "asset": "assets/xinfeng/opc-20261201-13.jpeg",
+        "file": "image13.jpeg",
+        "caption": "张江数字游民OPC生态社区入口",
+        "size": [
+          900,
+          600
+        ],
+        "kind": "项目实景",
+        "originLabel": "《支撑乡村新业态的空间利用案例20261201》配图 13",
+        "credit": "原文未注明摄影者或制图者",
+        "license": "原文未注明转载许可",
+        "modification": "保留 Word 内嵌原图",
+        "ai_label": "原文未标注 AI 生成"
+      },
+      {
+        "asset": "assets/xinfeng/opc-20261201-14.jpeg",
+        "file": "image14.jpeg",
+        "caption": "科创小院共享空间内景",
+        "size": [
+          1079,
+          719
+        ],
+        "kind": "项目实景",
+        "originLabel": "《支撑乡村新业态的空间利用案例20261201》配图 14",
+        "credit": "原文未注明摄影者或制图者",
+        "license": "原文未注明转载许可",
+        "modification": "保留 Word 内嵌原图",
+        "ai_label": "原文未标注 AI 生成"
+      },
+      {
+        "asset": "assets/xinfeng/opc-20261201-15.jpeg",
+        "file": "image15.jpeg",
+        "caption": "模力森林模块化办公单元",
+        "size": [
+          1079,
+          719
+        ],
+        "kind": "项目实景",
+        "originLabel": "《支撑乡村新业态的空间利用案例20261201》配图 15",
+        "credit": "原文未注明摄影者或制图者",
+        "license": "原文未注明转载许可",
+        "modification": "保留 Word 内嵌原图",
+        "ai_label": "原文未标注 AI 生成"
+      },
+      {
+        "asset": "assets/xinfeng/opc-20261201-16.jpeg",
+        "file": "image16.jpeg",
+        "caption": "树木之间的模块与步道",
+        "size": [
+          1080,
+          720
+        ],
+        "kind": "项目实景",
+        "originLabel": "《支撑乡村新业态的空间利用案例20261201》配图 16",
+        "credit": "原文未注明摄影者或制图者",
+        "license": "原文未注明转载许可",
+        "modification": "保留 Word 内嵌原图",
+        "ai_label": "原文未标注 AI 生成"
+      },
+      {
+        "asset": "assets/xinfeng/opc-20261201-17.jpeg",
+        "file": "image17.jpeg",
+        "caption": "林下空间的步行导向标识",
+        "size": [
+          1080,
+          607
+        ],
+        "kind": "项目实景",
+        "originLabel": "《支撑乡村新业态的空间利用案例20261201》配图 17",
+        "credit": "原文未注明摄影者或制图者",
+        "license": "原文未注明转载许可",
+        "modification": "保留 Word 内嵌原图",
+        "ai_label": "原文未标注 AI 生成"
+      },
+      {
+        "asset": "assets/xinfeng/opc-20261201-18.jpeg",
+        "file": "image18.jpeg",
+        "caption": "青创之家归巢公寓入口标识",
+        "size": [
+          1080,
+          607
+        ],
+        "kind": "项目实景",
+        "originLabel": "《支撑乡村新业态的空间利用案例20261201》配图 18",
+        "credit": "原文未注明摄影者或制图者",
+        "license": "原文未注明转载许可",
+        "modification": "保留 Word 内嵌原图",
+        "ai_label": "原文未标注 AI 生成"
       }
     ],
     "sources": [
@@ -3072,6 +3347,12 @@
         "title": "人民网：三大OPC项目落地张江",
         "url": "https://sh.people.com.cn/n2/2026/0412/c134768-41549925.html",
         "note": "2026-04-12；项目定位和科创生态合伙人安排；区域企业规模不等同于新丰入驻规模。"
+      },
+      {
+        "title": "支撑乡村新业态的空间利用案例20261201.docx",
+        "type": "user-document",
+        "date": "2026-12-01",
+        "note": "本次两个OPC社区的空间利用资料及随文配图。"
       }
     ],
     "updated": "2026-09-27",
@@ -3196,6 +3477,18 @@
     "readingStats": {
       "characters": 3847,
       "minutes": 10
+    },
+    "provenance": {
+      "type": "user-document",
+      "title": "支撑乡村新业态的空间利用案例20261201.docx",
+      "updated": "2026-12-01",
+      "added": "2026-12-01"
+    },
+    "copy_provenance": {
+      "type": "user-document",
+      "title": "支撑乡村新业态的空间利用案例20261201.docx",
+      "updated": "2026-12-01",
+      "added": "2026-12-01"
     }
   },
   {

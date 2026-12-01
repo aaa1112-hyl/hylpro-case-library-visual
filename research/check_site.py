@@ -341,7 +341,7 @@ class Audit:
             self.check(source["title"] in doc.root.text(), "case_sources", f"{label}: missing source title {source['title']}")
             if source.get("url"):
                 self.check(source["url"].rstrip("/") in hrefs, "case_sources", f"{label}: missing source link {source['url']}")
-        self.check(bool(re.search(r"非\s*AI\s*生成|不是\s*AI\s*生成|未使用\s*AI\s*生成", doc.root.text(visible=True), re.I)), "ai_disclosure", f"{label}: missing non-AI image disclosure")
+        self.check(bool(re.search(r"非\s*AI\s*生成|不是\s*AI\s*生成|未使用\s*AI\s*生成|原文未标注\s*AI\s*生成", doc.root.text(visible=True), re.I)), "ai_disclosure", f"{label}: missing non-AI image disclosure")
         self.page_reports.append({"page": label, "case_id": case["id"], "paragraph_count": len(paragraphs), "tag_count": len(tags), "gallery_count": len(gallery_images), "standalone": standalone, "images": image_records, **({"report": REPORT["report_stats"](copy)} if report_mode else {})})
 
     def run(self):
@@ -398,7 +398,7 @@ class Audit:
         self.check(len(manifest) == len(assets["files"]) == image_count, "source_contract", "Expected one unique manifest record per selected image")
         for case in sources:
             chosen = assets["selection"][case["id"]]
-            self.check(len(chosen) in {3, 5, 7} and len(set(chosen)) == len(chosen), "source_contract", f"{case['id']}: expected 3, 5 or 7 distinct selected images")
+            self.check(len(chosen) in {3, 5, 7, 8, 10} and len(set(chosen)) == len(chosen), "source_contract", f"{case['id']}: expected 3, 5, 7, 8 or 10 distinct selected images")
             self.check(all(isinstance(n, int) and 1 <= n <= len(case["gallery"]) for n in chosen), "source_contract", f"{case['id']}: selected image index is outside gallery")
         selected_by_case = {c["id"]: [c["gallery"][i - 1] for i in assets["selection"][c["id"]]] for c in sources}
         selected_paths = [g["asset"] for selected in selected_by_case.values() for g in selected]

@@ -20,14 +20,14 @@ GitHub 的代码页面不直接运行 HTML。完整站点可在下载仓库后�
 | 层次 | 参考 | 落实方式 |
 | --- | --- | --- |
 | 入口 | Hugo Gallery | 桌面三列，圆角矩形图像，名称与标签常显，深色白字 |
-| 单页图库 | nanogallery2 Mosaic | 主图位于左上，完整矩形，直角、无边框、零间距；3/5/7 图版式 |
+| 单页图库 | nanogallery2 Mosaic | 主图位于左上，完整矩形，直角、无边框、零间距；3/5/7/8/10 图版式 |
 | 卡片 | MosaicFolio | 六种协调深色底、浅色文字与关键词强调、14px 圆角 |
 
 本站以原生 HTML/CSS Grid/JavaScript 实现参考中的设计方式，不同时运行三套框架。公开参考源码的取样、固定 commit、许可与 SHA256 保存在 `research/reference-sources/`。Open Lovable 仅完成查找和资料下载，未安装或运行。
 
 ## 内容与维护
 
-当前收录八案。埃因霍温高科技园区按用户提供的《埃因霍温高科技园区案例分析.docx》完整显示八章正文与五张数据表，原文六张单格说明表转为段落；漕泾按用户定稿显示概况、三项主题和乡村产业、新业态、AI、数字候鸟四个补充关键词；其余六案各保留四段正文与六项特色。以上两项文字更新均为2026-11-06采用的用户文档内容。同日新增的昆山之链依据用户材料及公开政府、项目报道整理。既有六标签版本见 [六标签更新与验收](docs/six-tag-update.md)，新增案例见 [昆山之链更新记录](docs/kunshan-chain-update.md)，最新文字调整与上线结果见 [发布状态](docs/deployment-status.md)。现使用46张图像：39张原库实景、历史记录和图纸，以及新增材料内的6张实景标注照片、1张规划示意图；新增7图保留DOCX内嵌原始字节及原文图像属性，未选择意向图。原始快照里的AI标记保持不变。各图保留来源、作者、许可和转换说明。
+当前收录八案，采用 56 张资料图。漕泾水库村与张江新丰村于 2026-12-01 依据用户提供的《支撑乡村新业态的空间利用案例》更新，分别采用 10 张和 8 张文内原图。两案围绕 OPC 的业态空间需求、乡村空间底色、空间利用思路及土地与建筑利用路径展开，案例页、独立 HTML 与四页可编辑 PPT 共用同一份图文。埃因霍温高科技园区保留八章报告与五张数据表，其余五案沿用既有资料。各图的来源、作者与许可详见[素材署名](docs/asset-credits.md)。
 
 正式本地仓库：`C:/Users/HYL/Documents/Codex/Projects/019-城乡案例库/hylpro-case-library-visual`。
 
@@ -40,7 +40,7 @@ GitHub 的代码页面不直接运行 HTML。完整站点可在下载仓库后�
 | `research/build_demo.py`、`research/templates/project.*` | 案例详情与独立样例 |
 | `research/build_home.py`、`research/templates/home.*` | 首页、筛选、搜索与卡片排布 |
 | `research/build_docs.py` | 同步可读文案与素材署名 |
-| `research/selected-assets.json` | 46张选图与原文件校验摘要 |
+| `research/selected-assets.json` | 当前选图与原文件校验摘要 |
 | `research/check_site.py` | 原文、图片、链接与运行依赖检查 |
 | `scripts/build_release.py` | 生成并校验最小 Cloudflare 发布包 |
 | `research/build_downloads.py` | 从同一正文和选图生成八案离线 HTML、PPTX 与校验清单 |

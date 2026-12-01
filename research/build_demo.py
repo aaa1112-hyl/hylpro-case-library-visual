@@ -82,7 +82,9 @@ def image_details(image):
     ]
     if image.get("modification"):
         rows.append(("处理说明", escaped(image["modification"])))
-    if image.get("generated"):
+    if image.get("ai_label"):
+        rows.append(("AI 标记", escaped(image["ai_label"])))
+    elif image.get("generated"):
         rows.append(("AI 标记", "AI 生成"))
     return '<dl class="image-metadata">' + ''.join(
         f'<div><dt>{label}</dt><dd>{value}</dd></div>' for label, value in rows
@@ -190,6 +192,7 @@ def project_page(case, copy, position, cases, embedded=False):
         "TILES": '\n'.join(tiles), "OVERVIEW_BLOCK": overview_block, "FEATURES": features,
         "ANALYSIS": analysis, "TAG_SOURCES": tag_sources, "KEYWORDS": keyword_chips,
         "FEATURE_LAYOUT": " report-sections" if report_mode else (" features-document" if document_mode else ""),
+        "IMAGE_NOTE": ("配图来自用户提供的项目文档，原文未标注 AI 生成。" if any(g.get("ai_label") for g in images) else "本页未使用 AI 生成图像，图像性质以逐图标注为准。"),
         "FACTS": facts, "IMAGE_SOURCES": '\n'.join(image_sources), "SOURCES": sources,
         "PREVIOUS_URL": case_prefix + previous["id"] + ".html", "PREVIOUS_NAME": escaped(previous["name"]),
         "NEXT_URL": case_prefix + following["id"] + ".html", "NEXT_NAME": escaped(following["name"]),
@@ -211,8 +214,8 @@ def main():
         raise ValueError("Case selection does not match source cases")
     for case in cases:
         chosen = SELECTION[case["id"]]
-        if len(chosen) not in {3, 5, 7} or len(set(chosen)) != len(chosen):
-            raise ValueError(f"Expected 3, 5 or 7 distinct selected images: {case['id']}")
+        if len(chosen) not in {3, 5, 7, 8, 10} or len(set(chosen)) != len(chosen):
+            raise ValueError(f"Expected 3, 5, 7, 8 or 10 distinct selected images: {case['id']}")
         if any(not isinstance(n, int) or not 1 <= n <= len(case["gallery"]) for n in chosen):
             raise ValueError(f"Selected image index is outside gallery: {case['id']}")
     destination = ROOT / "cases"

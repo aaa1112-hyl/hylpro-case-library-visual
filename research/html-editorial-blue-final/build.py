@@ -127,7 +127,7 @@ def load_all_cases() -> dict[str, dict[str, Any]]:
             g["fig_index"] = fig_i
             g["data_uri"] = encode_data_uri(g["asset"])
             g["generated"] = bool(fm.get("generated", False))
-            g["ai_label"] = "AI生成" if g["generated"] else "非AI生成"
+            g["ai_label"] = g.get("ai_label") or ("AI生成" if g["generated"] else "非AI生成")
             g["is_diagram"] = g.get("kind", "") in DIAGRAM_KINDS
             g["attr_line"] = build_attr_line(g)
             ordered.append(g)
@@ -830,77 +830,24 @@ def build_one_north(cb: dict[str, Any]):
     return [c1, c2, c3, c4], ["导言：新加坡纬壹科技城概况", "专业组团协同与长期分期规划", "多尺度生活配套与早期档案", "历史住区、公园网络与轨交上盖"]
 
 
-def build_caojing(cb: dict[str, Any]):
-    dc, figs = cb["draft"], cb["figs"]
-    paras = dc["paragraphs"]
-    emps = dc.get("paragraph_emphasis", [[], [], [], []])
-    c1 = ed_hero_standard(cb, figs[1], extra_keywords=dc.get("keywords"))
-    c2 = f"""
-    <section class="ed-section ed-chapter alt">
-      <div class="ed-inner">
-        <div class="ed-ch-head"><h2 class="headline">02 {esc(paras[1]["heading"])} &amp; 03 {esc(paras[2]["heading"])}</h2><span class="kicker">CHAPTER 02 · SPACE &amp; OPC POLICY</span></div>
-        <div class="grid-2">
-          <div class="ed-card"><span class="kicker">02</span><h3 style="font-size:21px;">{esc(paras[1]["heading"])}</h3><p class="body-text">{highlight(paras[1]["text"], emps[1])}</p></div>
-          <div class="ed-card"><span class="kicker">03</span><h3 style="font-size:21px;">{esc(paras[2]["heading"])}</h3><p class="body-text">{highlight(paras[2]["text"], emps[2])}</p></div>
-        </div>
-        <div class="grid-asym-img">
-          {ed_photo(figs[3], "320px")}
-          {ed_photo(figs[5], "320px")}
-          {ed_photo(figs[4], "320px")}
-        </div>
-      </div>
-    </section>
-    """
-    c3 = f"""
-    <section class="ed-section ed-chapter last-ch">
-      <div class="ed-inner">
-        <div class="ed-ch-head"><h2 class="headline">04 {esc(paras[3]["heading"])}与片区导览全图</h2><span class="kicker">CHAPTER 03 · CO-PROSPERITY &amp; MAP</span></div>
-        <div class="ed-callout">{highlight(paras[3]["text"], emps[3])}</div>
-        <div class="grid-4">
-          <div class="ed-card ed-card-sm"><span class="kicker">水域与生态</span><strong style="font-size:21px;">近 40% · 4A 景区</strong></div>
-          <div class="ed-card ed-card-sm"><span class="kicker">OPC 创业聚合</span><strong style="font-size:21px;">近 30 家 / 400+ 人</strong></div>
-          <div class="ed-card ed-card-sm"><span class="kicker">年接待游客</span><strong style="font-size:21px;">突破 60 万人次</strong></div>
-          <div class="ed-card ed-card-sm"><span class="kicker">村集体年收入</span><strong style="font-size:21px;color:var(--accent-text);">超 450 万元</strong></div>
-        </div>
-        {ed_photo(figs[2], "540px")}
-      </div>
-    </section>
-    """
-    return [c1, c2, c3], ["导言：漕泾数字游民国际村", "公园里工作生活 · OPC 数字创业", "青银共融与水库村导览全图"]
-
-
-def build_xinfeng(cb: dict[str, Any]):
-    dc, figs = cb["draft"], cb["figs"]
-    paras, tds = dc["paragraphs"], dc["tag_details"]
-    c1 = ed_hero_standard(cb, figs[3])
-    c2 = f"""
-    <section class="ed-section ed-chapter alt">
-      <div class="ed-inner">
-        <div class="ed-ch-head"><h2 class="headline">02—04 林间模块办公、分布网络与科创连接</h2><span class="kicker">CHAPTER 02 · FOREST WORKSPACE SYSTEM</span></div>
-        <div class="grid-asym-split">
-          <div style="display:flex;flex-direction:column;gap:16px;">
-            <div class="ed-card"><span class="kicker">02</span><h3 style="font-size:21px;">{esc(paras[1]["heading"])}</h3><p class="body-text">{esc(paras[1]["text"])}</p></div>
-            <div class="ed-card"><span class="kicker">03</span><h3 style="font-size:21px;">{esc(paras[2]["heading"])}</h3><p class="body-text">{esc(paras[2]["text"])}</p></div>
-            <div class="ed-card"><span class="kicker">04</span><h3 style="font-size:21px;">{esc(paras[3]["heading"])}</h3><p class="body-text">{esc(paras[3]["text"])}</p></div>
-          </div>
-          <div style="display:flex;flex-direction:column;gap:18px;">
-            {ed_photo(figs[2], "420px")}
-            <div class="ed-callout">模力森林承接林下独立办公，科创小院承载共享会议路演，青创之家盘活闲置农宅安居，构成村内步行可达的工作日闭环。</div>
-          </div>
-        </div>
-      </div>
-    </section>
-    """
-    c3 = f"""
-    <section class="ed-section ed-chapter last-ch">
-      <div class="ed-inner">
-        <div class="ed-ch-head"><h2 class="headline">社区启幕实景与六项空间运营特征</h2><span class="kicker">CHAPTER 03 · SIX CORE MECHANISMS</span></div>
-        {ed_photo(figs[1], "380px")}
-        <div class="grid-3">{ed_tag_cards(tds, 1)}</div>
-      </div>
-    </section>
-    """
-    return [c1, c2, c3], ["导言：张江新丰村概况与档案", "林间模块办公与科创网络", "社区启幕实景与六项特征"]
+def build_opc_case(cb: dict[str, Any]):
+    draft = cb["draft"]
+    photos = cb["figs_ordered"]
+    groups = draft["image_groups"]
+    paragraphs = draft["paragraphs"]
+    assert len(groups) == len(paragraphs) and groups[0] == [1]
+    assert sorted(i for group in groups for i in group) == list(range(1, len(photos) + 1))
+    chapters = [ed_hero_standard(cb, photos[0], extra_keywords=draft["keywords"])]
+    for p, group in zip(paragraphs[1:], groups[1:]):
+        figures = "".join(ed_photo(photos[i - 1]) for i in group)
+        grid = "grid-2" if len(group) > 1 else ""
+        chapters.append(
+            f'<section class="ed-section ed-chapter"><div class="ed-inner">'
+            f'<h2 class="headline">{esc(p["heading"])}</h2>'
+            f'<p class="body-text">{esc(p["text"])}</p>'
+            f'<div class="{grid}">{figures}</div></div></section>'
+        )
+    return chapters, [p["heading"] for p in paragraphs]
 
 
 def build_jianghai(cb: dict[str, Any]):
@@ -981,8 +928,8 @@ BUILDERS = {
     "kendall": build_kendall,
     "htce": build_htce,
     "one-north": build_one_north,
-    "caojing": build_caojing,
-    "xinfeng": build_xinfeng,
+    "caojing": build_opc_case,
+    "xinfeng": build_opc_case,
     "jianghai": build_jianghai,
     "kunshan-chain": build_kunshan_chain,
 }
@@ -1128,7 +1075,7 @@ def render_index(tokens_cfg: dict[str, Any], cases_meta: list[dict[str, Any]]) -
   <header class="hero">
     <div class="hero-k">HYL CASE LIBRARY · OPTION 4 FINAL · COOL SLATE &amp; DEEP COBALT</div>
     <h1>方案四 · 沉浸式数字特刊长卷（深邃钴蓝 · 八案最终下载版）</h1>
-    <p>共 8 个案例 · {total_ch} 个视觉章节 · {total_img} 张内嵌高清选图。基于确认的 T2 冷白炭灰 + 钴蓝方向，将主强调色加深饱和至 <code>#1644C4</code>、重点文字/活动态加深至 <code>#0F35A3</code>，完整保留原文、55 表格单元格、46 原图与逐图署名许可。每案均为<strong>自包含单文件 HTML</strong>，双击 <code>file://</code> 离线即开。</p>
+    <p>共 8 个案例 · {total_ch} 个视觉章节 · {total_img} 张内嵌高清选图。基于确认的 T2 冷白炭灰 + 钴蓝方向，将主强调色加深饱和至 <code>#1644C4</code>、重点文字/活动态加深至 <code>#0F35A3</code>，完整保留原文、55 表格单元格、{total_img} 张配图与逐图署名许可。每案均为<strong>自包含单文件 HTML</strong>，双击 <code>file://</code> 离线即开。</p>
     <div class="swatches">{swatches_html}</div>
   </header>
   <main class="wrap">
