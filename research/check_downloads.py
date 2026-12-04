@@ -5,6 +5,7 @@ import json
 from pathlib import Path
 import re
 import zipfile
+import runpy
 from html.parser import HTMLParser
 
 from pptx import Presentation
@@ -52,6 +53,8 @@ def main():
     cases = {c['id']: c for c in json.loads((ROOT / 'research/source-cases.json').read_text(encoding='utf-8'))}
     selection = json.loads((ROOT / 'research/selected-assets.json').read_text(encoding='utf-8'))['selection']
     manifest = json.loads((ROOT / 'downloads/manifest.json').read_text(encoding='utf-8'))
+    compact = manifest.get("design") == "compact-one-page"
+    compact_cases = {c["id"]: c for c in runpy.run_path(str(ROOT / "research/build_compact_downloads.py"))["content"]()} if compact else {}
     reports = []
     assert {case['id'] for case in manifest['cases']} == set(cases)
     for item in manifest['cases']:
@@ -63,7 +66,7 @@ def main():
             assert hashlib.sha256(content).hexdigest() == file['sha256']
         page = Page((ROOT / item['files']['html']['path']).read_text(encoding='utf-8'))
         assert all(url.startswith(('https://', 'http://', '#', 'mailto:')) for url in page.links)
-        expected_images = [case['gallery'][n - 1] for n in selection[slug]]
+        expected_images = compact_cases[slug]["images"] if compact else [case['gallery'][n - 1] for n in selection[slug]]
         assert len(page.images) == len(expected_images)
         expected_image_bytes = sorted((ROOT / image['asset']).read_bytes() for image in expected_images)
         actual_image_bytes = []
@@ -98,11 +101,12 @@ def main():
         ppt_text = normalize(''.join(texts))
         body_text = normalize(''.join(body_texts))
         note_text = normalize(''.join(notes))
-        for value in required_copy(copy):
+        required = ([compact_cases[slug]["overview"]] + [v for p in compact_cases[slug]["points"] for v in (p["label"], p["text"])]) if compact else required_copy(copy)
+        for value in required:
             parts = value.splitlines() if value in copy.get('report_metadata', {}).values() else [value]
             assert all(normalize(part) in html_text for part in parts), f'{slug}: missing HTML copy: {value[:50]}'
             assert all(normalize(part) in ppt_text or normalize(part) in body_text for part in parts), f'{slug}: missing PPT copy: {value[:50]}'
-        for section in copy.get('sections', []):
+        for section in ([] if compact else copy.get('sections', [])):
             for block in section['blocks']:
                 if block['type'] == 'table':
                     assert all(normalize(cell) in ppt_text for row in block['rows'] for cell in row), f'{slug}: missing editable table cells'
@@ -114,9 +118,13 @@ def main():
         assert pictures >= len(expected_images)
         ppt_design = manifest.get('pptx_design', manifest.get('design'))
         uses_native_shapes = ppt_design in ('option-d', 'option-d-deep-cobalt')
-        assert len(prs.slides) <= 5 if uses_native_shapes else True
-        editable_cells = sum(len(row) for section in copy.get('sections', []) for block in section['blocks'] if block['type'] == 'table' for row in block['rows'])
-        reports.append({'id': slug, 'slides': len(prs.slides), 'embedded_html_images': len(page.images), 'editable_table_cells': editable_cells, 'table_representation': 'text and shapes' if uses_native_shapes else 'native table', 'complete_copy_and_credits': True})
+        if compact:
+            assert 1 <= len(prs.slides) <= 2
+            assert len(re.findall(r'class="sheet"', (ROOT / item['files']['html']['path']).read_text(encoding='utf-8'))) == len(prs.slides)
+        else:
+            assert len(prs.slides) <= 5 if uses_native_shapes else True
+        editable_cells = 0 if compact else sum(len(row) for section in copy.get('sections', []) for block in section['blocks'] if block['type'] == 'table' for row in block['rows'])
+        reports.append({'id': slug, 'slides': len(prs.slides), 'embedded_html_images': len(page.images), 'editable_table_cells': editable_cells, 'summary_only': compact, 'table_representation': 'not applicable' if compact else ('text and shapes' if uses_native_shapes else 'native table'), 'complete_copy_and_credits': True})
     print(json.dumps({'status': 'passed', 'cases': reports}, ensure_ascii=False, indent=2))
 
 

@@ -13,7 +13,8 @@
 - [陶溪川项目页](cases/taoxichuan.html)：完整矩形图阵、图片放大与来源、四段既定正文、六色特色卡片。
 - [陶溪川独立 HTML 样例](deliverables/taoxichuan-case-demo.html)：图片与样式内嵌，可单独下载离线查看。
 - [案例文字与标签](docs/project-copy.md)、[素材署名](docs/asset-credits.md)。
-- 首页和案例页提供“下载案例”：多选案例，选择 HTML / PPT（`.pptx`）；多个文件自动打包 ZIP。HTML 内嵌图片，可离线阅读；HTML / PPT 采用已选方案 D，16:9，每案 2–5 页；保留可编辑文字、表格单元格文字与图片。详见 [方案 D 下载与验收](docs/download-d.md)。
+- 首页和案例页提供“下载案例”：多选案例，选择 HTML / PPT（`.pptx`）；多个文件自动打包 ZIP。当前 16 案均为一页摘要，16:9，保留概况、核心借鉴点和代表图片，沿用深蓝配色。HTML 内嵌图片，可离线阅读；PPT 文字和图片可编辑。来源与图片许可分别保留在 HTML 来源说明和 PPT 备注中。详见 [一页下载稿验收](docs/download-compact-20261204.md)。
+- [反重力首页方案对比](research/home-options-20261204/index.html)：三套交互 demo，供选型，尚未替换正式首页。
 - [设计参考提取与 Open Lovable 仓库](docs/design-reference-extraction.md)。
 - [当前进度与验证记录](docs/progress.md)。
 
@@ -31,7 +32,7 @@ GitHub 的代码页面不直接运行 HTML。完整站点可在下载仓库后�
 
 ## 内容与维护
 
-当前收录 16 案、69 张图。产业空间更新材料分别归入对应项目。漕泾沿用 12 月 1 日文稿的 10 张原图，结合早期定稿整理工居分布、旧厂房共享、农房统租、景区设施共用、创业服务与青银互教；张江新丰村保留 8 张文内原图。正文、借鉴点、关键词和选图同步用于案例页和独立下载稿。各图的来源、作者与许可详见[素材署名](docs/asset-credits.md)。
+当前收录 16 案、69 张图。产业空间更新材料分别归入对应项目。漕泾沿用 12 月 1 日文稿的 10 张原图，结合早期定稿整理工居分布、旧厂房共享、农房统租、景区设施共用、创业服务与青银互教；张江新丰村保留 8 张文内原图。独立下载稿从现行正文提炼概况，借鉴点及案例关系与网站共用数据，选用代表图片。各图的来源、作者与许可详见[素材署名](docs/asset-credits.md)。
 
 正式本地仓库：`C:/Users/HYL/Documents/Codex/Projects/019-城乡案例库/hylpro-case-library-visual`。
 
@@ -47,15 +48,15 @@ GitHub 的代码页面不直接运行 HTML。完整站点可在下载仓库后�
 | `research/selected-assets.json` | 当前选图与原文件校验摘要 |
 | `research/check_site.py` | 原文、图片、链接与运行依赖检查 |
 | `scripts/build_release.py` | 生成并校验最小 Cloudflare 发布包 |
-| `research/build_downloads.py` | 从同一正文和选图生成各案离线 HTML、PPTX 与校验清单 |
+| `research/build_downloads.py`、`research/build_compact_downloads.py`、`research/build_compact_decks.mjs` | 从摘要、现行借鉴点及代表图片生成一页 HTML 和可编辑 PPTX |
 | `research/download_ui.py`、`research/templates/download.*` | 共享下载窗口、选案、格式选择及 ZIP 打包 |
-| `research/check_downloads.py` | 验证导出正文、可编辑表格、内嵌图片和署名完整性 |
+| `research/check_downloads.py` | 验证导出摘要、页数、可编辑文字、内嵌图片和署名完整性 |
 
 当前本地成果：[案例下载入口](deliverables/deep-blue/index.html)。PowerPoint 已逐页实测；网站是否更新以 [发布状态](docs/deployment-status.md) 为准。
 
 ## 本地生成
 
-页面运行无需第三方前端依赖；完整构建增加 PPT 导出所需的 Python 依赖：
+页面运行无需第三方前端依赖。下载稿构建使用 Codex bundled Python、同目录 Node/Artifact Tool，以及本机 Presentations 技能的生成与校验工具；用该 Python 执行以下命令：
 
 ```sh
 python -m pip install -r requirements-build.txt

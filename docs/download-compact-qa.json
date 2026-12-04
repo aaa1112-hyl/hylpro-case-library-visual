@@ -1,0 +1,183 @@
+{
+  "downloads": [
+    {
+      "id": "taoxichuan",
+      "sheet": 720,
+      "overflow": [],
+      "broken": 0
+    },
+    {
+      "id": "kendall",
+      "sheet": 720,
+      "overflow": [],
+      "broken": 0
+    },
+    {
+      "id": "htce",
+      "sheet": 720,
+      "overflow": [],
+      "broken": 0
+    },
+    {
+      "id": "one-north",
+      "sheet": 720,
+      "overflow": [],
+      "broken": 0
+    },
+    {
+      "id": "caojing",
+      "sheet": 720,
+      "overflow": [],
+      "broken": 0
+    },
+    {
+      "id": "xinfeng",
+      "sheet": 720,
+      "overflow": [],
+      "broken": 0
+    },
+    {
+      "id": "jianghai",
+      "sheet": 720,
+      "overflow": [],
+      "broken": 0
+    },
+    {
+      "id": "kunshan-chain",
+      "sheet": 720,
+      "overflow": [],
+      "broken": 0
+    },
+    {
+      "id": "fuxing",
+      "sheet": 720,
+      "overflow": [],
+      "broken": 0
+    },
+    {
+      "id": "yangming",
+      "sheet": 720,
+      "overflow": [],
+      "broken": 0
+    },
+    {
+      "id": "hanggang",
+      "sheet": 720,
+      "overflow": [],
+      "broken": 0
+    },
+    {
+      "id": "zhishang",
+      "sheet": 720,
+      "overflow": [],
+      "broken": 0
+    },
+    {
+      "id": "tuas",
+      "sheet": 720,
+      "overflow": [],
+      "broken": 0
+    },
+    {
+      "id": "route128",
+      "sheet": 720,
+      "overflow": [],
+      "broken": 0
+    },
+    {
+      "id": "strijp-s",
+      "sheet": 720,
+      "overflow": [],
+      "broken": 0
+    },
+    {
+      "id": "strijp-t",
+      "sheet": 720,
+      "overflow": [],
+      "broken": 0
+    }
+  ],
+  "demos": [
+    {
+      "file": "demo-a-compact-command.html",
+      "width": 1440,
+      "cases": 16,
+      "allNineMappings": true,
+      "search": true,
+      "noHorizontalOverflow": true
+    },
+    {
+      "file": "demo-a-compact-command.html",
+      "width": 390,
+      "cases": 16,
+      "allNineMappings": true,
+      "search": true,
+      "noHorizontalOverflow": true
+    },
+    {
+      "file": "demo-b-sidebar-atlas.html",
+      "width": 1440,
+      "cases": 16,
+      "allNineMappings": true,
+      "search": true,
+      "noHorizontalOverflow": true
+    },
+    {
+      "file": "demo-b-sidebar-atlas.html",
+      "width": 390,
+      "cases": 16,
+      "allNineMappings": true,
+      "search": true,
+      "noHorizontalOverflow": true
+    },
+    {
+      "file": "demo-c-ribbon-curated.html",
+      "width": 1440,
+      "cases": 16,
+      "allNineMappings": true,
+      "search": true,
+      "noHorizontalOverflow": true
+    },
+    {
+      "file": "demo-c-ribbon-curated.html",
+      "width": 390,
+      "cases": 16,
+      "allNineMappings": true,
+      "search": true,
+      "noHorizontalOverflow": true
+    }
+  ],
+  "errors": [],
+  "date": "2026-12-04",
+  "status": "passed",
+  "html_print_pages": {
+    "taoxichuan": 1,
+    "kendall": 1,
+    "htce": 1,
+    "one-north": 1,
+    "caojing": 1,
+    "xinfeng": 1,
+    "jianghai": 1,
+    "kunshan-chain": 1,
+    "fuxing": 1,
+    "yangming": 1,
+    "hanggang": 1,
+    "zhishang": 1,
+    "tuas": 1,
+    "route128": 1,
+    "strijp-s": 1,
+    "strijp-t": 1
+  },
+  "native_powerpoint": {
+    "cases_opened": 16,
+    "slides_rendered": 16,
+    "text_overflow": 0,
+    "overview": "deliverables/deep-blue/powerpoint-overview.jpg"
+  },
+  "browser_zip": {
+    "files": 32,
+    "all_sha256_match_manifest": true
+  },
+  "demo_local_links_checked": 116,
+  "deployment": "local_only"
+}

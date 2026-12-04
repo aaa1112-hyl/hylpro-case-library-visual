@@ -145,7 +145,14 @@
           }
         ]
       }
-    ]
+    ],
+    "download_summary": {
+      "overview": "景德镇陶溪川利用原宇宙瓷厂建筑组织陶瓷创作、展示和交易，以持续经营支撑工业遗产更新。",
+      "image_numbers": [
+        3,
+        4
+      ]
+    }
   },
   {
     "id": "kendall",
@@ -304,7 +311,14 @@
         4,
         7
       ]
-    ]
+    ],
+    "download_summary": {
+      "overview": "肯德尔创新区依托 MIT，将研究机构、创业企业、住房和公共服务组织在紧凑街区内。",
+      "image_numbers": [
+        30,
+        3
+      ]
+    }
   },
   {
     "id": "htce",
@@ -750,7 +764,14 @@
       "operations",
       "operations",
       "ecosystem"
-    ]
+    ],
+    "download_summary": {
+      "overview": "埃因霍温高科技园区通过共享专业设施、集中公共服务和开放空间，支持跨企业研发协作。",
+      "image_numbers": [
+        1,
+        2
+      ]
+    }
   },
   {
     "id": "one-north",
@@ -912,7 +933,14 @@
         4,
         7
       ]
-    ]
+    ],
+    "download_summary": {
+      "overview": "纬壹科技城以研发组团与公共配套构成创新城区，Fusionopolis One体现轨交与垂直复合开发。",
+      "image_numbers": [
+        27,
+        28
+      ]
+    }
   },
   {
     "id": "caojing",
@@ -1075,7 +1103,14 @@
         9
       ]
     ],
-    "profile_edition": true
+    "profile_edition": true,
+    "download_summary": {
+      "overview": "漕泾水库村依托水网、岛屿和景区设施，用共享厂房与分散民宅承接数字游民驻留。",
+      "image_numbers": [
+        12,
+        14
+      ]
+    }
   },
   {
     "id": "xinfeng",
@@ -1179,7 +1214,14 @@
         8
       ]
     ],
-    "profile_edition": true
+    "profile_edition": true,
+    "download_summary": {
+      "overview": "张江新丰村利用科学城周边林地、集体厂房和公寓，组织步行可达的数字游民社区。",
+      "image_numbers": [
+        8,
+        13
+      ]
+    }
   },
   {
     "id": "jianghai",
@@ -1322,7 +1364,14 @@
           }
         ]
       }
-    ]
+    ],
+    "download_summary": {
+      "overview": "南桥江海村以村集体统筹农宅，为企业提供办公载体，并利用乡村场地承接特定研发试验需求。",
+      "image_numbers": [
+        1,
+        3
+      ]
+    }
   },
   {
     "id": "kunshan-chain",
@@ -1513,7 +1562,14 @@
         "组成部分",
         "设施维护与村民参与"
       ]
-    ]
+    ],
+    "download_summary": {
+      "overview": "昆山之链沿水乡湖荡、田园和村落串联慢行线路，通过存量节点再用补充游憩服务。",
+      "image_numbers": [
+        1,
+        4
+      ]
+    }
   },
   {
     "id": "fuxing",
@@ -1599,7 +1655,13 @@
       [],
       [],
       []
-    ]
+    ],
+    "download_summary": {
+      "overview": "复兴岛以存量工业空间承接近期科创孵化，在远期规划与近期利用之间明确租赁、改造和退出安排。",
+      "image_numbers": [
+        1
+      ]
+    }
   },
   {
     "id": "yangming",
@@ -1685,7 +1747,13 @@
       [],
       [],
       []
-    ]
+    ],
+    "download_summary": {
+      "overview": "无锡扬名空天产业园以片区规划和连片整备重构传统工业区，为产业链企业腾出集聚空间。",
+      "image_numbers": [
+        1
+      ]
+    }
   },
   {
     "id": "hanggang",
@@ -1771,7 +1839,13 @@
       [],
       [],
       []
-    ]
+    ],
+    "download_summary": {
+      "overview": "杭州杭钢半山基地结合详细规划调整、跨宗地整合与工业遗存保留，导入新的产业载体。",
+      "image_numbers": [
+        1
+      ]
+    }
   },
   {
     "id": "zhishang",
@@ -1859,7 +1933,14 @@
       ],
       [],
       []
-    ]
+    ],
+    "download_summary": {
+      "overview": "张江水泥厂更新为张江之尚，新建研发建筑承载产业，保留构筑物容纳文体商业和公共体验。",
+      "image_numbers": [
+        1,
+        2
+      ]
+    }
   },
   {
     "id": "tuas",
@@ -1945,7 +2026,13 @@
       [],
       [],
       []
-    ]
+    ],
+    "download_summary": {
+      "overview": "新加坡大士生物医药园以专业制造设施和公用工程承接生产，与纬壹研发平台形成跨区分工。",
+      "image_numbers": [
+        1
+      ]
+    }
   },
   {
     "id": "route128",
@@ -2031,7 +2118,13 @@
       [],
       [],
       []
-    ]
+    ],
+    "download_summary": {
+      "overview": "波士顿 Route 128 沿区域交通廊道分布高校、研发总部与产业园区，以人才和技术网络连接节点。",
+      "image_numbers": [
+        1
+      ]
+    }
   },
   {
     "id": "strijp-s",
@@ -2117,7 +2210,13 @@
       [],
       [],
       []
-    ]
+    ],
+    "download_summary": {
+      "overview": "埃因霍温 Strijp-S将飞利浦旧工业基地分期转为创意科技城区，利用旧建筑和公共活动导入新使用者。",
+      "image_numbers": [
+        1
+      ]
+    }
   },
   {
     "id": "strijp-t",
@@ -2205,6 +2304,12 @@
       ],
       [],
       []
-    ]
+    ],
+    "download_summary": {
+      "overview": "埃因霍温 Strijp-T利用原工业建筑承接创新制造，结合企业研发、试验和人才培养形成园区协作。",
+      "image_numbers": [
+        1
+      ]
+    }
   }
 ]

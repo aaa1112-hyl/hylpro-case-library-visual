@@ -164,6 +164,13 @@
           ]
         }
       ],
+      "download_summary": {
+        "overview": "景德镇陶溪川利用原宇宙瓷厂建筑组织陶瓷创作、展示和交易，以持续经营支撑工业遗产更新。",
+        "image_numbers": [
+          3,
+          4
+        ]
+      },
       "name": "陶溪川",
       "location": "中国 · 江西景德镇",
       "category": "城市",
@@ -383,6 +390,13 @@
           7
         ]
       ],
+      "download_summary": {
+        "overview": "肯德尔创新区依托 MIT，将研究机构、创业企业、住房和公共服务组织在紧凑街区内。",
+        "image_numbers": [
+          30,
+          3
+        ]
+      },
       "name": "肯德尔创新区",
       "location": "美国 · 马萨诸塞州剑桥",
       "category": "城市",
@@ -904,6 +918,13 @@
         "operations",
         "ecosystem"
       ],
+      "download_summary": {
+        "overview": "埃因霍温高科技园区通过共享专业设施、集中公共服务和开放空间，支持跨企业研发协作。",
+        "image_numbers": [
+          1,
+          2
+        ]
+      },
       "name": "埃因霍温高科技园区",
       "location": "荷兰 · 埃因霍温",
       "category": "城市",
@@ -1144,6 +1165,13 @@
           7
         ]
       ],
+      "download_summary": {
+        "overview": "纬壹科技城以研发组团与公共配套构成创新城区，Fusionopolis One体现轨交与垂直复合开发。",
+        "image_numbers": [
+          27,
+          28
+        ]
+      },
       "name": "新加坡纬壹科技城",
       "location": "新加坡 · 波那维斯达",
       "category": "城市",
@@ -1398,6 +1426,13 @@
         ]
       ],
       "profile_edition": true,
+      "download_summary": {
+        "overview": "漕泾水库村依托水网、岛屿和景区设施，用共享厂房与分散民宅承接数字游民驻留。",
+        "image_numbers": [
+          12,
+          14
+        ]
+      },
       "name": "漕泾数字游民国际村",
       "location": "中国 · 上海金山",
       "category": "乡村",
@@ -1574,6 +1609,13 @@
         ]
       ],
       "profile_edition": true,
+      "download_summary": {
+        "overview": "张江新丰村利用科学城周边林地、集体厂房和公寓，组织步行可达的数字游民社区。",
+        "image_numbers": [
+          8,
+          13
+        ]
+      },
       "name": "张江新丰村",
       "location": "中国 · 上海浦东",
       "category": "乡村",
@@ -1783,6 +1825,13 @@
           ]
         }
       ],
+      "download_summary": {
+        "overview": "南桥江海村以村集体统筹农宅，为企业提供办公载体，并利用乡村场地承接特定研发试验需求。",
+        "image_numbers": [
+          1,
+          3
+        ]
+      },
       "name": "南桥江海村",
       "location": "中国 · 上海奉贤",
       "category": "乡村",
@@ -2022,6 +2071,13 @@
           "设施维护与村民参与"
         ]
       ],
+      "download_summary": {
+        "overview": "昆山之链沿水乡湖荡、田园和村落串联慢行线路，通过存量节点再用补充游憩服务。",
+        "image_numbers": [
+          1,
+          4
+        ]
+      },
       "name": "昆山之链",
       "location": "中国 · 江苏昆山",
       "category": "乡村",
@@ -2175,6 +2231,12 @@
         [],
         []
       ],
+      "download_summary": {
+        "overview": "复兴岛以存量工业空间承接近期科创孵化，在远期规划与近期利用之间明确租赁、改造和退出安排。",
+        "image_numbers": [
+          1
+        ]
+      },
       "name": "复兴岛国际创新创业集聚区",
       "location": "中国 · 上海杨浦",
       "category": "城市",
@@ -2306,6 +2368,12 @@
         [],
         []
       ],
+      "download_summary": {
+        "overview": "无锡扬名空天产业园以片区规划和连片整备重构传统工业区，为产业链企业腾出集聚空间。",
+        "image_numbers": [
+          1
+        ]
+      },
       "name": "无锡扬名空天产业园",
       "location": "中国 · 无锡扬名",
       "category": "城市",
@@ -2437,6 +2505,12 @@
         [],
         []
       ],
+      "download_summary": {
+        "overview": "杭州杭钢半山基地结合详细规划调整、跨宗地整合与工业遗存保留，导入新的产业载体。",
+        "image_numbers": [
+          1
+        ]
+      },
       "name": "杭州杭钢半山基地",
       "location": "中国 · 杭州半山",
       "category": "城市",
@@ -2570,6 +2644,13 @@
         [],
         []
       ],
+      "download_summary": {
+        "overview": "张江水泥厂更新为张江之尚，新建研发建筑承载产业，保留构筑物容纳文体商业和公共体验。",
+        "image_numbers": [
+          1,
+          2
+        ]
+      },
       "name": "张江水泥厂 · 张江之尚",
       "location": "中国 · 上海浦东",
       "category": "城市",
@@ -2701,6 +2782,12 @@
         [],
         []
       ],
+      "download_summary": {
+        "overview": "新加坡大士生物医药园以专业制造设施和公用工程承接生产，与纬壹研发平台形成跨区分工。",
+        "image_numbers": [
+          1
+        ]
+      },
       "name": "新加坡大士生物医药园",
       "location": "新加坡 · 大士",
       "category": "城市",
@@ -2828,6 +2915,12 @@
         [],
         []
       ],
+      "download_summary": {
+        "overview": "波士顿 Route 128 沿区域交通廊道分布高校、研发总部与产业园区，以人才和技术网络连接节点。",
+        "image_numbers": [
+          1
+        ]
+      },
       "name": "波士顿 Route 128 科技走廊",
       "location": "美国 · 波士顿地区",
       "category": "城市",
@@ -2955,6 +3048,12 @@
         [],
         []
       ],
+      "download_summary": {
+        "overview": "埃因霍温 Strijp-S将飞利浦旧工业基地分期转为创意科技城区，利用旧建筑和公共活动导入新使用者。",
+        "image_numbers": [
+          1
+        ]
+      },
       "name": "埃因霍温 Strijp-S",
       "location": "荷兰 · 埃因霍温",
       "category": "城市",
@@ -3084,6 +3183,12 @@
         [],
         []
       ],
+      "download_summary": {
+        "overview": "埃因霍温 Strijp-T利用原工业建筑承接创新制造，结合企业研发、试验和人才培养形成园区协作。",
+        "image_numbers": [
+          1
+        ]
+      },
       "name": "埃因霍温 Strijp-T",
       "location": "荷兰 · 埃因霍温",
       "category": "城市",

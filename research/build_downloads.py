@@ -255,8 +255,8 @@ def build_deck(case, copy, images, path):
 
 
 def main():
-    # Editorial HTML is the selected download design; existing PPT stays option D.
-    runpy.run_path(str(ROOT / 'research/build_editorial_downloads.py'), run_name='__main__')
+    # Current downloads are concise case summaries with one or two pages.
+    runpy.run_path(str(ROOT / 'research/build_compact_downloads.py'), run_name='__main__')
     return
 
 def build_legacy_downloads():
