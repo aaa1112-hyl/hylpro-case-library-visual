@@ -44,7 +44,12 @@ def main():
     projects = profiles
     sections, archives, point_nav, case_nav = [], [], [], []
     crosslinks = {slug: [] for slug in projects}
+    previous_group = None
     for point in points:
+        group = point["category"] + (" · " + point["module"] if point["module"] else "")
+        if group != previous_group:
+            point_nav.append("<h3>" + escape(group) + "</h3>")
+            previous_group = group
         ident = "point-" + point["id"]
         point_nav.append(link("#" + ident, point["short"]))
         examples = []
@@ -55,8 +60,7 @@ def main():
             crosslinks[slug].append(link("#" + ident, point["short"]))
         sections.append(f'<section class="panel" id="{ident}" tabindex="-1"><h2>{escape(point["title"])}</h2>'
                         f'<p class="method">{escape(point["method"])}</p><div class="examples">' +
-                        "".join(examples) + '</div><aside><h3>用于项目策划</h3><p>' +
-                        escape(point["application"]) + '</p></aside></section>')
+                        "".join(examples) + '</div></section>')
     for slug, project in projects.items():
         name, draft = project["name"], drafts[slug]
         case_nav.append(link("#case-" + slug, name))

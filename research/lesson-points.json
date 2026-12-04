@@ -1,107 +1,22 @@
 [
   {
-    "id": "village-stay",
-    "title": "把工位和住处放进同一个生活圈",
-    "short": "工作与驻留",
-    "method": "做乡村创业社区，先沿着一个人的工作日看场地：白天到哪里办公、临时开会去哪里、晚上能住多久。两村都把专业设施集中使用，住处和休闲场所则顺着原有村落布置。",
-    "application": "画一条从住处到工位、会议室和晚餐地点的步行路线。漕泾要核实过水通道和分散民宅的服务半径；新丰要核实三个节点能否共享一套预约、网络与生活服务。",
-    "examples": [
-      {
-        "project": "caojing",
-        "heading": "水系分区，旧厂房集中提供办公服务",
-        "record": "word-caojing",
-        "paragraph": 2
-      },
-      {
-        "project": "xinfeng",
-        "heading": "小院、森林、公寓步行相连",
-        "record": "word-xinfeng",
-        "paragraph": 1
-      },
-      {
-        "project": "one-north",
-        "heading": "高密度园区用裙房和轨交缩短同一段路",
-        "record": "map1",
-        "paragraph": 1
-      }
-    ],
-    "photo": [
-      "caojing",
-      17
-    ]
-  },
-  {
-    "id": "village-assets",
-    "title": "把分散农房组织成可以持续使用的房源",
-    "short": "农房统筹",
-    "method": "村集体先落实哪些房屋能租、由谁签约，再根据使用者确定改造和运营方式。水库村需要分散客房，江海蜂巢需要企业能分期进驻的办公房屋，同一批存量资源会形成不同产品。",
-    "application": "逐户列出出租意愿、可用期限、房屋状况、改造出资人和租金去向。需要短租的客房与需要长期使用的办公房源分开测算，第一批先选能连成服务范围的房屋。",
-    "examples": [
-      {
-        "project": "caojing",
-        "heading": "集体摸排房源，运营主体改造为客房",
-        "record": "word-caojing",
-        "paragraph": 5
-      },
-      {
-        "project": "jianghai",
-        "heading": "沿南庄路逐批签约，形成企业办公房源",
-        "record": "stock-jianghai",
-        "paragraph": 0
-      }
-    ],
-    "photo": [
-      "jianghai",
-      1
-    ]
-  },
-  {
-    "id": "landscape",
-    "title": "让水网和林地决定设施落在哪里",
-    "short": "顺应场地",
-    "method": "漕泾用水系分隔安静办公与休闲活动，新丰把模块放进林间空隙，昆山则沿既有水岸和村道补服务节点。三处都从场地已有的通行和停留方式确定建设位置。",
-    "application": "先标出水系、树木、既有道路与可再用设施，再落工位、驿站和步道。林下模块的基础、使用性质和维护条件需针对具体地块核实。",
-    "examples": [
-      {
-        "project": "caojing",
-        "heading": "利用岛屿天然分隔不同活动",
-        "record": "word-caojing",
-        "paragraph": 1
-      },
-      {
-        "project": "xinfeng",
-        "heading": "让箱体避让树木并保留生长空间",
-        "record": "word-xinfeng",
-        "paragraph": 3
-      },
-      {
-        "project": "kunshan-chain",
-        "heading": "用旧中转站、旧砖窑补上游线停留点",
-        "record": "stock-kunshan-chain",
-        "paragraph": 3
-      }
-    ],
-    "photo": [
-      "xinfeng",
-      13
-    ]
-  },
-  {
-    "id": "phasing",
-    "title": "把首期能够投入使用的空间先交出来",
-    "short": "分期启用",
-    "method": "复兴岛解决的是远期用途已经明确时，近期如何使用；Strijp-S解决的是长期更新中，如何让旧厂房逐步有人使用。两者都允许先开放一部分，前者尤其依赖租期、改造强度和退出安排。",
-    "application": "首期清单逐栋写明谁承租、谁出资、何时开放、投入能否回收。涉及储备土地时另列退出触发条件。复兴岛的具体租赁和审批安排须回到当地文件核对。",
+    "id": "urban-transitional",
+    "title": "过渡性利用",
+    "short": "过渡性利用",
+    "category": "城市",
+    "module": "产业",
+    "method": "协调远期规划与近期使用，明确租期、投入强度、分期启用和退出安排。",
+    "application": "",
     "examples": [
       {
         "project": "fuxing",
-        "heading": "以租赁协议把近期利用与远期退出接起来",
+        "heading": "以储备土地租赁承接近期科创使用，并约定退出条件",
         "record": "map0",
         "paragraph": 1
       },
       {
         "project": "strijp-s",
-        "heading": "先开放旧厂房，以活动和租赁积累使用者",
+        "heading": "分阶段开放旧厂房，以活动和灵活租赁导入使用者",
         "record": "map11",
         "paragraph": 1
       }
@@ -109,155 +24,315 @@
     "photo": null
   },
   {
-    "id": "parcels",
-    "title": "按产业需要统筹相邻地块和共用设施",
-    "short": "连片整备",
-    "method": "扬名从空天产业需要的连片空间出发，调整地块、路网和配套；杭钢还要把跨宗地指标与保留设施一起统筹。先确定哪些生产活动必须相邻，再划分各宗地的建设任务。",
-    "application": "在同一张图上叠加权属边界、可腾退时序、物流出入口和片区配套。土地整备先后次序要能解释第一家企业何时进场，以及后续施工会不会切断其通行。",
+    "id": "urban-upgrading",
+    "title": "产业升级",
+    "short": "产业升级",
+    "category": "城市",
+    "module": "产业",
+    "method": "从目标产业的生产、研发和协作需求出发，调整存量园区的空间与设施。",
+    "application": "",
     "examples": [
       {
         "project": "yangming",
-        "heading": "用集中连片土地承接产业链主企业",
+        "heading": "连片整备传统工业区，为空天产业链主企业提供空间",
         "record": "map2",
         "paragraph": 0
       },
       {
         "project": "hanggang",
-        "heading": "在详规单元内统筹指标和跨宗地盘活",
+        "heading": "统筹旧钢铁基地的指标、地块与新增产业载体",
         "record": "map3",
+        "paragraph": 1
+      },
+      {
+        "project": "kendall",
+        "heading": "工业片区转向高校科研、生命科学和创业企业集聚",
+        "record": "map9",
+        "paragraph": 0
+      },
+      {
+        "project": "strijp-t",
+        "heading": "原工业基地承接创新制造、研究合作和人才培养",
+        "record": "map12",
+        "paragraph": 0
+      },
+      {
+        "project": "taoxichuan",
+        "heading": "以旧瓷厂承接陶瓷创作、展示和交易",
+        "record": "stock-taoxichuan",
         "paragraph": 0
       }
     ],
     "photo": null
   },
   {
-    "id": "industrial-shell",
-    "title": "把旧厂房的结构条件和新用途逐一配对",
-    "short": "厂房再用",
-    "method": "同样是保留厂房，张江之尚让筒仓等遗存承接公共活动，陶溪川让老瓷厂承接创作和交易，Strijp-T则把部分生产、研发留在旧工业空间内。判断建筑该留什么，要先说明将来谁在里面做什么。",
-    "application": "逐栋对照净高、荷载、出入货条件和公众可达性。适合开放参观的建筑安排公共入口，需要独立作业的建筑单列服务流线。复兴岛材料中的中试用途属于适配思路，仍需逐栋评估。",
+    "id": "urban-building",
+    "title": "建筑功能转型",
+    "short": "建筑功能转型",
+    "category": "城市",
+    "module": "产业",
+    "method": "根据既有建筑的结构与使用条件，安排研发、试验、创作或公共服务等新用途。",
+    "application": "",
     "examples": [
       {
         "project": "zhishang",
-        "heading": "新楼承接研发，保留构筑物容纳公共活动",
+        "heading": "保留筒仓等工业构筑物，导入商业、文体和公共体验",
         "record": "map4",
         "paragraph": 1
       },
       {
+        "project": "fuxing",
+        "heading": "按建筑条件配置公共共享、专业共享和独立产业空间",
+        "record": "map5",
+        "paragraph": 0
+      },
+      {
         "project": "taoxichuan",
-        "heading": "保留瓷厂结构，让创作和交易进入旧厂区",
+        "heading": "在老瓷厂结构中组织创作与交易空间",
         "record": "stock-taoxichuan",
         "paragraph": 0
       },
       {
         "project": "strijp-t",
-        "heading": "旧工业建筑继续承接创新制造和试验",
+        "heading": "旧厂房与技术建筑承接研发、生产及试验",
         "record": "map12",
         "paragraph": 1
       },
       {
-        "project": "fuxing",
-        "heading": "按开放、共享、独立使用区分厂房条件",
-        "record": "map5",
+        "project": "strijp-s",
+        "heading": "厂房与实验室改造承接创意办公和文化活动",
+        "record": "map11",
         "paragraph": 0
       }
     ],
-    "photo": [
-      "taoxichuan",
-      2
-    ]
+    "photo": null
   },
   {
-    "id": "daily-contact",
-    "title": "把跨机构交流放到每天都要走的路上",
-    "short": "日常交流",
-    "method": "埃因霍温园区把餐饮和公共服务集中在一条街，肯德尔把研究机构、创业空间与公共街道接在一起。两者让不同单位的人在吃饭、步行和日常办事时有机会再次碰面。",
-    "application": "把各单位入口、午餐地点、共享设施和公共交通站点画在一起，观察哪些动线真正重叠。共享设施需要明确谁能进、什么时段开放、由谁运营。",
+    "id": "urban-resources",
+    "title": "资源整合",
+    "short": "资源整合",
+    "category": "城市",
+    "module": "产业",
+    "method": "将零散土地、设施和创新资源组织起来，既包括片区统筹，也包括跨园区协作。",
+    "application": "",
     "examples": [
       {
+        "project": "yangming",
+        "heading": "统筹零散地块、内部道路、共享配套与生态空间",
+        "record": "map2",
+        "paragraph": 1
+      },
+      {
+        "project": "hanggang",
+        "heading": "通过详规单元统筹指标，推动跨宗地整合",
+        "record": "map3",
+        "paragraph": 0
+      },
+      {
         "project": "htce",
-        "heading": "把公共服务集中在 400 米交流街",
+        "heading": "集中配置公共服务和交流设施，促进不同机构接触",
         "record": "stock-htce",
         "paragraph": 1
       },
       {
-        "project": "kendall",
-        "heading": "用街道、广场和首层公共功能连接机构",
-        "record": "map9",
-        "paragraph": 1
-      },
-      {
         "project": "one-north",
-        "heading": "用地铁站和裙房公共设施联结科研人群",
-        "record": "map1",
-        "paragraph": 0
-      }
-    ],
-    "photo": [
-      "htce",
-      2
-    ]
-  },
-  {
-    "id": "distributed-innovation",
-    "title": "让研发、试验和制造各自找到合适的地点",
-    "short": "跨区分工",
-    "method": "纬壹与大士展示了研发和规模制造的选址差异。波士顿 128 号公路沿线则展示了分布式节点如何通过企业和人才网络联系。画产业链时，既要画出节点，也要说明一次技术转移或试验交接是怎样发生的。",
-    "application": "先列出各环节的人员、场地、公用设施与运输要求，再区分必须就近的合作和可以跨区完成的交接。江海蜂巢企业因试飞场地而选址，是小尺度上从具体任务反推空间的例子。",
-    "examples": [
-      {
-        "project": "one-north",
-        "heading": "纬壹集聚研究机构与研发平台",
+        "heading": "集聚研究机构、实验室和创新平台，连接技术转化",
         "record": "map8",
         "paragraph": 0
       },
       {
         "project": "tuas",
-        "heading": "大士以公用设施和制造集群承接生产",
+        "heading": "以制造集群和专业公用设施承接生物医药生产",
         "record": "map8",
-        "paragraph": 1
+        "paragraph": 0
       },
       {
         "project": "route128",
-        "heading": "多个研发和产业节点沿区域廊道协作",
+        "heading": "通过交通廊道及企业、人才网络连接分布式创新节点",
         "record": "map10",
+        "paragraph": 0
+      }
+    ],
+    "photo": null
+  },
+  {
+    "id": "urban-mixed",
+    "title": "混合开发",
+    "short": "混合开发",
+    "category": "城市",
+    "module": "产业",
+    "method": "统筹产业载体、居住、公共服务与开放空间，落实功能之间的动线和时段联系。",
+    "application": "",
+    "examples": [
+      {
+        "project": "one-north",
+        "heading": "Fusionopolis One以塔楼、裙房、公寓和地铁组织垂直复合",
+        "record": "map1",
+        "paragraph": 1
+      },
+      {
+        "project": "zhishang",
+        "heading": "研发楼与工业遗存互补，配置商业、文体和滨水公共空间",
+        "record": "map7",
+        "paragraph": 0
+      },
+      {
+        "project": "kendall",
+        "heading": "综合配置实验室、孵化空间、住房、零售与开放空间",
+        "record": "map9",
+        "paragraph": 1
+      },
+      {
+        "project": "strijp-s",
+        "heading": "在工业建筑更新中混合创意办公、文化活动与居住",
+        "record": "map11",
+        "paragraph": 0
+      }
+    ],
+    "photo": null
+  },
+  {
+    "id": "rural-demand",
+    "title": "业态空间需求",
+    "short": "业态空间需求",
+    "category": "乡村",
+    "module": "",
+    "method": "先明确业态需要怎样的办公、居住、试验和交往空间，再判断乡村能够提供什么。",
+    "application": "",
+    "examples": [
+      {
+        "project": "caojing",
+        "heading": "数字游民需要共享办公、会议、短期居住和日常社交配套",
+        "record": "word-caojing",
+        "paragraph": 2
+      },
+      {
+        "project": "xinfeng",
+        "heading": "科创小院、模力森林和青创之家承接办公、交流与居住",
+        "record": "word-xinfeng",
+        "paragraph": 1
+      },
+      {
+        "project": "jianghai",
+        "heading": "无人机企业的试飞需求影响办公场地选址",
+        "record": "stock-jianghai",
+        "paragraph": 3
+      },
+      {
+        "project": "kunshan-chain",
+        "heading": "慢行游憩需要沿线休憩、补给和乡村消费节点",
+        "record": "stock-kunshan-chain",
+        "paragraph": 5
+      }
+    ],
+    "photo": null
+  },
+  {
+    "id": "rural-setting",
+    "title": "乡村空间底色",
+    "short": "乡村空间底色",
+    "category": "乡村",
+    "module": "",
+    "method": "辨识区位、生态环境、村落结构和存量设施，判断各地能够支撑的使用方式。",
+    "application": "",
+    "examples": [
+      {
+        "project": "caojing",
+        "heading": "水网与岛屿密布，景区环境和网络设施支撑生态水乡型驻留",
+        "record": "word-caojing",
+        "paragraph": 0
+      },
+      {
+        "project": "xinfeng",
+        "heading": "毗邻张江科学城，利用既有林地承接科创活动外溢",
+        "record": "word-xinfeng",
         "paragraph": 0
       },
       {
         "project": "jianghai",
-        "heading": "试飞需求决定企业需要怎样的周边场地",
+        "heading": "村内农宅与周边开阔田野共同构成企业选址条件",
         "record": "stock-jianghai",
         "paragraph": 3
+      },
+      {
+        "project": "kunshan-chain",
+        "heading": "湖荡、田园、村落与城市构成慢行网络的连接对象",
+        "record": "stock-kunshan-chain",
+        "paragraph": 0
       }
     ],
-    "photo": [
-      "one-north",
-      6
-    ]
+    "photo": null
   },
   {
-    "id": "community-trade",
-    "title": "为创业者找到第一批客户和本地合作者",
-    "short": "创业与社群",
-    "method": "有了便宜的工位，创业者仍要找到客户和伙伴。陶溪川以市集组织创作者接触买家；漕泾的游民与村民通过英语课、短视频等具体活动建立合作。两种做法分别解决试销和进入当地社群的问题。",
-    "application": "运营方案写清由谁组织市集或课程、谁能参加、怎样再次联系。观察创作者是否有复购和后续订单，村民是否持续参与或提供服务，再判断活动能否常态化。",
+    "id": "rural-layout",
+    "title": "空间利用思路",
+    "short": "空间利用思路",
+    "category": "乡村",
+    "module": "",
+    "method": "将业态需求与场地条件对应，明确功能放在哪里、如何联系以及哪些设施可以共享。",
+    "application": "",
     "examples": [
       {
-        "project": "taoxichuan",
-        "heading": "让创作者在市集中直接面对买家",
-        "record": "stock-taoxichuan",
+        "project": "caojing",
+        "heading": "利用水系天然分隔，组织共享办公、居住和休闲分区",
+        "record": "word-caojing",
+        "paragraph": 1
+      },
+      {
+        "project": "xinfeng",
+        "heading": "小院、森林和公寓步行衔接，林下模块避让树木",
+        "record": "word-xinfeng",
+        "paragraph": 1
+      },
+      {
+        "project": "jianghai",
+        "heading": "沿南庄路逐批组织农宅，形成企业办公载体",
+        "record": "stock-jianghai",
+        "paragraph": 0
+      },
+      {
+        "project": "kunshan-chain",
+        "heading": "组织车行、慢行与航行，连接村庄及服务节点",
+        "record": "stock-kunshan-chain",
+        "paragraph": 2
+      }
+    ],
+    "photo": null
+  },
+  {
+    "id": "rural-implementation",
+    "title": "土地与建筑利用路径",
+    "short": "土地与建筑利用路径",
+    "category": "乡村",
+    "module": "",
+    "method": "落实可使用的土地和建筑、房源组织方式、改造主体与运营安排，并核实相应用途和建设条件。",
+    "application": "",
+    "examples": [
+      {
+        "project": "caojing",
+        "heading": "村集体摸排流转农房，运营主体改造；旧厂房转换为共享办公",
+        "record": "word-caojing",
+        "paragraph": 5
+      },
+      {
+        "project": "xinfeng",
+        "heading": "结合林下点状设施、集体厂房功能转换和公寓盘活",
+        "record": "word-xinfeng",
+        "paragraph": 5
+      },
+      {
+        "project": "jianghai",
+        "heading": "村集体整合农宅对外租赁，并向参与农户支付租金",
+        "record": "stock-jianghai",
         "paragraph": 2
       },
       {
-        "project": "caojing",
-        "heading": "用互教与共同活动建立游民和村民的联系",
-        "record": "archive-caojing",
+        "project": "kunshan-chain",
+        "heading": "将旧中转站和废弃砖窑改为咖啡、露营与自然教育节点",
+        "record": "stock-kunshan-chain",
         "paragraph": 3
       }
     ],
-    "photo": [
-      "taoxichuan",
-      4
-    ]
+    "photo": null
   }
 ]

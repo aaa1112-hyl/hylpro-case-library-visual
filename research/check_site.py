@@ -422,18 +422,9 @@ class Audit:
             self.check([n.attrs.get("href") for n in links] == expected_links, "home_case_navigation", "Homepage case navigation differs from source order/IDs")
             for card, case in zip(home.by_class("case-card"), sources):
                 self.check([n.text().strip() for n in card.walk() if n.tag == "h2"] == [case["name"]], "home_case_titles", f"Homepage title differs: {case['id']}")
-                groups = card.by_class("card-tags")
-                tags = [n.text().strip() for group in groups for n in group.children if isinstance(n, Node)]
-                self.check(tags == copy_map[case["id"]]["tags"], "home_case_tags", f"Homepage tags differ: {case['id']}")
-                chips = [n for group in groups for n in group.children if isinstance(n, Node)]
-                report_mode = copy_map[case["id"]].get("presentation") == "report"
-                self.check(all(chip.has_class(f"tone-{(i - 1) % 6 + 1 if report_mode else i}") for i, chip in enumerate(chips, 1)), "home_tag_tones", f"Homepage tag colors differ: {case['id']}")
-                self.check(all(tag in card.attrs.get("data-search", "") for tag in tags), "home_tag_search", f"Homepage search omits tags: {case['id']}")
-                expected_keywords = copy_map[case["id"]].get("keywords", [])
-                keyword_groups = card.by_class("card-keywords")
-                keywords = [n.text().strip() for group in keyword_groups for n in group.children if isinstance(n, Node)]
-                self.check(keywords == expected_keywords, "home_keywords", f"Homepage supplementary keywords differ: {case['id']}")
-                self.check(all(word in card.attrs.get("data-search", "") for word in expected_keywords), "home_keyword_search", f"Homepage search omits supplementary keywords: {case['id']}")
+                self.check(not card.by_class("card-tags") and not card.by_class("card-keywords"), "home_card_simplicity", f"{case['id']}: keyword chips remain on card")
+                search_terms = copy_map[case["id"]]["tags"] + copy_map[case["id"]].get("keywords", [])
+                self.check(all(word in card.attrs.get("data-search", "") for word in search_terms), "home_keyword_search", f"{case['id']}: search terms missing")
                 images = [n for n in card.walk() if n.tag == "img"]
                 selected = selected_by_case[case["id"]][0]
                 self.check(len(images) == 1 and self.image_digest(home, images[0]) == manifest[selected["asset"]]["sha256"], "home_cover_hashes", f"Homepage cover differs from selected source: {case['id']}")

@@ -16,12 +16,24 @@
 @media(max-width:700px){.wrap{width:calc(100% - 36px)}.site-header{height:70px}.brand strong{font-size:22px}.brand span{font-size:13px}.brand{gap:10px}.header-link{font-size:11px;gap:10px}.intro{padding:35px 0 34px}.eyebrow{font-size:9px;letter-spacing:2px;margin-bottom:15px}h1{font-size:38px}.intro-copy{font-size:12px;margin-top:16px}.toolbar{gap:14px;margin-bottom:16px}.filters{width:100%;gap:8px}.filters button{flex:1;min-height:42px;padding:9px 12px;font-size:12px}.tools{width:100%;gap:9px;margin:0}.search{flex:1;min-width:0;padding:0 10px}.search input{width:100%;font-size:11px}.view-switch button{padding:7px 10px;font-size:11px}.case-grid,.case-grid[data-view=mosaic]:not(.is-filtered){grid-template-columns:1fr;gap:20px}.case-grid[data-view=mosaic]:not(.is-filtered) .case-card,.case-grid[data-view=mosaic]:not(.is-filtered) .case-card:first-child,.case-grid[data-view=mosaic]:not(.is-filtered) .case-card:nth-child(n+6){grid-column:auto}.case-grid[data-view=mosaic]:not(.is-filtered) .cover{height:auto;aspect-ratio:3/2}.card-copy{padding:18px 19px 22px}.card-copy h2{font-size:21px;margin-bottom:13px}.card-tags span{font-size:10px}.category{top:13px;left:13px}.open-arrow{opacity:1}.result-count{font-size:10px;margin-bottom:14px}.site-footer{margin-top:34px;padding-bottom:28px;font-size:10px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important}}
 
-.card-keywords{display:flex;flex-wrap:wrap;gap:6px 12px;margin-top:13px;padding-top:12px;border-top:1px solid var(--line);color:var(--muted);font-size:11px;line-height:1.6}.card-keywords span{white-space:nowrap}
 
-.lesson-entry{margin-top:24px;max-width:940px}.lesson-main{display:inline-block;color:#fff;font-size:18px;font-weight:700;text-decoration:underline;text-underline-offset:5px}.lesson-entry nav{display:flex;gap:6px 12px;flex-wrap:wrap;margin-top:11px}.lesson-entry nav a{padding:3px 0;color:#bec9c3;font-size:14px}.lesson-entry a:hover{color:#fff}
 
-.lesson-entry nav button{font:inherit;font-size:.85rem;color:inherit;background:transparent;border:1px solid currentColor;border-radius:2em;padding:.3em .85em;cursor:pointer}
-.lesson-entry nav button[aria-pressed=true]{background:#d8e8ec;color:#152428}
+
+.lesson-entry{margin-top:30px;text-align:left}
+.lesson-heading{font-size:15px;line-height:1.5;color:#d7e5df;font-weight:600;margin:0 0 14px}
+.lesson-entry nav{display:flex;gap:10px;flex-wrap:wrap}
+.lesson-entry nav button{font:inherit;font-size:16px;font-weight:600;line-height:1.5;color:#dce9e3;background:#1f3029;border:1px solid #53685b;border-radius:8px;padding:12px 17px;cursor:pointer}
+.lesson-entry nav button:hover{background:#30483b;border-color:#95b9a2}
+.lesson-entry nav button[aria-pressed=true]{background:#d4ecd9;border-color:#d4ecd9;color:#142a1c}
+.point-description{margin-top:18px;padding:18px 22px;background:#1a2821;border-left:3px solid #a8c7ae}
+.point-description h3{margin:0 0 7px;font-size:18px;line-height:1.5}
+.point-description p{margin:0;max-width:900px;color:#becdc4;font-size:14px;line-height:1.85}
+.card-copy h2{margin-bottom:0}
+@media(max-width:600px){.lesson-entry nav{gap:8px}.lesson-entry nav button{padding:10px 12px;font-size:14px}.point-description{padding:14px 16px}.point-description h3{font-size:16px}}
+
+.lesson-entry>.filters{margin-bottom:20px}
+.lesson-group{margin:20px 0}.lesson-group h2{font-size:16px;line-height:1.5;margin:0 0 12px;color:#cbdad1}
+.point-description ul{padding-left:20px;margin:14px 0 0;color:#c4d2c9;font-size:14px;line-height:1.9}.point-description li+li{margin-top:6px}.point-description a{color:#e1f1e7;text-decoration:underline;text-underline-offset:3px}
 
 .download-open{border:1px solid #666;border-radius:10px;background:#242424;color:#f5f5f5;padding:10px 15px;font:inherit;font-size:13px;white-space:nowrap;cursor:pointer;min-height:42px}.download-open:hover{background:#373737}.header-actions{display:flex;align-items:center;gap:24px}
 #download-dialog{box-sizing:border-box;width:min(740px,calc(100vw - 28px));max-height:90dvh;padding:28px;border:1px solid #494949;border-radius:18px;background:#191919;color:#f5f5f5;overflow:auto;box-shadow:0 24px 100px #0009}#download-dialog::backdrop{background:#000b}#download-dialog button,#download-dialog input{font:inherit;cursor:pointer}#download-dialog button:focus-visible,#download-dialog input:focus-visible{outline:2px solid #cce3d8;outline-offset:3px}.download-heading{display:flex;justify-content:space-between;gap:16px;align-items:flex-start}.download-heading h2{margin:0 0 8px;font-size:25px}.download-heading p{margin:0;color:#bbb;font-size:13px;line-height:1.7}#download-close{flex:none;border:0;background:#303030;border-radius:50%;width:40px;height:40px;color:#eee;font-size:25px!important}.download-selection{display:flex;justify-content:space-between;align-items:center;margin:24px 0 12px;font-size:13px;color:#ccc}.download-selection button{border:0;background:transparent;color:#cce3d8;padding:10px}.download-cases{border:0;padding:0;margin:0;display:grid;grid-template-columns:1fr 1fr;gap:10px}.download-case{display:flex;gap:10px;align-items:center;padding:12px;border:1px solid #414141;border-radius:10px;cursor:pointer;min-width:0;background:#212121}.download-case:has(input:checked){border-color:#a9d4c4;background:#26332e}.download-case img{width:64px;height:50px;object-fit:cover;border-radius:4px;flex:none}.download-case strong{font-size:13px;line-height:1.55;display:block;font-weight:500}.download-case small{display:block;font-size:10px;line-height:1.7;color:#bbb;margin-top:4px}.download-case input,.download-formats input{accent-color:#a9d4c4;flex:none;width:17px;height:17px;margin:0}.download-formats{margin:24px 0 0;padding:12px 0 0;border:0;display:grid;grid-template-columns:1fr 1fr;gap:12px}.download-formats legend{font-size:13px;color:#ccc}.download-formats label{display:flex;align-items:center;gap:12px;border:1px solid #555;border-radius:10px;padding:14px;cursor:pointer}.download-formats label:has(input:checked){border-color:#a9d4c4}.download-formats strong{font-size:14px;font-weight:500;display:block}.download-formats small{font-size:11px;color:#bbb;display:block;margin-top:7px}.download-note{font-size:11px;line-height:1.8;color:#aaa;margin:17px 0}.download-bottom{display:flex;align-items:center;justify-content:space-between;gap:16px;border-top:1px solid #414141;padding-top:16px}.download-bottom p{font-size:12px;color:#cce3d8;line-height:1.7;margin:0}#download-start{border:0;border-radius:10px;background:#cce3d8;color:#14231b;font-size:13px;padding:13px 18px;flex:none}#download-start:disabled{opacity:.45;cursor:not-allowed}#download-dialog [data-error=true]{color:#ffb8ac}.download-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}body:has(#download-dialog[open]){overflow:hidden}
@@ -33,107 +45,107 @@
 <a class="skip" href="#projects">跳到项目列表</a>
 <header class="site-header wrap"><a class="brand" href="index.html" aria-label="城市设计小组案例库首页"><strong>城市设计小组</strong><span>案例库</span></a><div class="header-actions"><a class="header-link" href="#projects">浏览项目 <span aria-hidden="true">↘</span></a><button type="button" class="download-open" aria-haspopup="dialog" aria-controls="download-dialog">下载案例 ↓</button></div></header>
 <main class="wrap">
-  <section class="intro" aria-labelledby="title"><h1 id="title">城乡案例库</h1><p class="intro-copy">从策划问题出发，比较不同项目的空间做法。</p><div class="lesson-entry"><nav aria-label="借鉴点快捷入口"><button type="button" data-point="village-stay" aria-pressed="false">工作与驻留</button><button type="button" data-point="village-assets" aria-pressed="false">农房统筹</button><button type="button" data-point="landscape" aria-pressed="false">顺应场地</button><button type="button" data-point="phasing" aria-pressed="false">分期启用</button><button type="button" data-point="parcels" aria-pressed="false">连片整备</button><button type="button" data-point="industrial-shell" aria-pressed="false">厂房再用</button><button type="button" data-point="daily-contact" aria-pressed="false">日常交流</button><button type="button" data-point="distributed-innovation" aria-pressed="false">跨区分工</button><button type="button" data-point="community-trade" aria-pressed="false">创业与社群</button></nav></div></section>
+  <section class="intro" aria-labelledby="title"><h1 id="title">城乡案例库</h1><p class="intro-copy">从策划问题出发，比较不同项目的空间做法。</p><div class="lesson-entry"><div class="filters" role="group" aria-label="按城乡类型筛选"><button type="button" data-filter="all" aria-pressed="true">全部 <span>16</span></button><button type="button" data-filter="城市" aria-pressed="false">城市 <span>12</span></button><button type="button" data-filter="乡村" aria-pressed="false">乡村 <span>4</span></button></div><section class="lesson-group" data-topic-category="城市"><h2>城市案例 · 产业</h2><nav aria-label="城市案例 · 产业借鉴点"><button type="button" data-point="urban-transitional" data-category="城市" data-title="过渡性利用" data-method="协调远期规划与近期使用，明确租期、投入强度、分期启用和退出安排。" data-examples="[{&quot;name&quot;: &quot;复兴岛国际创新创业集聚区&quot;, &quot;project&quot;: &quot;fuxing&quot;, &quot;heading&quot;: &quot;以储备土地租赁承接近期科创使用，并约定退出条件&quot;}, {&quot;name&quot;: &quot;埃因霍温 Strijp-S&quot;, &quot;project&quot;: &quot;strijp-s&quot;, &quot;heading&quot;: &quot;分阶段开放旧厂房，以活动和灵活租赁导入使用者&quot;}]" aria-pressed="false">过渡性利用</button><button type="button" data-point="urban-upgrading" data-category="城市" data-title="产业升级" data-method="从目标产业的生产、研发和协作需求出发，调整存量园区的空间与设施。" data-examples="[{&quot;name&quot;: &quot;无锡扬名空天产业园&quot;, &quot;project&quot;: &quot;yangming&quot;, &quot;heading&quot;: &quot;连片整备传统工业区，为空天产业链主企业提供空间&quot;}, {&quot;name&quot;: &quot;杭州杭钢半山基地&quot;, &quot;project&quot;: &quot;hanggang&quot;, &quot;heading&quot;: &quot;统筹旧钢铁基地的指标、地块与新增产业载体&quot;}, {&quot;name&quot;: &quot;肯德尔创新区&quot;, &quot;project&quot;: &quot;kendall&quot;, &quot;heading&quot;: &quot;工业片区转向高校科研、生命科学和创业企业集聚&quot;}, {&quot;name&quot;: &quot;埃因霍温 Strijp-T&quot;, &quot;project&quot;: &quot;strijp-t&quot;, &quot;heading&quot;: &quot;原工业基地承接创新制造、研究合作和人才培养&quot;}, {&quot;name&quot;: &quot;陶溪川&quot;, &quot;project&quot;: &quot;taoxichuan&quot;, &quot;heading&quot;: &quot;以旧瓷厂承接陶瓷创作、展示和交易&quot;}]" aria-pressed="false">产业升级</button><button type="button" data-point="urban-building" data-category="城市" data-title="建筑功能转型" data-method="根据既有建筑的结构与使用条件，安排研发、试验、创作或公共服务等新用途。" data-examples="[{&quot;name&quot;: &quot;张江水泥厂 · 张江之尚&quot;, &quot;project&quot;: &quot;zhishang&quot;, &quot;heading&quot;: &quot;保留筒仓等工业构筑物，导入商业、文体和公共体验&quot;}, {&quot;name&quot;: &quot;复兴岛国际创新创业集聚区&quot;, &quot;project&quot;: &quot;fuxing&quot;, &quot;heading&quot;: &quot;按建筑条件配置公共共享、专业共享和独立产业空间&quot;}, {&quot;name&quot;: &quot;陶溪川&quot;, &quot;project&quot;: &quot;taoxichuan&quot;, &quot;heading&quot;: &quot;在老瓷厂结构中组织创作与交易空间&quot;}, {&quot;name&quot;: &quot;埃因霍温 Strijp-T&quot;, &quot;project&quot;: &quot;strijp-t&quot;, &quot;heading&quot;: &quot;旧厂房与技术建筑承接研发、生产及试验&quot;}, {&quot;name&quot;: &quot;埃因霍温 Strijp-S&quot;, &quot;project&quot;: &quot;strijp-s&quot;, &quot;heading&quot;: &quot;厂房与实验室改造承接创意办公和文化活动&quot;}]" aria-pressed="false">建筑功能转型</button><button type="button" data-point="urban-resources" data-category="城市" data-title="资源整合" data-method="将零散土地、设施和创新资源组织起来，既包括片区统筹，也包括跨园区协作。" data-examples="[{&quot;name&quot;: &quot;无锡扬名空天产业园&quot;, &quot;project&quot;: &quot;yangming&quot;, &quot;heading&quot;: &quot;统筹零散地块、内部道路、共享配套与生态空间&quot;}, {&quot;name&quot;: &quot;杭州杭钢半山基地&quot;, &quot;project&quot;: &quot;hanggang&quot;, &quot;heading&quot;: &quot;通过详规单元统筹指标，推动跨宗地整合&quot;}, {&quot;name&quot;: &quot;埃因霍温高科技园区&quot;, &quot;project&quot;: &quot;htce&quot;, &quot;heading&quot;: &quot;集中配置公共服务和交流设施，促进不同机构接触&quot;}, {&quot;name&quot;: &quot;新加坡纬壹科技城&quot;, &quot;project&quot;: &quot;one-north&quot;, &quot;heading&quot;: &quot;集聚研究机构、实验室和创新平台，连接技术转化&quot;}, {&quot;name&quot;: &quot;新加坡大士生物医药园&quot;, &quot;project&quot;: &quot;tuas&quot;, &quot;heading&quot;: &quot;以制造集群和专业公用设施承接生物医药生产&quot;}, {&quot;name&quot;: &quot;波士顿 Route 128 科技走廊&quot;, &quot;project&quot;: &quot;route128&quot;, &quot;heading&quot;: &quot;通过交通廊道及企业、人才网络连接分布式创新节点&quot;}]" aria-pressed="false">资源整合</button><button type="button" data-point="urban-mixed" data-category="城市" data-title="混合开发" data-method="统筹产业载体、居住、公共服务与开放空间，落实功能之间的动线和时段联系。" data-examples="[{&quot;name&quot;: &quot;新加坡纬壹科技城&quot;, &quot;project&quot;: &quot;one-north&quot;, &quot;heading&quot;: &quot;Fusionopolis One以塔楼、裙房、公寓和地铁组织垂直复合&quot;}, {&quot;name&quot;: &quot;张江水泥厂 · 张江之尚&quot;, &quot;project&quot;: &quot;zhishang&quot;, &quot;heading&quot;: &quot;研发楼与工业遗存互补，配置商业、文体和滨水公共空间&quot;}, {&quot;name&quot;: &quot;肯德尔创新区&quot;, &quot;project&quot;: &quot;kendall&quot;, &quot;heading&quot;: &quot;综合配置实验室、孵化空间、住房、零售与开放空间&quot;}, {&quot;name&quot;: &quot;埃因霍温 Strijp-S&quot;, &quot;project&quot;: &quot;strijp-s&quot;, &quot;heading&quot;: &quot;在工业建筑更新中混合创意办公、文化活动与居住&quot;}]" aria-pressed="false">混合开发</button></nav></section><section class="lesson-group" data-topic-category="乡村"><h2>乡村案例</h2><nav aria-label="乡村案例借鉴点"><button type="button" data-point="rural-demand" data-category="乡村" data-title="业态空间需求" data-method="先明确业态需要怎样的办公、居住、试验和交往空间，再判断乡村能够提供什么。" data-examples="[{&quot;name&quot;: &quot;漕泾数字游民国际村&quot;, &quot;project&quot;: &quot;caojing&quot;, &quot;heading&quot;: &quot;数字游民需要共享办公、会议、短期居住和日常社交配套&quot;}, {&quot;name&quot;: &quot;张江新丰村&quot;, &quot;project&quot;: &quot;xinfeng&quot;, &quot;heading&quot;: &quot;科创小院、模力森林和青创之家承接办公、交流与居住&quot;}, {&quot;name&quot;: &quot;南桥江海村&quot;, &quot;project&quot;: &quot;jianghai&quot;, &quot;heading&quot;: &quot;无人机企业的试飞需求影响办公场地选址&quot;}, {&quot;name&quot;: &quot;昆山之链&quot;, &quot;project&quot;: &quot;kunshan-chain&quot;, &quot;heading&quot;: &quot;慢行游憩需要沿线休憩、补给和乡村消费节点&quot;}]" aria-pressed="false">业态空间需求</button><button type="button" data-point="rural-setting" data-category="乡村" data-title="乡村空间底色" data-method="辨识区位、生态环境、村落结构和存量设施，判断各地能够支撑的使用方式。" data-examples="[{&quot;name&quot;: &quot;漕泾数字游民国际村&quot;, &quot;project&quot;: &quot;caojing&quot;, &quot;heading&quot;: &quot;水网与岛屿密布，景区环境和网络设施支撑生态水乡型驻留&quot;}, {&quot;name&quot;: &quot;张江新丰村&quot;, &quot;project&quot;: &quot;xinfeng&quot;, &quot;heading&quot;: &quot;毗邻张江科学城，利用既有林地承接科创活动外溢&quot;}, {&quot;name&quot;: &quot;南桥江海村&quot;, &quot;project&quot;: &quot;jianghai&quot;, &quot;heading&quot;: &quot;村内农宅与周边开阔田野共同构成企业选址条件&quot;}, {&quot;name&quot;: &quot;昆山之链&quot;, &quot;project&quot;: &quot;kunshan-chain&quot;, &quot;heading&quot;: &quot;湖荡、田园、村落与城市构成慢行网络的连接对象&quot;}]" aria-pressed="false">乡村空间底色</button><button type="button" data-point="rural-layout" data-category="乡村" data-title="空间利用思路" data-method="将业态需求与场地条件对应，明确功能放在哪里、如何联系以及哪些设施可以共享。" data-examples="[{&quot;name&quot;: &quot;漕泾数字游民国际村&quot;, &quot;project&quot;: &quot;caojing&quot;, &quot;heading&quot;: &quot;利用水系天然分隔，组织共享办公、居住和休闲分区&quot;}, {&quot;name&quot;: &quot;张江新丰村&quot;, &quot;project&quot;: &quot;xinfeng&quot;, &quot;heading&quot;: &quot;小院、森林和公寓步行衔接，林下模块避让树木&quot;}, {&quot;name&quot;: &quot;南桥江海村&quot;, &quot;project&quot;: &quot;jianghai&quot;, &quot;heading&quot;: &quot;沿南庄路逐批组织农宅，形成企业办公载体&quot;}, {&quot;name&quot;: &quot;昆山之链&quot;, &quot;project&quot;: &quot;kunshan-chain&quot;, &quot;heading&quot;: &quot;组织车行、慢行与航行，连接村庄及服务节点&quot;}]" aria-pressed="false">空间利用思路</button><button type="button" data-point="rural-implementation" data-category="乡村" data-title="土地与建筑利用路径" data-method="落实可使用的土地和建筑、房源组织方式、改造主体与运营安排，并核实相应用途和建设条件。" data-examples="[{&quot;name&quot;: &quot;漕泾数字游民国际村&quot;, &quot;project&quot;: &quot;caojing&quot;, &quot;heading&quot;: &quot;村集体摸排流转农房，运营主体改造；旧厂房转换为共享办公&quot;}, {&quot;name&quot;: &quot;张江新丰村&quot;, &quot;project&quot;: &quot;xinfeng&quot;, &quot;heading&quot;: &quot;结合林下点状设施、集体厂房功能转换和公寓盘活&quot;}, {&quot;name&quot;: &quot;南桥江海村&quot;, &quot;project&quot;: &quot;jianghai&quot;, &quot;heading&quot;: &quot;村集体整合农宅对外租赁，并向参与农户支付租金&quot;}, {&quot;name&quot;: &quot;昆山之链&quot;, &quot;project&quot;: &quot;kunshan-chain&quot;, &quot;heading&quot;: &quot;将旧中转站和废弃砖窑改为咖啡、露营与自然教育节点&quot;}]" aria-pressed="false">土地与建筑利用路径</button></nav></section><div id="point-description" class="point-description" hidden aria-live="polite"><h3></h3><p></p><ul></ul></div></div></section>
   <section id="projects" aria-label="案例项目" tabindex="-1">
     <div class="toolbar">
-      <div class="filters" role="group" aria-label="按城乡类型筛选"><button type="button" data-filter="all" aria-pressed="true">全部 <span>16</span></button><button type="button" data-filter="城市" aria-pressed="false">城市 <span>12</span></button><button type="button" data-filter="乡村" aria-pressed="false">乡村 <span>4</span></button></div>
+
       <div class="tools"><label class="search"><svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 4.5 4.5"/></svg><input type="search" id="search" autocomplete="off" placeholder="搜索项目、地点或标签" aria-label="搜索项目、地点或标签"></label><div class="view-switch" role="group" aria-label="项目排布方式"><button type="button" data-view="gallery" aria-pressed="true">图集</button><button type="button" data-view="mosaic" aria-pressed="false">拼贴</button></div></div>
     </div>
     <p class="result-count" id="result-count" role="status" aria-live="polite">16 个项目</p>
-    <div class="case-grid" id="case-grid" data-view="gallery"><article class="case-card" data-points="industrial-shell community-trade" data-category="城市" data-search="陶溪川 TAOXICHUAN 中国 · 江西景德镇 城市 厂房原貌续用 窑工记忆展陈 市集连接市场 创业事务支持 青年公寓安居 步行串联新旧 厂房再用 创业与社群">
+    <div class="case-grid" id="case-grid" data-view="gallery"><article class="case-card" data-points="urban-upgrading urban-building" data-category="城市" data-search="陶溪川 TAOXICHUAN 中国 · 江西景德镇 城市 厂房原貌续用 窑工记忆展陈 市集连接市场 创业事务支持 青年公寓安居 步行串联新旧 产业升级 建筑功能转型">
       <a class="case-link" href="cases/taoxichuan.html" aria-label="查看陶溪川项目">
         <div class="cover"><img src="assets/taoxichuan/figure-3.webp" alt="烟囱与旧厂房延续街区识别度。" width="1080" height="720" loading="eager" decoding="async"><span class="category">城市</span><span class="open-arrow" aria-hidden="true">↗</span></div>
-        <div class="card-copy"><div class="card-location">中国 · 江西景德镇</div><h2>陶溪川</h2><div class="card-tags"><span class="tone-1">厂房原貌续用</span><span class="tone-2">窑工记忆展陈</span><span class="tone-3">市集连接市场</span><span class="tone-4">创业事务支持</span><span class="tone-5">青年公寓安居</span><span class="tone-6">步行串联新旧</span></div></div>
+        <div class="card-copy"><div class="card-location">中国 · 江西景德镇</div><h2>陶溪川</h2></div>
       </a>
     </article>
-<article class="case-card" data-points="daily-contact" data-category="城市" data-search="肯德尔创新区 KENDALL SQUARE 美国 · 马萨诸塞州剑桥 城市 以街道连接科研机构 细分混合街区 留出可成长的创业空间 科学面向公众 主街商业重构 社区愿景入规 MIT 科研转化 可负担创业空间 科学传播 公共步行网络 日常交流">
+<article class="case-card" data-points="urban-upgrading urban-mixed" data-category="城市" data-search="肯德尔创新区 KENDALL SQUARE 美国 · 马萨诸塞州剑桥 城市 以街道连接科研机构 细分混合街区 留出可成长的创业空间 科学面向公众 主街商业重构 社区愿景入规 MIT 科研转化 可负担创业空间 科学传播 公共步行网络 产业升级 混合开发">
       <a class="case-link" href="cases/kendall.html" aria-label="查看肯德尔创新区项目">
         <div class="cover"><img src="assets/kendall/industry-source.webp" alt="肯德尔广场 MIT 迎宾中心周边的建筑与公共空间" width="600" height="400" loading="eager" decoding="async"><span class="category">城市</span><span class="open-arrow" aria-hidden="true">↗</span></div>
-        <div class="card-copy"><div class="card-location">美国 · 马萨诸塞州剑桥</div><h2>肯德尔创新区</h2><div class="card-tags"><span class="tone-1">以街道连接科研机构</span><span class="tone-2">细分混合街区</span><span class="tone-3">留出可成长的创业空间</span><span class="tone-4">科学面向公众</span><span class="tone-5">主街商业重构</span><span class="tone-6">社区愿景入规</span></div><div class="card-keywords" aria-label="补充关键词"><span>MIT</span><span>科研转化</span><span>可负担创业空间</span><span>科学传播</span><span>公共步行网络</span></div></div>
+        <div class="card-copy"><div class="card-location">美国 · 马萨诸塞州剑桥</div><h2>肯德尔创新区</h2></div>
       </a>
     </article>
-<article class="case-card" data-points="daily-contact" data-category="城市" data-search="埃因霍温高科技园区 HIGH TECH CAMPUS EINDHOVEN 荷兰 · 埃因霍温 城市 科技园区 开放式创新 创造交流的空间 集中式交流街 自然景观主导 共享研发设施 专业生态运营 技术集群共位 日常交流">
+<article class="case-card" data-points="urban-resources" data-category="城市" data-search="埃因霍温高科技园区 HIGH TECH CAMPUS EINDHOVEN 荷兰 · 埃因霍温 城市 科技园区 开放式创新 创造交流的空间 集中式交流街 自然景观主导 共享研发设施 专业生态运营 技术集群共位 资源整合">
       <a class="case-link" href="cases/htce.html" aria-label="查看埃因霍温高科技园区项目">
         <div class="cover"><img src="assets/htce/figure-1.webp" alt="园区鸟瞰与周边环境；原资料图像。" width="1080" height="720" loading="eager" decoding="async"><span class="category">城市</span><span class="open-arrow" aria-hidden="true">↗</span></div>
-        <div class="card-copy"><div class="card-location">荷兰 · 埃因霍温</div><h2>埃因霍温高科技园区</h2><div class="card-tags"><span class="tone-1">科技园区</span><span class="tone-2">开放式创新</span><span class="tone-3">创造交流的空间</span><span class="tone-4">集中式交流街</span><span class="tone-5">自然景观主导</span><span class="tone-6">共享研发设施</span><span class="tone-1">专业生态运营</span><span class="tone-2">技术集群共位</span></div></div>
+        <div class="card-copy"><div class="card-location">荷兰 · 埃因霍温</div><h2>埃因霍温高科技园区</h2></div>
       </a>
     </article>
-<article class="case-card" data-points="village-stay daily-contact distributed-innovation" data-category="城市" data-search="新加坡纬壹科技城 ONE-NORTH 新加坡 · 波那维斯达 城市 研发制造跨区分工 分期留白生长 起步谷创业支持 历史住区延续 公园串联组团 轨交上盖垂直复合 Fusionopolis One 纬壹地铁站 垂直社区 服务式公寓 研发制造分工 工作与驻留 日常交流 跨区分工">
+<article class="case-card" data-points="urban-resources urban-mixed" data-category="城市" data-search="新加坡纬壹科技城 ONE-NORTH 新加坡 · 波那维斯达 城市 研发制造跨区分工 分期留白生长 起步谷创业支持 历史住区延续 公园串联组团 轨交上盖垂直复合 Fusionopolis One 纬壹地铁站 垂直社区 服务式公寓 研发制造分工 资源整合 混合开发">
       <a class="case-link" href="cases/one-north.html" aria-label="查看新加坡纬壹科技城项目">
         <div class="cover"><img src="assets/industry-word-20261204/figure-01.webp" alt="Fusionopolis One 双塔及低层裙房" width="880" height="659" loading="lazy" decoding="async"><span class="category">城市</span><span class="open-arrow" aria-hidden="true">↗</span></div>
-        <div class="card-copy"><div class="card-location">新加坡 · 波那维斯达</div><h2>新加坡纬壹科技城</h2><div class="card-tags"><span class="tone-1">研发制造跨区分工</span><span class="tone-2">分期留白生长</span><span class="tone-3">起步谷创业支持</span><span class="tone-4">历史住区延续</span><span class="tone-5">公园串联组团</span><span class="tone-6">轨交上盖垂直复合</span></div><div class="card-keywords" aria-label="补充关键词"><span>Fusionopolis One</span><span>纬壹地铁站</span><span>垂直社区</span><span>服务式公寓</span><span>研发制造分工</span></div></div>
+        <div class="card-copy"><div class="card-location">新加坡 · 波那维斯达</div><h2>新加坡纬壹科技城</h2></div>
       </a>
     </article>
-<article class="case-card" data-points="village-stay village-assets landscape community-trade" data-category="乡村" data-search="漕泾数字游民国际村 CAOJING DIGITAL NOMAD VILLAGE 中国 · 上海金山 乡村 水系分隔工居休闲 旧厂房共享工位 农房统租分散居住 景区设施兼作社交场所 专业服务支持一人公司 青银互教连接村民 漕泾水库村 数字游民 OPC 农房统租 共享工位 青银共融 工作与驻留 农房统筹 顺应场地 创业与社群">
+<article class="case-card" data-points="rural-demand rural-setting rural-layout rural-implementation" data-category="乡村" data-search="漕泾数字游民国际村 CAOJING DIGITAL NOMAD VILLAGE 中国 · 上海金山 乡村 水系分隔工居休闲 旧厂房共享工位 农房统租分散居住 景区设施兼作社交场所 专业服务支持一人公司 青银互教连接村民 漕泾水库村 数字游民 OPC 农房统租 共享工位 青银共融 业态空间需求 乡村空间底色 空间利用思路 土地与建筑利用路径">
       <a class="case-link" href="cases/caojing.html" aria-label="查看漕泾数字游民国际村项目">
         <div class="cover"><img src="assets/caojing/opc-20261201-01.jpeg" alt="水库村河道、岛屿与田园航拍" width="1080" height="720" loading="lazy" decoding="async"><span class="category">乡村</span><span class="open-arrow" aria-hidden="true">↗</span></div>
-        <div class="card-copy"><div class="card-location">中国 · 上海金山</div><h2>漕泾数字游民国际村</h2><div class="card-tags"><span class="tone-1">水系分隔工居休闲</span><span class="tone-2">旧厂房共享工位</span><span class="tone-3">农房统租分散居住</span><span class="tone-4">景区设施兼作社交场所</span><span class="tone-5">专业服务支持一人公司</span><span class="tone-6">青银互教连接村民</span></div><div class="card-keywords" aria-label="补充关键词"><span>漕泾水库村</span><span>数字游民</span><span>OPC</span><span>农房统租</span><span>共享工位</span><span>青银共融</span></div></div>
+        <div class="card-copy"><div class="card-location">中国 · 上海金山</div><h2>漕泾数字游民国际村</h2></div>
       </a>
     </article>
-<article class="case-card" data-points="village-stay landscape" data-category="乡村" data-search="张江新丰村 XINFENG · ZHANGJIANG 中国 · 上海浦东 乡村 厂房改作共享工位 模块避让林木 步行串联工居 张江新丰村 OPC 模力森林 集体厂房 林下模块 人才公寓 工作与驻留 顺应场地">
+<article class="case-card" data-points="rural-demand rural-setting rural-layout rural-implementation" data-category="乡村" data-search="张江新丰村 XINFENG · ZHANGJIANG 中国 · 上海浦东 乡村 厂房改作共享工位 模块避让林木 步行串联工居 张江新丰村 OPC 模力森林 集体厂房 林下模块 人才公寓 业态空间需求 乡村空间底色 空间利用思路 土地与建筑利用路径">
       <a class="case-link" href="cases/xinfeng.html" aria-label="查看张江新丰村项目">
         <div class="cover"><img src="assets/xinfeng/opc-20261201-11.jpeg" alt="模力森林林下步道入口" width="1080" height="712" loading="lazy" decoding="async"><span class="category">乡村</span><span class="open-arrow" aria-hidden="true">↗</span></div>
-        <div class="card-copy"><div class="card-location">中国 · 上海浦东</div><h2>张江新丰村</h2><div class="card-tags"><span class="tone-1">厂房改作共享工位</span><span class="tone-2">模块避让林木</span><span class="tone-3">步行串联工居</span></div><div class="card-keywords" aria-label="补充关键词"><span>张江新丰村</span><span>OPC</span><span>模力森林</span><span>集体厂房</span><span>林下模块</span><span>人才公寓</span></div></div>
+        <div class="card-copy"><div class="card-location">中国 · 上海浦东</div><h2>张江新丰村</h2></div>
       </a>
     </article>
-<article class="case-card" data-points="village-assets distributed-innovation" data-category="乡村" data-search="南桥江海村 JIANGHAI · NANQIAO 中国 · 上海奉贤 乡村 农宅分期统筹 租税联动引企 村社租金共享 田野试飞验证 数字巡查村务 茶事复合配套 农房统筹 跨区分工">
+<article class="case-card" data-points="rural-demand rural-setting rural-layout rural-implementation" data-category="乡村" data-search="南桥江海村 JIANGHAI · NANQIAO 中国 · 上海奉贤 乡村 农宅分期统筹 租税联动引企 村社租金共享 田野试飞验证 数字巡查村务 茶事复合配套 业态空间需求 乡村空间底色 空间利用思路 土地与建筑利用路径">
       <a class="case-link" href="cases/jianghai.html" aria-label="查看南桥江海村项目">
         <div class="cover"><img src="assets/jianghai/figure-1.webp" alt="既有农房植入办公功能，外部仍保持乡村尺度。" width="1567" height="1060" loading="lazy" decoding="async"><span class="category">乡村</span><span class="open-arrow" aria-hidden="true">↗</span></div>
-        <div class="card-copy"><div class="card-location">中国 · 上海奉贤</div><h2>南桥江海村</h2><div class="card-tags"><span class="tone-1">农宅分期统筹</span><span class="tone-2">租税联动引企</span><span class="tone-3">村社租金共享</span><span class="tone-4">田野试飞验证</span><span class="tone-5">数字巡查村务</span><span class="tone-6">茶事复合配套</span></div></div>
+        <div class="card-copy"><div class="card-location">中国 · 上海奉贤</div><h2>南桥江海村</h2></div>
       </a>
     </article>
-<article class="case-card" data-points="landscape" data-category="乡村" data-search="昆山之链 KUNSHAN CHAIN 中国 · 江苏昆山 乡村 蓝绿串联城乡 低干预保底色 三道六线衔接 闲置设施再用 驻村回应需求 驿站串联游线 顺应场地">
+<article class="case-card" data-points="rural-demand rural-setting rural-layout rural-implementation" data-category="乡村" data-search="昆山之链 KUNSHAN CHAIN 中国 · 江苏昆山 乡村 蓝绿串联城乡 低干预保底色 三道六线衔接 闲置设施再用 驻村回应需求 驿站串联游线 业态空间需求 乡村空间底色 空间利用思路 土地与建筑利用路径">
       <a class="case-link" href="cases/kunshan-chain.html" aria-label="查看昆山之链项目">
         <div class="cover"><img src="assets/kunshan-chain/figure-1.png" alt="江南水乡村落与田园湖荡的航拍景观。" width="841" height="557" loading="lazy" decoding="async"><span class="category">乡村</span><span class="open-arrow" aria-hidden="true">↗</span></div>
-        <div class="card-copy"><div class="card-location">中国 · 江苏昆山</div><h2>昆山之链</h2><div class="card-tags"><span class="tone-1">蓝绿串联城乡</span><span class="tone-2">低干预保底色</span><span class="tone-3">三道六线衔接</span><span class="tone-4">闲置设施再用</span><span class="tone-5">驻村回应需求</span><span class="tone-6">驿站串联游线</span></div></div>
+        <div class="card-copy"><div class="card-location">中国 · 江苏昆山</div><h2>昆山之链</h2></div>
       </a>
     </article>
-<article class="case-card" data-points="phasing industrial-shell" data-category="城市" data-search="复兴岛国际创新创业集聚区 FUXING ISLAND 中国 · 上海杨浦 城市 以协议明确使用期限 按厂房条件分配用途 将低成本落实到租金 储备土地租赁 租金评估 适建清单 协议退出 分期启用 厂房再用">
+<article class="case-card" data-points="urban-transitional urban-building" data-category="城市" data-search="复兴岛国际创新创业集聚区 FUXING ISLAND 中国 · 上海杨浦 城市 以协议明确使用期限 按厂房条件分配用途 将低成本落实到租金 储备土地租赁 租金评估 适建清单 协议退出 过渡性利用 建筑功能转型">
       <a class="case-link" href="cases/fuxing.html" aria-label="查看复兴岛国际创新创业集聚区项目">
         <div class="cover"><img src="assets/industry-word-20261204/figure-06.webp" alt="复兴岛滨水工业场地、厂房与码头吊机" width="1074" height="711" loading="lazy" decoding="async"><span class="category">城市</span><span class="open-arrow" aria-hidden="true">↗</span></div>
-        <div class="card-copy"><div class="card-location">中国 · 上海杨浦</div><h2>复兴岛国际创新创业集聚区</h2><div class="card-tags"><span class="tone-1">以协议明确使用期限</span><span class="tone-2">按厂房条件分配用途</span><span class="tone-3">将低成本落实到租金</span></div><div class="card-keywords" aria-label="补充关键词"><span>储备土地租赁</span><span>租金评估</span><span>适建清单</span><span>协议退出</span></div></div>
+        <div class="card-copy"><div class="card-location">中国 · 上海杨浦</div><h2>复兴岛国际创新创业集聚区</h2></div>
       </a>
     </article>
-<article class="case-card" data-points="parcels" data-category="城市" data-search="无锡扬名空天产业园 YANGMING AEROSPACE INDUSTRIAL PARK 中国 · 无锡扬名 城市 按链主需求整备地块 把道路和配套一起重排 为分期交地保留通路 空天产业链 连片整备 链主企业 共享配套 连片整备">
+<article class="case-card" data-points="urban-upgrading urban-resources" data-category="城市" data-search="无锡扬名空天产业园 YANGMING AEROSPACE INDUSTRIAL PARK 中国 · 无锡扬名 城市 按链主需求整备地块 把道路和配套一起重排 为分期交地保留通路 空天产业链 连片整备 链主企业 共享配套 产业升级 资源整合">
       <a class="case-link" href="cases/yangming.html" aria-label="查看无锡扬名空天产业园项目">
         <div class="cover"><img src="assets/industry-word-20261204/figure-02.webp" alt="无锡现代产业园建筑群，原稿用作扬名片区的空间示意" width="1440" height="810" loading="lazy" decoding="async"><span class="category">城市</span><span class="open-arrow" aria-hidden="true">↗</span></div>
-        <div class="card-copy"><div class="card-location">中国 · 无锡扬名</div><h2>无锡扬名空天产业园</h2><div class="card-tags"><span class="tone-1">按链主需求整备地块</span><span class="tone-2">把道路和配套一起重排</span><span class="tone-3">为分期交地保留通路</span></div><div class="card-keywords" aria-label="补充关键词"><span>空天产业链</span><span>连片整备</span><span>链主企业</span><span>共享配套</span></div></div>
+        <div class="card-copy"><div class="card-location">中国 · 无锡扬名</div><h2>无锡扬名空天产业园</h2></div>
       </a>
     </article>
-<article class="case-card" data-points="parcels" data-category="城市" data-search="杭州杭钢半山基地 HANGGANG BANSHAN BASE 中国 · 杭州半山 城市 在规划单元内统筹指标 围绕遗存布置公共节点 统筹地块开放的先后 跨宗地整合 详规单元 工业遗存 公共活动 连片整备">
+<article class="case-card" data-points="urban-upgrading urban-resources" data-category="城市" data-search="杭州杭钢半山基地 HANGGANG BANSHAN BASE 中国 · 杭州半山 城市 在规划单元内统筹指标 围绕遗存布置公共节点 统筹地块开放的先后 跨宗地整合 详规单元 工业遗存 公共活动 产业升级 资源整合">
       <a class="case-link" href="cases/hanggang.html" aria-label="查看杭州杭钢半山基地项目">
         <div class="cover"><img src="assets/industry-word-20261204/figure-03.webp" alt="高炉、烟囱与保留的工业构筑物" width="898" height="522" loading="lazy" decoding="async"><span class="category">城市</span><span class="open-arrow" aria-hidden="true">↗</span></div>
-        <div class="card-copy"><div class="card-location">中国 · 杭州半山</div><h2>杭州杭钢半山基地</h2><div class="card-tags"><span class="tone-1">在规划单元内统筹指标</span><span class="tone-2">围绕遗存布置公共节点</span><span class="tone-3">统筹地块开放的先后</span></div><div class="card-keywords" aria-label="补充关键词"><span>跨宗地整合</span><span>详规单元</span><span>工业遗存</span><span>公共活动</span></div></div>
+        <div class="card-copy"><div class="card-location">中国 · 杭州半山</div><h2>杭州杭钢半山基地</h2></div>
       </a>
     </article>
-<article class="case-card" data-points="industrial-shell" data-category="城市" data-search="张江水泥厂 · 张江之尚 ZHANGJIANG CEMENT PLANT 中国 · 上海浦东 城市 把研发载体与筒仓分工 沿遗存组织步行路径 错开园区与公众的时段 水泥筒仓 研发总部 遗存再用 滨水步行 厂房再用">
+<article class="case-card" data-points="urban-building urban-mixed" data-category="城市" data-search="张江水泥厂 · 张江之尚 ZHANGJIANG CEMENT PLANT 中国 · 上海浦东 城市 把研发载体与筒仓分工 沿遗存组织步行路径 错开园区与公众的时段 水泥筒仓 研发总部 遗存再用 滨水步行 建筑功能转型 混合开发">
       <a class="case-link" href="cases/zhishang.html" aria-label="查看张江水泥厂 · 张江之尚项目">
         <div class="cover"><img src="assets/industry-word-20261204/figure-04.webp" alt="张江水泥厂场地与既有构筑物鸟瞰" width="950" height="528" loading="lazy" decoding="async"><span class="category">城市</span><span class="open-arrow" aria-hidden="true">↗</span></div>
-        <div class="card-copy"><div class="card-location">中国 · 上海浦东</div><h2>张江水泥厂 · 张江之尚</h2><div class="card-tags"><span class="tone-1">把研发载体与筒仓分工</span><span class="tone-2">沿遗存组织步行路径</span><span class="tone-3">错开园区与公众的时段</span></div><div class="card-keywords" aria-label="补充关键词"><span>水泥筒仓</span><span>研发总部</span><span>遗存再用</span><span>滨水步行</span></div></div>
+        <div class="card-copy"><div class="card-location">中国 · 上海浦东</div><h2>张江水泥厂 · 张江之尚</h2></div>
       </a>
     </article>
-<article class="case-card" data-points="distributed-innovation" data-category="城市" data-search="新加坡大士生物医药园 TUAS BIOMEDICAL PARK 新加坡 · 大士 城市 研发与制造分区选址 把公用工程列入选址 说明跨园区的交接环节 生物医药制造 公用工程 跨区分工 物流条件 跨区分工">
+<article class="case-card" data-points="urban-resources" data-category="城市" data-search="新加坡大士生物医药园 TUAS BIOMEDICAL PARK 新加坡 · 大士 城市 研发与制造分区选址 把公用工程列入选址 说明跨园区的交接环节 生物医药制造 公用工程 跨区分工 物流条件 资源整合">
       <a class="case-link" href="cases/tuas.html" aria-label="查看新加坡大士生物医药园项目">
         <div class="cover"><img src="assets/tuas/industry-source.webp" alt="JTC Space @ Tuas Biomedical Park 建筑入口" width="1440" height="672" loading="lazy" decoding="async"><span class="category">城市</span><span class="open-arrow" aria-hidden="true">↗</span></div>
-        <div class="card-copy"><div class="card-location">新加坡 · 大士</div><h2>新加坡大士生物医药园</h2><div class="card-tags"><span class="tone-1">研发与制造分区选址</span><span class="tone-2">把公用工程列入选址</span><span class="tone-3">说明跨园区的交接环节</span></div><div class="card-keywords" aria-label="补充关键词"><span>生物医药制造</span><span>公用工程</span><span>跨区分工</span><span>物流条件</span></div></div>
+        <div class="card-copy"><div class="card-location">新加坡 · 大士</div><h2>新加坡大士生物医药园</h2></div>
       </a>
     </article>
-<article class="case-card" data-points="distributed-innovation" data-category="城市" data-search="波士顿 Route 128 科技走廊 ROUTE 128 TECHNOLOGY CORRIDOR 美国 · 波士顿地区 城市 沿走廊识别不同节点 从企业去向看知识转化 检验节点之间的协作 区域创新廊道 高校知识转化 企业研发 分布式节点 跨区分工">
+<article class="case-card" data-points="urban-resources" data-category="城市" data-search="波士顿 Route 128 科技走廊 ROUTE 128 TECHNOLOGY CORRIDOR 美国 · 波士顿地区 城市 沿走廊识别不同节点 从企业去向看知识转化 检验节点之间的协作 区域创新廊道 高校知识转化 企业研发 分布式节点 资源整合">
       <a class="case-link" href="cases/route128.html" aria-label="查看波士顿 Route 128 科技走廊项目">
         <div class="cover"><img src="assets/industry-word-20261204/figure-08.webp" alt="波士顿高校、科研机构与企业的区域分布" width="807" height="480" loading="lazy" decoding="async"><span class="category">城市</span><span class="open-arrow" aria-hidden="true">↗</span></div>
-        <div class="card-copy"><div class="card-location">美国 · 波士顿地区</div><h2>波士顿 Route 128 科技走廊</h2><div class="card-tags"><span class="tone-1">沿走廊识别不同节点</span><span class="tone-2">从企业去向看知识转化</span><span class="tone-3">检验节点之间的协作</span></div><div class="card-keywords" aria-label="补充关键词"><span>区域创新廊道</span><span>高校知识转化</span><span>企业研发</span><span>分布式节点</span></div></div>
+        <div class="card-copy"><div class="card-location">美国 · 波士顿地区</div><h2>波士顿 Route 128 科技走廊</h2></div>
       </a>
     </article>
-<article class="case-card" data-points="phasing" data-category="城市" data-search="埃因霍温 Strijp-S STRIJP-S 荷兰 · 埃因霍温 城市 先用旧厂房导入活动 给工作室低门槛入口 按使用反馈安排下一期 工业遗产 分期开放 创意工作室 灵活租赁 分期启用">
+<article class="case-card" data-points="urban-transitional urban-building urban-mixed" data-category="城市" data-search="埃因霍温 Strijp-S STRIJP-S 荷兰 · 埃因霍温 城市 先用旧厂房导入活动 给工作室低门槛入口 按使用反馈安排下一期 工业遗产 分期开放 创意工作室 灵活租赁 过渡性利用 建筑功能转型 混合开发">
       <a class="case-link" href="cases/strijp-s.html" aria-label="查看埃因霍温 Strijp-S项目">
         <div class="cover"><img src="assets/industry-word-20261204/figure-09.webp" alt="滨水办公建筑及公共空间，原稿用于 Strijp-S 节点的空间参考" width="908" height="553" loading="lazy" decoding="async"><span class="category">城市</span><span class="open-arrow" aria-hidden="true">↗</span></div>
-        <div class="card-copy"><div class="card-location">荷兰 · 埃因霍温</div><h2>埃因霍温 Strijp-S</h2><div class="card-tags"><span class="tone-1">先用旧厂房导入活动</span><span class="tone-2">给工作室低门槛入口</span><span class="tone-3">按使用反馈安排下一期</span></div><div class="card-keywords" aria-label="补充关键词"><span>工业遗产</span><span>分期开放</span><span>创意工作室</span><span>灵活租赁</span></div></div>
+        <div class="card-copy"><div class="card-location">荷兰 · 埃因霍温</div><h2>埃因霍温 Strijp-S</h2></div>
       </a>
     </article>
-<article class="case-card" data-points="industrial-shell" data-category="城市" data-search="埃因霍温 Strijp-T STRIJP-T 荷兰 · 埃因霍温 城市 在旧厂房中保留生产 为具体合作安排场地 分开生产流线和交流界面 创新制造 厂房再用 企业试验 校企协作 厂房再用">
+<article class="case-card" data-points="urban-upgrading urban-building" data-category="城市" data-search="埃因霍温 Strijp-T STRIJP-T 荷兰 · 埃因霍温 城市 在旧厂房中保留生产 为具体合作安排场地 分开生产流线和交流界面 创新制造 厂房再用 企业试验 校企协作 产业升级 建筑功能转型">
       <a class="case-link" href="cases/strijp-t.html" aria-label="查看埃因霍温 Strijp-T项目">
         <div class="cover"><img src="assets/strijp-t/campus.webp" alt="Strijp-T 园区的厂房屋顶、烟囱与更新建筑" width="600" height="401" loading="lazy" decoding="async"><span class="category">城市</span><span class="open-arrow" aria-hidden="true">↗</span></div>
-        <div class="card-copy"><div class="card-location">荷兰 · 埃因霍温</div><h2>埃因霍温 Strijp-T</h2><div class="card-tags"><span class="tone-1">在旧厂房中保留生产</span><span class="tone-2">为具体合作安排场地</span><span class="tone-3">分开生产流线和交流界面</span></div><div class="card-keywords" aria-label="补充关键词"><span>创新制造</span><span>厂房再用</span><span>企业试验</span><span>校企协作</span></div></div>
+        <div class="card-copy"><div class="card-location">荷兰 · 埃因霍温</div><h2>埃因霍温 Strijp-T</h2></div>
       </a>
     </article></div>
     <div class="empty" id="empty" hidden><h2>没有找到相符的项目</h2><p>换一个地点或特色标签试试。</p><button type="button" id="reset">查看全部项目</button></div>
@@ -175,6 +187,7 @@
   const points = [...document.querySelectorAll('[data-point]')];
   points.forEach(button => button.addEventListener('click', () => {
     point = point === button.dataset.point ? '' : button.dataset.point;
+    category = button.dataset.category;
     applyFilter();
   }));
   let category = 'all';
@@ -186,13 +199,31 @@
       card.hidden = !matches;
       if (matches) count += 1;
     });
+    const active = points.find(button => button.dataset.point === point);
+    const description = document.querySelector('#point-description');
+    description.hidden = !active;
+    description.querySelector('h3').textContent = active ? active.dataset.title : '';
+    description.querySelector('p').textContent = active ? active.dataset.method : '';
+    const list = description.querySelector('ul');
+    list.replaceChildren();
+    for (const example of active ? JSON.parse(active.dataset.examples) : []) {
+      const row = document.createElement('li');
+      const link = document.createElement('a');
+      link.href = 'cases/' + example.project + '.html';
+      link.textContent = example.name;
+      row.append(link, document.createTextNode('　' + example.heading));
+      list.append(row);
+    }
+    document.querySelectorAll('[data-topic-category]').forEach(group => {
+      group.hidden = category !== 'all' && group.dataset.topicCategory !== category;
+    });
     grid.classList.toggle('is-filtered', count !== cards.length);
     document.querySelector('#result-count').textContent = count + ' 个项目';
     document.querySelector('#empty').hidden = count !== 0;
     points.forEach(button => button.setAttribute("aria-pressed", String(point === button.dataset.point)));
     filters.forEach(button => button.setAttribute('aria-pressed', String(button.dataset.filter === category)));
   }
-  filters.forEach(button => button.addEventListener('click', () => { category = button.dataset.filter; applyFilter(); }));
+  filters.forEach(button => button.addEventListener('click', () => { category = button.dataset.filter; point = ''; applyFilter(); }));
   input.addEventListener('input', applyFilter);
   views.forEach(button => button.addEventListener('click', () => {
     grid.dataset.view = button.dataset.view;
