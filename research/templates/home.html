@@ -5,27 +5,114 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="color-scheme" content="dark">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23111'/%3E%3Ctext x='32' y='43' text-anchor='middle' font-family='Arial' font-size='36' fill='white'%3EH%3C/text%3E%3C/svg%3E">
-<meta name="description" content="城市设计小组案例库：浏览城市与乡村项目的空间、运营和实践方法。">
+<meta name="description" content="按城市、乡村与借鉴点比较案例的空间做法，下载案例图文与演示稿。">
 <title>城市设计小组案例库</title>
 <style>{{CSS}}
 {{DOWNLOAD_CSS}}</style>
 </head>
 <body id="top">
 <a class="skip" href="#projects">跳到项目列表</a>
-<header class="site-header wrap"><a class="brand" href="index.html" aria-label="城市设计小组案例库首页"><strong>城市设计小组</strong><span>案例库</span></a><div class="header-actions"><a class="header-link" href="#projects">浏览项目 <span aria-hidden="true">↘</span></a>{{DOWNLOAD_BUTTON}}</div></header>
-<main class="wrap">
-  <section class="intro" aria-labelledby="title"><h1 id="title">城乡案例库</h1><p class="intro-copy">从策划问题出发，比较不同项目的空间做法。</p><div class="lesson-entry"><div class="filters" role="group" aria-label="按城乡类型筛选"><button type="button" data-filter="all" aria-pressed="true">全部 <span>{{COUNT}}</span></button><button type="button" data-filter="城市" aria-pressed="false">城市 <span>{{CITY_COUNT}}</span></button><button type="button" data-filter="乡村" aria-pressed="false">乡村 <span>{{RURAL_COUNT}}</span></button></div>{{LESSON_LINKS}}<div id="point-description" class="point-description" hidden aria-live="polite"><h3></h3><p></p><ul></ul></div></div></section>
-  <section id="projects" aria-label="案例项目" tabindex="-1">
-    <div class="toolbar">
-
-      <div class="tools"><label class="search"><svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 4.5 4.5"/></svg><input type="search" id="search" autocomplete="off" placeholder="搜索项目、地点或标签" aria-label="搜索项目、地点或标签"></label><div class="view-switch" role="group" aria-label="项目排布方式"><button type="button" data-view="gallery" aria-pressed="true">图集</button><button type="button" data-view="mosaic" aria-pressed="false">拼贴</button></div></div>
+<div class="workspace">
+  <!-- Desktop Left Sticky Rail -->
+  <aside class="rail" aria-label="案例索引目录">
+    <div class="rail-head">
+      <a class="brand" href="index.html"><strong>城市设计小组</strong><span>城乡案例库</span></a>
+      {{DOWNLOAD_BUTTON}}
     </div>
-    <p class="result-count" id="result-count" role="status" aria-live="polite">{{COUNT}} 个项目</p>
-    <div class="case-grid" id="case-grid" data-view="gallery">{{CARDS}}</div>
-    <div class="empty" id="empty" hidden><h2>没有找到相符的项目</h2><p>换一个地点或特色标签试试。</p><button type="button" id="reset">查看全部项目</button></div>
-  </section>
-  <footer class="site-footer"><p>城市设计小组案例库 <span>·</span> {{COUNT}} 个项目 / {{PHOTO_COUNT}} 张资料图像</p><a href="#top">回到顶部 ↑</a><p class="source-note">图片性质、来源及许可见各项目页。</p></footer>
-</main>
+
+    <label class="search-box">
+      <svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 4.5 4.5"/></svg>
+      <input type="search" id="search-desktop" autocomplete="off" placeholder="搜索项目、地点或做法" aria-label="搜索项目、地点或做法">
+    </label>
+
+    <nav class="tree-nav" aria-label="城乡与借鉴点目录">
+      <button type="button" class="tree-root" data-filter="all" aria-pressed="true">
+        <span>全部案例</span><span class="cnt">{{COUNT}}</span>
+      </button>
+
+      <div class="tree-branch">
+        <button type="button" class="tree-root" data-filter="城市" aria-pressed="false">
+          <span>城市案例</span><span class="cnt">{{CITY_COUNT}}</span>
+        </button>
+        <div class="branch-sub">
+          <div class="submodule-tag">产业模块 · {{CITY_POINT_COUNT}} 项借鉴点</div>
+          {{CITY_POINTS}}
+        </div>
+      </div>
+
+      <div class="tree-branch">
+        <button type="button" class="tree-root" data-filter="乡村" aria-pressed="false">
+          <span>乡村案例</span><span class="cnt">{{RURAL_COUNT}}</span>
+        </button>
+        <div class="branch-sub">
+          <div class="submodule-tag rural">乡村路径 · {{RURAL_POINT_COUNT}} 项借鉴点</div>
+          {{RURAL_POINTS}}
+        </div>
+      </div>
+    </nav>
+
+    <div class="rail-foot">
+      <span>{{COUNT}} 案 / {{PHOTO_COUNT}} 图</span>
+      <span>图片来源见案例页</span>
+    </div>
+  </aside>
+
+  <!-- Mobile Top Bar + Collapsible Drawer -->
+  <div class="mobile-bar">
+    <div class="mobile-top">
+      <a class="brand" href="index.html"><strong>城市设计小组 · 案例库</strong></a>
+      {{DOWNLOAD_BUTTON}}
+    </div>
+    <label class="search-box">
+      <svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 4.5 4.5"/></svg>
+      <input type="search" id="search-mobile" autocomplete="off" placeholder="搜索项目、地点或做法" aria-label="搜索项目、地点或做法">
+    </label>
+    <div class="mobile-cats" role="group" aria-label="城乡分类">
+      <button type="button" data-filter="all" aria-pressed="true">全部 {{COUNT}}</button>
+      <button type="button" data-filter="城市" aria-pressed="false">城市 {{CITY_COUNT}}</button>
+      <button type="button" data-filter="乡村" aria-pressed="false">乡村 {{RURAL_COUNT}}</button>
+    </div>
+    <details class="mobile-drawer" id="mobile-drawer">
+      <summary>按借鉴点筛选（城市·产业 {{CITY_POINT_COUNT}} / 乡村 {{RURAL_POINT_COUNT}}）</summary>
+      <div class="mobile-drawer-body">
+        <div>
+          <div class="submodule-tag">城市 · 产业模块</div>
+          <div class="mobile-pt-group">{{CITY_POINTS}}</div>
+        </div>
+        <div>
+          <div class="submodule-tag rural">乡村案例</div>
+          <div class="mobile-pt-group">{{RURAL_POINTS}}</div>
+        </div>
+      </div>
+    </details>
+  </div>
+
+  <!-- Right Fluid Canvas -->
+  <main class="canvas">
+    <header class="canvas-topbar">
+      <div class="crumb-wrap">
+        <div class="crumb-title">
+          <h1 id="crumb-heading">全部案例</h1>
+          <span class="count-badge" id="result-count" role="status" aria-live="polite">{{COUNT}} 个项目</span>
+        </div>
+        <p class="method-line" id="method-line">按城乡分类或借鉴点切换，命中卡片将就地展示对应做法。</p>
+      </div>
+      <div class="topbar-actions">
+        <button type="button" class="clear-btn" id="clear-btn" hidden>返回全部</button>
+      </div>
+    </header>
+
+    <section class="canvas-body" id="projects" tabindex="-1" aria-label="案例图集">
+      <div class="case-grid" id="case-grid">{{CARDS}}</div>
+      <div class="empty" id="empty" hidden>
+        <h2>没有找到相符的项目</h2>
+        <p>换一个关键词或重置筛选条件。</p>
+        <button type="button" id="reset-all">重置全部筛选</button>
+      </div>
+    </section>
+  </main>
+</div>
+
 {{DOWNLOAD_DIALOG}}
 <script>{{JS}}
 {{DOWNLOAD_JS}}</script>

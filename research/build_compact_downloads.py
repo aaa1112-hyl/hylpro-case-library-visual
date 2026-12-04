@@ -26,6 +26,63 @@ def digest(path):
     return hashlib.sha256(path.read_bytes()).hexdigest()
 
 
+def paragraph_lines(text):
+    # Explicit, editable line breaks keep Chinese punctuation with its phrase.
+    # The 31-character measure leaves room inside the 692 px / 16 pt column.
+    tokens = re.findall(r'[A-Za-z0-9][A-Za-z0-9@._/\-]*|.', text)
+    width = lambda value: sum(0.7 if ord(ch) < 128 else 1 for ch in value)
+    closing = '，。；：！？、）】》”’%'
+    opening = '（【《“‘'
+    lines, line = [], []
+    for token in tokens:
+        if line and width(''.join(line) + token) > 31:
+            if token in closing and width(''.join(line) + token) <= 32:
+                line.append(token)
+                continue
+            carry = []
+            if token in closing or line[-1] in opening:
+                carry.insert(0, line.pop())
+            lines.append(line)
+            line = carry
+        line.append(token)
+    if line:
+        lines.append(line)
+    if len(lines) > 1:
+        while width(''.join(lines[-1])) < 6 and len(lines[-2]) > 1:
+            lines[-1].insert(0, lines[-2].pop())
+        while lines[-1][0] in closing and len(lines[-2]) > 1:
+            lines[-1].insert(0, lines[-2].pop())
+    return [''.join(line) for line in lines]
+
+
+def paragraph_height(text):
+    return len(paragraph_lines(text)) * 29 + 4
+
+
+def ppt_pages(copy):
+    if copy.get('sections'):
+        # Keep the supplied HTCE report's central spatial and operating paragraphs.
+        references = [(0, 0), (3, 0), (4, 1), (5, 4), (5, 6)]
+        blocks = [dict(heading=copy['sections'][s]['heading'], text=copy['sections'][s]['blocks'][b]['text']) for s, b in references]
+        blocks[3]['heading'] = '共享研发设施'
+    else:
+        blocks = []
+        for paragraph in copy['paragraphs']:
+            if not any(paragraph['text'] in b['text'] for b in blocks):
+                blocks.append(dict(paragraph))
+    for block in blocks:
+        block['display_text'] = '\n'.join(paragraph_lines(block['text']))
+        block['height'] = paragraph_height(block['text'])
+    def height(group):
+        return sum(32 + paragraph_height(b['text']) for b in group) + 18 * (len(group) - 1)
+    if height(blocks) <= 480:
+        return [blocks]
+    split = min(range(1, len(blocks)), key=lambda n: max(height(blocks[:n]), height(blocks[n:])))
+    pages = [blocks[:split], blocks[split:]]
+    assert max(map(height, pages)) <= 480, 'Key paragraphs need a different layout'
+    return pages
+
+
 def content():
     copies = {c['id']: c for c in read('research/case-copy-draft.json')}
     points = read('research/lesson-points.json')
@@ -50,7 +107,7 @@ def content():
         refs = list({json.dumps(ref, ensure_ascii=False, sort_keys=True): ref for ref in refs}.values())
         result.append(dict(id=slug, name=source['name'], location=source['location'], category=source['category'],
                            overview=summary['overview'], points=lessons, images=images,
-                           sources=refs, evidence=evidence))
+                           sources=refs, evidence=evidence, ppt_pages=ppt_pages(copies[slug])))
     return result
 
 
@@ -114,8 +171,8 @@ def main():
         env = dict(os.environ, RUNTIME_NODE_MODULES=str(modules), RUNTIME_PYTHON=sys.executable)
         subprocess.run([str(node), '--check', str(ROOT / 'research/build_compact_decks.mjs')], check=True, env=env)
         subprocess.run([str(node), str(ROOT / 'research/build_compact_decks.mjs'), str(work)], check=True, env=env)
-        manifest = {'version': 4, 'design': 'compact-one-page', 'html_design': 'compact-one-page',
-                    'pptx_design': 'compact-one-page', 'cases': []}
+        manifest = {'version': 5, 'design': 'compact-key-paragraphs', 'html_design': 'compact-one-page',
+                    'pptx_design': 'key-paragraphs', 'cases': []}
         for case in cases:
             slug = case['id']
             page = render_html(case)
@@ -130,10 +187,10 @@ def main():
                 file = ROOT / 'downloads' / f'{slug}.{fmt}'
                 files[fmt] = dict(path=file.relative_to(ROOT).as_posix(), size=file.stat().st_size, sha256=digest(file))
             manifest['cases'].append(dict(id=slug, name=case['name'], location=case['location'],
-                cover=case['images'][0]['asset'], slides=1, chapters=1, files=files))
+                cover=case['images'][0]['asset'], slides=len(case['ppt_pages']), chapters=1, files=files))
         (ROOT / 'downloads/manifest.json').write_text(json.dumps(manifest, ensure_ascii=False, indent=2)+'\n', encoding='utf-8', newline='\n')
         rows = ''.join(f'<li>{e(c["name"])}　<a href="{c["id"]}.html">HTML</a>　<a href="{c["id"]}.pptx">PPT</a></li>' for c in cases)
-        index = '<!doctype html><html lang="zh-CN"><meta charset="utf-8"><title>案例摘要下载</title><h1>案例摘要下载</h1><p>每案一页，图文与借鉴点对应。</p><ul>' + rows + '</ul></html>'
+        index = '<!doctype html><html lang="zh-CN"><meta charset="utf-8"><title>案例图文下载</title><h1>案例图文下载</h1><p>HTML 为一页摘要；PPT 保留关键原文段落，每案 1–2 页，文字与图片可编辑。</p><ul>' + rows + '</ul></html>'
         combined = ROOT / 'deliverables/deep-blue'
         (combined / 'index.html').write_text(index, encoding='utf-8')
         html_index = index.replace('href="', 'href="cases/')
@@ -144,9 +201,9 @@ def main():
                 [(f'{c["id"]}.{fmt}', combined / f'{c["id"]}.{fmt}') for c in cases for fmt in ('html','pptx')])
         archive(ROOT / 'deliverables/case-downloads-editorial-html.zip', [('index.html', html_folder / 'index.html')] +
                 [(f'cases/{c["id"]}.html', html_folder / 'cases' / f'{c["id"]}.html') for c in cases])
-        report = {'status': 'packaged', 'design': 'compact-one-page', 'cases': manifest['cases']}
+        report = {'status': 'packaged', 'design': manifest['design'], 'cases': manifest['cases']}
         (ROOT / 'docs/download-editorial-package-qa.json').write_text(json.dumps(report, ensure_ascii=False, indent=2)+'\n', encoding='utf-8', newline='\n')
-    print(f'Built {len(cases)} one-page HTML and editable PPTX downloads')
+    print(f'Built {len(cases)} one-page HTML and key-paragraph PPTX downloads')
 
 
 if __name__ == '__main__':

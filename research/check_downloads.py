@@ -53,7 +53,7 @@ def main():
     cases = {c['id']: c for c in json.loads((ROOT / 'research/source-cases.json').read_text(encoding='utf-8'))}
     selection = json.loads((ROOT / 'research/selected-assets.json').read_text(encoding='utf-8'))['selection']
     manifest = json.loads((ROOT / 'downloads/manifest.json').read_text(encoding='utf-8'))
-    compact = manifest.get("design") == "compact-one-page"
+    compact = manifest.get("html_design", manifest.get("design")) == "compact-one-page"
     compact_cases = {c["id"]: c for c in runpy.run_path(str(ROOT / "research/build_compact_downloads.py"))["content"]()} if compact else {}
     reports = []
     assert {case['id'] for case in manifest['cases']} == set(cases)
@@ -102,10 +102,16 @@ def main():
         body_text = normalize(''.join(body_texts))
         note_text = normalize(''.join(notes))
         required = ([compact_cases[slug]["overview"]] + [v for p in compact_cases[slug]["points"] for v in (p["label"], p["text"])]) if compact else required_copy(copy)
+        paragraph_ppt = manifest.get('pptx_design') == 'key-paragraphs'
         for value in required:
             parts = value.splitlines() if value in copy.get('report_metadata', {}).values() else [value]
             assert all(normalize(part) in html_text for part in parts), f'{slug}: missing HTML copy: {value[:50]}'
-            assert all(normalize(part) in ppt_text or normalize(part) in body_text for part in parts), f'{slug}: missing PPT copy: {value[:50]}'
+            if not paragraph_ppt:
+                assert all(normalize(part) in ppt_text or normalize(part) in body_text for part in parts), f'{slug}: missing PPT copy: {value[:50]}'
+        if paragraph_ppt:
+            for block in (b for group in compact_cases[slug]['ppt_pages'] for b in group):
+                assert normalize(block['heading']) in ppt_text and normalize(block['text']) in ppt_text, f'{slug}: missing key paragraph: {block["heading"]}'
+            assert all(normalize(p['label']) in ppt_text for p in compact_cases[slug]['points'])
         for section in ([] if compact else copy.get('sections', [])):
             for block in section['blocks']:
                 if block['type'] == 'table':
@@ -120,7 +126,7 @@ def main():
         uses_native_shapes = ppt_design in ('option-d', 'option-d-deep-cobalt')
         if compact:
             assert 1 <= len(prs.slides) <= 2
-            assert len(re.findall(r'class="sheet"', (ROOT / item['files']['html']['path']).read_text(encoding='utf-8'))) == len(prs.slides)
+            assert len(re.findall(r'class="sheet"', (ROOT / item['files']['html']['path']).read_text(encoding='utf-8'))) == item['chapters']
         else:
             assert len(prs.slides) <= 5 if uses_native_shapes else True
         editable_cells = 0 if compact else sum(len(row) for section in copy.get('sections', []) for block in section['blocks'] if block['type'] == 'table' for row in block['rows'])

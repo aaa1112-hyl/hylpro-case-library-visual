@@ -9,12 +9,12 @@
 ## 查看页面
 
 - [在线深色图阵版](https://visual-library.hylpro.com/)：独立 Cloudflare 站点，限原先指定的六个邮箱通过验证码登录；与 [原案例库](https://library.hylpro.com/) 并存。
-- [案例库入口](index.html)：Hugo Gallery 三列结构，城乡筛选、项目/地点/标签搜索、图集/拼贴排布切换。
+- [案例库入口](index.html)：已选方案 B，桌面侧栏索引与三列图集，手机折叠借鉴点目录；支持城乡筛选、项目/地点/做法搜索及案例下载。
 - [陶溪川项目页](cases/taoxichuan.html)：完整矩形图阵、图片放大与来源、四段既定正文、六色特色卡片。
 - [陶溪川独立 HTML 样例](deliverables/taoxichuan-case-demo.html)：图片与样式内嵌，可单独下载离线查看。
 - [案例文字与标签](docs/project-copy.md)、[素材署名](docs/asset-credits.md)。
-- 首页和案例页提供“下载案例”：多选案例，选择 HTML / PPT（`.pptx`）；多个文件自动打包 ZIP。当前 16 案均为一页摘要，16:9，保留概况、核心借鉴点和代表图片，沿用深蓝配色。HTML 内嵌图片，可离线阅读；PPT 文字和图片可编辑。来源与图片许可分别保留在 HTML 来源说明和 PPT 备注中。详见 [一页下载稿验收](docs/download-compact-20261204.md)。
-- [反重力首页方案对比](research/home-options-20261204/index.html)：三套交互 demo，供选型，尚未替换正式首页。
+- 首页和案例页提供“下载案例”：多选案例，选择 HTML / PPT（`.pptx`）；多个文件自动打包 ZIP。HTML 为一页摘要；PPT 保留关键原文段落，每案 1–2 页，16:9，沿用深蓝配色，文字和图片可编辑。来源与图片许可分别保留在 HTML 来源说明和 PPT 备注中。详见 [下载稿验收](docs/download-compact-20261204.md)。
+- [反重力首页方案对比](research/home-options-20261204/index.html)：保留三套选型 demo。用户已选 B，本地正式首页已接入；按用户最新要求，先检查下载稿，暂不上线。
 - [设计参考提取与 Open Lovable 仓库](docs/design-reference-extraction.md)。
 - [当前进度与验证记录](docs/progress.md)。
 
@@ -24,9 +24,9 @@ GitHub 的代码页面不直接运行 HTML。完整站点可在下载仓库后�
 
 | 层次 | 参考 | 落实方式 |
 | --- | --- | --- |
-| 入口 | Hugo Gallery | 桌面三列，圆角矩形图像，名称与标签常显，深色白字 |
+| 入口 | 已选方案 B · 侧栏索引 | 桌面树状借鉴点目录与三列图集；手机折叠目录；保留下载入口 |
 | 单页图库 | nanogallery2 Mosaic | 主图位于左上，完整矩形，直角、无边框、零间距；1/2/3/5/7/8/9/10 图版式 |
-| 卡片 | MosaicFolio | 六种协调深色底、浅色文字与关键词强调、14px 圆角 |
+| 首页卡片 | 暗调图阵 | 项目图片、名称与地点，无关键词；选中借鉴点后就地显示具体做法 |
 
 本站以原生 HTML/CSS Grid/JavaScript 实现参考中的设计方式，不同时运行三套框架。公开参考源码的取样、固定 commit、许可与 SHA256 保存在 `research/reference-sources/`。Open Lovable 仅完成查找和资料下载，未安装或运行。
 
@@ -48,7 +48,7 @@ GitHub 的代码页面不直接运行 HTML。完整站点可在下载仓库后�
 | `research/selected-assets.json` | 当前选图与原文件校验摘要 |
 | `research/check_site.py` | 原文、图片、链接与运行依赖检查 |
 | `scripts/build_release.py` | 生成并校验最小 Cloudflare 发布包 |
-| `research/build_downloads.py`、`research/build_compact_downloads.py`、`research/build_compact_decks.mjs` | 从摘要、现行借鉴点及代表图片生成一页 HTML 和可编辑 PPTX |
+| `research/build_downloads.py`、`research/build_compact_downloads.py`、`research/build_compact_decks.mjs` | 生成一页摘要 HTML 和保留关键原文段落的 1–2 页可编辑 PPTX |
 | `research/download_ui.py`、`research/templates/download.*` | 共享下载窗口、选案、格式选择及 ZIP 打包 |
 | `research/check_downloads.py` | 验证导出摘要、页数、可编辑文字、内嵌图片和署名完整性 |
 
