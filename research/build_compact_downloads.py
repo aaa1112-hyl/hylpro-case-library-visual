@@ -15,6 +15,8 @@ import zipfile
 from PIL import Image
 
 ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT / 'research'))
+from download_plate import enrich, render_html as render_plate
 e = html.escape
 
 
@@ -24,63 +26,6 @@ def read(name):
 
 def digest(path):
     return hashlib.sha256(path.read_bytes()).hexdigest()
-
-
-def paragraph_lines(text):
-    # Explicit, editable line breaks keep Chinese punctuation with its phrase.
-    # The 31-character measure leaves room inside the 692 px / 16 pt column.
-    tokens = re.findall(r'[A-Za-z0-9][A-Za-z0-9@._/\-]*|.', text)
-    width = lambda value: sum(0.7 if ord(ch) < 128 else 1 for ch in value)
-    closing = '，。；：！？、）】》”’%'
-    opening = '（【《“‘'
-    lines, line = [], []
-    for token in tokens:
-        if line and width(''.join(line) + token) > 31:
-            if token in closing and width(''.join(line) + token) <= 32:
-                line.append(token)
-                continue
-            carry = []
-            if token in closing or line[-1] in opening:
-                carry.insert(0, line.pop())
-            lines.append(line)
-            line = carry
-        line.append(token)
-    if line:
-        lines.append(line)
-    if len(lines) > 1:
-        while width(''.join(lines[-1])) < 6 and len(lines[-2]) > 1:
-            lines[-1].insert(0, lines[-2].pop())
-        while lines[-1][0] in closing and len(lines[-2]) > 1:
-            lines[-1].insert(0, lines[-2].pop())
-    return [''.join(line) for line in lines]
-
-
-def paragraph_height(text):
-    return len(paragraph_lines(text)) * 29 + 4
-
-
-def ppt_pages(copy):
-    if copy.get('sections'):
-        # Keep the supplied HTCE report's central spatial and operating paragraphs.
-        references = [(0, 0), (3, 0), (4, 1), (5, 4), (5, 6)]
-        blocks = [dict(heading=copy['sections'][s]['heading'], text=copy['sections'][s]['blocks'][b]['text']) for s, b in references]
-        blocks[3]['heading'] = '共享研发设施'
-    else:
-        blocks = []
-        for paragraph in copy['paragraphs']:
-            if not any(paragraph['text'] in b['text'] for b in blocks):
-                blocks.append(dict(paragraph))
-    for block in blocks:
-        block['display_text'] = '\n'.join(paragraph_lines(block['text']))
-        block['height'] = paragraph_height(block['text'])
-    def height(group):
-        return sum(32 + paragraph_height(b['text']) for b in group) + 18 * (len(group) - 1)
-    if height(blocks) <= 480:
-        return [blocks]
-    split = min(range(1, len(blocks)), key=lambda n: max(height(blocks[:n]), height(blocks[n:])))
-    pages = [blocks[:split], blocks[split:]]
-    assert max(map(height, pages)) <= 480, 'Key paragraphs need a different layout'
-    return pages
 
 
 def content():
@@ -107,7 +52,8 @@ def content():
         refs = list({json.dumps(ref, ensure_ascii=False, sort_keys=True): ref for ref in refs}.values())
         result.append(dict(id=slug, name=source['name'], location=source['location'], category=source['category'],
                            overview=summary['overview'], points=lessons, images=images,
-                           sources=refs, evidence=evidence, ppt_pages=ppt_pages(copies[slug])))
+                           sources=refs, evidence=evidence, ppt_pages=[]))
+        enrich(result[-1], copies[slug], source, records)
     return result
 
 
@@ -117,31 +63,7 @@ def credit(image):
 
 
 def render_html(case):
-    figures = []
-    for image in case['images']:
-        path = ROOT / image['asset']
-        mime = 'image/jpeg' if path.suffix.lower() in ('.jpg', '.jpeg') else 'image/' + path.suffix[1:]
-        uri = f'data:{mime};base64,' + base64.b64encode(path.read_bytes()).decode('ascii')
-        figures.append(f'<figure><img src="{uri}" alt="{e(image["caption"])}"><figcaption>{e(image["caption"])}<br>{e(image["kind"])}</figcaption></figure>')
-    lessons = ''.join(f'<section class="point"><h2>{e(p["label"])}</h2><p>{e(p["text"])}</p></section>' for p in case['points'])
-    references = ''.join('<p>' + e(s['title']) + (' <a href="' + e(s['url'], quote=True) + '">查看来源</a>' if s.get('url') else '') + '</p>' for s in case['sources'])
-    credits = ''.join('<h3>' + e(im['caption']) + '</h3><p>' + e(credit(im)).replace('\n', '<br>') + '</p>' for im in case['images'])
-    css = (ROOT / 'research/templates/compact-download.css').read_text(encoding='utf-8')
-    return f'''<!doctype html>
-<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>{e(case['name'])}｜案例摘要</title><style>{css}</style></head>
-<body><main class="sheet"><header><p class="location">{e(case['location'])}　{e(case['category'])}</p><h1>{e(case['name'])}</h1></header>
-<div class="content"><div class="prose"><p class="overview">{e(case['overview'])}</p><div class="points">{lessons}</div></div><div class="figures">{''.join(figures)}</div></div>
-<footer>城市设计小组案例库　案例摘要　图片性质与许可见来源说明</footer></main>
-<details class="credits"><summary>来源与图片许可</summary><div>{references}{credits}</div></details></body></html>'''
-
-
-def archive(path, entries):
-    with zipfile.ZipFile(path, 'w', zipfile.ZIP_DEFLATED) as z:
-        for name, file in entries:
-            info = zipfile.ZipInfo(name, (2026, 12, 4, 0, 0, 0))
-            info.compress_type = zipfile.ZIP_DEFLATED
-            z.writestr(info, file.read_bytes())
+    return render_plate(case, credit)
 
 
 def main():
@@ -171,39 +93,31 @@ def main():
         env = dict(os.environ, RUNTIME_NODE_MODULES=str(modules), RUNTIME_PYTHON=sys.executable)
         subprocess.run([str(node), '--check', str(ROOT / 'research/build_compact_decks.mjs')], check=True, env=env)
         subprocess.run([str(node), str(ROOT / 'research/build_compact_decks.mjs'), str(work)], check=True, env=env)
-        manifest = {'version': 5, 'design': 'compact-key-paragraphs', 'html_design': 'compact-one-page',
-                    'pptx_design': 'key-paragraphs', 'cases': []}
+        manifest = {'version': 6, 'design': 'research-plate-b', 'html_design': 'research-plate-b',
+                    'pptx_design': 'research-plate-b', 'cases': []}
         for case in cases:
             slug = case['id']
             page = render_html(case)
-            for folder in ('downloads', 'deliverables/deep-blue', 'deliverables/html-editorial/cases'):
+            for folder in ('downloads',):
                 target = ROOT / folder
                 target.mkdir(parents=True, exist_ok=True)
                 (target / f'{slug}.html').write_text(page, encoding='utf-8', newline='\n')
-            for folder in ('downloads', 'deliverables/deep-blue'):
+            for folder in ('downloads',):
                 shutil.copyfile(work / 'final' / f'{slug}.pptx', ROOT / folder / f'{slug}.pptx')
             files = {}
             for fmt in ('html', 'pptx'):
                 file = ROOT / 'downloads' / f'{slug}.{fmt}'
                 files[fmt] = dict(path=file.relative_to(ROOT).as_posix(), size=file.stat().st_size, sha256=digest(file))
             manifest['cases'].append(dict(id=slug, name=case['name'], location=case['location'],
-                cover=case['images'][0]['asset'], slides=len(case['ppt_pages']), chapters=1, files=files))
+                cover=case['images'][0]['asset'], slides=len(case['pages']), chapters=len(case['pages']), images=len(case['images']), files=files))
         (ROOT / 'downloads/manifest.json').write_text(json.dumps(manifest, ensure_ascii=False, indent=2)+'\n', encoding='utf-8', newline='\n')
-        rows = ''.join(f'<li>{e(c["name"])}　<a href="{c["id"]}.html">HTML</a>　<a href="{c["id"]}.pptx">PPT</a></li>' for c in cases)
-        index = '<!doctype html><html lang="zh-CN"><meta charset="utf-8"><title>案例图文下载</title><h1>案例图文下载</h1><p>HTML 为一页摘要；PPT 保留关键原文段落，每案 1–2 页，文字与图片可编辑。</p><ul>' + rows + '</ul></html>'
-        combined = ROOT / 'deliverables/deep-blue'
-        (combined / 'index.html').write_text(index, encoding='utf-8')
-        html_index = index.replace('href="', 'href="cases/')
-        html_index = re.sub(r'　<a href="[^"]+\.pptx">PPT</a>', '', html_index)
-        html_folder = ROOT / 'deliverables/html-editorial'
-        (html_folder / 'index.html').write_text(html_index, encoding='utf-8')
-        archive(ROOT / 'deliverables/case-downloads-deep-blue.zip', [('index.html', combined / 'index.html')] +
-                [(f'{c["id"]}.{fmt}', combined / f'{c["id"]}.{fmt}') for c in cases for fmt in ('html','pptx')])
-        archive(ROOT / 'deliverables/case-downloads-editorial-html.zip', [('index.html', html_folder / 'index.html')] +
-                [(f'cases/{c["id"]}.html', html_folder / 'cases' / f'{c["id"]}.html') for c in cases])
-        report = {'status': 'packaged', 'design': manifest['design'], 'cases': manifest['cases']}
-        (ROOT / 'docs/download-editorial-package-qa.json').write_text(json.dumps(report, ensure_ascii=False, indent=2)+'\n', encoding='utf-8', newline='\n')
-    print(f'Built {len(cases)} one-page HTML and key-paragraph PPTX downloads')
+        report = {'status': 'packaged', 'design': manifest['design'], 'cases': [
+            {'id': c['id'], 'pages': len(c['pages']), 'images':len(c['images']),
+             'body_characters':sum(len(b['text']) for b in c['required_blocks']),
+             'block_sources':[b['ref'] for b in c['required_blocks']]} for c in cases]}
+        (ROOT / 'docs/download-plate-qa.json').write_text(json.dumps(report, ensure_ascii=False, indent=2)+'\n', encoding='utf-8')
+        (ROOT / 'release/plate-content.json').write_text(json.dumps(cases, ensure_ascii=False), encoding='utf-8')
+    print(f'Built {len(cases)} research-plate HTML and editable PPTX downloads')
 
 
 if __name__ == '__main__':

@@ -234,11 +234,7 @@ def main():
         output = destination / f"{case['id']}.html"
         output.write_text(project_page(case, copies[case["id"]], position, cases), encoding="utf-8", newline="\n")
         print(f"Created cases/{output.name}")
-    sample = ROOT / "deliverables/taoxichuan-case-demo.html"
-    sample.parent.mkdir(exist_ok=True)
-    case = next(case for case in cases if case["id"] == "taoxichuan")
-    sample.write_text(project_page(case, copies[case["id"]], cases.index(case), cases, embedded=True), encoding="utf-8", newline="\n")
-    print("Created deliverables/taoxichuan-case-demo.html (embedded images, CSS and JS)")
+
 
 
 if __name__ == "__main__":

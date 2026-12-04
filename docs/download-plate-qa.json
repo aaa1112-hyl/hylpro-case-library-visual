@@ -1,0 +1,224 @@
+{
+  "status": "passed",
+  "design": "research-plate-b",
+  "cases": [
+    {
+      "id": "taoxichuan",
+      "pages": 2,
+      "images": 7,
+      "body_characters": 598,
+      "block_sources": [
+        "paragraphs/0",
+        "paragraphs/1",
+        "tag_details/2",
+        "paragraphs/2",
+        "paragraphs/3"
+      ]
+    },
+    {
+      "id": "kendall",
+      "pages": 2,
+      "images": 7,
+      "body_characters": 521,
+      "block_sources": [
+        "paragraphs/0",
+        "paragraphs/1",
+        "tag_details/3",
+        "paragraphs/2",
+        "paragraphs/3",
+        "tag_details/1"
+      ]
+    },
+    {
+      "id": "htce",
+      "pages": 2,
+      "images": 7,
+      "body_characters": 840,
+      "block_sources": [
+        "sections/0/blocks/0",
+        "sections/1/blocks/0",
+        "sections/3/blocks/0",
+        "sections/2/blocks/1",
+        "sections/5/blocks/4",
+        "sections/5/blocks/6",
+        "sections/4/blocks/1",
+        "sections/6/blocks/0",
+        "sections/7/blocks/2"
+      ]
+    },
+    {
+      "id": "one-north",
+      "pages": 2,
+      "images": 7,
+      "body_characters": 755,
+      "block_sources": [
+        "paragraphs/0",
+        "paragraphs/1",
+        "tag_details/2",
+        "paragraphs/2",
+        "paragraphs/3",
+        "tag_details/4"
+      ]
+    },
+    {
+      "id": "caojing",
+      "pages": 2,
+      "images": 7,
+      "body_characters": 701,
+      "block_sources": [
+        "paragraphs/0",
+        "paragraphs/1",
+        "tag_details/1",
+        "tag_details/4",
+        "tag_details/5",
+        "paragraphs/2",
+        "paragraphs/3",
+        "tag_details/2"
+      ]
+    },
+    {
+      "id": "xinfeng",
+      "pages": 2,
+      "images": 7,
+      "body_characters": 567,
+      "block_sources": [
+        "paragraphs/0",
+        "paragraphs/1",
+        "lesson-sources/word-xinfeng/5",
+        "paragraphs/2",
+        "paragraphs/3"
+      ]
+    },
+    {
+      "id": "jianghai",
+      "pages": 1,
+      "images": 3,
+      "body_characters": 517,
+      "block_sources": [
+        "paragraphs/0",
+        "paragraphs/1",
+        "paragraphs/2",
+        "paragraphs/3"
+      ]
+    },
+    {
+      "id": "kunshan-chain",
+      "pages": 2,
+      "images": 7,
+      "body_characters": 621,
+      "block_sources": [
+        "paragraphs/0",
+        "paragraphs/1",
+        "tag_details/5",
+        "paragraphs/2",
+        "paragraphs/3"
+      ]
+    },
+    {
+      "id": "fuxing",
+      "pages": 1,
+      "images": 1,
+      "body_characters": 692,
+      "block_sources": [
+        "lesson-sources/map0/3",
+        "paragraphs/0",
+        "paragraphs/1",
+        "paragraphs/2",
+        "paragraphs/3",
+        "lesson-sources/map0/1"
+      ]
+    },
+    {
+      "id": "yangming",
+      "pages": 1,
+      "images": 1,
+      "body_characters": 417,
+      "block_sources": [
+        "lesson-sources/map6/2",
+        "paragraphs/0",
+        "paragraphs/2",
+        "paragraphs/3",
+        "lesson-sources/map6/1"
+      ]
+    },
+    {
+      "id": "hanggang",
+      "pages": 1,
+      "images": 1,
+      "body_characters": 415,
+      "block_sources": [
+        "lesson-sources/map6/2",
+        "paragraphs/0",
+        "paragraphs/2",
+        "paragraphs/3",
+        "lesson-sources/map6/1"
+      ]
+    },
+    {
+      "id": "zhishang",
+      "pages": 1,
+      "images": 2,
+      "body_characters": 379,
+      "block_sources": [
+        "paragraphs/0",
+        "paragraphs/1",
+        "paragraphs/2",
+        "paragraphs/3"
+      ]
+    },
+    {
+      "id": "tuas",
+      "pages": 1,
+      "images": 1,
+      "body_characters": 436,
+      "block_sources": [
+        "lesson-sources/map8/2",
+        "paragraphs/0",
+        "paragraphs/2",
+        "paragraphs/3",
+        "lesson-sources/map8/1"
+      ]
+    },
+    {
+      "id": "route128",
+      "pages": 1,
+      "images": 1,
+      "body_characters": 493,
+      "block_sources": [
+        "lesson-sources/map10/2",
+        "paragraphs/0",
+        "paragraphs/2",
+        "paragraphs/3",
+        "lesson-sources/map10/1"
+      ]
+    },
+    {
+      "id": "strijp-s",
+      "pages": 1,
+      "images": 1,
+      "body_characters": 356,
+      "block_sources": [
+        "lesson-sources/map11/2",
+        "paragraphs/0",
+        "paragraphs/1",
+        "paragraphs/2",
+        "paragraphs/3"
+      ]
+    },
+    {
+      "id": "strijp-t",
+      "pages": 1,
+      "images": 2,
+      "body_characters": 273,
+      "block_sources": [
+        "paragraphs/0",
+        "paragraphs/1",
+        "paragraphs/2",
+        "paragraphs/3"
+      ]
+    }
+  ],
+  "total_pages": 23,
+  "total_images": 62,
+  "body_characters": 8581
+}

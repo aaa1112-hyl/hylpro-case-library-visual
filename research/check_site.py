@@ -432,10 +432,6 @@ class Audit:
             doc = self.read_doc(self.root / f"cases/{case['id']}.html")
             if doc:
                 self.check_case(doc, case, copy_map[case["id"]], selected_by_case[case["id"]], manifest)
-        demo = self.read_doc(self.root / "deliverables/taoxichuan-case-demo.html")
-        if demo:
-            case = next(c for c in sources if c["id"] == "taoxichuan")
-            self.check_case(demo, case, copy_map[case["id"]], selected_by_case[case["id"]], manifest, standalone=True)
         for doc in list(self.docs.values()):
             self.check_dependencies(doc)
         return {

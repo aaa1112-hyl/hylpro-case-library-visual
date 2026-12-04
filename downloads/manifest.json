@@ -1,8 +1,8 @@
 {
-  "version": 5,
-  "design": "compact-key-paragraphs",
-  "html_design": "compact-one-page",
-  "pptx_design": "key-paragraphs",
+  "version": 6,
+  "design": "research-plate-b",
+  "html_design": "research-plate-b",
+  "pptx_design": "research-plate-b",
   "cases": [
     {
       "id": "taoxichuan",
@@ -10,17 +10,18 @@
       "location": "中国 · 江西景德镇",
       "cover": "assets/taoxichuan/figure-3.webp",
       "slides": 2,
-      "chapters": 1,
+      "chapters": 2,
+      "images": 7,
       "files": {
         "html": {
           "path": "downloads/taoxichuan.html",
-          "size": 515504,
-          "sha256": "f3ee672e5b0fbf6fcc68b6aeccad82d59ac95f515a2ceefe91fdf6efe6279f09"
+          "size": 1673338,
+          "sha256": "2dc89a6672dd098663a1678fcb5eb3d3c059729ff3cd6955fa7858a5abc7e1d0"
         },
         "pptx": {
           "path": "downloads/taoxichuan.pptx",
-          "size": 2714875,
-          "sha256": "e2b796d9e9aaf563cb875858befd25b709e588441d22a2982e18f331f687bca2"
+          "size": 8564189,
+          "sha256": "90be44117f1679466c518befb53eedd2962e7758a3622f12dd747943896260a4"
         }
       }
     },
@@ -28,19 +29,20 @@
       "id": "kendall",
       "name": "肯德尔创新区",
       "location": "美国 · 马萨诸塞州剑桥",
-      "cover": "assets/kendall/industry-source.webp",
+      "cover": "assets/kendall/figure-1.webp",
       "slides": 2,
-      "chapters": 1,
+      "chapters": 2,
+      "images": 7,
       "files": {
         "html": {
           "path": "downloads/kendall.html",
-          "size": 227540,
-          "sha256": "038016414b40d739461e87d8c8b2eed486f2444546999d716de270596f27ed23"
+          "size": 1505229,
+          "sha256": "0dcc0c3ffdf8498cc241c82ccf4dbddacdde3e9b4cb7109488094c92391fd4d3"
         },
         "pptx": {
           "path": "downloads/kendall.pptx",
-          "size": 1234688,
-          "sha256": "738eabdacc9511df9638d965677a87d22b5c48859c0c968e075a8bcfcbb6961f"
+          "size": 7805748,
+          "sha256": "ebddb7501e83581cee3204f169497de3e0e67ff76bdb0201a17097d781af3f04"
         }
       }
     },
@@ -50,17 +52,18 @@
       "location": "荷兰 · 埃因霍温",
       "cover": "assets/htce/figure-1.webp",
       "slides": 2,
-      "chapters": 1,
+      "chapters": 2,
+      "images": 7,
       "files": {
         "html": {
           "path": "downloads/htce.html",
-          "size": 557167,
-          "sha256": "9aabc422f952208f4428044aeda2ab0d5f982113480b1185f6f675dea6c010d3"
+          "size": 2146942,
+          "sha256": "923ae7c77466a5d34c151e3174bd894282ad41002438ebe10bcbb1329cebca0d"
         },
         "pptx": {
           "path": "downloads/htce.pptx",
-          "size": 2713646,
-          "sha256": "f751e258118cdc4b2f56120692d080d37f035e4ed8db4490fcdbd5ef1f619448"
+          "size": 10639532,
+          "sha256": "c0384cabea6fa9d58b221dc81554fdfa8dbf7d1bff3cd337c5b355d94257c28f"
         }
       }
     },
@@ -70,17 +73,18 @@
       "location": "新加坡 · 波那维斯达",
       "cover": "assets/industry-word-20261204/figure-01.webp",
       "slides": 2,
-      "chapters": 1,
+      "chapters": 2,
+      "images": 7,
       "files": {
         "html": {
           "path": "downloads/one-north.html",
-          "size": 230858,
-          "sha256": "c157ee948df5df72d0fdf9c1ed112cafe7beb522cd524e3f98a049ff75534960"
+          "size": 1078496,
+          "sha256": "419dcfa09242e4e9e1948fd1685fb722d99f88f2e64b88c79878cd5bd00be8dd"
         },
         "pptx": {
           "path": "downloads/one-north.pptx",
-          "size": 1099241,
-          "sha256": "60291d25ad779745747f8ffd2e20a1d07083224de03a3cc66bfbdb0b9dad82ce"
+          "size": 5474830,
+          "sha256": "430ea3ad09f5ba97a4537bea3fea2aa19be319557c0604bd99869e2375ad47c1"
         }
       }
     },
@@ -90,17 +94,18 @@
       "location": "中国 · 上海金山",
       "cover": "assets/caojing/opc-20261201-01.jpeg",
       "slides": 2,
-      "chapters": 1,
+      "chapters": 2,
+      "images": 7,
       "files": {
         "html": {
           "path": "downloads/caojing.html",
-          "size": 351199,
-          "sha256": "f133c8f7837a22c89c651f20949ce54ecdf7695bf0342aecde9066197bcb9354"
+          "size": 5988943,
+          "sha256": "7944013eccbda4b1ebd577049670f5afc7397cfc910decb0e2e5d897a509645b"
         },
         "pptx": {
           "path": "downloads/caojing.pptx",
-          "size": 1238694,
-          "sha256": "dd6f39e874747ffe1ff8376ccb6467fe759efc20bf14f63fcb1f462d258df39e"
+          "size": 7110635,
+          "sha256": "5165b8b062fceef6588e6491f4846957be0d7e1202427d24535c33ab0b6875ff"
         }
       }
     },
@@ -110,17 +115,18 @@
       "location": "中国 · 上海浦东",
       "cover": "assets/xinfeng/opc-20261201-11.jpeg",
       "slides": 2,
-      "chapters": 1,
+      "chapters": 2,
+      "images": 7,
       "files": {
         "html": {
           "path": "downloads/xinfeng.html",
-          "size": 757818,
-          "sha256": "960d76607f8d29d80da032290e1d11bfe84ff0fec8857713705a13b7f465f5f8"
+          "size": 1635683,
+          "sha256": "4824ec08b632713023969712638bfde531a2190e3d0253c0e8f2041503da4a94"
         },
         "pptx": {
           "path": "downloads/xinfeng.pptx",
-          "size": 3649388,
-          "sha256": "a597c8019f297ce6b20da232e0e9404b1154bd23d46235c52cd2d4c2d2622654"
+          "size": 7981170,
+          "sha256": "53eeeaf3f63628f5b0fdb55dd7645e09254001be98b5bf194be0caec128df077"
         }
       }
     },
@@ -129,18 +135,19 @@
       "name": "南桥江海村",
       "location": "中国 · 上海奉贤",
       "cover": "assets/jianghai/figure-1.webp",
-      "slides": 2,
+      "slides": 1,
       "chapters": 1,
+      "images": 3,
       "files": {
         "html": {
           "path": "downloads/jianghai.html",
-          "size": 549300,
-          "sha256": "3436cd7422b3e89ec51b67285a064230fb3e5b353ccc6cfa59b0b84277e585db"
+          "size": 661295,
+          "sha256": "e4631f542eaa2aeb582cd1a5e93dfc37322d1de31b9d3103670fea0ebb07af33"
         },
         "pptx": {
           "path": "downloads/jianghai.pptx",
-          "size": 2937513,
-          "sha256": "fcce95df826f96f24f691dbd9b44a6368c8d0906ac0cbde04cfb151f81ea5a6d"
+          "size": 3649344,
+          "sha256": "4f3aea3014bfe573d107b8c9c3fad48dc1e9ab3ce5e81c918cf7206c2268e4e0"
         }
       }
     },
@@ -150,17 +157,18 @@
       "location": "中国 · 江苏昆山",
       "cover": "assets/kunshan-chain/figure-1.png",
       "slides": 2,
-      "chapters": 1,
+      "chapters": 2,
+      "images": 7,
       "files": {
         "html": {
           "path": "downloads/kunshan-chain.html",
-          "size": 1265904,
-          "sha256": "7bb8a28a95bcf1ae1852d40ad6b2c4d68406c0836533347c939874e924f54008"
+          "size": 5192903,
+          "sha256": "4994c2616150b2c55b1d62dc90aba751057d53714774d6b68138563d1b45ea1d"
         },
         "pptx": {
           "path": "downloads/kunshan-chain.pptx",
-          "size": 1490322,
-          "sha256": "458f630779c684ae40a4dbb9cc966a14761702f31f09a7cb70f61b4e6d41f753"
+          "size": 5889089,
+          "sha256": "0c1b70df18e4ef1277be853baa8e9b211b7f33d1cf2c4e599d33736b377e1eea"
         }
       }
     },
@@ -169,18 +177,19 @@
       "name": "复兴岛国际创新创业集聚区",
       "location": "中国 · 上海杨浦",
       "cover": "assets/industry-word-20261204/figure-06.webp",
-      "slides": 2,
+      "slides": 1,
       "chapters": 1,
+      "images": 1,
       "files": {
         "html": {
           "path": "downloads/fuxing.html",
-          "size": 223500,
-          "sha256": "e4b8a4889ec90306368803a636dcae118f526afeccdbdd6442f46aac98131644"
+          "size": 233032,
+          "sha256": "9edc9ee24b1ae8b607b3fc8fe143ae66df6f8d30e55b6b4d7661de423c5e11c1"
         },
         "pptx": {
           "path": "downloads/fuxing.pptx",
-          "size": 2079251,
-          "sha256": "a887f40e0b2b63e258e73664fa15e168602b5f165f071cd8350b52bd396eb809"
+          "size": 1052632,
+          "sha256": "b59ef1a97b9bb4afb00827ed728d9cbb8a79fa2aff6ec47b6db58074851d83db"
         }
       }
     },
@@ -191,16 +200,17 @@
       "cover": "assets/industry-word-20261204/figure-02.webp",
       "slides": 1,
       "chapters": 1,
+      "images": 1,
       "files": {
         "html": {
           "path": "downloads/yangming.html",
-          "size": 461285,
-          "sha256": "154855dca4e60ec806bc9efd7bb7cc25449bd2e3082104f10481a31d9f619f69"
+          "size": 468960,
+          "sha256": "3fae956c870de1ea7274d17cc32b8b73de9dbba9b5482ab0f64b6ba493f06c47"
         },
         "pptx": {
           "path": "downloads/yangming.pptx",
-          "size": 2101544,
-          "sha256": "c7fdc5c3bdfc5bac5dc032cf0b0e2e205b9b166ec35323727e2b63f1a3e8c550"
+          "size": 2104017,
+          "sha256": "737d714a9cc984a35e094fb9f0208caa3f03e691be299807a3e565961aba811e"
         }
       }
     },
@@ -211,16 +221,17 @@
       "cover": "assets/industry-word-20261204/figure-03.webp",
       "slides": 1,
       "chapters": 1,
+      "images": 1,
       "files": {
         "html": {
           "path": "downloads/hanggang.html",
-          "size": 93487,
-          "sha256": "d292b81ca2260112e07499367984ec01245397f9e903b7f949ba005b982ea196"
+          "size": 101178,
+          "sha256": "dd7949611f41fe66d6e99bcfe654ea4bbefadbfe649a8b0550440fe64e9e9b41"
         },
         "pptx": {
           "path": "downloads/hanggang.pptx",
-          "size": 498755,
-          "sha256": "67b77c01cbfaa156c4a1212b3182f99b814df4358e9cb3b53d2751e76b50a178"
+          "size": 501334,
+          "sha256": "89bc1c93feb509bd32d0773703e516f6014e440a01dd6560a30b299dbc93852f"
         }
       }
     },
@@ -229,18 +240,19 @@
       "name": "张江水泥厂 · 张江之尚",
       "location": "中国 · 上海浦东",
       "cover": "assets/industry-word-20261204/figure-04.webp",
-      "slides": 2,
+      "slides": 1,
       "chapters": 1,
+      "images": 2,
       "files": {
         "html": {
           "path": "downloads/zhishang.html",
-          "size": 253764,
-          "sha256": "834582be10d1afe7f59b314e453d990705000b19aa0479c87b507bb1bb611487"
+          "size": 260146,
+          "sha256": "e2b5b5dcfe3f5cc1c0637ba88bbc566f14930917600455518ed36cf9b7fca25f"
         },
         "pptx": {
           "path": "downloads/zhishang.pptx",
-          "size": 1432889,
-          "sha256": "4ab611433ebe9879720364a60db49ceaaeeaf4f0a6695ba248b3622d352c6267"
+          "size": 1429730,
+          "sha256": "717e2efb7f4cbc9524d14e6543bf0f11f8cc50c55e2f983d42e8606c26f92636"
         }
       }
     },
@@ -251,16 +263,17 @@
       "cover": "assets/tuas/industry-source.webp",
       "slides": 1,
       "chapters": 1,
+      "images": 1,
       "files": {
         "html": {
           "path": "downloads/tuas.html",
-          "size": 153957,
-          "sha256": "489415d11fef6f75f9d2e0f7dcac487855b11ebf3912f4fb5dae6ed7c269440d"
+          "size": 160902,
+          "sha256": "f4949ff06631db8eda77a670b94c73790e4fe84ef911fd7fb14f03b4c029b963"
         },
         "pptx": {
           "path": "downloads/tuas.pptx",
-          "size": 1002571,
-          "sha256": "15f09e3368841fc839ae0b531066d42f92bfa62ff0af50d52232e5e9af015a7e"
+          "size": 1004910,
+          "sha256": "a69f2d7d80fa4739a9b0cb01954c40516ad09a95968c2524b3cee850465ea883"
         }
       }
     },
@@ -271,16 +284,17 @@
       "cover": "assets/industry-word-20261204/figure-08.webp",
       "slides": 1,
       "chapters": 1,
+      "images": 1,
       "files": {
         "html": {
           "path": "downloads/route128.html",
-          "size": 126616,
-          "sha256": "98acd3543a90c295de89aa51019c9057d552820124355e6651ac18d8bfa9eb4f"
+          "size": 133837,
+          "sha256": "87c62a9a21a11c18b603740a698b8c1ea0b09ba33ed84dc062a628af90874a0b"
         },
         "pptx": {
           "path": "downloads/route128.pptx",
-          "size": 528370,
-          "sha256": "0024199e333679606594ef307c855321e1c9229500a141e63cd0716da02d6571"
+          "size": 530734,
+          "sha256": "e00008f6b8d6e236c8c0034a7d5b30af01c8c833167abf4d4758be00e4849b4b"
         }
       }
     },
@@ -289,18 +303,19 @@
       "name": "埃因霍温 Strijp-S",
       "location": "荷兰 · 埃因霍温",
       "cover": "assets/industry-word-20261204/figure-09.webp",
-      "slides": 2,
+      "slides": 1,
       "chapters": 1,
+      "images": 1,
       "files": {
         "html": {
           "path": "downloads/strijp-s.html",
-          "size": 105249,
-          "sha256": "351f9e5b0b7a6511fbe41bac721c0bed0836cf36fc4d7fec8e2f57e04d2ad5d4"
+          "size": 113141,
+          "sha256": "7d38219e8d953b539a634bc0700390109c2f9051553157986d3027fd06df297e"
         },
         "pptx": {
           "path": "downloads/strijp-s.pptx",
-          "size": 1155299,
-          "sha256": "423dd9370f61b3ed317749c72a37f5add9e5e7e7fbe1ce80170bd68a5a8433d1"
+          "size": 589691,
+          "sha256": "f044c5b64cf33ae2ccb1c1fd19ab03e77d2ecae11aee65b430a9059c020fb12b"
         }
       }
     },
@@ -309,18 +324,19 @@
       "name": "埃因霍温 Strijp-T",
       "location": "荷兰 · 埃因霍温",
       "cover": "assets/strijp-t/campus.webp",
-      "slides": 2,
+      "slides": 1,
       "chapters": 1,
+      "images": 2,
       "files": {
         "html": {
           "path": "downloads/strijp-t.html",
-          "size": 76552,
-          "sha256": "695a9c2250af64817842eab75ba60f6a6717ceb4aaaabcf15cb7158fd4a8a720"
+          "size": 255218,
+          "sha256": "934416e6b6f43b72a87e75995de7e531d7d2bdf537231fd8aa1a9f59db391b31"
         },
         "pptx": {
           "path": "downloads/strijp-t.pptx",
-          "size": 704414,
-          "sha256": "73d856346a1dbce5ebe7e9d7e4dc78fce82b7033a129aeec16644bb2f2fbcc44"
+          "size": 1530050,
+          "sha256": "97899a8c5edd67a9aeb7e0de1d71024fb32132bce13c39e7b80133e87a54dc2b"
         }
       }
     }

@@ -1,0 +1,148 @@
+{
+  "protected_source_hashes": {
+    "downloads/manifest.json": "EE1DB0EB6BD7D742555619CB4CA40049267A89B5D44BAAABAA821D2F40F700DD",
+    "research/selected-assets.json": "649B7CBFA7E922B7E33F01BAD71ECD152C37BA3FA11A50F843EB0F1C900E87E4",
+    "research/case-copy-draft.json": "30DB42D83260138BA2D817740592437BADAB4698F33D35CEA929CB0351DA9BEA",
+    "research/source-cases.json": "7926E4D8CE939FA411780849D172CF1DF38FAEE0D472FB8245EAC576B1238C03",
+    "research/lesson-sources.json": "3614768FAA192BAE909FF203A0C44D770EBC81031A8AB10C879D331345C372A0",
+    "research/lesson-points.json": "EEAC44EE95E309D598A0DD9142B995485AB7E6728F20C52763DD322284512E54"
+  },
+  "status": "passed",
+  "removed": [
+    {
+      "path": "research/download-html-options-20261204",
+      "files": 8,
+      "bytes": 1509371
+    },
+    {
+      "path": "research/ppt-density-review-20261204",
+      "files": 5,
+      "bytes": 57380
+    },
+    {
+      "path": "research/home-options-20261204",
+      "files": 9,
+      "bytes": 4832606
+    },
+    {
+      "path": "research/editorial-color-options-20261127",
+      "files": 39,
+      "bytes": 34866624
+    },
+    {
+      "path": "research/frontend-options-20261126",
+      "files": 81,
+      "bytes": 51311765
+    },
+    {
+      "path": "research/frontend-v2",
+      "files": 15,
+      "bytes": 495113
+    },
+    {
+      "path": "research/html-options-bolt-20261127",
+      "files": 78,
+      "bytes": 67233753
+    },
+    {
+      "path": "research/frontend-d-final",
+      "files": 45,
+      "bytes": 27176988
+    },
+    {
+      "path": "research/html-editorial-final",
+      "files": 34,
+      "bytes": 33214673
+    },
+    {
+      "path": "research/html-editorial-blue-final",
+      "files": 42,
+      "bytes": 43656523
+    },
+    {
+      "path": "research/ppt-conversion",
+      "files": 14,
+      "bytes": 76285
+    },
+    {
+      "path": "deliverables/deep-blue",
+      "files": 34,
+      "bytes": 33318039
+    },
+    {
+      "path": "deliverables/frontend-d",
+      "files": 19,
+      "bytes": 67001463
+    },
+    {
+      "path": "deliverables/frontend-v2",
+      "files": 20,
+      "bytes": 66571506
+    },
+    {
+      "path": "deliverables/html-editorial",
+      "files": 17,
+      "bytes": 5951103
+    },
+    {
+      "path": "deliverables/ppt-deep-blue",
+      "files": 10,
+      "bytes": 52519570
+    },
+    {
+      "path": "deliverables/qa",
+      "files": 14,
+      "bytes": 14925705
+    },
+    {
+      "path": "deliverables/six-tag-qa",
+      "files": 22,
+      "bytes": 7914182
+    },
+    {
+      "path": "research/build_d_downloads.py",
+      "files": 1,
+      "bytes": 1906
+    },
+    {
+      "path": "research/build_editorial_downloads.py",
+      "files": 1,
+      "bytes": 9719
+    },
+    {
+      "path": "research/check_demo.py",
+      "files": 1,
+      "bytes": 1173
+    },
+    {
+      "path": "research/check_ppt_layout.py",
+      "files": 1,
+      "bytes": 4937
+    },
+    {
+      "path": "deliverables/case-downloads-D.zip",
+      "files": 1,
+      "bytes": 63016263
+    },
+    {
+      "path": "deliverables/case-downloads-deep-blue.zip",
+      "files": 1,
+      "bytes": 30994506
+    },
+    {
+      "path": "deliverables/case-downloads-v2-review.zip",
+      "files": 1,
+      "bytes": 62743038
+    },
+    {
+      "path": "deliverables/case-downloads-editorial-html.zip",
+      "files": 1,
+      "bytes": 4496033
+    },
+    {
+      "path": "deliverables/taoxichuan-case-demo.html",
+      "files": 1,
+      "bytes": 1696980
+    }
+  ]
+}

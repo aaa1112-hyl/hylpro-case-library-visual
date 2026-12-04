@@ -19,8 +19,8 @@ def download_ui(prefix='', selected=''):
 <div class="download-heading"><div><h2 id="download-title">下载案例</h2><p>选择案例和格式，带走已排版的图文资料。</p></div><button type="button" id="download-close" aria-label="关闭下载窗口">×</button></div>
 <div class="download-selection"><span id="download-count" aria-live="polite"></span><div><button type="button" id="download-all">全选</button><button type="button" id="download-clear">清空</button></div></div>
 <fieldset class="download-cases"><legend class="download-sr">选择案例</legend>{''.join(rows)}</fieldset>
-<fieldset class="download-formats"><legend>下载格式</legend><label><input type="checkbox" name="download-format" value="html" checked><span><strong>HTML 网页</strong><small>一页摘要，图片内嵌</small></span></label><label><input type="checkbox" name="download-format" value="pptx" checked><span><strong>PPT 演示文稿</strong><small>16:9，文字与图片可编辑</small></span></label></fieldset>
-<p class="download-note">HTML 为一页摘要；PPT 保留项目背景、空间做法与实施路径的关键段落，每案 1–2 页，文字与图片可编辑。来源与图片许可见 HTML 来源说明或 PPT 备注。多个文件将打包为 ZIP。</p>
+<fieldset class="download-formats"><legend>下载格式</legend><label><input type="checkbox" name="download-format" value="html" checked><span><strong>HTML 网页</strong><small>研究图版，图片内嵌</small></span></label><label><input type="checkbox" name="download-format" value="pptx" checked><span><strong>PPT 演示文稿</strong><small>16:9，文字与图片可编辑</small></span></label></fieldset>
+<p class="download-note">HTML 与 PPT 统一采用研究图版，保留关键原文与对应图片，每案 1–2 页；PPT 文字与图片可编辑。来源与图片许可见 HTML 来源说明或 PPT 备注。多个文件将打包为 ZIP。</p>
 <div class="download-bottom"><p id="download-status" role="status" aria-live="polite"></p><button type="button" id="download-start" disabled>下载所选案例</button></div>
 </dialog>'''
     return {

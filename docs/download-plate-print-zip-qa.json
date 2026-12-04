@@ -1,0 +1,71 @@
+{
+  "status": "passed",
+  "printed_pages": 23,
+  "cases": [
+    {
+      "id": "taoxichuan",
+      "printed_pages": 2
+    },
+    {
+      "id": "kendall",
+      "printed_pages": 2
+    },
+    {
+      "id": "htce",
+      "printed_pages": 2
+    },
+    {
+      "id": "one-north",
+      "printed_pages": 2
+    },
+    {
+      "id": "caojing",
+      "printed_pages": 2
+    },
+    {
+      "id": "xinfeng",
+      "printed_pages": 2
+    },
+    {
+      "id": "jianghai",
+      "printed_pages": 1
+    },
+    {
+      "id": "kunshan-chain",
+      "printed_pages": 2
+    },
+    {
+      "id": "fuxing",
+      "printed_pages": 1
+    },
+    {
+      "id": "yangming",
+      "printed_pages": 1
+    },
+    {
+      "id": "hanggang",
+      "printed_pages": 1
+    },
+    {
+      "id": "zhishang",
+      "printed_pages": 1
+    },
+    {
+      "id": "tuas",
+      "printed_pages": 1
+    },
+    {
+      "id": "route128",
+      "printed_pages": 1
+    },
+    {
+      "id": "strijp-s",
+      "printed_pages": 1
+    },
+    {
+      "id": "strijp-t",
+      "printed_pages": 1
+    }
+  ],
+  "download_zip_members": 32
+}

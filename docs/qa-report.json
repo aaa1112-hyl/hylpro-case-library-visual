@@ -1,14 +1,18 @@
 {
   "status": "passed",
-  "checked_at_utc": "2026-10-23T09:35:40.083605+00:00",
+  "checked_at_utc": "2026-12-04T14:47:58.164643+00:00",
   "dependencies": "Python standard library only",
   "scope": {
-    "expected_cases": 7,
-    "expected_case_paragraphs": 28,
-    "expected_case_tags": 42,
-    "expected_tag_details": 42,
-    "expected_selected_images": 39,
-    "html_pages_checked": 9
+    "expected_cases": 16,
+    "expected_case_paragraphs": 99,
+    "expected_case_tags": 71,
+    "expected_tag_details": 63,
+    "expected_report_sections": 8,
+    "expected_report_tables": 5,
+    "expected_report_table_cells": 55,
+    "expected_supplementary_keywords": 54,
+    "expected_selected_images": 69,
+    "html_pages_checked": 17
   },
   "limitations": [
     "Static integrity audit; visual layout and browser behavior require separate acceptance.",
@@ -16,48 +20,72 @@
     "Remote source links are preserved but not fetched by this local-only audit."
   ],
   "checks_executed": {
-    "ai_disclosure": 8,
-    "anchors": 83,
-    "asset_hashes": 39,
-    "asset_source_records": 78,
-    "case_sources": 84,
-    "case_title": 8,
-    "copy_headings": 32,
-    "exact_paragraphs": 8,
-    "exact_tags": 8,
-    "feature_count": 8,
-    "feature_emphasis": 96,
-    "feature_labels": 48,
-    "feature_targets": 48,
-    "feature_text": 48,
-    "feature_tones": 48,
-    "gallery_count": 8,
-    "gallery_image_hashes": 46,
-    "gallery_image_paths": 39,
+    "ai_disclosure": 16,
+    "anchors": 144,
+    "asset_hashes": 69,
+    "asset_source_records": 138,
+    "case_sources": 146,
+    "case_title": 16,
+    "chapter_navigation": 1,
+    "copy_headings": 60,
+    "document_copy_fidelity": 9,
+    "download_choices": 16,
+    "download_covers": 16,
+    "download_files": 512,
+    "download_network_scope": 17,
+    "exact_keywords": 16,
+    "exact_paragraphs": 15,
+    "exact_tags": 16,
+    "feature_count": 15,
+    "feature_emphasis": 126,
+    "feature_labels": 63,
+    "feature_targets": 63,
+    "feature_text": 63,
+    "feature_tones": 63,
+    "gallery_count": 16,
+    "gallery_image_hashes": 69,
+    "gallery_image_paths": 69,
+    "home_card_simplicity": 16,
     "home_case_navigation": 1,
-    "home_case_tags": 7,
-    "home_case_titles": 7,
-    "home_cover_hashes": 7,
-    "home_tag_search": 7,
-    "home_tag_tones": 7,
-    "image_attribution": 102,
-    "image_captions": 46,
-    "image_format": 7,
-    "image_nature": 46,
-    "image_source_links": 10,
-    "image_source_number": 46,
-    "local_references": 177,
-    "no_external_runtime": 134,
-    "no_network_code": 18,
-    "no_placeholders": 9,
-    "non_generated_assets": 78,
-    "only_selected_images": 8,
-    "page_exists": 9,
-    "source_contract": 111,
-    "standalone_images": 7,
-    "tag_navigation": 8,
-    "tag_sources": 104,
-    "unique_ids": 9
+    "home_case_titles": 16,
+    "home_cover_hashes": 16,
+    "home_keyword_search": 16,
+    "image_attribution": 222,
+    "image_captions": 69,
+    "image_nature": 69,
+    "image_source_links": 12,
+    "image_source_number": 69,
+    "local_references": 731,
+    "no_external_runtime": 150,
+    "no_network_code": 34,
+    "no_placeholders": 17,
+    "non_generated_assets": 138,
+    "only_selected_images": 16,
+    "page_exists": 17,
+    "reading_layout": 15,
+    "report_block_count": 8,
+    "report_block_order": 47,
+    "report_contract": 1,
+    "report_exact_table_cells": 5,
+    "report_exact_text": 42,
+    "report_metadata": 3,
+    "report_no_duplicate_summary": 1,
+    "report_section_count": 1,
+    "report_section_headings": 8,
+    "report_section_targets": 8,
+    "report_source_indices": 48,
+    "report_source_note": 1,
+    "report_sources": 3,
+    "report_table_access": 5,
+    "report_table_headers": 15,
+    "report_table_structure": 5,
+    "report_tag_tones": 1,
+    "report_text_structure": 42,
+    "semantic_tags": 16,
+    "source_contract": 255,
+    "tag_navigation": 16,
+    "tag_sources": 204,
+    "unique_ids": 17
   },
   "failure_count": 0,
   "failures": [],
@@ -109,6 +137,13 @@
       "sha256": "2900866f9a28a1302eb498662550efa2428d5d206875aafc0aaf4f8b9138b72b",
       "matches_manifest": true,
       "kind": "历史图像",
+      "generated": false
+    },
+    {
+      "asset": "assets/kendall/industry-source.webp",
+      "sha256": "1404c68234b8a18c99ed9dd89b4fd0d9e185a9f0f7f870cf65e4a5c9ba4c3a43",
+      "matches_manifest": true,
+      "kind": "项目资料照片",
       "generated": false
     },
     {
@@ -210,6 +245,20 @@
       "generated": false
     },
     {
+      "asset": "assets/industry-word-20261204/figure-01.webp",
+      "sha256": "d0ef42c3028bb8e0be83d38da4d3a8157c11576fb046ade3449f3f9f5b9fa562",
+      "matches_manifest": true,
+      "kind": "建筑照片",
+      "generated": false
+    },
+    {
+      "asset": "assets/industry-word-20261204/figure-07.webp",
+      "sha256": "5e3a9c88c10eb3f771457f9b620979e6eae60aa1b5fe3cbb64addf5059fc2023",
+      "matches_manifest": true,
+      "kind": "功能分析图",
+      "generated": false
+    },
+    {
       "asset": "assets/one-north/figure-3.webp",
       "sha256": "35170c86f5e13e374da82135b6e196cff34fe05b77a7cabbac7edf523c23f405",
       "matches_manifest": true,
@@ -259,57 +308,127 @@
       "generated": false
     },
     {
-      "asset": "assets/caojing/figure-1.webp",
-      "sha256": "6a33d83623b95b8f4cc97255eff673888e852b562ff306b32a44843d666197d3",
+      "asset": "assets/caojing/opc-20261201-01.jpeg",
+      "sha256": "18466a433441fb987f989b203ea181dacd4ae0f8af86c78433205f9142d35f07",
       "matches_manifest": true,
       "kind": "项目实景",
       "generated": false
     },
     {
-      "asset": "assets/caojing/figure-3.webp",
-      "sha256": "c3a5b9260d62dc42c483f06bf1b3461adc0add46f583042820692eeb23a72000",
-      "matches_manifest": true,
-      "kind": "项目实景",
-      "generated": false
-    },
-    {
-      "asset": "assets/caojing/figure-4.webp",
-      "sha256": "3571110afe67e7dd167fb054e5351c80c7986c9f67498c35c1f9ce91ef7c1771",
-      "matches_manifest": true,
-      "kind": "项目实景",
-      "generated": false
-    },
-    {
-      "asset": "assets/caojing/figure-5.webp",
-      "sha256": "b5e966fbb0f04b232c1a374d3ec3e547a359ac53d0147aeb0f6037ce16fda9c2",
-      "matches_manifest": true,
-      "kind": "项目实景",
-      "generated": false
-    },
-    {
-      "asset": "assets/caojing/figure-2.webp",
-      "sha256": "efbe118a867b90bef7b97a797f9f31e333d408c96ae1b41f6363f6651c368c21",
+      "asset": "assets/caojing/opc-20261201-02.png",
+      "sha256": "b10e8c74b2da9eb090ca663a8b4d5e99f0aaa8fa94ab598d3022df368674365f",
       "matches_manifest": true,
       "kind": "导览图",
       "generated": false
     },
     {
-      "asset": "assets/xinfeng/figure-3.webp",
-      "sha256": "71317f5f54e23b5d5282c8518e19c8a7e5b5d3a761a4a9c2ebbf7a1ad5ccde4b",
+      "asset": "assets/caojing/opc-20261201-03.png",
+      "sha256": "123bffc327600579a839b032671d2bd727bc6d2840a250d1ae60699b799e2820",
+      "matches_manifest": true,
+      "kind": "研究图解",
+      "generated": false
+    },
+    {
+      "asset": "assets/caojing/opc-20261201-04.png",
+      "sha256": "886000fb94e555a9031ed425703be4069c0a1caf0da551ab2c8d158b3e636db0",
+      "matches_manifest": true,
+      "kind": "研究图解",
+      "generated": false
+    },
+    {
+      "asset": "assets/caojing/opc-20261201-05.jpeg",
+      "sha256": "f85609fb2356ea5eec4bdd737627397280aef261d18229befd2ef4ffa48f5f98",
       "matches_manifest": true,
       "kind": "项目实景",
       "generated": false
     },
     {
-      "asset": "assets/xinfeng/figure-2.webp",
-      "sha256": "a31342bf4d30b56a13fb4804d94437f90a8980718ea55a8049116e4def352b84",
+      "asset": "assets/caojing/opc-20261201-06.jpeg",
+      "sha256": "f311d6eeb8c24539b05741e8770b631f3456e645de83cc87b44a6f1689e9e698",
       "matches_manifest": true,
       "kind": "项目实景",
       "generated": false
     },
     {
-      "asset": "assets/xinfeng/figure-1.webp",
-      "sha256": "7dbc8cf19dff76eab4bcf7f6bc363eb36e76c95752be99344dc626ab5c4f4374",
+      "asset": "assets/caojing/opc-20261201-07.jpeg",
+      "sha256": "13665522432314c0c929bde8ca6bd8d6bebd91789087a844690128f6aae1b456",
+      "matches_manifest": true,
+      "kind": "项目实景",
+      "generated": false
+    },
+    {
+      "asset": "assets/caojing/opc-20261201-08.png",
+      "sha256": "b518104db7b4ef814494b8895d8ea6af9b8986d4fd6f5aa15446130ca466119b",
+      "matches_manifest": true,
+      "kind": "项目实景",
+      "generated": false
+    },
+    {
+      "asset": "assets/caojing/opc-20261201-09.jpeg",
+      "sha256": "70813a4792c8f9c30e7fd586c95884c494300cc99b923bc444b03dc1e97175e2",
+      "matches_manifest": true,
+      "kind": "项目实景",
+      "generated": false
+    },
+    {
+      "asset": "assets/caojing/opc-20261201-10.png",
+      "sha256": "005030157fc37a1f7d0a71210f284dc8ce09062ab518cc769aa33cf0074c1305",
+      "matches_manifest": true,
+      "kind": "项目实景",
+      "generated": false
+    },
+    {
+      "asset": "assets/xinfeng/opc-20261201-11.jpeg",
+      "sha256": "8060fa5587ef857563d9b53e5f9bf83b0882186c9e473239220061688a6998ce",
+      "matches_manifest": true,
+      "kind": "项目实景",
+      "generated": false
+    },
+    {
+      "asset": "assets/xinfeng/opc-20261201-12.jpeg",
+      "sha256": "72e7f3e8b529769be832f518afde51f6cecfd06b5ebb01b91a23963c74e34f4e",
+      "matches_manifest": true,
+      "kind": "项目实景",
+      "generated": false
+    },
+    {
+      "asset": "assets/xinfeng/opc-20261201-13.jpeg",
+      "sha256": "9b1f702b7490f6489f376f803283b85f87a3af2a7330316489909a94cea2dda4",
+      "matches_manifest": true,
+      "kind": "项目实景",
+      "generated": false
+    },
+    {
+      "asset": "assets/xinfeng/opc-20261201-14.jpeg",
+      "sha256": "22555bb506ad563b6621cf52a8c3df2c2fd651d6dc877a46040c0a10663c440d",
+      "matches_manifest": true,
+      "kind": "项目实景",
+      "generated": false
+    },
+    {
+      "asset": "assets/xinfeng/opc-20261201-15.jpeg",
+      "sha256": "582b1ffe68123091759107eabe99c85ecb9d269b25cf1c01114ee81e59cf56f2",
+      "matches_manifest": true,
+      "kind": "项目实景",
+      "generated": false
+    },
+    {
+      "asset": "assets/xinfeng/opc-20261201-16.jpeg",
+      "sha256": "c83980f8654fb87210db85e3e7f37889200ad746c68c4e49ecbb1dc1698e0724",
+      "matches_manifest": true,
+      "kind": "项目实景",
+      "generated": false
+    },
+    {
+      "asset": "assets/xinfeng/opc-20261201-17.jpeg",
+      "sha256": "f15f594a56db94d3d97493227cd9ffe83cba57513875b45a5b1acfa6d49fc575",
+      "matches_manifest": true,
+      "kind": "项目实景",
+      "generated": false
+    },
+    {
+      "asset": "assets/xinfeng/opc-20261201-18.jpeg",
+      "sha256": "ba1c112b51cdae4da0fa8bfe54f96152d9e5364ea3d09ec0005e9403ad70f77c",
       "matches_manifest": true,
       "kind": "项目实景",
       "generated": false
@@ -333,6 +452,125 @@
       "sha256": "8d020efc0754a96c6eb7aa76d6dfc3ac5fa0e99c75f5ce238cf7a585a06d909c",
       "matches_manifest": true,
       "kind": "项目实景",
+      "generated": false
+    },
+    {
+      "asset": "assets/kunshan-chain/figure-1.png",
+      "sha256": "8473250e41f2f38393ae668f89af12505833c29a665789fa81d2683f85772d1f",
+      "matches_manifest": true,
+      "kind": "项目实景",
+      "generated": false
+    },
+    {
+      "asset": "assets/kunshan-chain/figure-2.jpeg",
+      "sha256": "aef884c249ecb14914688a8a8e61b82877d74d29937747f1691c2f4fba103854",
+      "matches_manifest": true,
+      "kind": "项目实景",
+      "generated": false
+    },
+    {
+      "asset": "assets/kunshan-chain/figure-3.jpeg",
+      "sha256": "f02295ee221e9a7c23712d3fb549bed9200e6dd15de5c65bdd49f86e53633111",
+      "matches_manifest": true,
+      "kind": "项目实景",
+      "generated": false
+    },
+    {
+      "asset": "assets/kunshan-chain/figure-4.jpg",
+      "sha256": "f36418df5bff97adc0f991bbc166ccbe83434bbfd203608f685cb75733b10b32",
+      "matches_manifest": true,
+      "kind": "规划示意图",
+      "generated": false
+    },
+    {
+      "asset": "assets/kunshan-chain/figure-5.png",
+      "sha256": "efbf7c554cf283d74c35f3a60bb23b600776316c4e5a24171065ec69a17df833",
+      "matches_manifest": true,
+      "kind": "项目实景",
+      "generated": false
+    },
+    {
+      "asset": "assets/kunshan-chain/figure-6.png",
+      "sha256": "18a57dec783ceb9757b2518974bfb29c391b2da8bc589867e4683bd5dc165022",
+      "matches_manifest": true,
+      "kind": "项目实景",
+      "generated": false
+    },
+    {
+      "asset": "assets/kunshan-chain/figure-7.png",
+      "sha256": "adb96517123799f5758890a10a23e71390aa29fa48c0fcf391456d5ac7ad2e44",
+      "matches_manifest": true,
+      "kind": "项目实景",
+      "generated": false
+    },
+    {
+      "asset": "assets/industry-word-20261204/figure-06.webp",
+      "sha256": "aa454ac5977942352d8729baa0a3c17adb6a50a9c6d2fda1c24fae59df6e46da",
+      "matches_manifest": true,
+      "kind": "场地资料照片",
+      "generated": false
+    },
+    {
+      "asset": "assets/industry-word-20261204/figure-02.webp",
+      "sha256": "d7a9b3b8d440bee60c91a267cc423340c0796e0ec7611a490afa95956e171427",
+      "matches_manifest": true,
+      "kind": "参考照片",
+      "generated": false
+    },
+    {
+      "asset": "assets/industry-word-20261204/figure-03.webp",
+      "sha256": "a532d26d31a7a4086ebb0b1a27525ae7963656ffa6e8fef99882a620207a11aa",
+      "matches_manifest": true,
+      "kind": "工业遗存照片",
+      "generated": false
+    },
+    {
+      "asset": "assets/industry-word-20261204/figure-04.webp",
+      "sha256": "23b5a98b6aa542372724d6e3c29fb10774c2d49ac57d2f3cfd7edcdd6544c418",
+      "matches_manifest": true,
+      "kind": "场地资料照片",
+      "generated": false
+    },
+    {
+      "asset": "assets/industry-word-20261204/figure-05.webp",
+      "sha256": "1e4c71118af35fac2dceaaf6f33cda5fe9886476d10eca9d957ed2e760e92cf7",
+      "matches_manifest": true,
+      "kind": "空间表现图",
+      "generated": false
+    },
+    {
+      "asset": "assets/tuas/industry-source.webp",
+      "sha256": "a65037be242fd68424402b981985d5dd2b4d00eef4e4b74c533047b32a8b09f6",
+      "matches_manifest": true,
+      "kind": "项目资料照片",
+      "generated": false
+    },
+    {
+      "asset": "assets/industry-word-20261204/figure-08.webp",
+      "sha256": "1f7904dbab0ef2b28cf4803b85f644b4ec638a08cff2e782c7314ee7d7ef51a7",
+      "matches_manifest": true,
+      "kind": "区域关系示意图",
+      "generated": false
+    },
+    {
+      "asset": "assets/industry-word-20261204/figure-09.webp",
+      "sha256": "b4b1c95045fc10d398982582476b271ab46018c4469c5c4ed98bd037c32ee176",
+      "matches_manifest": true,
+      "kind": "参考照片",
+      "generated": false
+    },
+    {
+      "asset": "assets/strijp-t/campus.webp",
+      "sha256": "6962e65b4a46e8640399d91c93c2bfb73fefe13a2b23fb1a422a74163a3c3222",
+      "matches_manifest": true,
+      "kind": "项目资料照片",
+      "generated": false
+    },
+    {
+      "asset": "assets/strijp-t/industry-source.webp",
+      "sha256": "3f713027b415814be7b04ef7f0cd9222affc28a0e43dd532274b51718fe6a376",
+      "matches_manifest": true,
+      "kind": "项目资料照片",
       "generated": false
     }
   ],
@@ -387,9 +625,14 @@
       "case_id": "kendall",
       "paragraph_count": 4,
       "tag_count": 6,
-      "gallery_count": 7,
+      "gallery_count": 8,
       "standalone": false,
       "images": [
+        {
+          "asset": "assets/kendall/industry-source.webp",
+          "sha256": "1404c68234b8a18c99ed9dd89b4fd0d9e185a9f0f7f870cf65e4a5c9ba4c3a43",
+          "matches_source": true
+        },
         {
           "asset": "assets/kendall/figure-1.webp",
           "sha256": "0a1ef9cc368e5676f70609080fa59dec4884205196a33890dd0b303305db676d",
@@ -430,8 +673,8 @@
     {
       "page": "cases/htce.html",
       "case_id": "htce",
-      "paragraph_count": 4,
-      "tag_count": 6,
+      "paragraph_count": 39,
+      "tag_count": 8,
       "gallery_count": 7,
       "standalone": false,
       "images": [
@@ -470,16 +713,33 @@
           "sha256": "1c8fd87511f5cbac2df49137b1db9e8a3f050970b29479ce9d72c36ff8566638",
           "matches_source": true
         }
-      ]
+      ],
+      "report": {
+        "sections": 8,
+        "paragraphs": 39,
+        "subheadings": 3,
+        "tables": 5,
+        "table_cells": 55
+      }
     },
     {
       "page": "cases/one-north.html",
       "case_id": "one-north",
       "paragraph_count": 4,
       "tag_count": 6,
-      "gallery_count": 7,
+      "gallery_count": 9,
       "standalone": false,
       "images": [
+        {
+          "asset": "assets/industry-word-20261204/figure-01.webp",
+          "sha256": "d0ef42c3028bb8e0be83d38da4d3a8157c11576fb046ade3449f3f9f5b9fa562",
+          "matches_source": true
+        },
+        {
+          "asset": "assets/industry-word-20261204/figure-07.webp",
+          "sha256": "5e3a9c88c10eb3f771457f9b620979e6eae60aa1b5fe3cbb64addf5059fc2023",
+          "matches_source": true
+        },
         {
           "asset": "assets/one-north/figure-3.webp",
           "sha256": "35170c86f5e13e374da82135b6e196cff34fe05b77a7cabbac7edf523c23f405",
@@ -522,32 +782,57 @@
       "case_id": "caojing",
       "paragraph_count": 4,
       "tag_count": 6,
-      "gallery_count": 5,
+      "gallery_count": 10,
       "standalone": false,
       "images": [
         {
-          "asset": "assets/caojing/figure-1.webp",
-          "sha256": "6a33d83623b95b8f4cc97255eff673888e852b562ff306b32a44843d666197d3",
+          "asset": "assets/caojing/opc-20261201-01.jpeg",
+          "sha256": "18466a433441fb987f989b203ea181dacd4ae0f8af86c78433205f9142d35f07",
           "matches_source": true
         },
         {
-          "asset": "assets/caojing/figure-3.webp",
-          "sha256": "c3a5b9260d62dc42c483f06bf1b3461adc0add46f583042820692eeb23a72000",
+          "asset": "assets/caojing/opc-20261201-02.png",
+          "sha256": "b10e8c74b2da9eb090ca663a8b4d5e99f0aaa8fa94ab598d3022df368674365f",
           "matches_source": true
         },
         {
-          "asset": "assets/caojing/figure-4.webp",
-          "sha256": "3571110afe67e7dd167fb054e5351c80c7986c9f67498c35c1f9ce91ef7c1771",
+          "asset": "assets/caojing/opc-20261201-03.png",
+          "sha256": "123bffc327600579a839b032671d2bd727bc6d2840a250d1ae60699b799e2820",
           "matches_source": true
         },
         {
-          "asset": "assets/caojing/figure-5.webp",
-          "sha256": "b5e966fbb0f04b232c1a374d3ec3e547a359ac53d0147aeb0f6037ce16fda9c2",
+          "asset": "assets/caojing/opc-20261201-04.png",
+          "sha256": "886000fb94e555a9031ed425703be4069c0a1caf0da551ab2c8d158b3e636db0",
           "matches_source": true
         },
         {
-          "asset": "assets/caojing/figure-2.webp",
-          "sha256": "efbe118a867b90bef7b97a797f9f31e333d408c96ae1b41f6363f6651c368c21",
+          "asset": "assets/caojing/opc-20261201-05.jpeg",
+          "sha256": "f85609fb2356ea5eec4bdd737627397280aef261d18229befd2ef4ffa48f5f98",
+          "matches_source": true
+        },
+        {
+          "asset": "assets/caojing/opc-20261201-06.jpeg",
+          "sha256": "f311d6eeb8c24539b05741e8770b631f3456e645de83cc87b44a6f1689e9e698",
+          "matches_source": true
+        },
+        {
+          "asset": "assets/caojing/opc-20261201-07.jpeg",
+          "sha256": "13665522432314c0c929bde8ca6bd8d6bebd91789087a844690128f6aae1b456",
+          "matches_source": true
+        },
+        {
+          "asset": "assets/caojing/opc-20261201-08.png",
+          "sha256": "b518104db7b4ef814494b8895d8ea6af9b8986d4fd6f5aa15446130ca466119b",
+          "matches_source": true
+        },
+        {
+          "asset": "assets/caojing/opc-20261201-09.jpeg",
+          "sha256": "70813a4792c8f9c30e7fd586c95884c494300cc99b923bc444b03dc1e97175e2",
+          "matches_source": true
+        },
+        {
+          "asset": "assets/caojing/opc-20261201-10.png",
+          "sha256": "005030157fc37a1f7d0a71210f284dc8ce09062ab518cc769aa33cf0074c1305",
           "matches_source": true
         }
       ]
@@ -556,23 +841,48 @@
       "page": "cases/xinfeng.html",
       "case_id": "xinfeng",
       "paragraph_count": 4,
-      "tag_count": 6,
-      "gallery_count": 3,
+      "tag_count": 3,
+      "gallery_count": 8,
       "standalone": false,
       "images": [
         {
-          "asset": "assets/xinfeng/figure-3.webp",
-          "sha256": "71317f5f54e23b5d5282c8518e19c8a7e5b5d3a761a4a9c2ebbf7a1ad5ccde4b",
+          "asset": "assets/xinfeng/opc-20261201-11.jpeg",
+          "sha256": "8060fa5587ef857563d9b53e5f9bf83b0882186c9e473239220061688a6998ce",
           "matches_source": true
         },
         {
-          "asset": "assets/xinfeng/figure-2.webp",
-          "sha256": "a31342bf4d30b56a13fb4804d94437f90a8980718ea55a8049116e4def352b84",
+          "asset": "assets/xinfeng/opc-20261201-12.jpeg",
+          "sha256": "72e7f3e8b529769be832f518afde51f6cecfd06b5ebb01b91a23963c74e34f4e",
           "matches_source": true
         },
         {
-          "asset": "assets/xinfeng/figure-1.webp",
-          "sha256": "7dbc8cf19dff76eab4bcf7f6bc363eb36e76c95752be99344dc626ab5c4f4374",
+          "asset": "assets/xinfeng/opc-20261201-13.jpeg",
+          "sha256": "9b1f702b7490f6489f376f803283b85f87a3af2a7330316489909a94cea2dda4",
+          "matches_source": true
+        },
+        {
+          "asset": "assets/xinfeng/opc-20261201-14.jpeg",
+          "sha256": "22555bb506ad563b6621cf52a8c3df2c2fd651d6dc877a46040c0a10663c440d",
+          "matches_source": true
+        },
+        {
+          "asset": "assets/xinfeng/opc-20261201-15.jpeg",
+          "sha256": "582b1ffe68123091759107eabe99c85ecb9d269b25cf1c01114ee81e59cf56f2",
+          "matches_source": true
+        },
+        {
+          "asset": "assets/xinfeng/opc-20261201-16.jpeg",
+          "sha256": "c83980f8654fb87210db85e3e7f37889200ad746c68c4e49ecbb1dc1698e0724",
+          "matches_source": true
+        },
+        {
+          "asset": "assets/xinfeng/opc-20261201-17.jpeg",
+          "sha256": "f15f594a56db94d3d97493227cd9ffe83cba57513875b45a5b1acfa6d49fc575",
+          "matches_source": true
+        },
+        {
+          "asset": "assets/xinfeng/opc-20261201-18.jpeg",
+          "sha256": "ba1c112b51cdae4da0fa8bfe54f96152d9e5364ea3d09ec0005e9403ad70f77c",
           "matches_source": true
         }
       ]
@@ -603,46 +913,176 @@
       ]
     },
     {
-      "page": "deliverables/taoxichuan-case-demo.html",
-      "case_id": "taoxichuan",
+      "page": "cases/kunshan-chain.html",
+      "case_id": "kunshan-chain",
       "paragraph_count": 4,
       "tag_count": 6,
       "gallery_count": 7,
-      "standalone": true,
+      "standalone": false,
       "images": [
         {
-          "asset": "assets/taoxichuan/figure-3.webp",
-          "sha256": "7a81b939482da50fed04bed02ca648da94682194fb67977a37515d3480a00f57",
+          "asset": "assets/kunshan-chain/figure-1.png",
+          "sha256": "8473250e41f2f38393ae668f89af12505833c29a665789fa81d2683f85772d1f",
           "matches_source": true
         },
         {
-          "asset": "assets/taoxichuan/figure-4.webp",
-          "sha256": "deeb1fb2116e226eb2595871942eba023814c679fd082af1017c35cd8304708e",
+          "asset": "assets/kunshan-chain/figure-2.jpeg",
+          "sha256": "aef884c249ecb14914688a8a8e61b82877d74d29937747f1691c2f4fba103854",
           "matches_source": true
         },
         {
-          "asset": "assets/taoxichuan/figure-2.webp",
-          "sha256": "b736b1efd20b94efcd006d715184b260bebcb510d31246f17951e16d6e5ba332",
+          "asset": "assets/kunshan-chain/figure-3.jpeg",
+          "sha256": "f02295ee221e9a7c23712d3fb549bed9200e6dd15de5c65bdd49f86e53633111",
           "matches_source": true
         },
         {
-          "asset": "assets/taoxichuan/figure-6.webp",
-          "sha256": "4193386e0448a2074855dfee7adb59a6d3013887cc7969ebe96035c221fa88ca",
+          "asset": "assets/kunshan-chain/figure-4.jpg",
+          "sha256": "f36418df5bff97adc0f991bbc166ccbe83434bbfd203608f685cb75733b10b32",
           "matches_source": true
         },
         {
-          "asset": "assets/taoxichuan/figure-5.webp",
-          "sha256": "d17fb2581062735798a9cc97c7e4a665d3272a2ac835a4ec640cc9d64be2c07e",
+          "asset": "assets/kunshan-chain/figure-5.png",
+          "sha256": "efbf7c554cf283d74c35f3a60bb23b600776316c4e5a24171065ec69a17df833",
           "matches_source": true
         },
         {
-          "asset": "assets/taoxichuan/figure-7.webp",
-          "sha256": "3fa1ea6622f71287d422107923ddc4cbe315ff27a3ce4c80874faf63f6a7764c",
+          "asset": "assets/kunshan-chain/figure-6.png",
+          "sha256": "18a57dec783ceb9757b2518974bfb29c391b2da8bc589867e4683bd5dc165022",
           "matches_source": true
         },
         {
-          "asset": "assets/taoxichuan/figure-1.webp",
-          "sha256": "2900866f9a28a1302eb498662550efa2428d5d206875aafc0aaf4f8b9138b72b",
+          "asset": "assets/kunshan-chain/figure-7.png",
+          "sha256": "adb96517123799f5758890a10a23e71390aa29fa48c0fcf391456d5ac7ad2e44",
+          "matches_source": true
+        }
+      ]
+    },
+    {
+      "page": "cases/fuxing.html",
+      "case_id": "fuxing",
+      "paragraph_count": 4,
+      "tag_count": 3,
+      "gallery_count": 1,
+      "standalone": false,
+      "images": [
+        {
+          "asset": "assets/industry-word-20261204/figure-06.webp",
+          "sha256": "aa454ac5977942352d8729baa0a3c17adb6a50a9c6d2fda1c24fae59df6e46da",
+          "matches_source": true
+        }
+      ]
+    },
+    {
+      "page": "cases/yangming.html",
+      "case_id": "yangming",
+      "paragraph_count": 4,
+      "tag_count": 3,
+      "gallery_count": 1,
+      "standalone": false,
+      "images": [
+        {
+          "asset": "assets/industry-word-20261204/figure-02.webp",
+          "sha256": "d7a9b3b8d440bee60c91a267cc423340c0796e0ec7611a490afa95956e171427",
+          "matches_source": true
+        }
+      ]
+    },
+    {
+      "page": "cases/hanggang.html",
+      "case_id": "hanggang",
+      "paragraph_count": 4,
+      "tag_count": 3,
+      "gallery_count": 1,
+      "standalone": false,
+      "images": [
+        {
+          "asset": "assets/industry-word-20261204/figure-03.webp",
+          "sha256": "a532d26d31a7a4086ebb0b1a27525ae7963656ffa6e8fef99882a620207a11aa",
+          "matches_source": true
+        }
+      ]
+    },
+    {
+      "page": "cases/zhishang.html",
+      "case_id": "zhishang",
+      "paragraph_count": 4,
+      "tag_count": 3,
+      "gallery_count": 2,
+      "standalone": false,
+      "images": [
+        {
+          "asset": "assets/industry-word-20261204/figure-04.webp",
+          "sha256": "23b5a98b6aa542372724d6e3c29fb10774c2d49ac57d2f3cfd7edcdd6544c418",
+          "matches_source": true
+        },
+        {
+          "asset": "assets/industry-word-20261204/figure-05.webp",
+          "sha256": "1e4c71118af35fac2dceaaf6f33cda5fe9886476d10eca9d957ed2e760e92cf7",
+          "matches_source": true
+        }
+      ]
+    },
+    {
+      "page": "cases/tuas.html",
+      "case_id": "tuas",
+      "paragraph_count": 4,
+      "tag_count": 3,
+      "gallery_count": 1,
+      "standalone": false,
+      "images": [
+        {
+          "asset": "assets/tuas/industry-source.webp",
+          "sha256": "a65037be242fd68424402b981985d5dd2b4d00eef4e4b74c533047b32a8b09f6",
+          "matches_source": true
+        }
+      ]
+    },
+    {
+      "page": "cases/route128.html",
+      "case_id": "route128",
+      "paragraph_count": 4,
+      "tag_count": 3,
+      "gallery_count": 1,
+      "standalone": false,
+      "images": [
+        {
+          "asset": "assets/industry-word-20261204/figure-08.webp",
+          "sha256": "1f7904dbab0ef2b28cf4803b85f644b4ec638a08cff2e782c7314ee7d7ef51a7",
+          "matches_source": true
+        }
+      ]
+    },
+    {
+      "page": "cases/strijp-s.html",
+      "case_id": "strijp-s",
+      "paragraph_count": 4,
+      "tag_count": 3,
+      "gallery_count": 1,
+      "standalone": false,
+      "images": [
+        {
+          "asset": "assets/industry-word-20261204/figure-09.webp",
+          "sha256": "b4b1c95045fc10d398982582476b271ab46018c4469c5c4ed98bd037c32ee176",
+          "matches_source": true
+        }
+      ]
+    },
+    {
+      "page": "cases/strijp-t.html",
+      "case_id": "strijp-t",
+      "paragraph_count": 4,
+      "tag_count": 3,
+      "gallery_count": 2,
+      "standalone": false,
+      "images": [
+        {
+          "asset": "assets/strijp-t/campus.webp",
+          "sha256": "6962e65b4a46e8640399d91c93c2bfb73fefe13a2b23fb1a422a74163a3c3222",
+          "matches_source": true
+        },
+        {
+          "asset": "assets/strijp-t/industry-source.webp",
+          "sha256": "3f713027b415814be7b04ef7f0cd9222affc28a0e43dd532274b51718fe6a376",
           "matches_source": true
         }
       ]

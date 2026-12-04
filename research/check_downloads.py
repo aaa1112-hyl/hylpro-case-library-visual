@@ -53,7 +53,7 @@ def main():
     cases = {c['id']: c for c in json.loads((ROOT / 'research/source-cases.json').read_text(encoding='utf-8'))}
     selection = json.loads((ROOT / 'research/selected-assets.json').read_text(encoding='utf-8'))['selection']
     manifest = json.loads((ROOT / 'downloads/manifest.json').read_text(encoding='utf-8'))
-    compact = manifest.get("html_design", manifest.get("design")) == "compact-one-page"
+    compact = manifest.get("html_design", manifest.get("design")) in ("compact-one-page", "research-plate-b")
     compact_cases = {c["id"]: c for c in runpy.run_path(str(ROOT / "research/build_compact_downloads.py"))["content"]()} if compact else {}
     reports = []
     assert {case['id'] for case in manifest['cases']} == set(cases)
@@ -101,7 +101,10 @@ def main():
         ppt_text = normalize(''.join(texts))
         body_text = normalize(''.join(body_texts))
         note_text = normalize(''.join(notes))
+        plate = manifest.get('design') == 'research-plate-b'
         required = ([compact_cases[slug]["overview"]] + [v for p in compact_cases[slug]["points"] for v in (p["label"], p["text"])]) if compact else required_copy(copy)
+        if plate:
+            required += [b['text'] for b in compact_cases[slug]['required_blocks']]
         paragraph_ppt = manifest.get('pptx_design') == 'key-paragraphs'
         for value in required:
             parts = value.splitlines() if value in copy.get('report_metadata', {}).values() else [value]
@@ -130,7 +133,7 @@ def main():
         else:
             assert len(prs.slides) <= 5 if uses_native_shapes else True
         editable_cells = 0 if compact else sum(len(row) for section in copy.get('sections', []) for block in section['blocks'] if block['type'] == 'table' for row in block['rows'])
-        reports.append({'id': slug, 'slides': len(prs.slides), 'embedded_html_images': len(page.images), 'editable_table_cells': editable_cells, 'summary_only': compact, 'table_representation': 'not applicable' if compact else ('text and shapes' if uses_native_shapes else 'native table'), 'complete_copy_and_credits': True})
+        reports.append({'id': slug, 'slides': len(prs.slides), 'embedded_html_images': len(page.images), 'editable_table_cells': editable_cells, 'summary_only': compact and not plate, 'table_representation': 'not applicable' if compact else ('text and shapes' if uses_native_shapes else 'native table'), 'complete_copy_and_credits': True})
     print(json.dumps({'status': 'passed', 'cases': reports}, ensure_ascii=False, indent=2))
 
 

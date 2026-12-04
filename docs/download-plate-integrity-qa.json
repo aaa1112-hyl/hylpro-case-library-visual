@@ -1,0 +1,149 @@
+{
+  "status": "passed",
+  "cases": [
+    {
+      "id": "taoxichuan",
+      "slides": 2,
+      "embedded_html_images": 7,
+      "editable_table_cells": 0,
+      "summary_only": false,
+      "table_representation": "not applicable",
+      "complete_copy_and_credits": true
+    },
+    {
+      "id": "kendall",
+      "slides": 2,
+      "embedded_html_images": 7,
+      "editable_table_cells": 0,
+      "summary_only": false,
+      "table_representation": "not applicable",
+      "complete_copy_and_credits": true
+    },
+    {
+      "id": "htce",
+      "slides": 2,
+      "embedded_html_images": 7,
+      "editable_table_cells": 0,
+      "summary_only": false,
+      "table_representation": "not applicable",
+      "complete_copy_and_credits": true
+    },
+    {
+      "id": "one-north",
+      "slides": 2,
+      "embedded_html_images": 7,
+      "editable_table_cells": 0,
+      "summary_only": false,
+      "table_representation": "not applicable",
+      "complete_copy_and_credits": true
+    },
+    {
+      "id": "caojing",
+      "slides": 2,
+      "embedded_html_images": 7,
+      "editable_table_cells": 0,
+      "summary_only": false,
+      "table_representation": "not applicable",
+      "complete_copy_and_credits": true
+    },
+    {
+      "id": "xinfeng",
+      "slides": 2,
+      "embedded_html_images": 7,
+      "editable_table_cells": 0,
+      "summary_only": false,
+      "table_representation": "not applicable",
+      "complete_copy_and_credits": true
+    },
+    {
+      "id": "jianghai",
+      "slides": 1,
+      "embedded_html_images": 3,
+      "editable_table_cells": 0,
+      "summary_only": false,
+      "table_representation": "not applicable",
+      "complete_copy_and_credits": true
+    },
+    {
+      "id": "kunshan-chain",
+      "slides": 2,
+      "embedded_html_images": 7,
+      "editable_table_cells": 0,
+      "summary_only": false,
+      "table_representation": "not applicable",
+      "complete_copy_and_credits": true
+    },
+    {
+      "id": "fuxing",
+      "slides": 1,
+      "embedded_html_images": 1,
+      "editable_table_cells": 0,
+      "summary_only": false,
+      "table_representation": "not applicable",
+      "complete_copy_and_credits": true
+    },
+    {
+      "id": "yangming",
+      "slides": 1,
+      "embedded_html_images": 1,
+      "editable_table_cells": 0,
+      "summary_only": false,
+      "table_representation": "not applicable",
+      "complete_copy_and_credits": true
+    },
+    {
+      "id": "hanggang",
+      "slides": 1,
+      "embedded_html_images": 1,
+      "editable_table_cells": 0,
+      "summary_only": false,
+      "table_representation": "not applicable",
+      "complete_copy_and_credits": true
+    },
+    {
+      "id": "zhishang",
+      "slides": 1,
+      "embedded_html_images": 2,
+      "editable_table_cells": 0,
+      "summary_only": false,
+      "table_representation": "not applicable",
+      "complete_copy_and_credits": true
+    },
+    {
+      "id": "tuas",
+      "slides": 1,
+      "embedded_html_images": 1,
+      "editable_table_cells": 0,
+      "summary_only": false,
+      "table_representation": "not applicable",
+      "complete_copy_and_credits": true
+    },
+    {
+      "id": "route128",
+      "slides": 1,
+      "embedded_html_images": 1,
+      "editable_table_cells": 0,
+      "summary_only": false,
+      "table_representation": "not applicable",
+      "complete_copy_and_credits": true
+    },
+    {
+      "id": "strijp-s",
+      "slides": 1,
+      "embedded_html_images": 1,
+      "editable_table_cells": 0,
+      "summary_only": false,
+      "table_representation": "not applicable",
+      "complete_copy_and_credits": true
+    },
+    {
+      "id": "strijp-t",
+      "slides": 1,
+      "embedded_html_images": 2,
+      "editable_table_cells": 0,
+      "summary_only": false,
+      "table_representation": "not applicable",
+      "complete_copy_and_credits": true
+    }
+  ]
+}
