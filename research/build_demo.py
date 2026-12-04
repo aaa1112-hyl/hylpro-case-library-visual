@@ -193,6 +193,7 @@ def project_page(case, copy, position, cases, embedded=False):
         "ANALYSIS": analysis, "TAG_SOURCES": tag_sources, "KEYWORDS": keyword_chips,
         "FEATURE_LAYOUT": " report-sections" if report_mode else (" features-document" if document_mode else ""),
         "IMAGE_NOTE": ("配图来自用户提供的项目文档，原文未标注 AI 生成。" if any(g.get("ai_label") for g in images) else "本页未使用 AI 生成图像，图像性质以逐图标注为准。"),
+        "LESSON_LINK": (f'<p><a href="../lessons.html#case-{escaped(case_id)}">本案借鉴点与项目文案 →</a></p>' if not embedded else ""),
         "FACTS": facts, "IMAGE_SOURCES": '\n'.join(image_sources), "SOURCES": sources,
         "PREVIOUS_URL": case_prefix + previous["id"] + ".html", "PREVIOUS_NAME": escaped(previous["name"]),
         "NEXT_URL": case_prefix + following["id"] + ".html", "NEXT_NAME": escaped(following["name"]),

@@ -28,6 +28,7 @@ template = (ROOT / 'research/templates/home.html').read_text(encoding='utf-8')
 values = {
     'CSS': (ROOT / 'research/templates/home.css').read_text(encoding='utf-8'),
     'JS': (ROOT / 'research/templates/home.js').read_text(encoding='utf-8'),
+    'LESSON_LINKS': ''.join(f'<a href="lessons.html#point-{e(point["id"])}">{e(point["short"])}</a>' for point in json.loads((ROOT / 'research/lesson-points.json').read_text(encoding='utf-8'))),
     'CARDS': '\n'.join(cards), 'COUNT': str(len(cases)),
     'PHOTO_COUNT': str(sum(len(n) for n in selection.values())),
     'CITY_COUNT': str(sum(c['category'] == '城市' for c in cases)),

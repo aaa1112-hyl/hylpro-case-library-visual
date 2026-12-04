@@ -131,7 +131,7 @@ def main():
     cases = sorted((ROOT / "cases").glob("*.html"))
     if len(cases) != len(selected["selection"]) or {path.stem for path in cases} != set(selected["selection"]):
         raise ValueError("Case HTML files do not match selected case IDs")
-    names = ["index.html", *(path.relative_to(ROOT).as_posix() for path in cases)]
+    names = ["index.html", "lessons.html", "downloads/lessons.html", *(path.relative_to(ROOT).as_posix() for path in cases)]
     names.extend(item["asset"] for item in assets)
     downloads = json.loads((ROOT / 'downloads/manifest.json').read_text(encoding='utf-8'))
     if {case['id'] for case in downloads['cases']} != set(selected['selection']):

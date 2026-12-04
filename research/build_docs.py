@@ -69,6 +69,17 @@ for case in cases:
         if not g.get('license'): credits.append('- 许可：原资料未注明，保留原使用边界。')
         credits.append('')
 credits += ['## 设计参考', '', '官方预览图沿用初始选型资料，仅用于设计参考，不作为案例照片。新增公开源码取样、固定 commit、SHA256 和上游许可证见 [设计参考取样](design-reference-extraction.md)。', '']
+points = json.loads((ROOT / 'research/lesson-points.json').read_text(encoding='utf-8'))
+catalogue = json.loads((ROOT / 'research/lesson-sources.json').read_text(encoding='utf-8'))
+lines += ['## 小案例库 · 按借鉴点对照', '', '[阅读完整图文与项目原文](../lessons.html)', '']
+for point in points:
+    lines += ['### ' + point['title'], '', point['method'], '']
+    for example in point['examples']:
+        project = catalogue['projects'][example['project']]
+        record = catalogue['records'][example['record']]
+        lines += [f"**{project['name']}**　{example['heading']}", '',
+                  '> ' + record['body'][example['paragraph']], '', record['attribution'], '']
+    lines += ['用于项目策划　' + point['application'], '']
 (ROOT / 'docs/project-copy.md').write_text('\n'.join(lines), encoding='utf-8', newline='\n')
 (ROOT / 'docs/asset-credits.md').write_text('\n'.join(credits), encoding='utf-8', newline='\n')
 print(f'Synchronized {len(cases)} cases and {image_count} image credits')

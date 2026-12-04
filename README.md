@@ -2,6 +2,10 @@
 
 八个真实项目的独立案例库：深色入口、白色文字、圆角项目卡片，以及直角无边框的完整矩形项目图阵。原始资料来自私有仓库 `aaa1112-hyl/hylpro-case-library`；本仓库独立维护，不修改原库。
 
+## 小案例库借鉴稿
+
+[按借鉴点阅读，或按项目查阅文案](lessons.html)。本稿将《产业空间更新｜灵感地图》、漕泾和张江新丰村的 OPC 社区材料与在库案例对应到同一组策划问题。借鉴点及其案例关系维护于 research/lesson-points.json，引述文段与原材料链接收录于 research/lesson-sources.json。已有八案图集与独立下载入口继续提供项目详版。
+
 ## 查看页面
 
 - [在线深色图阵版](https://visual-library.hylpro.com/)：独立 Cloudflare 站点，限原先指定的六个邮箱通过验证码登录；与 [原案例库](https://library.hylpro.com/) 并存。
