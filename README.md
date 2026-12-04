@@ -1,10 +1,10 @@
 # 城市设计小组案例库 · 深色图阵版
 
-八个真实项目的独立案例库：深色入口、白色文字、圆角项目卡片，以及直角无边框的完整矩形项目图阵。原始资料来自私有仓库 `aaa1112-hyl/hylpro-case-library`；本仓库独立维护，不修改原库。
+16 个项目的独立案例库：深色入口、白色文字、圆角项目卡片，以及直角无边框的完整矩形项目图阵。原始资料来自私有仓库 `aaa1112-hyl/hylpro-case-library`；本仓库独立维护，不修改原库。
 
 ## 小案例库借鉴稿
 
-[按借鉴点阅读，或按项目查阅文案](lessons.html)。本稿将《产业空间更新｜灵感地图》、漕泾和张江新丰村的 OPC 社区材料与在库案例对应到同一组策划问题。借鉴点及其案例关系维护于 research/lesson-points.json，引述文段与原材料链接收录于 research/lesson-sources.json。已有八案图集与独立下载入口继续提供项目详版。
+[按借鉴点阅读，或按项目查阅文案](lessons.html)。本稿将《产业空间更新｜灵感地图》、漕泾和张江新丰村的 OPC 社区材料与在库案例对应到同一组策划问题。借鉴点及其案例关系维护于 research/lesson-points.json，引述文段与原材料链接收录于 research/lesson-sources.json。首页可直接按 9 个借鉴点筛选全部 16 案，详情页列出同一借鉴点的其他案例。
 
 ## 查看页面
 
@@ -12,8 +12,8 @@
 - [案例库入口](index.html)：Hugo Gallery 三列结构，城乡筛选、项目/地点/标签搜索、图集/拼贴排布切换。
 - [陶溪川项目页](cases/taoxichuan.html)：完整矩形图阵、图片放大与来源、四段既定正文、六色特色卡片。
 - [陶溪川独立 HTML 样例](deliverables/taoxichuan-case-demo.html)：图片与样式内嵌，可单独下载离线查看。
-- [八案文字与标签](docs/project-copy.md)、[素材署名](docs/asset-credits.md)。
-- 首页和案例页提供“下载案例”：多选案例，选择 HTML / PPT（`.pptx`）；多个文件自动打包 ZIP。HTML 内嵌图片，可离线阅读；HTML / PPT 采用已选方案 D，16:9，每案 3–5 页；保留可编辑文字、表格单元格文字与图片。详见 [方案 D 下载与验收](docs/download-d.md)。
+- [案例文字与标签](docs/project-copy.md)、[素材署名](docs/asset-credits.md)。
+- 首页和案例页提供“下载案例”：多选案例，选择 HTML / PPT（`.pptx`）；多个文件自动打包 ZIP。HTML 内嵌图片，可离线阅读；HTML / PPT 采用已选方案 D，16:9，每案 2–5 页；保留可编辑文字、表格单元格文字与图片。详见 [方案 D 下载与验收](docs/download-d.md)。
 - [设计参考提取与 Open Lovable 仓库](docs/design-reference-extraction.md)。
 - [当前进度与验证记录](docs/progress.md)。
 
@@ -24,14 +24,14 @@ GitHub 的代码页面不直接运行 HTML。完整站点可在下载仓库后�
 | 层次 | 参考 | 落实方式 |
 | --- | --- | --- |
 | 入口 | Hugo Gallery | 桌面三列，圆角矩形图像，名称与标签常显，深色白字 |
-| 单页图库 | nanogallery2 Mosaic | 主图位于左上，完整矩形，直角、无边框、零间距；3/5/7/8/10 图版式 |
+| 单页图库 | nanogallery2 Mosaic | 主图位于左上，完整矩形，直角、无边框、零间距；1/2/3/5/7/8/9/10 图版式 |
 | 卡片 | MosaicFolio | 六种协调深色底、浅色文字与关键词强调、14px 圆角 |
 
 本站以原生 HTML/CSS Grid/JavaScript 实现参考中的设计方式，不同时运行三套框架。公开参考源码的取样、固定 commit、许可与 SHA256 保存在 `research/reference-sources/`。Open Lovable 仅完成查找和资料下载，未安装或运行。
 
 ## 内容与维护
 
-当前收录八案，采用 56 张资料图。漕泾水库村与张江新丰村于 2026-12-01 依据用户提供的《支撑乡村新业态的空间利用案例》更新，分别采用 10 张和 8 张文内原图。两案围绕 OPC 的业态空间需求、乡村空间底色、空间利用思路及土地与建筑利用路径展开，案例页、独立 HTML 与四页可编辑 PPT 共用同一份图文。埃因霍温高科技园区保留八章报告与五张数据表，其余五案沿用既有资料。各图的来源、作者与许可详见[素材署名](docs/asset-credits.md)。
+当前收录 16 案、69 张图。产业空间更新材料分别归入对应项目。漕泾沿用 12 月 1 日文稿的 10 张原图，结合早期定稿整理工居分布、旧厂房共享、农房统租、景区设施共用、创业服务与青银互教；张江新丰村保留 8 张文内原图。正文、借鉴点、关键词和选图同步用于案例页和独立下载稿。各图的来源、作者与许可详见[素材署名](docs/asset-credits.md)。
 
 正式本地仓库：`C:/Users/HYL/Documents/Codex/Projects/019-城乡案例库/hylpro-case-library-visual`。
 
@@ -47,11 +47,11 @@ GitHub 的代码页面不直接运行 HTML。完整站点可在下载仓库后�
 | `research/selected-assets.json` | 当前选图与原文件校验摘要 |
 | `research/check_site.py` | 原文、图片、链接与运行依赖检查 |
 | `scripts/build_release.py` | 生成并校验最小 Cloudflare 发布包 |
-| `research/build_downloads.py` | 从同一正文和选图生成八案离线 HTML、PPTX 与校验清单 |
+| `research/build_downloads.py` | 从同一正文和选图生成各案离线 HTML、PPTX 与校验清单 |
 | `research/download_ui.py`、`research/templates/download.*` | 共享下载窗口、选案、格式选择及 ZIP 打包 |
 | `research/check_downloads.py` | 验证导出正文、可编辑表格、内嵌图片和署名完整性 |
 
-方案 D 本地成果：[八案下载入口](deliverables/frontend-d/index.html)。PowerPoint 已逐页实测；网站是否更新以 [发布状态](docs/deployment-status.md) 为准。
+当前本地成果：[案例下载入口](deliverables/deep-blue/index.html)。PowerPoint 已逐页实测；网站是否更新以 [发布状态](docs/deployment-status.md) 为准。
 
 ## 本地生成
 

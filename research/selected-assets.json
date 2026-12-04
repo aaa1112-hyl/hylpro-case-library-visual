@@ -10,6 +10,7 @@
       1
     ],
     "kendall": [
+      30,
       1,
       4,
       7,
@@ -28,6 +29,8 @@
       7
     ],
     "one-north": [
+      27,
+      28,
       3,
       4,
       5,
@@ -71,6 +74,32 @@
       5,
       6,
       7
+    ],
+    "fuxing": [
+      1
+    ],
+    "yangming": [
+      1
+    ],
+    "hanggang": [
+      1
+    ],
+    "zhishang": [
+      1,
+      2
+    ],
+    "tuas": [
+      1
+    ],
+    "route128": [
+      1
+    ],
+    "strijp-s": [
+      1
+    ],
+    "strijp-t": [
+      1,
+      2
     ]
   },
   "files": [
@@ -465,6 +494,97 @@
       "source": "user-document-20261201",
       "sha256": "ba1c112b51cdae4da0fa8bfe54f96152d9e5364ea3d09ec0005e9403ad70f77c",
       "generated": false
+    },
+    {
+      "asset": "assets/industry-word-20261204/figure-06.webp",
+      "kind": "场地资料照片",
+      "source": "user-document-20261204",
+      "generated": false,
+      "sha256": "aa454ac5977942352d8729baa0a3c17adb6a50a9c6d2fda1c24fae59df6e46da"
+    },
+    {
+      "asset": "assets/industry-word-20261204/figure-02.webp",
+      "kind": "参考照片",
+      "source": "user-document-20261204",
+      "generated": false,
+      "sha256": "d7a9b3b8d440bee60c91a267cc423340c0796e0ec7611a490afa95956e171427"
+    },
+    {
+      "asset": "assets/industry-word-20261204/figure-03.webp",
+      "kind": "工业遗存照片",
+      "source": "user-document-20261204",
+      "generated": false,
+      "sha256": "a532d26d31a7a4086ebb0b1a27525ae7963656ffa6e8fef99882a620207a11aa"
+    },
+    {
+      "asset": "assets/industry-word-20261204/figure-04.webp",
+      "kind": "场地资料照片",
+      "source": "user-document-20261204",
+      "generated": false,
+      "sha256": "23b5a98b6aa542372724d6e3c29fb10774c2d49ac57d2f3cfd7edcdd6544c418"
+    },
+    {
+      "asset": "assets/industry-word-20261204/figure-05.webp",
+      "kind": "空间表现图",
+      "source": "user-document-20261204",
+      "generated": false,
+      "sha256": "1e4c71118af35fac2dceaaf6f33cda5fe9886476d10eca9d957ed2e760e92cf7"
+    },
+    {
+      "asset": "assets/tuas/industry-source.webp",
+      "kind": "项目资料照片",
+      "source": "project-source-20261204",
+      "generated": false,
+      "sha256": "a65037be242fd68424402b981985d5dd2b4d00eef4e4b74c533047b32a8b09f6"
+    },
+    {
+      "asset": "assets/industry-word-20261204/figure-08.webp",
+      "kind": "区域关系示意图",
+      "source": "user-document-20261204",
+      "generated": false,
+      "sha256": "1f7904dbab0ef2b28cf4803b85f644b4ec638a08cff2e782c7314ee7d7ef51a7"
+    },
+    {
+      "asset": "assets/industry-word-20261204/figure-09.webp",
+      "kind": "参考照片",
+      "source": "user-document-20261204",
+      "generated": false,
+      "sha256": "b4b1c95045fc10d398982582476b271ab46018c4469c5c4ed98bd037c32ee176"
+    },
+    {
+      "asset": "assets/strijp-t/campus.webp",
+      "kind": "项目资料照片",
+      "source": "project-source-20261204",
+      "generated": false,
+      "sha256": "6962e65b4a46e8640399d91c93c2bfb73fefe13a2b23fb1a422a74163a3c3222"
+    },
+    {
+      "asset": "assets/strijp-t/industry-source.webp",
+      "kind": "项目资料照片",
+      "source": "project-source-20261204",
+      "generated": false,
+      "sha256": "3f713027b415814be7b04ef7f0cd9222affc28a0e43dd532274b51718fe6a376"
+    },
+    {
+      "asset": "assets/industry-word-20261204/figure-01.webp",
+      "kind": "建筑照片",
+      "source": "user-document-20261204",
+      "generated": false,
+      "sha256": "d0ef42c3028bb8e0be83d38da4d3a8157c11576fb046ade3449f3f9f5b9fa562"
+    },
+    {
+      "asset": "assets/industry-word-20261204/figure-07.webp",
+      "kind": "功能分析图",
+      "source": "user-document-20261204",
+      "generated": false,
+      "sha256": "5e3a9c88c10eb3f771457f9b620979e6eae60aa1b5fe3cbb64addf5059fc2023"
+    },
+    {
+      "asset": "assets/kendall/industry-source.webp",
+      "kind": "项目资料照片",
+      "source": "project-source-20261204",
+      "generated": false,
+      "sha256": "1404c68234b8a18c99ed9dd89b4fd0d9e185a9f0f7f870cf65e4a5c9ba4c3a43"
     }
   ]
 }

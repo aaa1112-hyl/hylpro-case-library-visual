@@ -181,6 +181,14 @@ def project_page(case, copy, position, cases, embedded=False):
     )
     previous, following = cases[(position - 1) % len(cases)], cases[(position + 1) % len(cases)]
     case_prefix = "../cases/" if embedded else ""
+    related = []
+    if not embedded:
+        names = {entry["id"]: entry["name"] for entry in cases}
+        for point in json.loads((ROOT / "research/lesson-points.json").read_text(encoding="utf-8")):
+            members = [ex["project"] for ex in point["examples"]]
+            if case_id in members:
+                peers = [f'<a href="{escaped(slug)}.html">{escaped(names[slug])}</a>' for slug in members if slug != case_id]
+                related.append(f'<p><strong>{escaped(point["short"])}</strong>　' + ' · '.join(peers) + '</p>')
     values = {
         "CSS": (TEMPLATES / "project.css").read_text(encoding="utf-8") + ('\n' + (TEMPLATES / "report.css").read_text(encoding="utf-8") if report_mode else ''),
         "JS": (TEMPLATES / "project.js").read_text(encoding="utf-8"),
@@ -191,9 +199,10 @@ def project_page(case, copy, position, cases, embedded=False):
         "IMAGE_COUNT_PADDED": f"{len(images):02d}", "TAGS": tags,
         "TILES": '\n'.join(tiles), "OVERVIEW_BLOCK": overview_block, "FEATURES": features,
         "ANALYSIS": analysis, "TAG_SOURCES": tag_sources, "KEYWORDS": keyword_chips,
+        "FEATURE_TITLE": "" if report_mode else "<h2>借鉴点</h2>",
         "FEATURE_LAYOUT": " report-sections" if report_mode else (" features-document" if document_mode else ""),
-        "IMAGE_NOTE": ("配图来自用户提供的项目文档，原文未标注 AI 生成。" if any(g.get("ai_label") for g in images) else "本页未使用 AI 生成图像，图像性质以逐图标注为准。"),
-        "LESSON_LINK": (f'<p><a href="../lessons.html#case-{escaped(case_id)}">本案借鉴点与项目文案 →</a></p>' if not embedded else ""),
+        "IMAGE_NOTE": ("图片来源见逐图说明，原文未标注 AI 生成。" if any(g.get("ai_label") for g in images) else "本页未使用 AI 生成图像，图像性质以逐图标注为准。"),
+        "LESSON_LINK": ('<section class="related-lessons"><h2>相同借鉴点的其他案例</h2>' + "".join(related) + "</section>") if related else "",
         "FACTS": facts, "IMAGE_SOURCES": '\n'.join(image_sources), "SOURCES": sources,
         "PREVIOUS_URL": case_prefix + previous["id"] + ".html", "PREVIOUS_NAME": escaped(previous["name"]),
         "NEXT_URL": case_prefix + following["id"] + ".html", "NEXT_NAME": escaped(following["name"]),
@@ -215,8 +224,8 @@ def main():
         raise ValueError("Case selection does not match source cases")
     for case in cases:
         chosen = SELECTION[case["id"]]
-        if len(chosen) not in {3, 5, 7, 8, 10} or len(set(chosen)) != len(chosen):
-            raise ValueError(f"Expected 3, 5, 7, 8 or 10 distinct selected images: {case['id']}")
+        if len(chosen) not in {1, 2, 3, 5, 7, 8, 9, 10} or len(set(chosen)) != len(chosen):
+            raise ValueError(f"Expected 1, 2, 3, 5, 7, 8, 9 or 10 distinct selected images: {case['id']}")
         if any(not isinstance(n, int) or not 1 <= n <= len(case["gallery"]) for n in chosen):
             raise ValueError(f"Selected image index is outside gallery: {case['id']}")
     destination = ROOT / "cases"

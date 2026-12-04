@@ -1,6 +1,6 @@
 # 素材来源与许可
 
-当前共使用 56 张资料图像。原案例库的 31 张选图保留原文件，SHA256 与原库 V3 一致；新增图片按各案来源记录单独追溯。文件摘要见 `research/selected-assets.json`，第三方图片不适用统一开源许可。
+当前共使用 69 张资料图像。原案例库的 31 张选图保留原文件，SHA256 与原库 V3 一致；新增图片按各案来源记录单独追溯。文件摘要见 `research/selected-assets.json`，第三方图片不适用统一开源许可。
 
 漕泾数字游民国际村：10 张图片来自用户提供的《支撑乡村新业态的空间利用案例20261201.docx》，以逐图来源、许可与处理说明为准。
 
@@ -56,7 +56,7 @@
 - 许可：CC BY-SA 4.0
 - 许可地址：https://creativecommons.org/licenses/by-sa/4.0
 - 来源地址：https://commons.wikimedia.org/wiki/File:Taoxichuan_20241019.jpg
-- 原库转换说明：等比缩小并转为WebP；保留内容，无生成补绘。
+- 处理说明：等比缩小并转为WebP；保留内容，无生成补绘。
 
 ### assets/taoxichuan/figure-1.webp
 
@@ -66,6 +66,16 @@
 - 许可：原资料未注明，保留原使用边界。
 
 ## 肯德尔创新区
+
+### assets/kendall/industry-source.webp
+
+- 图像性质：项目资料照片
+- 说明：肯德尔广场 MIT 迎宾中心周边的建筑与公共空间
+- 来源标记：MIT 项目资料
+- 作者：MIT 发布；摄影者未注明
+- 许可：来源未注明转载许可
+- 来源地址：https://web.mit.edu/files/images/202206/Media-Kendall-Welcome-Center.jpg
+- 处理说明：保留完整画面，等比转为 WebP
 
 ### assets/kendall/figure-1.webp
 
@@ -90,7 +100,7 @@
 - 许可：CC BY 4.0
 - 许可地址：https://creativecommons.org/licenses/by/4.0
 - 来源地址：https://commons.wikimedia.org/wiki/File:2020_Kendall_Square_Cambridge_Massachusetts.jpg
-- 原库转换说明：等比缩小并转为WebP；保留内容，无生成补绘。
+- 处理说明：等比缩小并转为WebP；保留内容，无生成补绘。
 
 ### assets/kendall/figure-2.webp
 
@@ -173,9 +183,27 @@
 - 许可：CC BY-SA 3.0
 - 许可地址：https://creativecommons.org/licenses/by-sa/3.0
 - 来源地址：https://commons.wikimedia.org/wiki/File:20051110_Eindhoven_HighTechCampus_0207.jpg
-- 原库转换说明：等比缩小并转为WebP；保留内容，无生成补绘。
+- 处理说明：等比缩小并转为WebP；保留内容，无生成补绘。
 
 ## 新加坡纬壹科技城
+
+### assets/industry-word-20261204/figure-01.webp
+
+- 图像性质：建筑照片
+- 说明：Fusionopolis One 双塔及低层裙房
+- 来源标记：产业空间更新_灵感地图_Word版.docx · 02｜Fusionopolis One：研发办公、生活服务与轨道交通垂直复合
+- 作者：原稿未注明作者
+- 许可：原稿未注明转载许可
+- 处理说明：保留完整画面，等比转为 WebP
+
+### assets/industry-word-20261204/figure-07.webp
+
+- 图像性质：功能分析图
+- 说明：Fusionopolis One 垂直社区：纬壹地铁站、研发空间、会议室、公寓和公共服务
+- 来源标记：产业空间更新_灵感地图_Word版.docx · 09｜纬壹研发、大士制造：生物医药创新链的跨区协作
+- 作者：原稿未注明作者
+- 许可：原稿未注明转载许可
+- 处理说明：保留完整画面，等比转为 WebP
 
 ### assets/one-north/figure-3.webp
 
@@ -207,7 +235,7 @@
 - 许可：CC BY 2.0
 - 许可地址：https://creativecommons.org/licenses/by/2.0
 - 来源地址：https://commons.wikimedia.org/wiki/File:Fusionopolis-onenorth-BuonaVista-Singapore-20090219.jpg
-- 原库转换说明：等比缩小并转为WebP；保留内容，无生成补绘。
+- 处理说明：等比缩小并转为WebP；保留内容，无生成补绘。
 
 ### assets/one-north/figure-1.webp
 
@@ -484,62 +512,115 @@
 - 许可：原文未注明许可；保留既有私有案例库使用边界
 - 处理说明：从DOCX提取原始图像字节，未重编码；照片缩略图随版面裁切，点击查看完整图像。
 
+## 复兴岛国际创新创业集聚区
+
+### assets/industry-word-20261204/figure-06.webp
+
+- 图像性质：场地资料照片
+- 说明：复兴岛滨水工业场地、厂房与码头吊机
+- 来源标记：产业空间更新_灵感地图_Word版.docx · 06｜老厂房 → 共享研发与中试孵化载体
+- 作者：原稿未注明作者
+- 许可：原稿未注明转载许可
+- 处理说明：保留完整画面，等比转为 WebP
+
+## 无锡扬名空天产业园
+
+### assets/industry-word-20261204/figure-02.webp
+
+- 图像性质：参考照片
+- 说明：无锡现代产业园建筑群，原稿用作扬名片区的空间示意
+- 来源标记：产业空间更新_灵感地图_Word版.docx · 03｜扬名空天产业园产业升级
+- 作者：原稿未注明作者
+- 许可：原稿未注明转载许可
+- 处理说明：保留完整画面，等比转为 WebP
+
+## 杭州杭钢半山基地
+
+### assets/industry-word-20261204/figure-03.webp
+
+- 图像性质：工业遗存照片
+- 说明：高炉、烟囱与保留的工业构筑物
+- 来源标记：产业空间更新_灵感地图_Word版.docx · 04｜杭钢半山基地转型发展
+- 作者：原稿未注明作者
+- 许可：原稿未注明转载许可
+- 处理说明：保留完整画面，等比转为 WebP
+
+## 张江水泥厂 · 张江之尚
+
+### assets/industry-word-20261204/figure-04.webp
+
+- 图像性质：场地资料照片
+- 说明：张江水泥厂场地与既有构筑物鸟瞰
+- 来源标记：产业空间更新_灵感地图_Word版.docx · 05｜张江水泥厂更新项目（张江之尚）
+- 作者：原稿未注明作者
+- 许可：原稿未注明转载许可
+- 处理说明：保留完整画面，等比转为 WebP
+
+### assets/industry-word-20261204/figure-05.webp
+
+- 图像性质：空间表现图
+- 说明：筒仓之间的步行空间和水面
+- 来源标记：产业空间更新_灵感地图_Word版.docx · 05｜张江水泥厂更新项目（张江之尚）
+- 作者：原稿未注明作者
+- 许可：原稿未注明转载许可
+- 处理说明：保留完整画面，等比转为 WebP
+
+## 新加坡大士生物医药园
+
+### assets/tuas/industry-source.webp
+
+- 图像性质：项目资料照片
+- 说明：JTC Space @ Tuas Biomedical Park 建筑入口
+- 来源标记：JTC 项目资料
+- 作者：JTC 发布；摄影者未注明
+- 许可：来源未注明转载许可
+- 来源地址：https://www.jtc.gov.sg/-/media/project/jtc-cx/corpweb/assets/find-space/jtc-space-tuas-biomedical-park/cover-jtc-space-tbp-1.jpg
+- 处理说明：保留完整画面，等比转为 WebP
+
+## 波士顿 Route 128 科技走廊
+
+### assets/industry-word-20261204/figure-08.webp
+
+- 图像性质：区域关系示意图
+- 说明：波士顿高校、科研机构与企业的区域分布
+- 来源标记：产业空间更新_灵感地图_Word版.docx · 11｜Route 128：高校知识转化与分布式高技术产业集聚
+- 作者：原稿未注明作者
+- 许可：原稿未注明转载许可
+- 处理说明：保留完整画面，等比转为 WebP
+
+## 埃因霍温 Strijp-S
+
+### assets/industry-word-20261204/figure-09.webp
+
+- 图像性质：参考照片
+- 说明：滨水办公建筑及公共空间，原稿用于 Strijp-S 节点的空间参考
+- 来源标记：产业空间更新_灵感地图_Word版.docx · 12｜Strijp-S：飞利浦旧工业基地转型为创意科技城区
+- 作者：原稿未注明作者
+- 许可：原稿未注明转载许可
+- 处理说明：保留完整画面，等比转为 WebP
+
+## 埃因霍温 Strijp-T
+
+### assets/strijp-t/campus.webp
+
+- 图像性质：项目资料照片
+- 说明：Strijp-T 园区的厂房屋顶、烟囱与更新建筑
+- 来源标记：Brainport Eindhoven 项目资料
+- 作者：Brainport Eindhoven 发布；摄影者未注明
+- 许可：来源未注明转载许可
+- 来源地址：https://brainporteindhoven.com/fileadmin/_processed_/e/e/csm_Strijp_T_header_959fe101c1.jpg
+- 处理说明：保留完整画面，等比转为 WebP
+
+### assets/strijp-t/industry-source.webp
+
+- 图像性质：项目资料照片
+- 说明：Strijp-T 合作报道中的园区代表与区域合作方
+- 来源标记：Brainport Eindhoven 项目资料
+- 作者：Brainport Eindhoven 发布；摄影者未注明
+- 许可：来源未注明转载许可
+- 来源地址：https://brainporteindhoven.com/en/in-depth/strijp-t-campus-innovation-and-collaboration-go-hand-in-hand-with-a-nod-to-history
+- 处理说明：保留完整画面，等比转为 WebP
+
 ## 设计参考
 
 官方预览图沿用初始选型资料，仅用于设计参考，不作为案例照片。新增公开源码取样、固定 commit、SHA256 和上游许可证见 [设计参考取样](design-reference-extraction.md)。
-
-## 小案例库产业专题 · Word 新增配图
-
-### Fusionopolis One 双塔及低层裙房
-
-- 来源：产业空间更新_灵感地图_Word版.docx，02｜Fusionopolis One：研发办公、生活服务与轨道交通垂直复合（word/media/image1.png）
-- 建筑照片 · 原稿未注明作者 · 原稿未注明转载许可 · 原稿未标注 AI 生成
-- 保留完整画面，等比转为 WebP。[查看配图](../assets/industry-word-20261204/figure-01.webp)
-
-### 无锡现代产业园建筑群，原稿用作扬名片区的空间示意
-
-- 来源：产业空间更新_灵感地图_Word版.docx，03｜扬名空天产业园产业升级（word/media/image2.jpeg）
-- 参考照片 · 原稿未注明作者 · 原稿未注明转载许可 · 原稿未标注 AI 生成
-- 保留完整画面，等比转为 WebP。[查看配图](../assets/industry-word-20261204/figure-02.webp)
-
-### 高炉、烟囱与保留的工业构筑物
-
-- 来源：产业空间更新_灵感地图_Word版.docx，04｜杭钢半山基地转型发展（word/media/image3.png）
-- 工业遗存照片 · 原稿未注明作者 · 原稿未注明转载许可 · 原稿未标注 AI 生成
-- 保留完整画面，等比转为 WebP。[查看配图](../assets/industry-word-20261204/figure-03.webp)
-
-### 张江水泥厂场地与既有构筑物鸟瞰
-
-- 来源：产业空间更新_灵感地图_Word版.docx，05｜张江水泥厂更新项目（张江之尚）（word/media/image4.png）
-- 场地资料照片 · 原稿未注明作者 · 原稿未注明转载许可 · 原稿未标注 AI 生成
-- 保留完整画面，等比转为 WebP。[查看配图](../assets/industry-word-20261204/figure-04.webp)
-
-### 筒仓之间的步行空间和水面
-
-- 来源：产业空间更新_灵感地图_Word版.docx，05｜张江水泥厂更新项目（张江之尚）（word/media/image5.png）
-- 空间表现图 · 原稿未注明作者 · 原稿未注明转载许可 · 原稿未标注 AI 生成
-- 保留完整画面，等比转为 WebP。[查看配图](../assets/industry-word-20261204/figure-05.webp)
-
-### 复兴岛滨水工业场地、厂房与码头吊机
-
-- 来源：产业空间更新_灵感地图_Word版.docx，06｜老厂房 → 共享研发与中试孵化载体（word/media/image6.png）
-- 场地资料照片 · 原稿未注明作者 · 原稿未注明转载许可 · 原稿未标注 AI 生成
-- 保留完整画面，等比转为 WebP。[查看配图](../assets/industry-word-20261204/figure-06.webp)
-
-### Fusionopolis One 垂直社区：纬壹地铁站、研发空间、会议室、公寓和公共服务
-
-- 来源：产业空间更新_灵感地图_Word版.docx，09｜纬壹研发、大士制造：生物医药创新链的跨区协作（word/media/image7.png）
-- 功能分析图 · 原稿未注明作者 · 原稿未注明转载许可 · 原稿未标注 AI 生成
-- 保留完整画面，等比转为 WebP。[查看配图](../assets/industry-word-20261204/figure-07.webp)
-
-### 波士顿高校、科研机构与企业的区域分布
-
-- 来源：产业空间更新_灵感地图_Word版.docx，11｜Route 128：高校知识转化与分布式高技术产业集聚（word/media/image8.png）
-- 区域关系示意图 · 原稿未注明作者 · 原稿未注明转载许可 · 原稿未标注 AI 生成
-- 保留完整画面，等比转为 WebP。[查看配图](../assets/industry-word-20261204/figure-08.webp)
-
-### 滨水办公建筑及公共空间，原稿用于 Strijp-S 节点的空间参考
-
-- 来源：产业空间更新_灵感地图_Word版.docx，12｜Strijp-S：飞利浦旧工业基地转型为创意科技城区（word/media/image9.png）
-- 参考照片 · 原稿未注明作者 · 原稿未注明转载许可 · 原稿未标注 AI 生成
-- 保留完整画面，等比转为 WebP。[查看配图](../assets/industry-word-20261204/figure-09.webp)

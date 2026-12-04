@@ -1,6 +1,6 @@
 {
   "title": "城乡案例库 · 第二种表达",
-  "prepared_on": "2026-12-01",
+  "prepared_on": "2026-12-04",
   "status": "现行案例文案与前期选型参考；实际发布状态见 docs/deployment-status.md",
   "source_repository": "https://github.com/aaa1112-hyl/hylpro-case-library",
   "editorial_basis": "原案例沿用既定文字与来源索引；新增案例单列用户文档和公开资料来源。未把旧报道更新为实时现状；借鉴句为基于案例的分析。",
@@ -216,9 +216,9 @@
     {
       "id": "kendall",
       "tags": [
-        "公共空间成网",
+        "以街道连接科研机构",
         "细分混合街区",
-        "创业服务集聚",
+        "留出可成长的创业空间",
         "科学面向公众",
         "主街商业重构",
         "社区愿景入规"
@@ -226,63 +226,56 @@
       "paragraphs": [
         {
           "heading": "项目概况与背景",
+          "text": "Kendall Square由原工业片区逐步转型为生物技术、生命科学与科技创新集聚区，MIT、初创企业、成熟科技公司、投资和专业服务机构在较小的城市范围内密集联系。剑桥市将其描述为由工业区转型而来的全球重要生物科技研发与创新中心，区域同时增加了住房、酒店、餐饮、零售等服务功能。",
           "source_indices": [
-            1,
-            2,
-            4
+            8
           ],
-          "text": "肯德尔创新区位于美国马萨诸塞州剑桥市，围绕麻省理工学院、科研机构和企业长期演化形成。片区虽聚集大量研发活动，却曾面临中心感不足、公共空间分散及工作与生活脱节的问题。城市更新因而同时关注创新资源和街区日常，研究重点是如何让知识密集的城区成为可步行、可停留的公共环境。",
           "tag": null,
-          "character_count": 132,
-          "han_character_count": 123
+          "character_count": 139,
+          "han_character_count": 111
         },
         {
-          "heading": "公共空间成网",
+          "heading": "校企合作与创新空间",
+          "text": "其协同机制包括高校研究与企业研发之间的人员流动、创业团队与投资机构的近距离联系，以及城市规划中对创新空间和混合用途的制度安排。",
           "source_indices": [
-            2,
-            5
+            8
           ],
-          "text": "剑桥市通过开放空间规划，把分散的公园、广场及公共和私人开放空间放入共同网络，结合步行调研、设计竞赛与后续管理讨论推进。可借鉴的是以跨地块的连续路线统筹节点，让建筑入口、停留场所和日常目的地相互连接。单个项目的广场面积再大，也不能替代片区尺度的可达性与连通性。",
-          "tag": "公共空间成网",
-          "character_count": 129,
-          "han_character_count": 119
+          "tag": "校企合作与创新空间",
+          "character_count": 63,
+          "han_character_count": 60
         },
         {
-          "heading": "创业服务嵌入",
+          "heading": "创新设施与公共步行",
+          "text": "MIT的Kendall Square Initiative将实验室与研究空间、创新孵化空间、住房、零售、开放空间和MIT博物馆纳入综合开发；Volpe地块更新进一步将科研创新、社区设施、公园和公共步行联系整合。",
           "source_indices": [
-            6
+            8
           ],
-          "text": "麻省理工学院将既有建筑改造为创新创业中心，把创业辅导、活动和交流空间嵌入肯德尔的城市环境。它提示创新基础设施不仅包括实验室，还包括团队寻找资源与建立联系的服务入口。可借鉴的是把支持机构与创业者的工作路径靠近，先组织真实的人员和服务，再通过空间促进持续接触。",
-          "tag": "创业服务嵌入",
-          "character_count": 128,
-          "han_character_count": 120
+          "tag": "创新设施与公共步行",
+          "character_count": 105,
+          "han_character_count": 61
         },
         {
-          "heading": "多方协同规划",
+          "heading": "给初创企业预留成长空间",
+          "text": "对规划的启示是为初创企业预留可负担、可成长的创新空间，同时以街道、广场、餐饮和公共设施支撑跨机构的非正式交流。",
           "source_indices": [
-            2,
-            3
+            8
           ],
-          "text": "肯德尔与中央广场的规划研究将政府、居民、产权主体、企业和高校纳入讨论，议题覆盖土地使用、住房、商业和交通。可借鉴的是在地块更新之前明确共同的公共目标，并通过后续规划与项目审议持续落实。住房、开放空间和创新企业空间应逐项核对交付，规划承诺不能直接当成建成成效。",
-          "tag": "多方协同规划",
-          "character_count": 129,
-          "han_character_count": 117
+          "tag": "给初创企业预留成长空间",
+          "character_count": 55,
+          "han_character_count": 50
         }
       ],
       "tag_details": [
         {
-          "label": "公共空间成网",
-          "text": "肯德尔规划将新旧公园、广场以及公共和私人开放空间纳入统一网络，通过步行路径、活动组织和日常管理，统筹各类空间的使用，让分散的开放空间建立联系。",
+          "label": "以街道连接科研机构",
+          "text": "Volpe地块更新进一步将科研创新、社区设施、公园和公共步行联系整合。把机构入口、公共设施和广场放在同一条日常路径上，才能增加跨机构接触的机会。",
           "emphasis": [
-            "统一网络",
-            "日常管理"
+            "公共步行联系"
           ],
           "source_refs": [
             {
-              "title": "Eastern Cambridge/Kendall Square Open Space Study",
-              "url": "https://www.cambridgema.gov/cdd/parks/osplanning/ecambkendallparks",
-              "publisher": "City of Cambridge, Community Development Department",
-              "date": null
+              "title": "产业空间更新_灵感地图_Word版.docx",
+              "type": "user-document"
             }
           ]
         },
@@ -303,18 +296,15 @@
           ]
         },
         {
-          "label": "创业服务集聚",
-          "text": "麻省理工学院在改造后的既有建筑中设立创新创业中心，集中原先分散的创业支持机构，并配置辅导、会议和灵活活动空间，为校内相关创业群体提供较集中的服务入口。",
+          "label": "留出可成长的创业空间",
+          "text": "对规划的启示是为初创企业预留可负担、可成长的创新空间，同时以街道、广场、餐饮和公共设施支撑跨机构的非正式交流。",
           "emphasis": [
-            "创业支持机构",
-            "服务入口"
+            "可负担"
           ],
           "source_refs": [
             {
-              "title": "A new hub for MIT innovation and entrepreneurship",
-              "url": "https://campusplanning.mit.edu/highlights-and-initiatives/a-new-hub-for-mit-innovation-and-entrepreneurship/",
-              "publisher": "MIT Office of Campus Planning",
-              "date": "2021-09-07"
+              "title": "产业空间更新_灵感地图_Word版.docx",
+              "type": "user-document"
             }
           ]
         },
@@ -367,11 +357,42 @@
           ]
         }
       ],
+      "profile_edition": true,
+      "keywords": [
+        "MIT",
+        "科研转化",
+        "可负担创业空间",
+        "科学传播",
+        "公共步行网络"
+      ],
+      "image_groups": [
+        [
+          1
+        ],
+        [
+          2,
+          5,
+          8
+        ],
+        [
+          3,
+          6
+        ],
+        [
+          4,
+          7
+        ]
+      ],
       "name": "肯德尔创新区",
       "location": "美国 · 马萨诸塞州剑桥",
       "category": "城市",
-      "source_file": "https://github.com/aaa1112-hyl/hylpro-case-library/blob/main/library/%E7%BD%91%E7%AB%99/data/cases.json",
-      "source_material_updated": "2026-09-27",
+      "source_file": "产业空间更新_灵感地图_Word版.docx",
+      "source_provenance": {
+        "type": "user-document",
+        "title": "产业空间更新_灵感地图_Word版.docx",
+        "updated": "2026-12-04"
+      },
+      "source_material_updated": "2026-12-04",
       "sources": [
         {
           "title": "用户材料：肯德尔创新区产城融合案例研究",
@@ -414,10 +435,26 @@
           "title": "MIT News：MIT Museum opening",
           "url": "https://news.mit.edu/2022/mit-museum-opening-0930",
           "note": "2022-09-30；博物馆于2022年10月2日在肯德尔新址开放及公众教育。"
+        },
+        {
+          "title": "产业空间更新_灵感地图_Word版.docx",
+          "type": "user-document"
+        },
+        {
+          "title": "剑桥市Kendall Square介绍",
+          "url": "https://www.cambridgema.gov/cdd/economicopportunityanddevelopment/aboutcambridge/kendallsq"
+        },
+        {
+          "title": "MIT Kendall Square Initiative",
+          "url": "https://kendallsquare.mit.edu/"
+        },
+        {
+          "title": "Volpe混合开发项目",
+          "url": "https://www.cambridgema.gov/digital/stories/2025/thecambridgelifefallwinter2025/volpesitetransformingintomixeduseproject"
         }
       ],
       "gallery_inventory": {
-        "total": 29,
+        "total": 30,
         "marked_ai": 0,
         "hero_label": "概念示意，非项目原始效果图"
       }
@@ -937,76 +974,68 @@
     {
       "id": "one-north",
       "tags": [
-        "专业组团并置",
+        "研发制造跨区分工",
         "分期留白生长",
         "起步谷创业支持",
         "历史住区延续",
         "公园串联组团",
-        "轨交上盖混合"
+        "轨交上盖垂直复合"
       ],
       "paragraphs": [
         {
           "heading": "项目概况与背景",
+          "text": "Fusionopolis One以Connexis、Symbiosis等塔楼与底层裙房构成综合开发项目，聚焦信息通信、媒体、物理科学及工程相关产业。项目将研发办公与餐饮、零售、健身、会议及公共活动设施组合，并配置Citadines服务式公寓，直接衔接one-north地铁站，形成高密度的工作、生活、休闲和学习环境。",
           "source_indices": [
-            1,
-            2,
-            3
+            8
           ],
-          "text": "新加坡纬壹科技城位于波那维斯达，由裕廊集团统筹开发，总体规模约200公顷，2001年启动。项目以科研与创新活动为基础，把工作、居住、学习和休闲纳入同一城区框架。它面对单一产业园难以支撑人才日常生活的问题，通过专业分区、公共联系与持续开发组织复合创新城区。",
           "tag": null,
-          "character_count": 127,
-          "han_character_count": 109
+          "character_count": 158,
+          "han_character_count": 93
         },
         {
-          "heading": "专业组团协同",
+          "heading": "塔楼与裙房的分工",
+          "text": "其空间价值体现在垂直组织与交通整合：塔楼承载企业、研发机构和专业办公，裙房容纳日常服务与公共活动，服务式公寓为短期驻场研发人员、商务访客和跨国团队提供居住支持，地铁站则将创新节点接入城市交通网络。对产业社区策划而言，复合开发需要把企业研发、人才居住、商业服务和公共空间按垂直动线与运营时段统筹，而不是仅将多种功能并列放置。",
           "source_indices": [
-            1,
-            2,
-            4
+            8
           ],
-          "text": "纬壹以生命科学、信息通信与工程科技、媒体等方向组织专业组团，并以创业载体补充初创团队所需的空间和服务。可借鉴的是按产业活动的实际需求形成各有重点的组团，同时通过共享配套和公共联系连接不同机构。介绍与评估时应保留分区差异，避免把某个组团的设施和成果泛化为整个城区。",
-          "tag": "专业组团协同",
-          "character_count": 131,
-          "han_character_count": 123
+          "tag": "塔楼与裙房的分工",
+          "character_count": 161,
+          "han_character_count": 149
         },
         {
-          "heading": "长期分期开发",
+          "heading": "研发端连接大士制造",
+          "text": "新加坡生物医药产业形成了研发与制造相互支撑的空间分工：纬壹科技城聚集研究机构、企业实验室和创新平台，支撑药物发现、研发合作与技术转化；大士生物医药园则承载高标准制药、疫苗、生物制品和医疗科技制造。新加坡经济发展局资料显示，大士园区拥有专业化公用设施与成熟制造企业集群，能够支持企业建立和扩展生产能力。",
+          "source_indices": [
+            8
+          ],
+          "tag": "研发端连接大士制造",
+          "character_count": 150,
+          "han_character_count": 139
+        },
+        {
+          "heading": "分期预留与整体统筹",
+          "text": "纬壹以长期总体规划容纳不同时期形成的组团和建筑，使公共空间、交通联系与开发地块构成相对稳定的框架。可借鉴的是先确定必须持续衔接的公共结构，再为产业需求和建筑用途留下调整余地。各期建设应同步考虑必要服务，并分别记录规划、施工与启用状态，避免一次性填满功能清单。",
           "source_indices": [
             2,
             3,
             5
           ],
-          "text": "纬壹以长期总体规划容纳不同时期形成的组团和建筑，使公共空间、交通联系与开发地块构成相对稳定的框架。可借鉴的是先确定必须持续衔接的公共结构，再为产业需求和建筑用途留下调整余地。各期建设应同步考虑必要服务，并分别记录规划、施工与启用状态，避免一次性填满功能清单。",
-          "tag": "长期分期开发",
+          "tag": "分期预留与整体统筹",
           "character_count": 129,
           "han_character_count": 120
-        },
-        {
-          "heading": "多尺度生活配套",
-          "source_indices": [
-            6,
-            7
-          ],
-          "text": "纬壹不仅包含研发楼宇，还保留威塞克斯的历史住宅环境，并通过分布于不同组团的公园节点提供日常休息和步行空间。高密度工作场所与低密度生活环境因而形成不同尺度的选择。可借鉴的是把居住、历史环境和绿地共同纳入产业城区，关注工作之外的日常使用，而不是把生活配套推迟到开发末期。",
-          "tag": "多尺度生活配套",
-          "character_count": 133,
-          "han_character_count": 125
         }
       ],
       "tag_details": [
         {
-          "label": "专业组团并置",
-          "text": "纬壹以生命科学、信息通信与工程、媒体等专业组团组织研发机构和企业。各组团依据产业特点配置空间与设施，同时纳入统一的城区结构，形成相邻而有分工的研发片区。",
+          "label": "研发制造跨区分工",
+          "text": "纬壹科技城聚集研究机构、企业实验室和创新平台，支撑药物发现、研发合作与技术转化；大士生物医药园则承载高标准制药、疫苗、生物制品和医疗科技制造。",
           "emphasis": [
-            "专业组团",
-            "产业特点"
+            "研发合作"
           ],
           "source_refs": [
             {
-              "title": "one-north: Fostering Research, Innovation and Entrepreneurship",
-              "url": "https://www.clc.gov.sg/docs/default-source/urban-systems-studies/uss-one-north.pdf",
-              "publisher": "Centre for Liveable Cities, Singapore",
-              "date": "2018"
+              "title": "产业空间更新_灵感地图_Word版.docx",
+              "type": "user-document"
             }
           ]
         },
@@ -1075,27 +1104,56 @@
           ]
         },
         {
-          "label": "轨交上盖混合",
-          "text": "纬壹地铁站上方的Fusionopolis One，将办公研究、服务公寓、商业和休闲设施组合在同一综合体内，并以内部空间连接车站。垂直叠合的开发方式，使研发活动、生活服务与轨道交通紧密相邻。",
+          "label": "轨交上盖垂直复合",
+          "text": "塔楼承载企业、研发机构和专业办公，裙房容纳日常服务与公共活动，服务式公寓为短期驻场研发人员、商务访客和跨国团队提供居住支持，地铁站则将创新节点接入城市交通网络。",
           "emphasis": [
-            "内部空间连接车站",
-            "垂直叠合"
+            "服务式公寓"
           ],
           "source_refs": [
             {
-              "title": "one-north: Fostering Research, Innovation and Entrepreneurship",
-              "url": "https://www.clc.gov.sg/docs/default-source/urban-systems-studies/uss-one-north.pdf",
-              "publisher": "Centre for Liveable Cities, Singapore",
-              "date": "2018"
+              "title": "产业空间更新_灵感地图_Word版.docx",
+              "type": "user-document"
             }
           ]
         }
       ],
+      "profile_edition": true,
+      "keywords": [
+        "Fusionopolis One",
+        "纬壹地铁站",
+        "垂直社区",
+        "服务式公寓",
+        "研发制造分工"
+      ],
+      "image_groups": [
+        [
+          1
+        ],
+        [
+          2,
+          5,
+          8
+        ],
+        [
+          3,
+          6,
+          9
+        ],
+        [
+          4,
+          7
+        ]
+      ],
       "name": "新加坡纬壹科技城",
       "location": "新加坡 · 波那维斯达",
       "category": "城市",
-      "source_file": "https://github.com/aaa1112-hyl/hylpro-case-library/blob/main/library/%E7%BD%91%E7%AB%99/data/cases.json",
-      "source_material_updated": "2026-09-27",
+      "source_file": "产业空间更新_灵感地图_Word版.docx",
+      "source_provenance": {
+        "type": "user-document",
+        "title": "产业空间更新_灵感地图_Word版.docx",
+        "updated": "2026-12-04"
+      },
+      "source_material_updated": "2026-12-04",
       "sources": [
         {
           "title": "用户材料：新加坡纬壹科技城",
@@ -1138,68 +1196,94 @@
           "title": "NParks：one-north Park",
           "url": "https://www.nparks.gov.sg/visit/parks/park-detail/one-north-park",
           "note": "截至2026-09-27公园页面，8.9公顷现行游园范围及分区；区别历史总体规划绿地。"
+        },
+        {
+          "title": "产业空间更新_灵感地图_Word版.docx",
+          "type": "user-document"
+        },
+        {
+          "title": "JTC项目资料",
+          "url": "https://www.jtc.gov.sg/find-space/fusionopolis-one"
+        },
+        {
+          "title": "新加坡城市发展研究：one-north",
+          "url": "https://www.clc.gov.sg/docs/default-source/urban-systems-studies/uss-one-north.pdf#page=37"
+        },
+        {
+          "title": "新加坡经济发展局：生物医药产业",
+          "url": "https://www.edb.gov.sg/cn/our-industries/biotechnology-pharmaceuticals.html"
+        },
+        {
+          "title": "先进制造与产业园区",
+          "url": "https://www.edb.gov.sg/en/business-insights/insights/advanced-manufacturing-in-singapore-built-for-whats-next.html"
         }
       ],
       "gallery_inventory": {
-        "total": 26,
+        "total": 28,
         "marked_ai": 0,
         "hero_label": "概念示意，非项目原始效果图"
       }
     },
     {
       "id": "caojing",
-      "presentation": "document",
+      "presentation": "standard",
       "tags": [
-        "水库村的岛屿与水网",
-        "岛屿分区与共享工位",
-        "厂房再用与农房租赁"
+        "水系分隔工居休闲",
+        "旧厂房共享工位",
+        "农房统租分散居住",
+        "景区设施兼作社交场所",
+        "专业服务支持一人公司",
+        "青银互教连接村民"
       ],
       "paragraphs": [
         {
-          "heading": "业态空间需求",
-          "text": "一人公司（OPC）的创业者需要稳定的网络和算力，也需要可短租的住处、会议和直播设施，以及能与人交流的日常场所。漕泾水库村依托水乡景区承接周期性驻留，把办公、住宿和休闲安排在相邻岛屿。",
+          "heading": "项目概况与背景",
+          "text": "漕泾数字游民国际村位于上海市金山区漕泾镇水库村（漕泾郊野公园核心区），是2024年8月开村的上海首个数字游民国际社区，也是国内首个全域全场景数字游民生活示范区。",
           "source_indices": [
-            7
+            6
           ],
           "tag": null,
-          "character_count": 91,
-          "han_character_count": 79
+          "character_count": 80,
+          "han_character_count": 70
         },
         {
-          "heading": "水库村的岛屿与水网",
-          "text": "水库村位于上海金山区漕泾郊野公园水窠景区核心。水面率接近40%，70多个岛屿分布在河湖之间。景区配有中国电信万兆网络试点和全域5G覆盖，滨水环境由此可以承接远程办公。",
+          "heading": "水乡工位与网络条件",
+          "text": "乡村空间底色：上海漕泾数字游民国际村地处金山区漕泾镇水库村，坐落于漕泾郊野公园4A级水窠景区的核心，景区内水网密布、环境优越，水面率接近40%，70多个岛，“河中有岛，岛中有湖”，配套中国电信万兆网络试点与全域5G覆盖。",
           "source_indices": [
             7
           ],
-          "tag": "水库村的岛屿与水网",
-          "character_count": 83,
-          "han_character_count": 71
+          "tag": "水乡工位与网络条件",
+          "character_count": 110,
+          "han_character_count": 89
         },
         {
-          "heading": "岛屿分区与共享工位",
-          "text": "社区利用水系分隔办公、居住和生态休闲区。约600平方米的旧厂房容纳数字游民国际村图书馆、共享工位和会议室，景区内另设“十大最美工位”。在水一方休闲服务中心、荷塘书院和村超足球场提供会面、阅读和运动场所。",
+          "heading": "工作、居住与休闲节点",
+          "text": "空间利用思路：“岛屿聚落+功能分区”，利用水系天然分隔，形成低干扰的共享办公区、居住生活区与生态休闲区，承接周期性驻留与数字游民社群。休闲空间衔接乡村振兴示范村建设打造集咖啡、会议、住宿等于一体的在水一方休闲服务中心、荷塘书院、村超足球场等。",
           "source_indices": [
             7
           ],
-          "tag": "岛屿分区与共享工位",
-          "character_count": 101,
-          "han_character_count": 88
+          "tag": "工作、居住与休闲节点",
+          "character_count": 121,
+          "han_character_count": 107
         },
         {
-          "heading": "厂房再用与农房租赁",
-          "text": "共享办公空间由村内存量厂房改造，向数字游民和村民开放。村集体摸排、流转闲置农房，由运营主体租赁改造，形成6栋、23间客房的数字游民之家。住处散布在原有村落，驻留者与村民毗邻而居。",
+          "heading": "厂房与民宅的利用路径",
+          "text": "土地与建筑利用路径，一是存量厂房再利用，利用村庄现有存量厂房改造为图书馆和共享办公空间，面向数字游民和村民开放；二是闲置农房租赁盘活，通过村集体对村内农房进行摸排流转，由数字游民国际村运营主体负责改造装修满足数字游民生活需求。",
           "source_indices": [
             7
           ],
-          "tag": "厂房再用与农房租赁",
-          "character_count": 89,
-          "han_character_count": 77
+          "tag": "厂房与民宅的利用路径",
+          "character_count": 113,
+          "han_character_count": 106
         }
       ],
       "tag_details": [
         {
-          "label": "水库村的岛屿与水网",
-          "text": "水库村位于上海金山区漕泾郊野公园水窠景区核心。水面率接近40%，70多个岛屿分布在河湖之间。景区配有中国电信万兆网络试点和全域5G覆盖，滨水环境由此可以承接远程办公。",
+          "label": "水系分隔工居休闲",
+          "text": "空间利用思路：“岛屿聚落+功能分区”，利用水系天然分隔，形成低干扰的共享办公区、居住生活区与生态休闲区，承接周期性驻留与数字游民社群。",
+          "emphasis": [
+            "水系天然分隔"
+          ],
           "source_refs": [
             {
               "title": "支撑乡村新业态的空间利用案例20261201.docx",
@@ -1210,8 +1294,11 @@
           ]
         },
         {
-          "label": "岛屿分区与共享工位",
-          "text": "社区利用水系分隔办公、居住和生态休闲区。约600平方米的旧厂房容纳数字游民国际村图书馆、共享工位和会议室，景区内另设“十大最美工位”。在水一方休闲服务中心、荷塘书院和村超足球场提供会面、阅读和运动场所。",
+          "label": "旧厂房共享工位",
+          "text": "共享办公空间利用存量厂房改造而成，建筑面积约600㎡，兼具数字游民国际村图书馆、共享办公空间、会议室，同时利用景区特色打造“十大最美工位”；",
+          "emphasis": [
+            "共享办公空间"
+          ],
           "source_refs": [
             {
               "title": "支撑乡村新业态的空间利用案例20261201.docx",
@@ -1222,14 +1309,62 @@
           ]
         },
         {
-          "label": "厂房再用与农房租赁",
-          "text": "共享办公空间由村内存量厂房改造，向数字游民和村民开放。村集体摸排、流转闲置农房，由运营主体租赁改造，形成6栋、23间客房的数字游民之家。住处散布在原有村落，驻留者与村民毗邻而居。",
+          "label": "农房统租分散居住",
+          "text": "居住生活空间通过租赁民宅改造形成6栋23间客房的数字游民之家，数字游民多散居于村内闲置民居，与本地村民毗邻而居、共生共处。",
+          "emphasis": [
+            "与本地村民毗邻而居"
+          ],
           "source_refs": [
             {
               "title": "支撑乡村新业态的空间利用案例20261201.docx",
               "type": "user-document",
               "date": "2026-12-01",
               "note": "本次两个OPC社区的空间利用资料及随文配图。"
+            }
+          ]
+        },
+        {
+          "label": "景区设施兼作社交场所",
+          "text": "休闲空间衔接乡村振兴示范村建设打造集咖啡、会议、住宿等于一体的在水一方休闲服务中心、荷塘书院、村超足球场等。",
+          "emphasis": [
+            "咖啡、会议、住宿"
+          ],
+          "source_refs": [
+            {
+              "title": "支撑乡村新业态的空间利用案例20261201.docx",
+              "type": "user-document",
+              "date": "2026-12-01",
+              "note": "本次两个OPC社区的空间利用资料及随文配图。"
+            }
+          ]
+        },
+        {
+          "label": "专业服务支持一人公司",
+          "text": "社区还联合法院、律所、银行提供法务与金融兜底，搭建行业互助社群。将专业服务接入共用办公场所，可以减少个体创业者自行寻找机构的成本。",
+          "emphasis": [
+            "行业互助社群"
+          ],
+          "source_refs": [
+            {
+              "title": "用户文档：漕泾数字游民国际村标签及待入库案例",
+              "type": "user-document",
+              "date": "2026-11-06",
+              "note": "本次漕泾案例概况、三项主题正文及关键词的更新依据。"
+            }
+          ]
+        },
+        {
+          "label": "青银互教连接村民",
+          "text": "游民教村民学英语、剪短视频，催生了“稻田英语课”与村民“Lily阿姨”这样的双语推介官。把英语学习和村庄推介放在同一项活动里，驻留者和村民都能带着自己的经验参与。",
+          "emphasis": [
+            "稻田英语课"
+          ],
+          "source_refs": [
+            {
+              "title": "用户文档：漕泾数字游民国际村标签及待入库案例",
+              "type": "user-document",
+              "date": "2026-11-06",
+              "note": "本次漕泾案例概况、三项主题正文及关键词的更新依据。"
             }
           ]
         }
@@ -1237,7 +1372,10 @@
       "keywords": [
         "漕泾水库村",
         "数字游民",
-        "OPC"
+        "OPC",
+        "农房统租",
+        "共享工位",
+        "青银共融"
       ],
       "image_groups": [
         [
@@ -1259,6 +1397,7 @@
           9
         ]
       ],
+      "profile_edition": true,
       "name": "漕泾数字游民国际村",
       "location": "中国 · 上海金山",
       "category": "乡村",
@@ -1324,56 +1463,56 @@
       "id": "xinfeng",
       "presentation": "document",
       "tags": [
-        "科学城旁的村庄林地",
-        "一院一林三公寓",
-        "林下设施与存量改造"
+        "厂房改作共享工位",
+        "模块避让林木",
+        "步行串联工居"
       ],
       "paragraphs": [
         {
           "heading": "业态空间需求",
-          "text": "一人公司（OPC）的创业者需要稳定的网络和算力，也需要可短租的住处、会议和直播设施，以及能与人交流的日常场所。张江新丰村毗邻张江科学城，以步行可达的林地、小院和公寓承接个人创业者的工作、交流与居住。",
+          "text": "乡村空间底色：毗邻张江科学城核心区，林地生态基础扎实，林分密度合理、通风透光性良好，可充分满足林下办公、休闲体验、科创交流、社群互动等多元使用需求，为新业态落地提供了优质的生态载体。上海首个林下数字游民经济试点，通过活化村内闲置的宅基地、农民房以及林下露营地，将这里改造成为集居住、工作、社交、学习与旅行于一体的“五位一体”空间。",
           "source_indices": [
             6
           ],
           "tag": null,
-          "character_count": 99,
-          "han_character_count": 86
+          "character_count": 165,
+          "han_character_count": 146
         },
         {
-          "heading": "科学城旁的村庄林地",
-          "text": "新丰村的林地通风透光，适合布置林下工位和交流场地。村里以林下数字游民经济试点为契机，将林下营地、闲置农房和集体建筑纳入同一社区，容纳工作、居住、社交、学习与旅行。",
+          "heading": "厂房改作共享工位",
+          "text": "科创小院，村集体240平方米老厂房改造为22个共享工位的公共服务空间；",
           "source_indices": [
             6
           ],
-          "tag": "科学城旁的村庄林地",
-          "character_count": 81,
-          "han_character_count": 72
+          "tag": "厂房改作共享工位",
+          "character_count": 35,
+          "han_character_count": 28
         },
         {
-          "heading": "一院一林三公寓",
-          "text": "科创小院由240平方米集体老厂房改造，设22个共享工位。模力森林在20.59亩林地内配置392平方米集装箱式办公空间，设林下路演厅、共享直播间和瑜伽冥想室。青创之家（归巢）盘活原人才公寓，提供35间可拎包入住的公寓，三个节点步行可达。",
+          "heading": "模块避让林木",
+          "text": "模力森林，在20.59亩林地内配置392平方米集装箱式办公空间，含林下路演厅、共享直播间、瑜伽冥想室，集装箱模块化“错落于林冠之间”，采取“建筑空间跟着树走”的策略，部分箱体为树木预留生长空间；",
           "source_indices": [
             6
           ],
-          "tag": "一院一林三公寓",
-          "character_count": 117,
-          "han_character_count": 92
+          "tag": "模块避让林木",
+          "character_count": 97,
+          "han_character_count": 77
         },
         {
-          "heading": "林下设施与存量改造",
-          "text": "模力森林把非永久性模块放在林间空隙，部分箱体为树木预留生长空间，并结合候鸟科普和自然观察开展生态教育。老厂房转作公共服务空间，需要核对原建筑合法性、结构安全和村庄规划。居住配套则通过农房和既有人才公寓盘活。",
+          "heading": "步行串联工居",
+          "text": "空间利用思路：“一院一林三公寓”的结构，分别为科创小院、模力森林、青创之家（归巢），三点步行可达，把“办公—交流—居住”压缩在同一片步行尺度内。青创之家（归巢），原人才公寓改造盘活为35间拎包入住公寓。",
           "source_indices": [
             6
           ],
-          "tag": "林下设施与存量改造",
-          "character_count": 103,
-          "han_character_count": 96
+          "tag": "步行串联工居",
+          "character_count": 101,
+          "han_character_count": 80
         }
       ],
       "tag_details": [
         {
-          "label": "科学城旁的村庄林地",
-          "text": "新丰村的林地通风透光，适合布置林下工位和交流场地。村里以林下数字游民经济试点为契机，将林下营地、闲置农房和集体建筑纳入同一社区，容纳工作、居住、社交、学习与旅行。",
+          "label": "厂房改作共享工位",
+          "text": "科创小院，村集体240平方米老厂房改造为22个共享工位的公共服务空间；",
           "source_refs": [
             {
               "title": "支撑乡村新业态的空间利用案例20261201.docx",
@@ -1384,8 +1523,8 @@
           ]
         },
         {
-          "label": "一院一林三公寓",
-          "text": "科创小院由240平方米集体老厂房改造，设22个共享工位。模力森林在20.59亩林地内配置392平方米集装箱式办公空间，设林下路演厅、共享直播间和瑜伽冥想室。青创之家（归巢）盘活原人才公寓，提供35间可拎包入住的公寓，三个节点步行可达。",
+          "label": "模块避让林木",
+          "text": "模力森林，在20.59亩林地内配置392平方米集装箱式办公空间，含林下路演厅、共享直播间、瑜伽冥想室，集装箱模块化“错落于林冠之间”，采取“建筑空间跟着树走”的策略，部分箱体为树木预留生长空间；",
           "source_refs": [
             {
               "title": "支撑乡村新业态的空间利用案例20261201.docx",
@@ -1396,8 +1535,8 @@
           ]
         },
         {
-          "label": "林下设施与存量改造",
-          "text": "模力森林把非永久性模块放在林间空隙，部分箱体为树木预留生长空间，并结合候鸟科普和自然观察开展生态教育。老厂房转作公共服务空间，需要核对原建筑合法性、结构安全和村庄规划。居住配套则通过农房和既有人才公寓盘活。",
+          "label": "步行串联工居",
+          "text": "空间利用思路：“一院一林三公寓”的结构，分别为科创小院、模力森林、青创之家（归巢），三点步行可达，把“办公—交流—居住”压缩在同一片步行尺度内。青创之家（归巢），原人才公寓改造盘活为35间拎包入住公寓。",
           "source_refs": [
             {
               "title": "支撑乡村新业态的空间利用案例20261201.docx",
@@ -1410,8 +1549,11 @@
       ],
       "keywords": [
         "张江新丰村",
+        "OPC",
         "模力森林",
-        "OPC"
+        "集体厂房",
+        "林下模块",
+        "人才公寓"
       ],
       "image_groups": [
         [
@@ -1431,6 +1573,7 @@
           8
         ]
       ],
+      "profile_edition": true,
       "name": "张江新丰村",
       "location": "中国 · 上海浦东",
       "category": "乡村",
@@ -1933,6 +2076,1038 @@
         "total": 7,
         "marked_ai": 0,
         "hero_label": "项目实景"
+      }
+    },
+    {
+      "id": "fuxing",
+      "presentation": "document",
+      "keywords": [
+        "储备土地租赁",
+        "租金评估",
+        "适建清单",
+        "协议退出"
+      ],
+      "tags": [
+        "以协议明确使用期限",
+        "按厂房条件分配用途",
+        "将低成本落实到租金"
+      ],
+      "paragraphs": [
+        {
+          "heading": "项目概况与背景",
+          "text": "复兴岛的政策价值在于把“战略留白”与近期科创孵化需求衔接起来。根据上海市规划资源局指导意见，在保障土地权益和管理完整性、确保不影响远期规划实施的前提下，对已收储土地、城市公地及可安全利用的建构筑物，按过渡型综合利用规划，在规划期内以储备土地租赁方式开展利用；区政府可遴选平台公司，由平台公司与市、区两级储备机构签订过渡利用协议。",
+          "source_indices": [
+            1
+          ],
+          "tag": null,
+          "character_count": 164,
+          "han_character_count": 151
+        },
+        {
+          "heading": "以协议明确使用期限",
+          "text": "区政府可遴选平台公司，由平台公司与市、区两级储备机构签订过渡利用协议。策划首期空间时，需把可用期限、改造投入和退出触发条件一起写进租赁安排。",
+          "source_indices": [
+            1
+          ],
+          "tag": "以协议明确使用期限",
+          "character_count": 70,
+          "han_character_count": 64
+        },
+        {
+          "heading": "按厂房条件分配用途",
+          "text": "复兴岛的存量工业建筑可对应不同成长阶段的产业需求：开放式大空间容纳活动、展示和协作；标准化模块用于共享工位与初创团队；具备条件的独立空间承接实验、中试和企业扩张。空间产品可以按“公共共享—专业共享—独立载体”形成梯度。",
+          "source_indices": [
+            1
+          ],
+          "tag": "按厂房条件分配用途",
+          "character_count": 109,
+          "han_character_count": 98
+        },
+        {
+          "heading": "将低成本落实到租金",
+          "text": "委托专业机构评估租金，再结合降低创新创业综合成本的目标确定租金。入驻端能否承担租金，与首期改造费用由谁支付，应当放在同一张测算表里。",
+          "source_indices": [
+            1
+          ],
+          "tag": "将低成本落实到租金",
+          "character_count": 66,
+          "han_character_count": 61
+        }
+      ],
+      "tag_details": [
+        {
+          "label": "以协议明确使用期限",
+          "text": "区政府可遴选平台公司，由平台公司与市、区两级储备机构签订过渡利用协议。策划首期空间时，需把可用期限、改造投入和退出触发条件一起写进租赁安排。",
+          "source_refs": [
+            {
+              "title": "产业空间更新_灵感地图_Word版.docx · 复兴岛国际创新创业集聚区",
+              "type": "user-document"
+            }
+          ]
+        },
+        {
+          "label": "按厂房条件分配用途",
+          "text": "复兴岛的存量工业建筑可对应不同成长阶段的产业需求：开放式大空间容纳活动、展示和协作；标准化模块用于共享工位与初创团队；具备条件的独立空间承接实验、中试和企业扩张。空间产品可以按“公共共享—专业共享—独立载体”形成梯度。",
+          "source_refs": [
+            {
+              "title": "产业空间更新_灵感地图_Word版.docx · 复兴岛国际创新创业集聚区",
+              "type": "user-document"
+            }
+          ]
+        },
+        {
+          "label": "将低成本落实到租金",
+          "text": "委托专业机构评估租金，再结合降低创新创业综合成本的目标确定租金。入驻端能否承担租金，与首期改造费用由谁支付，应当放在同一张测算表里。",
+          "source_refs": [
+            {
+              "title": "产业空间更新_灵感地图_Word版.docx · 复兴岛国际创新创业集聚区",
+              "type": "user-document"
+            }
+          ]
+        }
+      ],
+      "profile_edition": true,
+      "image_groups": [
+        [
+          1
+        ],
+        [],
+        [],
+        []
+      ],
+      "name": "复兴岛国际创新创业集聚区",
+      "location": "中国 · 上海杨浦",
+      "category": "城市",
+      "source_file": "产业空间更新_灵感地图_Word版.docx",
+      "source_provenance": {
+        "type": "user-document",
+        "title": "产业空间更新_灵感地图_Word版.docx",
+        "updated": "2026-12-04"
+      },
+      "source_material_updated": "2026-12-04",
+      "sources": [
+        {
+          "title": "产业空间更新_灵感地图_Word版.docx · 复兴岛国际创新创业集聚区",
+          "type": "user-document"
+        },
+        {
+          "title": "区政府实施方案",
+          "url": "https://www.shyp.gov.cn/zhengwu/qfb-zfwj/2026/42/1432.html"
+        },
+        {
+          "title": "规划资源指导意见",
+          "url": "https://ghzyj.sh.gov.cn/zcwj/zhl/20251217/b69d96a09fb4445fbe23f041a6316f44.html"
+        },
+        {
+          "title": "产业空间更新_灵感地图_Word版.docx · 老厂房 → 共享研发与中试孵化载体",
+          "type": "user-document"
+        }
+      ],
+      "gallery_inventory": {
+        "total": 1,
+        "marked_ai": 0,
+        "hero_label": "图像性质见逐图记录"
+      }
+    },
+    {
+      "id": "yangming",
+      "presentation": "document",
+      "keywords": [
+        "空天产业链",
+        "连片整备",
+        "链主企业",
+        "共享配套"
+      ],
+      "tags": [
+        "按链主需求整备地块",
+        "把道路和配套一起重排",
+        "为分期交地保留通路"
+      ],
+      "paragraphs": [
+        {
+          "heading": "项目概况与背景",
+          "text": "自然资源部《盘活存量土地和低效用地典型案例2026版》将其作为“规划引领片区统筹、空间重构园区提质”的案例。项目通过片区规划统筹和土地连片整备，优化传统工业区布局，腾出集中连片土地，形成产业协同、空间共享、生态融合的发展格局，并吸引空天产业链主企业集聚。",
+          "source_indices": [
+            1
+          ],
+          "tag": null,
+          "character_count": 127,
+          "han_character_count": 110
+        },
+        {
+          "heading": "按链主需求整备地块",
+          "text": "项目通过片区规划统筹和土地连片整备，优化传统工业区布局，腾出集中连片土地，形成产业协同、空间共享、生态融合的发展格局，并吸引空天产业链主企业集聚。",
+          "source_indices": [
+            1
+          ],
+          "tag": "按链主需求整备地块",
+          "character_count": 73,
+          "han_character_count": 66
+        },
+        {
+          "heading": "把道路和配套一起重排",
+          "text": "最值得提取的是“以产业组织倒推空间重构”：把零散低效地块、内部道路、共享配套和生态空间放进同一片区统筹，提升产业链企业协作和空间使用效率。",
+          "source_indices": [
+            1
+          ],
+          "tag": "把道路和配套一起重排",
+          "character_count": 69,
+          "han_character_count": 62
+        },
+        {
+          "heading": "为分期交地保留通路",
+          "text": "先把首批可交付的厂房、货运入口和公用设施画在一张图上。后续宗地即使尚在建设，已入驻企业也应能独立通行并使用配套。",
+          "source_indices": [
+            1
+          ],
+          "tag": "为分期交地保留通路",
+          "character_count": 56,
+          "han_character_count": 52
+        }
+      ],
+      "tag_details": [
+        {
+          "label": "按链主需求整备地块",
+          "text": "项目通过片区规划统筹和土地连片整备，优化传统工业区布局，腾出集中连片土地，形成产业协同、空间共享、生态融合的发展格局，并吸引空天产业链主企业集聚。",
+          "source_refs": [
+            {
+              "title": "产业空间更新_灵感地图_Word版.docx · 扬名空天产业园产业升级",
+              "type": "user-document"
+            }
+          ]
+        },
+        {
+          "label": "把道路和配套一起重排",
+          "text": "最值得提取的是“以产业组织倒推空间重构”：把零散低效地块、内部道路、共享配套和生态空间放进同一片区统筹，提升产业链企业协作和空间使用效率。",
+          "source_refs": [
+            {
+              "title": "产业空间更新_灵感地图_Word版.docx · 扬名空天产业园产业升级",
+              "type": "user-document"
+            }
+          ]
+        },
+        {
+          "label": "为分期交地保留通路",
+          "text": "先把首批可交付的厂房、货运入口和公用设施画在一张图上。后续宗地即使尚在建设，已入驻企业也应能独立通行并使用配套。",
+          "source_refs": [
+            {
+              "title": "产业空间更新_灵感地图_Word版.docx · 扬名空天产业园产业升级",
+              "type": "user-document"
+            }
+          ]
+        }
+      ],
+      "profile_edition": true,
+      "image_groups": [
+        [
+          1
+        ],
+        [],
+        [],
+        []
+      ],
+      "name": "无锡扬名空天产业园",
+      "location": "中国 · 无锡扬名",
+      "category": "城市",
+      "source_file": "产业空间更新_灵感地图_Word版.docx",
+      "source_provenance": {
+        "type": "user-document",
+        "title": "产业空间更新_灵感地图_Word版.docx",
+        "updated": "2026-12-04"
+      },
+      "source_material_updated": "2026-12-04",
+      "sources": [
+        {
+          "title": "产业空间更新_灵感地图_Word版.docx · 扬名空天产业园产业升级",
+          "type": "user-document"
+        },
+        {
+          "title": "自然资源部2026版典型案例（转载）",
+          "url": "https://www.hunan.gov.cn/zqt/zcsd/202610/t20261014_34080655.html"
+        },
+        {
+          "title": "产业园建筑项目资料",
+          "url": "https://www.cscec.com/zgjz_new/xwzx_new/zqydt_new/202410/3820454.html"
+        },
+        {
+          "title": "产业空间更新_灵感地图.html · 从零散地块到产业街坊：片区级资源统筹",
+          "type": "user-document"
+        }
+      ],
+      "gallery_inventory": {
+        "total": 1,
+        "marked_ai": 0,
+        "hero_label": "图像性质见逐图记录"
+      }
+    },
+    {
+      "id": "hanggang",
+      "presentation": "document",
+      "keywords": [
+        "跨宗地整合",
+        "详规单元",
+        "工业遗存",
+        "公共活动"
+      ],
+      "tags": [
+        "在规划单元内统筹指标",
+        "围绕遗存布置公共节点",
+        "统筹地块开放的先后"
+      ],
+      "paragraphs": [
+        {
+          "heading": "项目概况与背景",
+          "text": "杭钢半山基地通过适配存量盘活修编详细规划单元规划，合理核定片区内项目规划指标，推动国有企业存量土地连片盘活与跨宗地整合。自然资源部2026版典型案例披露，项目投资超过百亿元，新增产业空间超过23万平方米，亩均产值提升至2500万元。",
+          "source_indices": [
+            1
+          ],
+          "tag": null,
+          "character_count": 116,
+          "han_character_count": 99
+        },
+        {
+          "heading": "在规划单元内统筹指标",
+          "text": "杭钢半山基地通过适配存量盘活修编详细规划单元规划，合理核定片区内项目规划指标，推动国有企业存量土地连片盘活与跨宗地整合。",
+          "source_indices": [
+            1
+          ],
+          "tag": "在规划单元内统筹指标",
+          "character_count": 60,
+          "han_character_count": 57
+        },
+        {
+          "heading": "围绕遗存布置公共节点",
+          "text": "旧高炉、厂房和烟囱可以转化为公共活动与文化体验节点，新增产业空间则承担研发、办公、商业及产业服务功能，形成“产业载体+工业遗存+开放空间”的复合结构。",
+          "source_indices": [
+            1
+          ],
+          "tag": "围绕遗存布置公共节点",
+          "character_count": 75,
+          "han_character_count": 65
+        },
+        {
+          "heading": "统筹地块开放的先后",
+          "text": "给每个遗存节点标出相邻地块的权属、建设时序和开放入口，再决定先开哪段步道。先期公共空间需要有独立到达和后续维护的条件。",
+          "source_indices": [
+            1
+          ],
+          "tag": "统筹地块开放的先后",
+          "character_count": 59,
+          "han_character_count": 55
+        }
+      ],
+      "tag_details": [
+        {
+          "label": "在规划单元内统筹指标",
+          "text": "杭钢半山基地通过适配存量盘活修编详细规划单元规划，合理核定片区内项目规划指标，推动国有企业存量土地连片盘活与跨宗地整合。",
+          "source_refs": [
+            {
+              "title": "产业空间更新_灵感地图_Word版.docx · 杭钢半山基地转型发展",
+              "type": "user-document"
+            }
+          ]
+        },
+        {
+          "label": "围绕遗存布置公共节点",
+          "text": "旧高炉、厂房和烟囱可以转化为公共活动与文化体验节点，新增产业空间则承担研发、办公、商业及产业服务功能，形成“产业载体+工业遗存+开放空间”的复合结构。",
+          "source_refs": [
+            {
+              "title": "产业空间更新_灵感地图_Word版.docx · 杭钢半山基地转型发展",
+              "type": "user-document"
+            }
+          ]
+        },
+        {
+          "label": "统筹地块开放的先后",
+          "text": "给每个遗存节点标出相邻地块的权属、建设时序和开放入口，再决定先开哪段步道。先期公共空间需要有独立到达和后续维护的条件。",
+          "source_refs": [
+            {
+              "title": "产业空间更新_灵感地图_Word版.docx · 杭钢半山基地转型发展",
+              "type": "user-document"
+            }
+          ]
+        }
+      ],
+      "profile_edition": true,
+      "image_groups": [
+        [
+          1
+        ],
+        [],
+        [],
+        []
+      ],
+      "name": "杭州杭钢半山基地",
+      "location": "中国 · 杭州半山",
+      "category": "城市",
+      "source_file": "产业空间更新_灵感地图_Word版.docx",
+      "source_provenance": {
+        "type": "user-document",
+        "title": "产业空间更新_灵感地图_Word版.docx",
+        "updated": "2026-12-04"
+      },
+      "source_material_updated": "2026-12-04",
+      "sources": [
+        {
+          "title": "产业空间更新_灵感地图_Word版.docx · 杭钢半山基地转型发展",
+          "type": "user-document"
+        },
+        {
+          "title": "自然资源部2026版典型案例（转载）",
+          "url": "https://www.hunan.gov.cn/zqt/zcsd/202610/t20261014_34080655.html"
+        },
+        {
+          "title": "新华网：杭钢公园更新",
+          "url": "https://www.xinhuanet.com/ci/20260204/1af17b1c873643a285ebadd391eb3159/c.html"
+        },
+        {
+          "title": "产业空间更新_灵感地图.html · 从零散地块到产业街坊：片区级资源统筹",
+          "type": "user-document"
+        }
+      ],
+      "gallery_inventory": {
+        "total": 1,
+        "marked_ai": 0,
+        "hero_label": "图像性质见逐图记录"
+      }
+    },
+    {
+      "id": "zhishang",
+      "presentation": "document",
+      "keywords": [
+        "水泥筒仓",
+        "研发总部",
+        "遗存再用",
+        "滨水步行"
+      ],
+      "tags": [
+        "把研发载体与筒仓分工",
+        "沿遗存组织步行路径",
+        "错开园区与公众的时段"
+      ],
+      "paragraphs": [
+        {
+          "heading": "项目概况与背景",
+          "text": "张江水泥厂原为工业用地，停产后通过上海地产集团与张江集团合作启动保护性更新。项目转型为研发总部通用类科研设计空间，总建筑面积约44万平方米，规划包括新建研发建筑和工业遗存更新建筑；原有联合储库、水泥筒仓、烟囱、窑尾塔等得到保留、加固和改造。",
+          "source_indices": [
+            1
+          ],
+          "tag": null,
+          "character_count": 120,
+          "han_character_count": 108
+        },
+        {
+          "heading": "把研发载体与筒仓分工",
+          "text": "项目将新产业导入与工业记忆保留放在同一空间框架内：新建研发建筑提供产业承载，工业遗存转化为商业、文体配套及公共体验场景，并通过增加公共绿化、道路和水系提升场地开放性。",
+          "source_indices": [
+            1
+          ],
+          "tag": "把研发载体与筒仓分工",
+          "character_count": 83,
+          "han_character_count": 77
+        },
+        {
+          "heading": "沿遗存组织步行路径",
+          "text": "把联合储库、筒仓和窑尾塔放在步行图上核对：哪些适合进入，哪些适合在外部观看，哪些可以串联滨水公共空间。每处遗存都应有具体的使用方式和安全边界。",
+          "source_indices": [
+            1
+          ],
+          "tag": "沿遗存组织步行路径",
+          "character_count": 71,
+          "han_character_count": 65
+        },
+        {
+          "heading": "错开园区与公众的时段",
+          "text": "空间策划可以将高强度研发载体与低强度公共体验空间组织成互补关系：工作日服务园区企业，非工作时段由餐饮、展览、活动和滨水步行空间延长场地活力。功能比例、开放边界和运营时段需要与产业人群、周边社区及交通承载相匹配。",
+          "source_indices": [
+            1
+          ],
+          "tag": "错开园区与公众的时段",
+          "character_count": 105,
+          "han_character_count": 97
+        }
+      ],
+      "tag_details": [
+        {
+          "label": "把研发载体与筒仓分工",
+          "text": "项目将新产业导入与工业记忆保留放在同一空间框架内：新建研发建筑提供产业承载，工业遗存转化为商业、文体配套及公共体验场景，并通过增加公共绿化、道路和水系提升场地开放性。",
+          "source_refs": [
+            {
+              "title": "产业空间更新_灵感地图_Word版.docx · 张江水泥厂更新项目（张江之尚）",
+              "type": "user-document"
+            }
+          ]
+        },
+        {
+          "label": "沿遗存组织步行路径",
+          "text": "把联合储库、筒仓和窑尾塔放在步行图上核对：哪些适合进入，哪些适合在外部观看，哪些可以串联滨水公共空间。每处遗存都应有具体的使用方式和安全边界。",
+          "source_refs": [
+            {
+              "title": "产业空间更新_灵感地图_Word版.docx · 张江水泥厂更新项目（张江之尚）",
+              "type": "user-document"
+            }
+          ]
+        },
+        {
+          "label": "错开园区与公众的时段",
+          "text": "空间策划可以将高强度研发载体与低强度公共体验空间组织成互补关系：工作日服务园区企业，非工作时段由餐饮、展览、活动和滨水步行空间延长场地活力。功能比例、开放边界和运营时段需要与产业人群、周边社区及交通承载相匹配。",
+          "source_refs": [
+            {
+              "title": "产业空间更新_灵感地图_Word版.docx · 张江水泥厂更新项目（张江之尚）",
+              "type": "user-document"
+            }
+          ]
+        }
+      ],
+      "profile_edition": true,
+      "image_groups": [
+        [
+          1
+        ],
+        [
+          2
+        ],
+        [],
+        []
+      ],
+      "name": "张江水泥厂 · 张江之尚",
+      "location": "中国 · 上海浦东",
+      "category": "城市",
+      "source_file": "产业空间更新_灵感地图_Word版.docx",
+      "source_provenance": {
+        "type": "user-document",
+        "title": "产业空间更新_灵感地图_Word版.docx",
+        "updated": "2026-12-04"
+      },
+      "source_material_updated": "2026-12-04",
+      "sources": [
+        {
+          "title": "产业空间更新_灵感地图_Word版.docx · 张江水泥厂更新项目（张江之尚）",
+          "type": "user-document"
+        },
+        {
+          "title": "上海市规划资源局项目介绍",
+          "url": "https://ghzyj.sh.gov.cn/pd/20240204/6c7a26db65c347ecbc340417dc382f48.html"
+        },
+        {
+          "title": "国家典型案例材料",
+          "url": "https://www.gov.cn/zhengce/zhengceku/202408/P020240827353888638793.pdf#page=27"
+        },
+        {
+          "title": "产业空间更新_灵感地图.html · 研发总部 + 工业遗存 + 文体商业配套",
+          "type": "user-document"
+        }
+      ],
+      "gallery_inventory": {
+        "total": 2,
+        "marked_ai": 0,
+        "hero_label": "图像性质见逐图记录"
+      }
+    },
+    {
+      "id": "tuas",
+      "presentation": "document",
+      "keywords": [
+        "生物医药制造",
+        "公用工程",
+        "跨区分工",
+        "物流条件"
+      ],
+      "tags": [
+        "研发与制造分区选址",
+        "把公用工程列入选址",
+        "说明跨园区的交接环节"
+      ],
+      "paragraphs": [
+        {
+          "heading": "项目概况与背景",
+          "text": "新加坡生物医药产业形成了研发与制造相互支撑的空间分工：纬壹科技城聚集研究机构、企业实验室和创新平台，支撑药物发现、研发合作与技术转化；大士生物医药园则承载高标准制药、疫苗、生物制品和医疗科技制造。新加坡经济发展局资料显示，大士园区拥有专业化公用设施与成熟制造企业集群，能够支持企业建立和扩展生产能力。",
+          "source_indices": [
+            1
+          ],
+          "tag": null,
+          "character_count": 150,
+          "han_character_count": 139
+        },
+        {
+          "heading": "研发与制造分区选址",
+          "text": "纬壹科技城聚集研究机构、企业实验室和创新平台，支撑药物发现、研发合作与技术转化；大士生物医药园则承载高标准制药、疫苗、生物制品和医疗科技制造。",
+          "source_indices": [
+            1
+          ],
+          "tag": "研发与制造分区选址",
+          "character_count": 71,
+          "han_character_count": 64
+        },
+        {
+          "heading": "把公用工程列入选址",
+          "text": "研发端需要高校科研、实验室、临床研究、初创企业和资本服务的高密度连接；制造端则强调稳定的能源、水务、通信、洁净生产、质量体系和物流条件。",
+          "source_indices": [
+            1
+          ],
+          "tag": "把公用工程列入选址",
+          "character_count": 68,
+          "han_character_count": 59
+        },
+        {
+          "heading": "说明跨园区的交接环节",
+          "text": "规划图上可以将技术许可、试验验证和供应链合作分别标在研发端与制造端之间，再向企业核实哪些工作需要人员往返、哪些依赖园区公用设施。",
+          "source_indices": [
+            1
+          ],
+          "tag": "说明跨园区的交接环节",
+          "character_count": 64,
+          "han_character_count": 60
+        }
+      ],
+      "tag_details": [
+        {
+          "label": "研发与制造分区选址",
+          "text": "纬壹科技城聚集研究机构、企业实验室和创新平台，支撑药物发现、研发合作与技术转化；大士生物医药园则承载高标准制药、疫苗、生物制品和医疗科技制造。",
+          "source_refs": [
+            {
+              "title": "产业空间更新_灵感地图_Word版.docx · 纬壹研发、大士制造：生物医药创新链的跨区协作",
+              "type": "user-document"
+            }
+          ]
+        },
+        {
+          "label": "把公用工程列入选址",
+          "text": "研发端需要高校科研、实验室、临床研究、初创企业和资本服务的高密度连接；制造端则强调稳定的能源、水务、通信、洁净生产、质量体系和物流条件。",
+          "source_refs": [
+            {
+              "title": "产业空间更新_灵感地图_Word版.docx · 纬壹研发、大士制造：生物医药创新链的跨区协作",
+              "type": "user-document"
+            }
+          ]
+        },
+        {
+          "label": "说明跨园区的交接环节",
+          "text": "规划图上可以将技术许可、试验验证和供应链合作分别标在研发端与制造端之间，再向企业核实哪些工作需要人员往返、哪些依赖园区公用设施。",
+          "source_refs": [
+            {
+              "title": "产业空间更新_灵感地图_Word版.docx · 纬壹研发、大士制造：生物医药创新链的跨区协作",
+              "type": "user-document"
+            }
+          ]
+        }
+      ],
+      "profile_edition": true,
+      "image_groups": [
+        [
+          1
+        ],
+        [],
+        [],
+        []
+      ],
+      "name": "新加坡大士生物医药园",
+      "location": "新加坡 · 大士",
+      "category": "城市",
+      "source_file": "产业空间更新_灵感地图_Word版.docx",
+      "source_provenance": {
+        "type": "user-document",
+        "title": "产业空间更新_灵感地图_Word版.docx",
+        "updated": "2026-12-04"
+      },
+      "source_material_updated": "2026-12-04",
+      "sources": [
+        {
+          "title": "产业空间更新_灵感地图_Word版.docx · 纬壹研发、大士制造：生物医药创新链的跨区协作",
+          "type": "user-document"
+        },
+        {
+          "title": "新加坡经济发展局：生物医药产业",
+          "url": "https://www.edb.gov.sg/cn/our-industries/biotechnology-pharmaceuticals.html"
+        },
+        {
+          "title": "先进制造与产业园区",
+          "url": "https://www.edb.gov.sg/en/business-insights/insights/advanced-manufacturing-in-singapore-built-for-whats-next.html"
+        }
+      ],
+      "gallery_inventory": {
+        "total": 1,
+        "marked_ai": 0,
+        "hero_label": "图像性质见逐图记录"
+      }
+    },
+    {
+      "id": "route128",
+      "presentation": "document",
+      "keywords": [
+        "区域创新廊道",
+        "高校知识转化",
+        "企业研发",
+        "分布式节点"
+      ],
+      "tags": [
+        "沿走廊识别不同节点",
+        "从企业去向看知识转化",
+        "检验节点之间的协作"
+      ],
+      "paragraphs": [
+        {
+          "heading": "项目概况与背景",
+          "text": "波士顿128号公路沿线长期集聚高校、科研机构、电子与计算机企业及高技术研发设施，形成围绕区域交通廊道展开的创新产业带。与Kendall Square较为紧凑的城市型创新街区相比，128号公路更突出分布式园区、企业研发总部与区域交通可达性，高校人才和研究成果通过企业、创业团队及专业服务网络进入产业化环节。",
+          "source_indices": [
+            1
+          ],
+          "tag": null,
+          "character_count": 152,
+          "han_character_count": 123
+        },
+        {
+          "heading": "沿走廊识别不同节点",
+          "text": "与Kendall Square较为紧凑的城市型创新街区相比，128号公路更突出分布式园区、企业研发总部与区域交通可达性，高校人才和研究成果通过企业、创业团队及专业服务网络进入产业化环节。",
+          "source_indices": [
+            1
+          ],
+          "tag": "沿走廊识别不同节点",
+          "character_count": 93,
+          "han_character_count": 71
+        },
+        {
+          "heading": "从企业去向看知识转化",
+          "text": "高校及科研机构提供知识和人才，企业研发中心吸收技术并推动产品化，产业园区承接扩张和制造配套，区域交通则连接多个创新节点。",
+          "source_indices": [
+            1
+          ],
+          "tag": "从企业去向看知识转化",
+          "character_count": 60,
+          "han_character_count": 56
+        },
+        {
+          "heading": "检验节点之间的协作",
+          "text": "先记录一家企业从高校合作到研发扩张所用的机构和场地，再核实出行时间、技术对接机构和试验条件。仅凭道路沿线企业的数量，无法判断协作是否发生。",
+          "source_indices": [
+            1
+          ],
+          "tag": "检验节点之间的协作",
+          "character_count": 69,
+          "han_character_count": 64
+        }
+      ],
+      "tag_details": [
+        {
+          "label": "沿走廊识别不同节点",
+          "text": "与Kendall Square较为紧凑的城市型创新街区相比，128号公路更突出分布式园区、企业研发总部与区域交通可达性，高校人才和研究成果通过企业、创业团队及专业服务网络进入产业化环节。",
+          "source_refs": [
+            {
+              "title": "产业空间更新_灵感地图_Word版.docx · Route 128：高校知识转化与分布式高技术产业集聚",
+              "type": "user-document"
+            }
+          ]
+        },
+        {
+          "label": "从企业去向看知识转化",
+          "text": "高校及科研机构提供知识和人才，企业研发中心吸收技术并推动产品化，产业园区承接扩张和制造配套，区域交通则连接多个创新节点。",
+          "source_refs": [
+            {
+              "title": "产业空间更新_灵感地图_Word版.docx · Route 128：高校知识转化与分布式高技术产业集聚",
+              "type": "user-document"
+            }
+          ]
+        },
+        {
+          "label": "检验节点之间的协作",
+          "text": "先记录一家企业从高校合作到研发扩张所用的机构和场地，再核实出行时间、技术对接机构和试验条件。仅凭道路沿线企业的数量，无法判断协作是否发生。",
+          "source_refs": [
+            {
+              "title": "产业空间更新_灵感地图_Word版.docx · Route 128：高校知识转化与分布式高技术产业集聚",
+              "type": "user-document"
+            }
+          ]
+        }
+      ],
+      "profile_edition": true,
+      "image_groups": [
+        [
+          1
+        ],
+        [],
+        [],
+        []
+      ],
+      "name": "波士顿 Route 128 科技走廊",
+      "location": "美国 · 波士顿地区",
+      "category": "城市",
+      "source_file": "产业空间更新_灵感地图_Word版.docx",
+      "source_provenance": {
+        "type": "user-document",
+        "title": "产业空间更新_灵感地图_Word版.docx",
+        "updated": "2026-12-04"
+      },
+      "source_material_updated": "2026-12-04",
+      "sources": [
+        {
+          "title": "产业空间更新_灵感地图_Word版.docx · Route 128：高校知识转化与分布式高技术产业集聚",
+          "type": "user-document"
+        },
+        {
+          "title": "Massachusetts Technology Collaborative",
+          "url": "https://www.mass.gov/orgs/massachusetts-technology-collaborative"
+        },
+        {
+          "title": "剑桥创新集群背景资料",
+          "url": "https://www.cambridgema.gov/cdd/economicopportunityanddevelopment/aboutcambridge/kendallsq"
+        }
+      ],
+      "gallery_inventory": {
+        "total": 1,
+        "marked_ai": 0,
+        "hero_label": "图像性质见逐图记录"
+      }
+    },
+    {
+      "id": "strijp-s",
+      "presentation": "document",
+      "keywords": [
+        "工业遗产",
+        "分期开放",
+        "创意工作室",
+        "灵活租赁"
+      ],
+      "tags": [
+        "先用旧厂房导入活动",
+        "给工作室低门槛入口",
+        "按使用反馈安排下一期"
+      ],
+      "paragraphs": [
+        {
+          "heading": "项目概况与背景",
+          "text": "Strijp-S是飞利浦原工业基地，城市与开发合作方通过分期更新，将曾经相对封闭的工业区转化为开放的创意与科技城区。保留厂房和实验室等具有识别度的工业建筑，并引入设计、媒体、创意产业、创业企业、文化活动、办公与居住等功能，使工业遗产成为创新生态的空间载体。",
+          "source_indices": [
+            1
+          ],
+          "tag": null,
+          "character_count": 128,
+          "han_character_count": 109
+        },
+        {
+          "heading": "先用旧厂房导入活动",
+          "text": "其实施路径强调公共部门、开发主体、住房机构和文化运营者之间的长期协作，并通过分阶段开放、活动导入和旧建筑再利用逐步积累人气。",
+          "source_indices": [
+            1
+          ],
+          "tag": "先用旧厂房导入活动",
+          "character_count": 62,
+          "han_character_count": 57
+        },
+        {
+          "heading": "给工作室低门槛入口",
+          "text": "底层公共功能、活动场所和灵活租赁空间则为设计工作室、初创企业和文化科技活动提供低门槛入口。策划时应明确可租面积、租期和共用设施。",
+          "source_indices": [
+            1
+          ],
+          "tag": "给工作室低门槛入口",
+          "character_count": 64,
+          "han_character_count": 59
+        },
+        {
+          "heading": "按使用反馈安排下一期",
+          "text": "把首批租户的续租、展售活动频率和公共空间的日常使用分别记录，再决定下一栋厂房引入工作室、公共设施还是居住配套。",
+          "source_indices": [
+            1
+          ],
+          "tag": "按使用反馈安排下一期",
+          "character_count": 55,
+          "han_character_count": 51
+        }
+      ],
+      "tag_details": [
+        {
+          "label": "先用旧厂房导入活动",
+          "text": "其实施路径强调公共部门、开发主体、住房机构和文化运营者之间的长期协作，并通过分阶段开放、活动导入和旧建筑再利用逐步积累人气。",
+          "source_refs": [
+            {
+              "title": "产业空间更新_灵感地图_Word版.docx · Strijp-S：飞利浦旧工业基地转型为创意科技城区",
+              "type": "user-document"
+            }
+          ]
+        },
+        {
+          "label": "给工作室低门槛入口",
+          "text": "底层公共功能、活动场所和灵活租赁空间则为设计工作室、初创企业和文化科技活动提供低门槛入口。策划时应明确可租面积、租期和共用设施。",
+          "source_refs": [
+            {
+              "title": "产业空间更新_灵感地图_Word版.docx · Strijp-S：飞利浦旧工业基地转型为创意科技城区",
+              "type": "user-document"
+            }
+          ]
+        },
+        {
+          "label": "按使用反馈安排下一期",
+          "text": "把首批租户的续租、展售活动频率和公共空间的日常使用分别记录，再决定下一栋厂房引入工作室、公共设施还是居住配套。",
+          "source_refs": [
+            {
+              "title": "产业空间更新_灵感地图_Word版.docx · Strijp-S：飞利浦旧工业基地转型为创意科技城区",
+              "type": "user-document"
+            }
+          ]
+        }
+      ],
+      "profile_edition": true,
+      "image_groups": [
+        [
+          1
+        ],
+        [],
+        [],
+        []
+      ],
+      "name": "埃因霍温 Strijp-S",
+      "location": "荷兰 · 埃因霍温",
+      "category": "城市",
+      "source_file": "产业空间更新_灵感地图_Word版.docx",
+      "source_provenance": {
+        "type": "user-document",
+        "title": "产业空间更新_灵感地图_Word版.docx",
+        "updated": "2026-12-04"
+      },
+      "source_material_updated": "2026-12-04",
+      "sources": [
+        {
+          "title": "产业空间更新_灵感地图_Word版.docx · Strijp-S：飞利浦旧工业基地转型为创意科技城区",
+          "type": "user-document"
+        },
+        {
+          "title": "Strijp-S官方历史介绍",
+          "url": "https://www.strijp-s.nl/en/history"
+        },
+        {
+          "title": "Brainport创新园区介绍",
+          "url": "https://brainporteindhoven.com/int/discover-brainport-eindhoven/innovation-campuses/strijp-district"
+        }
+      ],
+      "gallery_inventory": {
+        "total": 1,
+        "marked_ai": 0,
+        "hero_label": "图像性质见逐图记录"
+      }
+    },
+    {
+      "id": "strijp-t",
+      "presentation": "document",
+      "keywords": [
+        "创新制造",
+        "厂房再用",
+        "企业试验",
+        "校企协作"
+      ],
+      "tags": [
+        "在旧厂房中保留生产",
+        "为具体合作安排场地",
+        "分开生产流线和交流界面"
+      ],
+      "paragraphs": [
+        {
+          "heading": "项目概况与背景",
+          "text": "Strijp-T同样源自飞利浦工业基地，更新后成为面向创新制造企业、研究机构和教育活动的产业园区。其定位更偏向技术应用和制造创新，通过企业入驻、研究合作与人才培养形成协作场景，并保留原工业建筑的结构特征和场地记忆。",
+          "source_indices": [
+            1
+          ],
+          "tag": null,
+          "character_count": 107,
+          "han_character_count": 92
+        },
+        {
+          "heading": "在旧厂房中保留生产",
+          "text": "厂房和技术建筑承担企业研发、生产及试验，配套空间促进企业交流，区域创新网络提供人才、知识与合作伙伴。",
+          "source_indices": [
+            1
+          ],
+          "tag": "在旧厂房中保留生产",
+          "character_count": 50,
+          "han_character_count": 45
+        },
+        {
+          "heading": "为具体合作安排场地",
+          "text": "更新策划可以先请企业和教育机构各列出一项需要共同完成的任务，再判断需要共享试验场所、技术展示空间还是培训场地。",
+          "source_indices": [
+            1
+          ],
+          "tag": "为具体合作安排场地",
+          "character_count": 55,
+          "han_character_count": 52
+        },
+        {
+          "heading": "分开生产流线和交流界面",
+          "text": "规划中可将共享试验设施、技术展示、培训空间、企业研发和轻型制造组织在同一园区内，并用公共空间与交通连接强化企业之间的互动。",
+          "source_indices": [
+            1
+          ],
+          "tag": "分开生产流线和交流界面",
+          "character_count": 61,
+          "han_character_count": 56
+        }
+      ],
+      "tag_details": [
+        {
+          "label": "在旧厂房中保留生产",
+          "text": "厂房和技术建筑承担企业研发、生产及试验，配套空间促进企业交流，区域创新网络提供人才、知识与合作伙伴。",
+          "source_refs": [
+            {
+              "title": "产业空间更新_灵感地图.html · Strijp-T：创新制造企业、研究机构与教育协作",
+              "type": "user-document"
+            }
+          ]
+        },
+        {
+          "label": "为具体合作安排场地",
+          "text": "更新策划可以先请企业和教育机构各列出一项需要共同完成的任务，再判断需要共享试验场所、技术展示空间还是培训场地。",
+          "source_refs": [
+            {
+              "title": "产业空间更新_灵感地图.html · Strijp-T：创新制造企业、研究机构与教育协作",
+              "type": "user-document"
+            }
+          ]
+        },
+        {
+          "label": "分开生产流线和交流界面",
+          "text": "规划中可将共享试验设施、技术展示、培训空间、企业研发和轻型制造组织在同一园区内，并用公共空间与交通连接强化企业之间的互动。",
+          "source_refs": [
+            {
+              "title": "产业空间更新_灵感地图.html · Strijp-T：创新制造企业、研究机构与教育协作",
+              "type": "user-document"
+            }
+          ]
+        }
+      ],
+      "profile_edition": true,
+      "image_groups": [
+        [
+          1
+        ],
+        [
+          2
+        ],
+        [],
+        []
+      ],
+      "name": "埃因霍温 Strijp-T",
+      "location": "荷兰 · 埃因霍温",
+      "category": "城市",
+      "source_file": "产业空间更新_灵感地图.html",
+      "source_provenance": {
+        "type": "user-document",
+        "title": "产业空间更新_灵感地图.html",
+        "updated": "2026-12-04"
+      },
+      "source_material_updated": "2026-12-04",
+      "sources": [
+        {
+          "title": "产业空间更新_灵感地图.html · Strijp-T：创新制造企业、研究机构与教育协作",
+          "type": "user-document"
+        },
+        {
+          "title": "Brainport：Strijp-T产业协作案例",
+          "url": "https://brainporteindhoven.com/en/in-depth/strijp-t-campus-innovation-and-collaboration-go-hand-in-hand-with-a-nod-to-history"
+        }
+      ],
+      "gallery_inventory": {
+        "total": 2,
+        "marked_ai": 0,
+        "hero_label": "图像性质见逐图记录"
       }
     }
   ]

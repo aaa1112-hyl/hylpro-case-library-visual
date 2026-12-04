@@ -10,40 +10,63 @@ from pptx.dml.color import RGBColor
 from pptx.util import Inches
 
 ROOT = Path(__file__).resolve().parents[1]
-text = runpy.run_path(str(ROOT / "research/build_downloads.py"))["text"]
+helpers = runpy.run_path(str(ROOT / "research/build_downloads.py"))
+text, picture, lines = (helpers[key] for key in ("text", "picture", "lines"))
+
+
+def fitted(slide, content, x, y, width, height, size, color="243042", bold=False):
+    while size > 10 and lines(content, width, size) * size * 1.48 + 6 > height * 72:
+        size -= 1
+    return text(slide, content, x, y, width, height, size, color, bold)
 
 
 def build(case, output):
-    draft = case["draft"]
-    source = case["src"]
-    photos = case["figs_ordered"]
+    draft, source, photos = case["draft"], case["src"], case["figs_ordered"]
     deck = Presentation()
     deck.slide_width, deck.slide_height = Inches(13.333), Inches(7.5)
-    for number, (p, group) in enumerate(zip(draft["paragraphs"], draft["image_groups"]), 1):
+    deck.core_properties.title = source["name"]
+    compact = len(photos) <= 2
+    separate_features = draft.get("presentation") != "document"
+    total = (2 if compact else 4) + int(separate_features)
+
+    def page(heading):
         slide = deck.slides.add_slide(deck.slide_layouts[6])
         fill = slide.background.fill
         fill.solid()
         fill.fore_color.rgb = RGBColor.from_string("F5F7FA")
-        text(slide, source["name"] + "  /  " + source["location"], .55, .32, 11, .35, 13, "1644C4", True)
-        text(slide, f"{number:02d} / 04", 11.7, .32, 1.15, .35, 13, "526071")
-        text(slide, p["heading"], .55, .97, 12.2, .8, 31, "111827", True)
-        text(slide, p["text"], .55, 2.0, 4.15, 4.49, 17, "243042").name = "Case body"
-        text(slide, " · ".join(draft["keywords"]), .55, 6.83, 4.3, .4, 12, "1644C4")
-        images = [photos[i - 1] for i in group]
+        text(slide, source["name"] + "  /  " + source["location"], .55, .25, 10.9, .55, 14, "1644C4", True)
+        text(slide, f"{len(deck.slides):02d} / {total:02d}", 11.6, .25, 1.15, .4, 13, "526071")
+        fitted(slide, heading, .55, .97, 12.2, .9, 30, "111827", True)
+        fitted(slide, " · ".join(draft["keywords"]), .55, 6.93, 12.2, .36, 12, "1644C4")
+        slide.notes_slide.notes_text_frame.text = source.get("copy_provenance", {}).get("title", source["name"])
+        return slide
+
+    def cards(heading, items):
+        slide = page(heading)
+        height = 4.85 if len(items) <= 3 else 2.4
+        for i, (label, body) in enumerate(items):
+            x, y = .55 + (i % 3) * 4.14, 1.96 + (i // 3) * 2.45
+            fitted(slide, label, x, y, 3.88, .60, 17, "1644C4", True)
+            fitted(slide, body, x, y + .63, 3.84, height - .66, 16).name = "Case body"
+
+    for n, (p, group) in enumerate(zip(draft["paragraphs"], draft["image_groups"])):
+        if compact and n:
+            break
+        slide = page(p["heading"])
+        images = photos if compact else [photos[i - 1] for i in group]
+        fitted(slide, p["text"], .55, 1.96, 4.12 if images else 11.9, 4.83, 18).name = "Case body"
         cols = 1 if len(images) == 1 else (2 if len(images) <= 4 else 3)
-        rows = math.ceil(len(images) / cols)
-        w, h = 7.95 / cols, 4.95 / rows
-        notes = [source["copy_provenance"]["title"], p["text"]]
+        w, h = 7.9 / cols, 4.86 / max(1, math.ceil(len(images) / cols))
         for i, image in enumerate(images):
-            x, y = 4.88 + (i % cols) * w, 1.90 + (i // cols) * h
-            iw, ih = image["size"]
-            scale = min((w - .16) / iw, (h - .65) / ih)
-            pw, ph = iw * scale, ih * scale
-            slide.shapes.add_picture(str(ROOT / image["asset"]),
-                Inches(x + (w - pw) / 2), Inches(y + (h - .65 - ph) / 2), Inches(pw), Inches(ph))
-            text(slide, image["caption"], x + .06, y + h - .60, w - .12, .59, 11, "4E5D73")
-            notes.extend(image[k] for k in ("kind", "caption", "originLabel", "credit", "license", "modification", "ai_label"))
-        slide.notes_slide.notes_text_frame.text = "\n".join(notes)
+            x, y = 4.87 + (i % cols) * w, 1.93 + (i // cols) * h
+            picture(slide, image, x + .05, y, w - .12, h - .58)
+            fitted(slide, image["caption"], x + .06, y + h - .53, w - .12, .52, 11, "4E5D73")
+            note = slide.notes_slide.notes_text_frame
+            note.text += "\n" + "\n".join(str(image[k]) for k in ("kind", "caption", "originLabel", "sourceUrl", "credit", "license", "licenseUrl", "modification", "ai_label") if image.get(k))
+    if compact:
+        cards("借鉴点", [(p["heading"], p["text"]) for p in draft["paragraphs"][1:]])
+    if separate_features:
+        cards("借鉴点", [(d["label"], d["text"]) for d in draft["tag_details"]])
     # Fixed ZIP timestamps keep the download manifest stable on identical rebuilds.
     buffer = BytesIO()
     deck.save(buffer)

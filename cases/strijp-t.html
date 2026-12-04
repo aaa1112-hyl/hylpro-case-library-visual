@@ -1,0 +1,344 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%231c1c1c'/%3E%3Ctext x='16' y='23' text-anchor='middle' font-family='Arial' font-size='23' fill='%23f5f5f5'%3EH%3C/text%3E%3C/svg%3E">
+<meta name="description" content="埃因霍温 Strijp-T｜城市设计小组案例库">
+<title>埃因霍温 Strijp-T · 城市设计小组案例库</title>
+<style>/* Independent native CSS interpretation of nanogallery2 mosaic geometry and
+   MosaicFolio's content cards; no third-party runtime or source is included. */
+:root{color-scheme:dark;--paper:#111111;--card:#1c1c1c;--ink:#f5f5f5;--muted:#b2b2b2;--quiet:#858585;--line:#333333;--gap:0px}
+.tone-1{--tone-bg:#302c22;--tone-ink:#e3c993}.tone-2{--tone-bg:#23332f;--tone-ink:#a9d4c4}.tone-3{--tone-bg:#252e3d;--tone-ink:#b4c8ec}.tone-4{--tone-bg:#38292c;--tone-ink:#e3b3be}.tone-5{--tone-bg:#303321;--tone-ink:#cbd39f}.tone-6{--tone-bg:#302b3a;--tone-ink:#c9bbdf}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:100px}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;-webkit-font-smoothing:antialiased}
+button,a,summary{-webkit-tap-highlight-color:transparent;touch-action:manipulation}
+button{font:inherit}a{color:inherit;text-decoration:none}
+a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid #fff;outline-offset:5px}
+::selection{color:#111;background:#e1e1e1}
+.wrap{width:calc(100% - 96px);max-width:1440px;margin-inline:auto}
+.skip-link{position:fixed;left:24px;top:-80px;z-index:100;background:#f5f5f5;color:#111;padding:12px 18px;border-radius:8px}.skip-link:focus{top:16px}
+.topbar{position:sticky;top:0;z-index:10;background:rgba(17,17,17,.96);border-bottom:1px solid #292929}
+.topbar-inner{min-height:82px;display:flex;align-items:center;justify-content:space-between;gap:24px}
+.brand{font-size:19px;font-weight:600;letter-spacing:.025em;white-space:nowrap}
+.topnav{display:flex;align-items:center;gap:30px;font-size:13px;color:var(--muted)}.topnav a:hover{color:var(--ink)}.topnav .back-link{color:var(--ink)}.back-link span{margin-left:7px}
+.intro{padding:44px 0 32px}.intro-meta{display:flex;justify-content:space-between;gap:20px;color:var(--muted);font-size:12px;line-height:1.6;letter-spacing:.035em;margin-bottom:24px}.meta-separator{padding:0 10px;color:var(--quiet)}
+.intro-main{display:flex;align-items:flex-end;justify-content:space-between;gap:28px}.name{min-width:0}h1{margin:0;font-size:clamp(34px,3.7vw,58px);line-height:1.25;font-weight:550;letter-spacing:-.025em;text-wrap:balance}.english{margin:13px 0 0;font-size:11px;line-height:1.5;letter-spacing:.14em;color:var(--quiet)}
+.tag-row{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;max-width:590px;flex-shrink:0;padding-bottom:3px}.tag{display:flex;justify-content:space-between;gap:12px;align-items:center;min-height:44px;white-space:nowrap;background:var(--tone-bg,var(--card));color:var(--tone-ink,var(--ink));border-radius:14px;padding:12px 15px;font-size:12px;font-weight:550;line-height:1.5;transition:box-shadow .2s}.tag:hover{box-shadow:inset 0 0 0 1px var(--tone-ink,var(--muted))}.tag span{font-size:13px}
+.mosaic{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));grid-template-rows:repeat(4,minmax(0,1fr));width:100%;aspect-ratio:1.9;gap:var(--gap);border:0;border-radius:0;overflow:hidden;background:#222}
+.mosaic-7{grid-template-areas:"a a a a b b" "a a a a b b" "a a a a c d" "e e f f g d"}
+.mosaic-5{grid-template-areas:"a a a a b b" "a a a a b b" "a a a a c c" "d d e e c c"}
+.mosaic-3{grid-template-areas:"a a a a b b" "a a a a b b" "a a a a c c" "a a a a c c"}
+.mosaic-8{grid-template-areas:"a a a b b c" "a a a b b c" "d d e e f f" "g g g h h h"}
+.mosaic-10{grid-template-areas:"a a a b c d" "a a a b c d" "e e f f g g" "h h i i j j"}
+.photo-8{grid-area:h}.photo-9{grid-area:i}.photo-10{grid-area:j}
+.photo-1{grid-area:a}.photo-2{grid-area:b}.photo-3{grid-area:c}.photo-4{grid-area:d}.photo-5{grid-area:e}.photo-6{grid-area:f}.photo-7{grid-area:g}
+.photo{position:relative;min-width:0;min-height:0;margin:0;padding:0;border:0!important;border-radius:0!important;overflow:hidden;display:block;cursor:zoom-in;background:#242424;color:#fff;text-align:left}
+.photo img{display:block;width:100%;height:100%;object-fit:cover;transition:transform .4s ease}.photo.is-drawing img{object-fit:contain;background:#e8e8e8}.photo:hover img{transform:scale(1.025)}.photo.is-drawing:hover img{transform:none}.photo:focus-visible{outline:3px solid #fff;outline-offset:-3px;z-index:1}
+.photo-shade{position:absolute;inset:0;background:linear-gradient(transparent 65%,rgba(0,0,0,.56));pointer-events:none}.photo-label{position:absolute;left:14px;right:10px;bottom:14px;display:flex;align-items:center;gap:9px;font-size:10px;line-height:1.5;text-shadow:0 1px 5px #000}.photo-number{font-variant-numeric:tabular-nums;letter-spacing:.08em}.photo-nature{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.photo-1 .photo-label{left:24px;bottom:23px;font-size:12px}.photo-expand{position:absolute;top:12px;right:16px;line-height:1;font-size:22px;text-shadow:0 1px 5px #000;opacity:0;transition:opacity .2s}.photo:hover .photo-expand,.photo:focus-visible .photo-expand{opacity:1}
+.gallery-foot{padding:16px 0 24px;display:flex;justify-content:space-between;gap:20px;font-size:11px;color:var(--muted);line-height:1.5;border-bottom:1px solid var(--line)}.gallery-foot span span{margin-left:7px}
+.notes{padding:48px 0 40px}.overview{display:grid;grid-template-columns:1fr 2.2fr;gap:60px;align-items:start;margin-bottom:36px}.overview h2{margin:0;font-size:25px;font-weight:500;line-height:1.6;letter-spacing:-.01em}.case-paragraph{margin:0;font-size:15px;font-weight:400;line-height:2.05;color:#d1d1d1;overflow-wrap:break-word;text-align:justify}.case-paragraph strong{color:var(--ink);font-weight:650}
+.features{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}.feature{background:var(--tone-bg,var(--card));border:0;border-radius:14px;padding:27px 28px 31px;min-width:0;scroll-margin-top:110px;transition:box-shadow .2s}.feature-number{display:block;color:var(--quiet);font-size:12px;letter-spacing:.08em;font-variant-numeric:tabular-nums;margin-bottom:40px}.feature h3{margin:0 0 18px;color:var(--tone-ink,var(--ink));font-size:22px;font-weight:600;line-height:1.5;letter-spacing:-.02em}.feature .case-paragraph{font-size:14px;line-height:2}.feature-text{margin:0;color:#e1e1e1;font-size:15px;font-weight:400;line-height:1.95;overflow-wrap:break-word}.feature-text strong{color:var(--tone-ink,var(--ink));font-weight:650}.feature:target{box-shadow:inset 0 0 0 2px var(--tone-ink,var(--muted))}.feature:focus-visible{outline:2px solid var(--tone-ink,#fff);outline-offset:4px}
+.analysis-panel{margin-top:26px;border-top:1px solid var(--line);font-size:13px}.analysis-panel summary{display:flex;align-items:center;justify-content:space-between;min-height:52px;list-style:none;cursor:pointer;color:var(--muted);padding:16px 0}.analysis-panel summary::-webkit-details-marker{display:none}.analysis-panel summary:after{content:"+";font-size:20px;line-height:1}.analysis-panel[open] summary:after{content:"−"}.analysis-content{display:grid;gap:26px;max-width:1000px;padding:12px 0 7px}.analysis-section h3{margin:0 0 10px;color:var(--ink);font-size:17px;font-weight:550;line-height:1.6}.analysis-section .case-paragraph{font-size:14px}.tag-source-groups{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px 38px}.tag-source-group h3{margin:0 0 6px;color:var(--ink);font-size:13px;font-weight:550}.tag-source-group .source-list li{margin:5px 0}.source-publisher{display:block;color:var(--quiet);font-size:11px;margin-top:3px}
+.reference{padding-bottom:22px}.source-panel{border-top:1px solid var(--line);color:var(--muted);font-size:12px;line-height:1.85}.source-panel:last-child{border-bottom:1px solid var(--line)}.source-panel summary{list-style:none;display:flex;align-items:center;justify-content:space-between;gap:20px;cursor:pointer;color:#d2d2d2;padding:20px 0;user-select:none}.source-panel summary::-webkit-details-marker{display:none}.source-panel summary:after{content:"+";font-size:20px;line-height:1}.source-panel[open] summary:after{content:"−"}.source-content{padding:9px 0 27px}.source-content h2{font-size:14px;color:var(--ink);font-weight:500;margin:30px 0 13px}.source-content a,.viewer-bottom a{text-decoration:underline;text-decoration-color:#777;text-underline-offset:3px;overflow-wrap:anywhere}.source-content a:hover,.viewer-bottom a:hover{color:#fff}.facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px 32px;margin:0}.facts dt{color:var(--quiet);font-size:11px;margin-bottom:5px}.facts dd{margin:0;color:#d1d1d1;font-size:13px}.source-list{padding-left:22px;margin:0;max-width:1050px}.source-list li{padding-left:5px;margin:12px 0}.source-list li::marker{color:var(--quiet)}.source-list p{margin:3px 0 0;color:var(--quiet)}.image-source-list{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px 40px}.source-caption{display:flex;gap:13px;margin:0 0 10px;color:#d1d1d1}.source-caption span{color:var(--quiet);font-size:11px;flex-shrink:0}.image-metadata{margin:0;font-size:11px;line-height:1.85}.image-metadata div{display:grid;grid-template-columns:80px minmax(0,1fr);gap:12px}.image-metadata dt{color:var(--quiet)}.image-metadata dd{margin:0;overflow-wrap:anywhere}
+.project-nav{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;padding:22px 0 43px}.project-nav a{display:flex;flex-direction:column;align-items:flex-start;gap:10px;padding:21px 24px;border-radius:14px;background:var(--card);transition:background .2s}.project-nav a:hover{background:#292929}.project-nav a:last-child{align-items:flex-end;text-align:right}.nav-direction{font-size:11px;color:var(--quiet)}.nav-project-name{font-size:17px;line-height:1.5}.bottom{display:flex;justify-content:space-between;gap:20px;padding:24px 0 33px;border-top:1px solid var(--line);color:var(--quiet);font-size:11px;line-height:1.5}
+dialog{width:min(96vw,1600px);max-height:96dvh;padding:0;border:0;border-radius:0;background:#161616;color:var(--ink);overflow:auto;box-shadow:0 25px 100px #0008}dialog::backdrop{background:rgba(0,0,0,.94)}.viewer-top{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:12px 20px;color:var(--muted);font-size:12px;font-variant-numeric:tabular-nums;letter-spacing:.08em}.viewer-close{width:42px;height:42px;padding:0;border:0;border-radius:50%;font-size:28px;background:#292929;color:var(--ink);cursor:pointer}.viewer-stage{height:66dvh;max-height:900px;min-height:220px;position:relative;padding:0 64px;touch-action:pan-y pinch-zoom}.viewer-stage img{display:block;width:100%;height:100%;object-fit:contain;user-select:none;-webkit-user-drag:none}.viewer-arrow{position:absolute;top:50%;transform:translateY(-50%);width:44px;height:52px;padding:0;border:0;border-radius:8px;color:var(--ink);background:#292929;font-size:34px;cursor:pointer}.viewer-arrow:hover,.viewer-close:hover{background:#444}.viewer-prev{left:10px}.viewer-next{right:10px}.viewer-bottom{padding:20px 24px 24px;max-width:1200px}.viewer-bottom>p{margin:0 0 12px;font-size:14px;line-height:1.8}.viewer-bottom .image-metadata{color:var(--muted)}.viewer-bottom .viewer-hint{font-size:10px;color:var(--quiet);margin:12px 0 0}.no-js{font-size:12px;color:var(--muted)}
+@media(max-width:1180px){.intro-main{display:block}.tag-row{margin-top:22px;grid-template-columns:repeat(3,max-content);max-width:none}.overview{grid-template-columns:1fr 2fr;gap:36px}.features{grid-template-columns:repeat(2,minmax(0,1fr))}.feature{padding:24px 23px 28px}.feature h3{font-size:20px}.feature-number{margin-bottom:28px}.mosaic{aspect-ratio:1.75}}
+@media(max-width:800px){.wrap{width:calc(100% - 36px)}.topbar-inner{min-height:68px}.brand{font-size:16px}.topnav{gap:18px;font-size:12px}.topnav a:first-child{display:none}.intro{padding:31px 0 25px}.intro-meta{font-size:10px;margin-bottom:19px;gap:12px}.meta-separator{padding:0 5px}h1{font-size:clamp(30px,6.3vw,44px);letter-spacing:-.035em}.english{margin-top:11px;font-size:9px;letter-spacing:.12em}.tag-row{gap:6px;margin-top:21px}.tag{font-size:11px;padding:10px 12px;gap:8px;border-radius:12px}.mosaic{aspect-ratio:1.6}.photo-label{left:10px;bottom:10px;font-size:9px;gap:6px}.photo-1 .photo-label{left:16px;bottom:16px;font-size:11px}.photo-expand{display:none}.notes{padding:34px 0 30px}.overview{display:block;margin-bottom:26px}.overview h2{font-size:23px;margin-bottom:16px}.case-paragraph{font-size:14px}.features{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.feature{padding:24px;border-radius:14px}.feature-number{margin-bottom:18px}.feature h3{font-size:21px;margin-bottom:13px}.feature .case-paragraph{font-size:14px}.facts{grid-template-columns:repeat(2,minmax(0,1fr));gap:23px}.image-source-list{grid-template-columns:1fr}.source-panel summary{padding:18px 0}.project-nav{gap:12px;padding:17px 0 30px}.project-nav a{padding:19px 18px}.nav-project-name{font-size:14px}.bottom{padding:22px 0 28px}.viewer-stage{height:60dvh;padding:0 8px}.viewer-arrow{top:auto;bottom:0;transform:none;width:40px;height:44px;opacity:.9;font-size:28px}.viewer-prev{left:14px}.viewer-next{right:14px}.viewer-bottom{padding:19px 16px 22px}.viewer-bottom>p{font-size:12px}.viewer-top{padding:10px 14px}.viewer-close{width:36px;height:36px}.viewer-bottom .viewer-hint{display:none}}
+@media(max-width:640px){.features{grid-template-columns:1fr}.tag-row{grid-template-columns:repeat(2,minmax(0,1fr));max-width:440px}.tag{min-height:44px}.tag-source-groups{grid-template-columns:1fr}}
+@media(max-width:560px){.topnav a:nth-child(2){display:none}.topnav{font-size:11px}.intro-meta>span:last-child{text-align:right}.mosaic{grid-template-columns:repeat(4,minmax(0,1fr));grid-template-rows:repeat(6,minmax(0,1fr));aspect-ratio:4/6}.mosaic-7{grid-template-areas:"a a a a" "a a a a" "b b c c" "b b d d" "e e f f" "e e g g"}.mosaic-5{grid-template-rows:repeat(5,minmax(0,1fr));aspect-ratio:4/5;grid-template-areas:"a a a a" "a a a a" "b b c c" "d d e e" "d d e e"}.mosaic-3{grid-template-rows:repeat(3,minmax(0,1fr));aspect-ratio:4/3;grid-template-areas:"a a a a" "a a a a" "b b c c"}.photo-label{font-size:8px}.gallery-foot{font-size:10px;padding:13px 0 20px}.feature{padding:23px 22px 26px}.source-content{padding-top:5px}.image-metadata div{grid-template-columns:70px minmax(0,1fr);gap:8px}.viewer-stage{height:52dvh}.nav-project-name{font-size:13px}.project-nav a{padding:18px 15px}.nav-direction{font-size:10px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important}}
+@media(max-width:560px){
+  .mosaic-8,.mosaic-10{grid-template-columns:repeat(4,minmax(0,1fr));aspect-ratio:auto}
+  .mosaic-8{grid-template-rows:repeat(6,25vw);grid-template-areas:"a a a a" "a a a a" "b b c c" "d d e e" "f f g g" "h h h h"}
+  .mosaic-10{grid-template-rows:repeat(7,25vw);grid-template-areas:"a a a a" "a a a a" "b b c c" "d d e e" "f f g g" "h h i i" "j j j j"}
+}
+@media print{body{background:#fff;color:#111}.topbar{position:static}.wrap{width:100%}.topnav,.tag-row,.gallery-foot,.reference,.project-nav,.bottom,dialog{display:none}.intro{padding-top:20px}.mosaic{aspect-ratio:1.9;print-color-adjust:exact}.photo{print-color-adjust:exact}.case-paragraph{color:#222}.feature{background:#eee;print-color-adjust:exact;break-inside:avoid}.features{gap:16px}.feature h3,.feature-text,.feature-text strong{color:#111}.overview{gap:30px}.feature-number,.english,.intro-meta{color:#555}}
+
+.project-keywords{display:flex;align-items:center;flex-wrap:wrap;gap:8px;margin:0 0 24px;color:var(--muted);font-size:12px}.keywords-label{margin-right:4px}.keyword-chip{display:inline-block;border:1px solid var(--line);border-radius:7px;padding:5px 10px;line-height:1.5}.features.features-document{grid-template-columns:1fr}.features-document .feature{display:grid;grid-template-columns:minmax(140px,.65fr) minmax(0,2.35fr);gap:24px 36px}.features-document .feature h3{margin:0}.features-document .feature-text{font-size:15px;line-height:2.05}@media(max-width:800px){.features-document .feature{display:block}.features-document .feature h3{margin-bottom:16px}.features-document .feature-text{font-size:14px}}
+
+.mosaic.mosaic-1{grid-template:"a" 1fr / 1fr;aspect-ratio:2.2}
+.mosaic.mosaic-2{grid-template:"a b" 1fr / 1fr 1fr;aspect-ratio:2}
+.mosaic-9{grid-template-areas:"a a a b b c" "a a a b b c" "d d e e f f" "g g h h i i"}
+.related-lessons{margin:2.5rem 0}.related-lessons a{text-decoration:underline;text-underline-offset:.2em}
+@media(max-width:560px){.mosaic.mosaic-1{aspect-ratio:1.45}.mosaic.mosaic-2{grid-template:"a" 1fr "b" 1fr / 1fr;aspect-ratio:.85}.mosaic-9{grid-template: "a a" 48vw "b c" 25vw "d e" 25vw "f g" 25vw "h i" 25vw / 1fr 1fr;aspect-ratio:auto}}
+
+.download-open{border:1px solid #666;border-radius:10px;background:#242424;color:#f5f5f5;padding:10px 15px;font:inherit;font-size:13px;white-space:nowrap;cursor:pointer;min-height:42px}.download-open:hover{background:#373737}.header-actions{display:flex;align-items:center;gap:24px}
+#download-dialog{box-sizing:border-box;width:min(740px,calc(100vw - 28px));max-height:90dvh;padding:28px;border:1px solid #494949;border-radius:18px;background:#191919;color:#f5f5f5;overflow:auto;box-shadow:0 24px 100px #0009}#download-dialog::backdrop{background:#000b}#download-dialog button,#download-dialog input{font:inherit;cursor:pointer}#download-dialog button:focus-visible,#download-dialog input:focus-visible{outline:2px solid #cce3d8;outline-offset:3px}.download-heading{display:flex;justify-content:space-between;gap:16px;align-items:flex-start}.download-heading h2{margin:0 0 8px;font-size:25px}.download-heading p{margin:0;color:#bbb;font-size:13px;line-height:1.7}#download-close{flex:none;border:0;background:#303030;border-radius:50%;width:40px;height:40px;color:#eee;font-size:25px!important}.download-selection{display:flex;justify-content:space-between;align-items:center;margin:24px 0 12px;font-size:13px;color:#ccc}.download-selection button{border:0;background:transparent;color:#cce3d8;padding:10px}.download-cases{border:0;padding:0;margin:0;display:grid;grid-template-columns:1fr 1fr;gap:10px}.download-case{display:flex;gap:10px;align-items:center;padding:12px;border:1px solid #414141;border-radius:10px;cursor:pointer;min-width:0;background:#212121}.download-case:has(input:checked){border-color:#a9d4c4;background:#26332e}.download-case img{width:64px;height:50px;object-fit:cover;border-radius:4px;flex:none}.download-case strong{font-size:13px;line-height:1.55;display:block;font-weight:500}.download-case small{display:block;font-size:10px;line-height:1.7;color:#bbb;margin-top:4px}.download-case input,.download-formats input{accent-color:#a9d4c4;flex:none;width:17px;height:17px;margin:0}.download-formats{margin:24px 0 0;padding:12px 0 0;border:0;display:grid;grid-template-columns:1fr 1fr;gap:12px}.download-formats legend{font-size:13px;color:#ccc}.download-formats label{display:flex;align-items:center;gap:12px;border:1px solid #555;border-radius:10px;padding:14px;cursor:pointer}.download-formats label:has(input:checked){border-color:#a9d4c4}.download-formats strong{font-size:14px;font-weight:500;display:block}.download-formats small{font-size:11px;color:#bbb;display:block;margin-top:7px}.download-note{font-size:11px;line-height:1.8;color:#aaa;margin:17px 0}.download-bottom{display:flex;align-items:center;justify-content:space-between;gap:16px;border-top:1px solid #414141;padding-top:16px}.download-bottom p{font-size:12px;color:#cce3d8;line-height:1.7;margin:0}#download-start{border:0;border-radius:10px;background:#cce3d8;color:#14231b;font-size:13px;padding:13px 18px;flex:none}#download-start:disabled{opacity:.45;cursor:not-allowed}#download-dialog [data-error=true]{color:#ffb8ac}.download-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}body:has(#download-dialog[open]){overflow:hidden}
+@media(max-width:600px){#download-dialog{padding:18px}.download-cases{grid-template-columns:1fr}.download-case img{width:70px}.download-case small{font-size:11px}.header-actions{gap:10px}.header-actions .header-link{display:none}.download-open{font-size:11px;padding:9px 11px}.download-formats{gap:8px}.download-formats label{padding:12px 10px;gap:8px}.download-formats strong{font-size:12px}.download-bottom{align-items:stretch;flex-direction:column}.topbar-inner{flex-wrap:wrap;gap:10px;padding-block:12px}.download-heading h2{font-size:22px}}
+@media print{.download-open,#download-dialog{display:none!important}}
+</style>
+</head>
+<body id="top" data-case="strijp-t">
+<a class="skip-link" href="#notes">跳到项目内容</a>
+<header class="topbar"><div class="wrap topbar-inner">
+  <a class="brand" href="../index.html">城市设计小组案例库</a>
+  <nav class="topnav" aria-label="页面导航"><a href="#gallery">项目图集</a><a href="#notes">项目内容</a><a class="back-link" href="../index.html">返回案例库 <span aria-hidden="true">↗</span></a><button type="button" class="download-open" aria-haspopup="dialog" aria-controls="download-dialog">下载案例 ↓</button></nav>
+</div></header>
+<main class="wrap">
+  <section class="intro" aria-labelledby="project-title">
+    <div class="intro-meta"><span>16 / 16 <span class="meta-separator">·</span> 厂房再用</span><span>荷兰 · 埃因霍温</span></div>
+    <div class="intro-main"><div class="name"><h1 id="project-title">埃因霍温 Strijp-T</h1><p class="english">STRIJP-T</p></div><div class="tag-row" aria-label="项目特色标签"><a class="tag tone-1" href="#feature-1">在旧厂房中保留生产<span aria-hidden="true">↗</span></a><a class="tag tone-2" href="#feature-2">为具体合作安排场地<span aria-hidden="true">↗</span></a><a class="tag tone-3" href="#feature-3">分开生产流线和交流界面<span aria-hidden="true">↗</span></a></div></div>
+  </section>
+  <section id="gallery" aria-label="埃因霍温 Strijp-T项目图集">
+    <div class="mosaic mosaic-2"><button type="button" class="photo photo-1"
+  data-index="0" data-nature="项目资料照片" data-source-number="1"
+  aria-label="放大图片 1：Strijp-T 园区的厂房屋顶、烟囱与更新建筑">
+  <img src="../assets/strijp-t/campus.webp" alt="Strijp-T 园区的厂房屋顶、烟囱与更新建筑" width="600" height="401" fetchpriority="high" decoding="async">
+  <span class="photo-shade" aria-hidden="true"></span>
+  <span class="photo-label"><span class="photo-number">01</span><span class="photo-nature">项目资料照片</span></span>
+  <span class="photo-expand" aria-hidden="true">↗</span>
+  <template class="photo-credit"><dl class="image-metadata"><div><dt>图像性质</dt><dd>项目资料照片</dd></div><div><dt>来源</dt><dd><a href="https://brainporteindhoven.com/fileadmin/_processed_/e/e/csm_Strijp_T_header_959fe101c1.jpg" target="_blank" rel="noopener noreferrer">Brainport Eindhoven 项目资料</a></dd></div><div><dt>作者 / 署名</dt><dd>Brainport Eindhoven 发布；摄影者未注明</dd></div><div><dt>许可</dt><dd>来源未注明转载许可</dd></div><div><dt>处理说明</dt><dd>保留完整画面，等比转为 WebP</dd></div><div><dt>AI 标记</dt><dd>来源未标注 AI 生成</dd></div></dl></template>
+</button>
+<button type="button" class="photo photo-2"
+  data-index="1" data-nature="项目资料照片" data-source-number="2"
+  aria-label="放大图片 2：Strijp-T 合作报道中的园区代表与区域合作方">
+  <img src="../assets/strijp-t/industry-source.webp" alt="Strijp-T 合作报道中的园区代表与区域合作方" width="1440" height="756" loading="lazy" decoding="async">
+  <span class="photo-shade" aria-hidden="true"></span>
+  <span class="photo-label"><span class="photo-number">02</span><span class="photo-nature">项目资料照片</span></span>
+  <span class="photo-expand" aria-hidden="true">↗</span>
+  <template class="photo-credit"><dl class="image-metadata"><div><dt>图像性质</dt><dd>项目资料照片</dd></div><div><dt>来源</dt><dd><a href="https://brainporteindhoven.com/en/in-depth/strijp-t-campus-innovation-and-collaboration-go-hand-in-hand-with-a-nod-to-history" target="_blank" rel="noopener noreferrer">Brainport Eindhoven 项目资料</a></dd></div><div><dt>作者 / 署名</dt><dd>Brainport Eindhoven 发布；摄影者未注明</dd></div><div><dt>许可</dt><dd>来源未注明转载许可</dd></div><div><dt>处理说明</dt><dd>保留完整画面，等比转为 WebP</dd></div><div><dt>AI 标记</dt><dd>来源未标注 AI 生成</dd></div></dl></template>
+</button></div>
+    <div class="gallery-foot"><span>02 张图像</span><span>点击查看完整图片 <span aria-hidden="true">↗</span></span></div>
+  </section>
+  <noscript><p class="no-js">如需放大图片，请启用浏览器 JavaScript。</p></noscript>
+  <section class="notes" id="notes" aria-labelledby="notes-title">
+    <div class="overview"><h2 id="notes-title">项目概况与背景</h2><p class="case-paragraph">Strijp-T同样源自飞利浦工业基地，更新后成为面向创新制造企业、研究机构和教育活动的产业园区。其定位更偏向技术应用和制造创新，通过企业入驻、研究合作与人才培养形成协作场景，并保留原工业建筑的结构特征和场地记忆。</p></div>
+    <div class="project-keywords" aria-label="补充关键词"><span class="keywords-label">补充关键词</span><span class="keyword-chip">创新制造</span><span class="keyword-chip">厂房再用</span><span class="keyword-chip">企业试验</span><span class="keyword-chip">校企协作</span></div>
+    <h2>借鉴点</h2><div class="features features-document"><article class="feature tone-1" id="feature-1" tabindex="-1">
+  <h3>在旧厂房中保留生产</h3>
+  <p class="feature-text case-paragraph">厂房和技术建筑承担企业研发、生产及试验，配套空间促进企业交流，区域创新网络提供人才、知识与合作伙伴。</p>
+</article><article class="feature tone-2" id="feature-2" tabindex="-1">
+  <h3>为具体合作安排场地</h3>
+  <p class="feature-text case-paragraph">更新策划可以先请企业和教育机构各列出一项需要共同完成的任务，再判断需要共享试验场所、技术展示空间还是培训场地。</p>
+</article><article class="feature tone-3" id="feature-3" tabindex="-1">
+  <h3>分开生产流线和交流界面</h3>
+  <p class="feature-text case-paragraph">规划中可将共享试验设施、技术展示、培训空间、企业研发和轻型制造组织在同一园区内，并用公共空间与交通连接强化企业之间的互动。</p>
+</article></div>
+    <section class="related-lessons"><h2>相同借鉴点的其他案例</h2><p><strong>厂房再用</strong>　<a href="zhishang.html">张江水泥厂 · 张江之尚</a> · <a href="taoxichuan.html">陶溪川</a> · <a href="fuxing.html">复兴岛国际创新创业集聚区</a></p></section>
+  </section>
+  <section class="reference" aria-label="项目资料与来源">
+    <details class="source-panel"><summary>项目事实与资料来源</summary><div class="source-content"><dl class="facts"><div><dt>所在地区</dt><dd>荷兰 · 埃因霍温</dd></div><div><dt>研究重点</dt><dd>厂房再用</dd></div><div><dt>重点对象</dt><dd>创新制造 / 厂房再用</dd></div></dl><h2>特色资料</h2><div class="tag-source-groups"><section class="tag-source-group"><h3>在旧厂房中保留生产</h3><ul class="source-list"><li>产业空间更新_灵感地图.html · Strijp-T：创新制造企业、研究机构与教育协作</li></ul></section><section class="tag-source-group"><h3>为具体合作安排场地</h3><ul class="source-list"><li>产业空间更新_灵感地图.html · Strijp-T：创新制造企业、研究机构与教育协作</li></ul></section><section class="tag-source-group"><h3>分开生产流线和交流界面</h3><ul class="source-list"><li>产业空间更新_灵感地图.html · Strijp-T：创新制造企业、研究机构与教育协作</li></ul></section></div><h2>案例资料</h2><ol class="source-list"><li>产业空间更新_灵感地图.html · Strijp-T：创新制造企业、研究机构与教育协作</li><li><a href="https://brainporteindhoven.com/en/in-depth/strijp-t-campus-innovation-and-collaboration-go-hand-in-hand-with-a-nod-to-history" target="_blank" rel="noopener noreferrer">Brainport：Strijp-T产业协作案例</a></li></ol></div></details>
+    <details class="source-panel"><summary>逐图来源与许可</summary><div class="source-content"><p>图片来源见逐图说明，原文未标注 AI 生成。</p><ol class="image-source-list"><li id="image-source-1"><p class="source-caption"><span>01</span>Strijp-T 园区的厂房屋顶、烟囱与更新建筑</p><dl class="image-metadata"><div><dt>图像性质</dt><dd>项目资料照片</dd></div><div><dt>来源</dt><dd><a href="https://brainporteindhoven.com/fileadmin/_processed_/e/e/csm_Strijp_T_header_959fe101c1.jpg" target="_blank" rel="noopener noreferrer">Brainport Eindhoven 项目资料</a></dd></div><div><dt>作者 / 署名</dt><dd>Brainport Eindhoven 发布；摄影者未注明</dd></div><div><dt>许可</dt><dd>来源未注明转载许可</dd></div><div><dt>处理说明</dt><dd>保留完整画面，等比转为 WebP</dd></div><div><dt>AI 标记</dt><dd>来源未标注 AI 生成</dd></div></dl></li>
+<li id="image-source-2"><p class="source-caption"><span>02</span>Strijp-T 合作报道中的园区代表与区域合作方</p><dl class="image-metadata"><div><dt>图像性质</dt><dd>项目资料照片</dd></div><div><dt>来源</dt><dd><a href="https://brainporteindhoven.com/en/in-depth/strijp-t-campus-innovation-and-collaboration-go-hand-in-hand-with-a-nod-to-history" target="_blank" rel="noopener noreferrer">Brainport Eindhoven 项目资料</a></dd></div><div><dt>作者 / 署名</dt><dd>Brainport Eindhoven 发布；摄影者未注明</dd></div><div><dt>许可</dt><dd>来源未注明转载许可</dd></div><div><dt>处理说明</dt><dd>保留完整画面，等比转为 WebP</dd></div><div><dt>AI 标记</dt><dd>来源未标注 AI 生成</dd></div></dl></li></ol></div></details>
+  </section>
+  <nav class="project-nav" aria-label="上一项目和下一项目"><a href="strijp-s.html"><span class="nav-direction">← 上一项目</span><span class="nav-project-name">埃因霍温 Strijp-S</span></a><a href="taoxichuan.html"><span class="nav-direction">下一项目 →</span><span class="nav-project-name">陶溪川</span></a></nav>
+  <footer class="bottom"><a href="../index.html">城市设计小组案例库</a><a href="#top">回到顶部 ↑</a></footer>
+</main>
+<dialog id="viewer" aria-label="项目图片查看器" aria-describedby="viewer-caption">
+  <div class="viewer-top"><span id="viewer-count">01 / 02</span><button type="button" id="close-viewer" class="viewer-close" aria-label="关闭图片查看器" autofocus>×</button></div>
+  <div class="viewer-stage"><img id="viewer-image" alt=""><button type="button" id="prev-photo" class="viewer-arrow viewer-prev" aria-label="上一张图片">‹</button><button type="button" id="next-photo" class="viewer-arrow viewer-next" aria-label="下一张图片">›</button></div>
+  <div class="viewer-bottom"><p id="viewer-caption" aria-live="polite"></p><div id="viewer-credit"></div><p class="viewer-hint">← → 切换图片 · Esc 关闭</p></div>
+</dialog>
+<dialog id="download-dialog" aria-labelledby="download-title" data-prefix="../">
+<div class="download-heading"><div><h2 id="download-title">下载案例</h2><p>选择案例和格式，带走已排版的图文资料。</p></div><button type="button" id="download-close" aria-label="关闭下载窗口">×</button></div>
+<div class="download-selection"><span id="download-count" aria-live="polite"></span><div><button type="button" id="download-all">全选</button><button type="button" id="download-clear">清空</button></div></div>
+<fieldset class="download-cases"><legend class="download-sr">选择案例</legend><label class="download-case"><input type="checkbox" name="download-case" value="taoxichuan" data-name="陶溪川" data-html-path="downloads/taoxichuan.html" data-html-size="1693913" data-html-sha256="267cf8ca29b08ee4bb711c5291b8cf0e21c5b940d1392435281991caec59383e" data-pptx-path="downloads/taoxichuan.pptx" data-pptx-size="8503857" data-pptx-sha256="038f0729c63c095aaae90ed0353096edd211ff772cd480368e0427e98da7575d">
+<img src="../assets/taoxichuan/figure-3.webp" alt="" width="80" height="56" loading="lazy"><span><strong>陶溪川</strong><small>中国 · 江西景德镇 · PPT 4 页</small></span></label><label class="download-case"><input type="checkbox" name="download-case" value="kendall" data-name="肯德尔创新区" data-html-path="downloads/kendall.html" data-html-size="1616390" data-html-sha256="eca1571a6b62f8055d01cb359acaad48908cc5eb4346f61b548a7e1e6d947993" data-pptx-path="downloads/kendall.pptx" data-pptx-size="8280802" data-pptx-sha256="b4625f84bfd59fc534c727979c7807033ebee040daee53558d66fe3dea07d8e0">
+<img src="../assets/kendall/industry-source.webp" alt="" width="80" height="56" loading="lazy"><span><strong>肯德尔创新区</strong><small>美国 · 马萨诸塞州剑桥 · PPT 5 页</small></span></label><label class="download-case"><input type="checkbox" name="download-case" value="htce" data-name="埃因霍温高科技园区" data-html-path="downloads/htce.html" data-html-size="2176148" data-html-sha256="eb3d867ff112da74d348e737269b228d8fafbef5ae86c4ee4ebf20f6aed938a6" data-pptx-path="downloads/htce.pptx" data-pptx-size="10566390" data-pptx-sha256="62ca463d64ab1e7953b2c5a3d8af056cff1f396fbe543aafdb625f3ebf38d42c">
+<img src="../assets/htce/figure-1.webp" alt="" width="80" height="56" loading="lazy"><span><strong>埃因霍温高科技园区</strong><small>荷兰 · 埃因霍温 · PPT 5 页</small></span></label><label class="download-case"><input type="checkbox" name="download-case" value="one-north" data-name="新加坡纬壹科技城" data-html-path="downloads/one-north.html" data-html-size="1658940" data-html-sha256="64ef6350549eb7c751682b8fd12f6d7addd89fd03d2b5216e8a9dbd99126f50f" data-pptx-path="downloads/one-north.pptx" data-pptx-size="8300766" data-pptx-sha256="3746490d0af733b076ffc37f4a4ae3dfd9d4e67032e8b5aa50280841f61ec1b0">
+<img src="../assets/industry-word-20261204/figure-01.webp" alt="" width="80" height="56" loading="lazy"><span><strong>新加坡纬壹科技城</strong><small>新加坡 · 波那维斯达 · PPT 5 页</small></span></label><label class="download-case"><input type="checkbox" name="download-case" value="caojing" data-name="漕泾数字游民国际村" data-html-path="downloads/caojing.html" data-html-size="7329300" data-html-sha256="49c3cfe61c97427df11c00b8677ac23ed6232b9dddbf8af91f2517e965723899" data-pptx-path="downloads/caojing.pptx" data-pptx-size="8844231" data-pptx-sha256="7ccb6a35aa8f4517d75d184f1337cea4cb5bc0528df2535e82c32f3ea3a24bdf">
+<img src="../assets/caojing/opc-20261201-01.jpeg" alt="" width="80" height="56" loading="lazy"><span><strong>漕泾数字游民国际村</strong><small>中国 · 上海金山 · PPT 5 页</small></span></label><label class="download-case"><input type="checkbox" name="download-case" value="xinfeng" data-name="张江新丰村" data-html-path="downloads/xinfeng.html" data-html-size="1942851" data-html-sha256="187e9abee981aff2cd4ef56b4b1de520923491208472d4d5581f6470bb9af1ee" data-pptx-path="downloads/xinfeng.pptx" data-pptx-size="9512046" data-pptx-sha256="11c07127b5e23e2e2582e79f1d8a4a7bd8d1a7d9b082731e2f5e6b5b6d1e6e57">
+<img src="../assets/xinfeng/opc-20261201-11.jpeg" alt="" width="80" height="56" loading="lazy"><span><strong>张江新丰村</strong><small>中国 · 上海浦东 · PPT 4 页</small></span></label><label class="download-case"><input type="checkbox" name="download-case" value="jianghai" data-name="南桥江海村" data-html-path="downloads/jianghai.html" data-html-size="682716" data-html-sha256="7ea98c04f0d64c4b6a7dada919b240c668cdc31d0f1591395a7c25926364cb48" data-pptx-path="downloads/jianghai.pptx" data-pptx-size="3738775" data-pptx-sha256="500972f4f67d5cc067e1593f56900c9f939451f607b52f9e85a8750aab678eb5">
+<img src="../assets/jianghai/figure-1.webp" alt="" width="80" height="56" loading="lazy"><span><strong>南桥江海村</strong><small>中国 · 上海奉贤 · PPT 3 页</small></span></label><label class="download-case"><input type="checkbox" name="download-case" value="kunshan-chain" data-name="昆山之链" data-html-path="downloads/kunshan-chain.html" data-html-size="5212263" data-html-sha256="579684fe7d0813a77947f5cd38c32e01b6e5872aa58158e2448ae4c1c84c5bc1" data-pptx-path="downloads/kunshan-chain.pptx" data-pptx-size="6006047" data-pptx-sha256="234a094838e020cb867afbdbd0902cb18269c2259958a9473b1ac832bfa7e057">
+<img src="../assets/kunshan-chain/figure-1.png" alt="" width="80" height="56" loading="lazy"><span><strong>昆山之链</strong><small>中国 · 江苏昆山 · PPT 4 页</small></span></label><label class="download-case"><input type="checkbox" name="download-case" value="fuxing" data-name="复兴岛国际创新创业集聚区" data-html-path="downloads/fuxing.html" data-html-size="246921" data-html-sha256="96a8851769290e83009fb4ab9d35ff4d4573a4220ed026dbf507bedc6e2aac40" data-pptx-path="downloads/fuxing.pptx" data-pptx-size="1061544" data-pptx-sha256="316a2410c056b086606954aa6d075a378baa8860a4542bec4447552e723c54fe">
+<img src="../assets/industry-word-20261204/figure-06.webp" alt="" width="80" height="56" loading="lazy"><span><strong>复兴岛国际创新创业集聚区</strong><small>中国 · 上海杨浦 · PPT 2 页</small></span></label><label class="download-case"><input type="checkbox" name="download-case" value="yangming" data-name="无锡扬名空天产业园" data-html-path="downloads/yangming.html" data-html-size="484335" data-html-sha256="32651e7e8d4f1aee4bc9ff05804bd9e98e3ce7d017ae8f33286f03c05e71361a" data-pptx-path="downloads/yangming.pptx" data-pptx-size="2114248" data-pptx-sha256="91be6138d7c0c6c86f65f17897a5d8df30cf16dab79f9efc3b605671fcd7a6be">
+<img src="../assets/industry-word-20261204/figure-02.webp" alt="" width="80" height="56" loading="lazy"><span><strong>无锡扬名空天产业园</strong><small>中国 · 无锡扬名 · PPT 2 页</small></span></label><label class="download-case"><input type="checkbox" name="download-case" value="hanggang" data-name="杭州杭钢半山基地" data-html-path="downloads/hanggang.html" data-html-size="116483" data-html-sha256="c9fcb323ee709062a463c15d134abf7e6e5176c1c9db66c37ee0ea837ea81b4b" data-pptx-path="downloads/hanggang.pptx" data-pptx-size="511282" data-pptx-sha256="ea7ae5df0ba1e28875c1c550064b94e60bd3bfdea29924133951f0fb7791530a">
+<img src="../assets/industry-word-20261204/figure-03.webp" alt="" width="80" height="56" loading="lazy"><span><strong>杭州杭钢半山基地</strong><small>中国 · 杭州半山 · PPT 2 页</small></span></label><label class="download-case"><input type="checkbox" name="download-case" value="zhishang" data-name="张江水泥厂 · 张江之尚" data-html-path="downloads/zhishang.html" data-html-size="277663" data-html-sha256="ffdbbe0cf5971455c8e991f16088200165acdfd7eaaa0289d8c714b51001123b" data-pptx-path="downloads/zhishang.pptx" data-pptx-size="1440034" data-pptx-sha256="e9562d566d9dd86f4f862239ff03ec2169b30abbc147a192cc1bece1a045f856">
+<img src="../assets/industry-word-20261204/figure-04.webp" alt="" width="80" height="56" loading="lazy"><span><strong>张江水泥厂 · 张江之尚</strong><small>中国 · 上海浦东 · PPT 2 页</small></span></label><label class="download-case"><input type="checkbox" name="download-case" value="tuas" data-name="新加坡大士生物医药园" data-html-path="downloads/tuas.html" data-html-size="177561" data-html-sha256="286ff08d9e22116486cfe983489872cb0322bcdc45d82371da987e19e04891f4" data-pptx-path="downloads/tuas.pptx" data-pptx-size="1014777" data-pptx-sha256="c24301ceab184fcdb9edce22ab2d99536b0f63f75d4adfc6f06fea23e0a7c6ee">
+<img src="../assets/tuas/industry-source.webp" alt="" width="80" height="56" loading="lazy"><span><strong>新加坡大士生物医药园</strong><small>新加坡 · 大士 · PPT 2 页</small></span></label><label class="download-case"><input type="checkbox" name="download-case" value="route128" data-name="波士顿 Route 128 科技走廊" data-html-path="downloads/route128.html" data-html-size="149954" data-html-sha256="93b545199700a021b19c193e5d34b157a511084523843cdccf69775c52fcda14" data-pptx-path="downloads/route128.pptx" data-pptx-size="541366" data-pptx-sha256="74dc56618dab97860a3da132e3870871436a3fcb390185493631119c867754ad">
+<img src="../assets/industry-word-20261204/figure-08.webp" alt="" width="80" height="56" loading="lazy"><span><strong>波士顿 Route 128 科技走廊</strong><small>美国 · 波士顿地区 · PPT 2 页</small></span></label><label class="download-case"><input type="checkbox" name="download-case" value="strijp-s" data-name="埃因霍温 Strijp-S" data-html-path="downloads/strijp-s.html" data-html-size="128028" data-html-sha256="d2bc1f2c64699e199c418e40b9ad77c39559f3e8fe3b5b9683cc191be5fbe1f9" data-pptx-path="downloads/strijp-s.pptx" data-pptx-size="599787" data-pptx-sha256="f1c04b9930600b6212fdf84a97a6f04e2d1172569bf629737f1dadda56ab964f">
+<img src="../assets/industry-word-20261204/figure-09.webp" alt="" width="80" height="56" loading="lazy"><span><strong>埃因霍温 Strijp-S</strong><small>荷兰 · 埃因霍温 · PPT 2 页</small></span></label><label class="download-case"><input type="checkbox" name="download-case" value="strijp-t" data-name="埃因霍温 Strijp-T" data-html-path="downloads/strijp-t.html" data-html-size="272946" data-html-sha256="09faf508d0ccee645e60c07c3d2e97aeee245f84c9ba74bb1be5f518cacf4fed" data-pptx-path="downloads/strijp-t.pptx" data-pptx-size="1541372" data-pptx-sha256="885423a880f4b7bcce267965cbb638d1111f117c3fcd84fd49ec19dd8c67545d" checked>
+<img src="../assets/strijp-t/campus.webp" alt="" width="80" height="56" loading="lazy"><span><strong>埃因霍温 Strijp-T</strong><small>荷兰 · 埃因霍温 · PPT 2 页</small></span></label></fieldset>
+<fieldset class="download-formats"><legend>下载格式</legend><label><input type="checkbox" name="download-format" value="html" checked><span><strong>HTML 网页</strong><small>图片内嵌，离线阅读</small></span></label><label><input type="checkbox" name="download-format" value="pptx" checked><span><strong>PPT 演示文稿</strong><small>16:9，文字与表格可编辑</small></span></label></fieldset>
+<p class="download-note">HTML 与 PPT 采用统一加深蓝配色；HTML 为数字特刊长卷，PPT 为可编辑分页演示稿。多个文件将打包为 ZIP，保留正文、图片性质与来源许可。</p>
+<div class="download-bottom"><p id="download-status" role="status" aria-live="polite"></p><button type="button" id="download-start" disabled>下载所选案例</button></div>
+</dialog>
+<script>(() => {
+  'use strict';
+  const photos = [...document.querySelectorAll('.photo')];
+  const dialog = document.querySelector('#viewer');
+  const image = document.querySelector('#viewer-image');
+  const caption = document.querySelector('#viewer-caption');
+  const credit = document.querySelector('#viewer-credit');
+  const counter = document.querySelector('#viewer-count');
+  const stage = document.querySelector('.viewer-stage');
+  let current = 0;
+  let trigger = null;
+  let previousOverflow = '';
+  let touchStart = null;
+
+  function show(index) {
+    current = (index + photos.length) % photos.length;
+    const photo = photos[current];
+    const source = photo.querySelector('img');
+    image.src = source.src;
+    image.alt = source.alt;
+    caption.textContent = source.alt;
+    counter.textContent = `${String(current + 1).padStart(2, '0')} / ${String(photos.length).padStart(2, '0')}`;
+    credit.replaceChildren(photo.querySelector('.photo-credit').content.cloneNode(true));
+  }
+
+  function close() {
+    if (dialog.open) dialog.close();
+  }
+
+  photos.forEach((photo, index) => {
+    photo.addEventListener('click', () => {
+      trigger = photo;
+      show(index);
+      previousOverflow = document.body.style.overflow;
+      dialog.showModal();
+      document.body.style.overflow = 'hidden';
+      document.querySelector('#close-viewer').focus();
+    });
+  });
+  document.querySelector('#close-viewer').addEventListener('click', close);
+  document.querySelector('#prev-photo').addEventListener('click', () => show(current - 1));
+  document.querySelector('#next-photo').addEventListener('click', () => show(current + 1));
+  dialog.addEventListener('close', () => {
+    document.body.style.overflow = previousOverflow;
+    touchStart = null;
+    trigger?.focus({preventScroll: true});
+  });
+  dialog.addEventListener('click', event => {
+    if (event.target !== dialog) return;
+    const box = dialog.getBoundingClientRect();
+    if (event.clientX < box.left || event.clientX > box.right || event.clientY < box.top || event.clientY > box.bottom) close();
+  });
+  dialog.addEventListener('keydown', event => {
+    if (event.key === 'ArrowLeft' || event.key === 'ArrowRight') {
+      event.preventDefault();
+      show(current + (event.key === 'ArrowLeft' ? -1 : 1));
+    }
+    // Native dialog supplies Esc, focus trapping and inert background content.
+  });
+  stage.addEventListener('touchstart', event => {
+    touchStart = event.touches.length === 1
+      ? {x: event.touches[0].clientX, y: event.touches[0].clientY}
+      : null;
+  }, {passive: true});
+  stage.addEventListener('touchend', event => {
+    if (!touchStart || event.changedTouches.length !== 1 || event.touches.length) return;
+    const touch = event.changedTouches[0];
+    const dx = touch.clientX - touchStart.x;
+    const dy = touch.clientY - touchStart.y;
+    if (Math.abs(dx) > 55 && Math.abs(dx) > Math.abs(dy) * 1.3) show(current + (dx < 0 ? 1 : -1));
+    touchStart = null;
+  }, {passive: true});
+  stage.addEventListener('touchcancel', () => { touchStart = null; }, {passive: true});
+  document.querySelectorAll('.tag').forEach(tag => {
+    tag.addEventListener('click', () => {
+      const target = document.getElementById(tag.hash.slice(1));
+      if (target) target.focus({preventScroll: true});
+    });
+  });
+})();
+
+(() => {
+  'use strict';
+  const dialog = document.getElementById('download-dialog');
+  if (!dialog) return;
+  const cases = [...dialog.querySelectorAll('[name="download-case"]')];
+  const formats = [...dialog.querySelectorAll('[name="download-format"]')];
+  const start = document.getElementById('download-start');
+  const status = document.getElementById('download-status');
+  let controller = null;
+  // Pages redirects .html to the same resource without its extension.
+  function isDownloadResponse(response, requestedURL) {
+    const finalURL = new URL(response.url);
+    return response.ok && finalURL.origin === requestedURL.origin &&
+      (finalURL.pathname === requestedURL.pathname ||
+       (requestedURL.pathname.endsWith('.html') && finalURL.pathname === requestedURL.pathname.slice(0, -5)));
+  }
+  const selectedFiles = () => cases.filter(c => c.checked).flatMap(c => formats.filter(f => f.checked).map(f => ({
+    path: dialog.dataset.prefix + c.dataset[f.value + 'Path'],
+    size: Number(c.dataset[f.value + 'Size']), hash: c.dataset[f.value + 'Sha256'],
+    name: c.dataset.name.replace(/[<>:"/\\|?*\x00-\x1f]/g, '-') + '.' + f.value
+  })));
+  const update = () => {
+    const files = selectedFiles();
+    document.getElementById('download-count').textContent = `已选 ${cases.filter(c => c.checked).length} / ${cases.length} 个案例`;
+    if (controller) return;
+    start.disabled = !files.length;
+    status.dataset.error = 'false';
+    status.textContent = files.length ? `${files.length} 个文件，约 ${(files.reduce((sum, f) => sum + f.size, 0) / 1048576).toFixed(1)} MB` : '请选择案例和下载格式';
+  };
+  document.querySelectorAll('.download-open').forEach(button => button.addEventListener('click', () => { update(); dialog.showModal(); }));
+  document.getElementById('download-close').addEventListener('click', () => dialog.close());
+  dialog.addEventListener('close', () => controller?.abort());
+  dialog.addEventListener('cancel', () => controller?.abort());
+  dialog.addEventListener('change', update);
+  document.getElementById('download-all').addEventListener('click', () => { cases.forEach(c => { c.checked = true; }); update(); });
+  document.getElementById('download-clear').addEventListener('click', () => { cases.forEach(c => { c.checked = false; }); update(); });
+
+  // ZIP STORE with UTF-8 names, CRC32 and central directory; no external runtime.
+  const crcTable = Uint32Array.from({length: 256}, (_, n) => {
+    for (let bit = 0; bit < 8; bit++) n = (n >>> 1) ^ ((n & 1) ? 0xedb88320 : 0);
+    return n >>> 0;
+  });
+  const crc32 = bytes => {
+    let crc = 0xffffffff;
+    for (const byte of bytes) crc = (crc >>> 8) ^ crcTable[(crc ^ byte) & 255];
+    return (crc ^ 0xffffffff) >>> 0;
+  };
+  function makeZip(files) {
+    const local = [], central = []; let offset = 0, centralSize = 0;
+    const header = size => { const bytes = new Uint8Array(size); return [bytes, new DataView(bytes.buffer)]; };
+    for (const file of files) {
+      const name = new TextEncoder().encode(file.name), size = file.bytes.length, crc = crc32(file.bytes);
+      const [lh, l] = header(30);
+      l.setUint32(0, 0x04034b50, true); l.setUint16(4, 20, true); l.setUint16(6, 0x800, true);
+      l.setUint16(12, 33, true); l.setUint32(14, crc, true); l.setUint32(18, size, true); l.setUint32(22, size, true); l.setUint16(26, name.length, true);
+      const [ch, c] = header(46);
+      c.setUint32(0, 0x02014b50, true); c.setUint16(4, 20, true); c.setUint16(6, 20, true); c.setUint16(8, 0x800, true);
+      c.setUint16(14, 33, true); c.setUint32(16, crc, true); c.setUint32(20, size, true); c.setUint32(24, size, true); c.setUint16(28, name.length, true); c.setUint32(42, offset, true);
+      local.push(lh, name, file.bytes); central.push(ch, name);
+      offset += 30 + name.length + size; centralSize += 46 + name.length;
+    }
+    const [end, e] = header(22);
+    e.setUint32(0, 0x06054b50, true); e.setUint16(8, files.length, true); e.setUint16(10, files.length, true); e.setUint32(12, centralSize, true); e.setUint32(16, offset, true);
+    return new Blob([...local, ...central, end], {type: 'application/zip'});
+  }
+  start.addEventListener('click', async () => {
+    const files = selectedFiles();
+    if (!files.length || controller) return;
+    if (location.protocol === 'file:') {
+      status.dataset.error = 'true'; status.textContent = '请在案例库网站中下载，或通过本地 HTTP 服务打开此页面。'; return;
+    }
+    const active = controller = new AbortController();
+    const controls = [...dialog.querySelectorAll('input, #download-all, #download-clear')];
+    controls.forEach(c => { c.disabled = true; }); start.disabled = true;
+    status.dataset.error = 'false'; dialog.setAttribute('aria-busy', 'true');
+    try {
+      for (const [index, file] of files.entries()) {
+        status.textContent = `正在准备 ${index + 1} / ${files.length}：${file.name}`;
+        const response = await fetch(file.path, {signal: active.signal, credentials: 'same-origin', cache: 'no-store'});
+        if (!isDownloadResponse(response, new URL(file.path, location.href))) throw new Error('文件读取失败，请刷新页面确认登录后重试。');
+        file.bytes = new Uint8Array(await response.arrayBuffer());
+        if (file.bytes.length !== file.size) throw new Error('文件版本已更新或登录已过期，请刷新页面后重试。');
+        if (crypto.subtle) {
+          const hash = [...new Uint8Array(await crypto.subtle.digest('SHA-256', file.bytes))].map(n => n.toString(16).padStart(2, '0')).join('');
+          if (hash !== file.hash) throw new Error('文件校验未通过，请刷新页面后重试。');
+        }
+      }
+      if (active.signal.aborted) throw new DOMException('Cancelled', 'AbortError');
+      const blob = files.length === 1 ? new Blob([files[0].bytes], {type: files[0].name.endsWith('.html') ? 'text/html;charset=utf-8' : 'application/vnd.openxmlformats-officedocument.presentationml.presentation'}) : makeZip(files);
+      const url = URL.createObjectURL(blob), link = document.createElement('a');
+      link.href = url; link.download = files.length === 1 ? files[0].name : `案例资料_${cases.filter(c => c.checked).length}案.zip`;
+      document.body.append(link); link.click(); link.remove(); setTimeout(() => URL.revokeObjectURL(url), 60000);
+      status.textContent = '已交给浏览器下载，请查看浏览器下载列表。';
+    } catch (error) {
+      status.dataset.error = error.name === 'AbortError' ? 'false' : 'true';
+      status.textContent = error.name === 'AbortError' ? '已取消，可重新下载。' : (error instanceof TypeError ? '网络连接失败，请确认登录和网络后重试。' : error.message);
+    } finally {
+      controller = null; controls.forEach(c => { c.disabled = false; }); start.disabled = !selectedFiles().length; dialog.removeAttribute('aria-busy');
+    }
+  });
+  update();
+})();
+</script>
+</body>
+</html>

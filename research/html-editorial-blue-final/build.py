@@ -23,16 +23,7 @@ OUT_DIR = Path(__file__).resolve().parent
 CASES_DIR = OUT_DIR / "cases"
 TOKENS_PATH = OUT_DIR / "tokens.json"
 
-CASE_ORDER = [
-    "taoxichuan",
-    "kendall",
-    "htce",
-    "one-north",
-    "caojing",
-    "xinfeng",
-    "jianghai",
-    "kunshan-chain",
-]
+CASE_ORDER = [c["id"] for c in json.loads((RESEARCH_DIR / "source-cases.json").read_text(encoding="utf-8"))]
 
 DIAGRAM_KINDS = {"研究图解", "规划图", "规划示意图", "规划示意", "导览图"}
 
@@ -847,7 +838,11 @@ def build_opc_case(cb: dict[str, Any]):
             f'<p class="body-text">{esc(p["text"])}</p>'
             f'<div class="{grid}">{figures}</div></div></section>'
         )
-    return chapters, [p["heading"] for p in paragraphs]
+    titles = [p["heading"] for p in paragraphs]
+    if draft.get("presentation") != "document":
+        titles.append("借鉴点")
+        chapters.append('<section class="ed-section ed-chapter"><div class="ed-inner"><h2 class="headline">借鉴点</h2><div class="grid-3">' + ed_tag_cards(draft["tag_details"], 1) + '</div></div></section>')
+    return chapters, titles
 
 
 def build_jianghai(cb: dict[str, Any]):
@@ -933,6 +928,11 @@ BUILDERS = {
     "jianghai": build_jianghai,
     "kunshan-chain": build_kunshan_chain,
 }
+
+
+for draft in json.loads((RESEARCH_DIR / "case-copy-draft.json").read_text(encoding="utf-8")):
+    if draft.get("profile_edition"):
+        BUILDERS[draft["id"]] = build_opc_case
 
 
 def build_root_vars(tokens: dict[str, str]) -> str:
@@ -1028,7 +1028,7 @@ def render_index(tokens_cfg: dict[str, Any], cases_meta: list[dict[str, Any]]) -
             f'<div class="c-top"><span>{esc(c["en"])}</span><strong>{c["chapter_count"]} 节 · {c["image_count"]} 图 · {c["file_size_kb"]} KB</strong></div>'
             f'<h2 class="c-name">{esc(c["name"])}</h2>'
             f'<div class="c-meta">{esc(c["category"])} / {esc(c["theme"])} · {esc(c["location"])}</div>'
-            f'<a class="c-thumb" href="cases/{c["id"]}.html" target="_blank"><img src="thumbs/{c["id"]}-ch1.png" alt="{esc(c["name"])} 封面" loading="lazy" /></a>'
+            f'<a class="c-thumb" href="cases/{c["id"]}.html" target="_blank"><img src="../../{esc(c["cover"])}" alt="{esc(c["name"])} 封面" loading="lazy" /></a>'
             f'<div class="c-actions">'
             f'<a class="btn-main" href="cases/{c["id"]}.html" target="_blank">在线阅读 ↗</a>'
             f'<a class="btn-dl" href="cases/{c["id"]}.html" download="{c["id"]}.html">下载单文件 HTML</a>'
@@ -1041,7 +1041,7 @@ def render_index(tokens_cfg: dict[str, Any], cases_meta: list[dict[str, Any]]) -
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>HYL 城乡案例库 · 方案四「深邃钴蓝」八案最终下载版</title>
+  <title>HYL 城乡案例库 · 方案四「深邃钴蓝」案例下载版</title>
   <style>
     * {{ box-sizing: border-box; margin: 0; padding: 0; }}
     body {{ font-family: 'Microsoft YaHei UI', 'Microsoft YaHei', sans-serif; background: #F5F7FA; color: #111827; line-height: 1.55; }}
@@ -1074,8 +1074,8 @@ def render_index(tokens_cfg: dict[str, Any], cases_meta: list[dict[str, Any]]) -
 <body>
   <header class="hero">
     <div class="hero-k">HYL CASE LIBRARY · OPTION 4 FINAL · COOL SLATE &amp; DEEP COBALT</div>
-    <h1>方案四 · 沉浸式数字特刊长卷（深邃钴蓝 · 八案最终下载版）</h1>
-    <p>共 8 个案例 · {total_ch} 个视觉章节 · {total_img} 张内嵌高清选图。基于确认的 T2 冷白炭灰 + 钴蓝方向，将主强调色加深饱和至 <code>#1644C4</code>、重点文字/活动态加深至 <code>#0F35A3</code>，完整保留原文、55 表格单元格、{total_img} 张配图与逐图署名许可。每案均为<strong>自包含单文件 HTML</strong>，双击 <code>file://</code> 离线即开。</p>
+    <h1>方案四 · 沉浸式数字特刊长卷（深邃钴蓝 · 案例下载版）</h1>
+    <p>共 {len(cases_meta)} 个案例 · {total_ch} 个视觉章节 · {total_img} 张内嵌高清选图。基于确认的 T2 冷白炭灰 + 钴蓝方向，将主强调色加深饱和至 <code>#1644C4</code>、重点文字/活动态加深至 <code>#0F35A3</code>，完整保留原文、55 表格单元格、{total_img} 张配图与逐图署名许可。每案均为<strong>自包含单文件 HTML</strong>，双击 <code>file://</code> 离线即开。</p>
     <div class="swatches">{swatches_html}</div>
   </header>
   <main class="wrap">
@@ -1089,10 +1089,10 @@ def render_index(tokens_cfg: dict[str, Any], cases_meta: list[dict[str, Any]]) -
     </section>
     <section class="ov-box">
       <div style="display:flex;justify-content:space-between;align-items:baseline;flex-wrap:wrap;gap:8px;">
-        <h2 style="font-size:19px;">八案最终版真实渲染总览（compare/overview-8cases.png）</h2>
+        <h2 style="font-size:19px;">早期八案版式存档（compare/overview-8cases.png）</h2>
         <span style="font-size:13px;color:#4E5D73;">包含八案封面 + 代表正文/图表/导览图 1440×900 实测截屏</span>
       </div>
-      <img src="compare/overview-8cases.png" alt="八案最终版真实渲染总览" />
+      <img src="compare/overview-8cases.png" alt="早期八案版式存档" />
     </section>
   </main>
 </body>
@@ -1126,7 +1126,7 @@ def main() -> int:
         if missing or green_hits:
             all_ok = False
         out_path = CASES_DIR / f"{cid}.html"
-        out_path.write_text(html_text, encoding="utf-8")
+        out_path.write_text(html_text, encoding="utf-8", newline="\n")
         size_kb = round(out_path.stat().st_size / 1024)
         sources_count = len(collect_deduped_sources(cb))
         manifest["cases"].append(
@@ -1139,6 +1139,7 @@ def main() -> int:
                 "location": sc["location"],
                 "file": f"cases/{cid}.html",
                 "file_size_kb": size_kb,
+                "cover": cb["figs_ordered"][0]["asset"],
                 "chapter_count": len(chapters_html),
                 "chapters": ch_titles,
                 "image_count": len(cb["figs_ordered"]),

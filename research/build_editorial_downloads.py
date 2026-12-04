@@ -57,9 +57,7 @@ def main():
               'pptx_design': 'option-d-deep-cobalt', 'cases': []}
     retained = {
         "taoxichuan": "1996a498b1f8bc4532cb559f1d0e033e4dd7e0f07d63889f681523b9c4bdf342",
-        "kendall": "205391bdc07afb9365a28957e4ab883240b0a75dc3bc159d22d0566c617fec3a",
         "htce": "2c55ece38b5805007cc19adadb680ef79263b33c02b84097d916c4ccb828368c",
-        "one-north": "e40d62bcba4803b552f923ab38b76d7e26e01532e48e1606cf72b895f608543a",
         "jianghai": "ca3d2ca2f30e364e4079712e7f60283eb6a65af7198d0b0bd9a8b8e6cd70d4b6",
         "kunshan-chain": "70fea3a506de2e384b4a8b06844125a41036ab88343be869c04c8b9152f0c7bc"
 }
@@ -90,7 +88,7 @@ def main():
             path = OUT.parent / "deep-blue" / f"{slug}.pptx"
             path.parent.mkdir(exist_ok=True)
             pages = runpy.run_path(str(ROOT / "research/build_opc_deck.py"))["build"](case, path)
-            ppts[slug]["pages"] = pages
+            ppts.setdefault(slug, {})["pages"] = pages
             ppt = {"path": path.relative_to(ROOT).as_posix(), "sha256": digest(path)}
         prepared.append((slug, case, site_compatible(original), len(chapters), ppt))
     (OUT / 'cases').mkdir(parents=True, exist_ok=True)
@@ -117,7 +115,7 @@ def main():
             'html_sha256': digest(target), 'pptx_sha256': digest(ppt_target)})
     (downloads / 'manifest.json').write_text(json.dumps(manifest, ensure_ascii=False, indent=2)+'\n', encoding='utf-8')
     rows = ''.join(f'<li><a href="cases/{c["id"]}.html">{html.escape(c["name"])}</a><span>{c["chapters"]} 节</span><a href="cases/{c["id"]}.html" download>下载 HTML</a></li>' for c in manifest['cases'])
-    index = '<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>城乡案例库 · 数字特刊</title><style>body{max-width:960px;margin:64px auto;padding:0 24px;background:#F5F7FA;color:#111827;font:17px/1.8 Microsoft YaHei,sans-serif}h1{font-size:36px}ul{padding:0}li{display:flex;flex-wrap:wrap;gap:20px;padding:22px 0;border-bottom:1px solid #DCE3EE}li>a:first-child{flex:1;min-width:210px}a{color:#1644C4}span{color:#526071}</style></head><body><p>城市设计小组 · 案例库</p><h1>沉浸式数字特刊</h1><p>八个案例，完整图文与来源。点击案例阅读，或下载单文件离线打开。</p><ul>'+rows+'</ul></body></html>'
+    index = '<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>城乡案例库 · 数字特刊</title><style>body{max-width:960px;margin:64px auto;padding:0 24px;background:#F5F7FA;color:#111827;font:17px/1.8 Microsoft YaHei,sans-serif}h1{font-size:36px}ul{padding:0}li{display:flex;flex-wrap:wrap;gap:20px;padding:22px 0;border-bottom:1px solid #DCE3EE}li>a:first-child{flex:1;min-width:210px}a{color:#1644C4}span{color:#526071}</style></head><body><p>城市设计小组 · 案例库</p><h1>沉浸式数字特刊</h1><p>各案例的完整图文与来源。点击案例阅读，或下载单文件离线打开。</p><ul>'+rows+'</ul></body></html>'
     (OUT / 'index.html').write_text(index, encoding='utf-8')
     archive = ROOT / 'deliverables/case-downloads-editorial-html.zip'
     with zipfile.ZipFile(archive, 'w', zipfile.ZIP_DEFLATED) as z:

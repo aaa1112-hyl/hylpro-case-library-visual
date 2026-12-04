@@ -9,7 +9,7 @@ cases = json.loads((ROOT / 'research/source-cases.json').read_text(encoding='utf
 drafts = {c['id']: c for c in json.loads((ROOT / 'research/case-copy-draft.json').read_text(encoding='utf-8'))}
 selection = json.loads((ROOT / 'research/selected-assets.json').read_text(encoding='utf-8'))['selection']
 image_count = sum(len(chosen) for chosen in selection.values())
-original_image_count = sum(len(selection[c['id']]) for c in cases if c.get('provenance', {}).get('type') != 'user-document')
+original_image_count = sum(f["source"] == "original-library-v3" for f in json.loads((ROOT / "research/selected-assets.json").read_text(encoding="utf-8"))["files"])
 document_cases = [c for c in cases if c.get('provenance', {}).get('type') == 'user-document']
 lines = [f'# {len(cases)} 个项目的文字与标签', '', '常规案例保留四段正文、六项特色及深入阅读；三主题定稿按原文显示核心特色；完整报告按章节保留全部段落与表格。补充关键词单独列示。各案注明原库资料或用户文档来源，项目事实与借鉴分析应分别理解。', '']
 credits = ['# 素材来源与许可', '', f'当前共使用 {image_count} 张资料图像。原案例库的 {original_image_count} 张选图保留原文件，SHA256 与原库 V3 一致；新增图片按各案来源记录单独追溯。文件摘要见 `research/selected-assets.json`，第三方图片不适用统一开源许可。', '']
@@ -64,27 +64,20 @@ for case in cases:
     for n in selection[case['id']]:
         g = case['gallery'][n-1]
         credits += ['### ' + g['asset'], '', '- 图像性质：' + g['kind'], '- 说明：' + g['caption']]
-        for key,label in [('originLabel','来源标记'),('credit','作者'),('license','许可'),('licenseUrl','许可地址'),('sourceUrl','来源地址'),('modification','处理说明' if image_from_document else '原库转换说明')]:
+        for key,label in [('originLabel','来源标记'),('credit','作者'),('license','许可'),('licenseUrl','许可地址'),('sourceUrl','来源地址'),('modification','处理说明')]:
             if g.get(key): credits.append(f'- {label}：{g[key]}')
         if not g.get('license'): credits.append('- 许可：原资料未注明，保留原使用边界。')
         credits.append('')
 credits += ['## 设计参考', '', '官方预览图沿用初始选型资料，仅用于设计参考，不作为案例照片。新增公开源码取样、固定 commit、SHA256 和上游许可证见 [设计参考取样](design-reference-extraction.md)。', '']
 points = json.loads((ROOT / 'research/lesson-points.json').read_text(encoding='utf-8'))
 catalogue = json.loads((ROOT / 'research/lesson-sources.json').read_text(encoding='utf-8'))
-credits += ['## 小案例库产业专题 · Word 新增配图', '']
-for image in catalogue['figures'].values():
-    credits += ['### ' + image['caption'], '', f"- 来源：{image['source']}，{image['node']}（{image['member']}）",
-                f"- {image['kind']} · {image['credit']} · {image['license']} · {image['ai_label']}",
-                f"- {image['processing']}。[查看配图](../{image['asset']})", '']
-lines += ['## 小案例库 · 按借鉴点对照', '', '[阅读完整图文与项目原文](../lessons.html)', '']
+lines += ['## 按借鉴点对照', '', '[阅读借鉴点对照](../lessons.html)', '']
 for point in points:
-    lines += ['### ' + point['title'], '', point['method'], '']
+    lines += ['### ' + point['short'], '', point['method'], '']
     for example in point['examples']:
-        project = catalogue['projects'][example['project']]
-        record = catalogue['records'][example['record']]
-        lines += [f"**{project['name']}**　{example['heading']}", '',
-                  '> ' + record['body'][example['paragraph']], '', record['attribution'], '']
-    lines += ['用于项目策划　' + point['application'], '']
+        slug = example['project']
+        lines += [f'- [{catalogue["projects"][slug]["name"]}](../cases/{slug}.html)　{example["heading"]}']
+    lines.append('')
 (ROOT / 'docs/project-copy.md').write_text('\n'.join(lines), encoding='utf-8', newline='\n')
 (ROOT / 'docs/asset-credits.md').write_text('\n'.join(credits), encoding='utf-8', newline='\n')
 print(f'Synchronized {len(cases)} cases and {image_count} image credits')

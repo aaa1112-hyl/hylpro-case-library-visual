@@ -49,3 +49,9 @@ dialog{width:min(96vw,1600px);max-height:96dvh;padding:0;border:0;border-radius:
 @media print{body{background:#fff;color:#111}.topbar{position:static}.wrap{width:100%}.topnav,.tag-row,.gallery-foot,.reference,.project-nav,.bottom,dialog{display:none}.intro{padding-top:20px}.mosaic{aspect-ratio:1.9;print-color-adjust:exact}.photo{print-color-adjust:exact}.case-paragraph{color:#222}.feature{background:#eee;print-color-adjust:exact;break-inside:avoid}.features{gap:16px}.feature h3,.feature-text,.feature-text strong{color:#111}.overview{gap:30px}.feature-number,.english,.intro-meta{color:#555}}
 
 .project-keywords{display:flex;align-items:center;flex-wrap:wrap;gap:8px;margin:0 0 24px;color:var(--muted);font-size:12px}.keywords-label{margin-right:4px}.keyword-chip{display:inline-block;border:1px solid var(--line);border-radius:7px;padding:5px 10px;line-height:1.5}.features.features-document{grid-template-columns:1fr}.features-document .feature{display:grid;grid-template-columns:minmax(140px,.65fr) minmax(0,2.35fr);gap:24px 36px}.features-document .feature h3{margin:0}.features-document .feature-text{font-size:15px;line-height:2.05}@media(max-width:800px){.features-document .feature{display:block}.features-document .feature h3{margin-bottom:16px}.features-document .feature-text{font-size:14px}}
+
+.mosaic.mosaic-1{grid-template:"a" 1fr / 1fr;aspect-ratio:2.2}
+.mosaic.mosaic-2{grid-template:"a b" 1fr / 1fr 1fr;aspect-ratio:2}
+.mosaic-9{grid-template-areas:"a a a b b c" "a a a b b c" "d d e e f f" "g g h h i i"}
+.related-lessons{margin:2.5rem 0}.related-lessons a{text-decoration:underline;text-underline-offset:.2em}
+@media(max-width:560px){.mosaic.mosaic-1{aspect-ratio:1.45}.mosaic.mosaic-2{grid-template:"a" 1fr "b" 1fr / 1fr;aspect-ratio:.85}.mosaic-9{grid-template: "a a" 48vw "b c" 25vw "d e" 25vw "f g" 25vw "h i" 25vw / 1fr 1fr;aspect-ratio:auto}}

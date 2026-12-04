@@ -1060,6 +1060,22 @@
           1920,
           1280
         ]
+      },
+      {
+        "asset": "assets/kendall/industry-source.webp",
+        "caption": "肯德尔广场 MIT 迎宾中心周边的建筑与公共空间",
+        "kind": "项目资料照片",
+        "originLabel": "MIT 项目资料",
+        "sourceUrl": "https://web.mit.edu/files/images/202206/Media-Kendall-Welcome-Center.jpg",
+        "credit": "MIT 发布；摄影者未注明",
+        "license": "来源未注明转载许可",
+        "modification": "保留完整画面，等比转为 WebP",
+        "ai_label": "来源未标注 AI 生成",
+        "size": [
+          600,
+          400
+        ],
+        "file": "industry-source.webp"
       }
     ],
     "sources": [
@@ -1104,6 +1120,22 @@
         "title": "MIT News：MIT Museum opening",
         "url": "https://news.mit.edu/2022/mit-museum-opening-0930",
         "note": "2022-09-30；博物馆于2022年10月2日在肯德尔新址开放及公众教育。"
+      },
+      {
+        "title": "产业空间更新_灵感地图_Word版.docx",
+        "type": "user-document"
+      },
+      {
+        "title": "剑桥市Kendall Square介绍",
+        "url": "https://www.cambridgema.gov/cdd/economicopportunityanddevelopment/aboutcambridge/kendallsq"
+      },
+      {
+        "title": "MIT Kendall Square Initiative",
+        "url": "https://kendallsquare.mit.edu/"
+      },
+      {
+        "title": "Volpe混合开发项目",
+        "url": "https://www.cambridgema.gov/digital/stories/2025/thecambridgelifefallwinter2025/volpesitetransformingintomixeduseproject"
       }
     ],
     "updated": "2026-09-27",
@@ -1228,6 +1260,11 @@
     "readingStats": {
       "characters": 3962,
       "minutes": 10
+    },
+    "copy_provenance": {
+      "type": "user-document",
+      "title": "产业空间更新_灵感地图_Word版.docx",
+      "updated": "2026-12-04"
     }
   },
   {
@@ -2293,6 +2330,36 @@
           1920,
           1440
         ]
+      },
+      {
+        "asset": "assets/industry-word-20261204/figure-01.webp",
+        "caption": "Fusionopolis One 双塔及低层裙房",
+        "kind": "建筑照片",
+        "originLabel": "产业空间更新_灵感地图_Word版.docx · 02｜Fusionopolis One：研发办公、生活服务与轨道交通垂直复合",
+        "credit": "原稿未注明作者",
+        "license": "原稿未注明转载许可",
+        "modification": "保留完整画面，等比转为 WebP",
+        "ai_label": "原稿未标注 AI 生成",
+        "size": [
+          880,
+          659
+        ],
+        "file": "figure-01.webp"
+      },
+      {
+        "asset": "assets/industry-word-20261204/figure-07.webp",
+        "caption": "Fusionopolis One 垂直社区：纬壹地铁站、研发空间、会议室、公寓和公共服务",
+        "kind": "功能分析图",
+        "originLabel": "产业空间更新_灵感地图_Word版.docx · 09｜纬壹研发、大士制造：生物医药创新链的跨区协作",
+        "credit": "原稿未注明作者",
+        "license": "原稿未注明转载许可",
+        "modification": "保留完整画面，等比转为 WebP",
+        "ai_label": "原稿未标注 AI 生成",
+        "size": [
+          653,
+          366
+        ],
+        "file": "figure-07.webp"
       }
     ],
     "sources": [
@@ -2337,6 +2404,26 @@
         "title": "NParks：one-north Park",
         "url": "https://www.nparks.gov.sg/visit/parks/park-detail/one-north-park",
         "note": "截至2026-09-27公园页面，8.9公顷现行游园范围及分区；区别历史总体规划绿地。"
+      },
+      {
+        "title": "产业空间更新_灵感地图_Word版.docx",
+        "type": "user-document"
+      },
+      {
+        "title": "JTC项目资料",
+        "url": "https://www.jtc.gov.sg/find-space/fusionopolis-one"
+      },
+      {
+        "title": "新加坡城市发展研究：one-north",
+        "url": "https://www.clc.gov.sg/docs/default-source/urban-systems-studies/uss-one-north.pdf#page=37"
+      },
+      {
+        "title": "新加坡经济发展局：生物医药产业",
+        "url": "https://www.edb.gov.sg/cn/our-industries/biotechnology-pharmaceuticals.html"
+      },
+      {
+        "title": "先进制造与产业园区",
+        "url": "https://www.edb.gov.sg/en/business-insights/insights/advanced-manufacturing-in-singapore-built-for-whats-next.html"
       }
     ],
     "updated": "2026-09-27",
@@ -2461,6 +2548,11 @@
     "readingStats": {
       "characters": 4039,
       "minutes": 10
+    },
+    "copy_provenance": {
+      "type": "user-document",
+      "title": "产业空间更新_灵感地图_Word版.docx",
+      "updated": "2026-12-04"
     }
   },
   {
@@ -4017,6 +4109,531 @@
       "title": "11月例会-案例.docx",
       "added": "2026-11-06",
       "verified_at": "2026-11-06"
+    }
+  },
+  {
+    "id": "fuxing",
+    "name": "复兴岛国际创新创业集聚区",
+    "en": "FUXING ISLAND",
+    "location": "中国 · 上海杨浦",
+    "category": "城市",
+    "theme": "分期启用",
+    "summary": "复兴岛的政策价值在于把“战略留白”与近期科创孵化需求衔接起来。根据上海市规划资源局指导意见，在保障土地权益和管理完整性、确保不影响远期规划实施的前提下，对已收储土地、城市公地及可安全利用的建构筑物，按过渡型综合利用规划，在规划期内以储备土地租赁方式开展利用；区政府可遴选平台公司，由平台公司与市、区两级储备机构签订过渡利用协议。",
+    "title": "以协议明确使用期限",
+    "facts": [
+      [
+        "所在地区",
+        "中国 · 上海杨浦"
+      ],
+      [
+        "研究重点",
+        "分期启用"
+      ],
+      [
+        "重点对象",
+        "储备土地租赁 / 租金评估"
+      ]
+    ],
+    "gallery": [
+      {
+        "asset": "assets/industry-word-20261204/figure-06.webp",
+        "caption": "复兴岛滨水工业场地、厂房与码头吊机",
+        "kind": "场地资料照片",
+        "originLabel": "产业空间更新_灵感地图_Word版.docx · 06｜老厂房 → 共享研发与中试孵化载体",
+        "credit": "原稿未注明作者",
+        "license": "原稿未注明转载许可",
+        "modification": "保留完整画面，等比转为 WebP",
+        "ai_label": "原稿未标注 AI 生成",
+        "size": [
+          1074,
+          711
+        ],
+        "file": "figure-06.webp"
+      }
+    ],
+    "sources": [
+      {
+        "title": "产业空间更新_灵感地图_Word版.docx · 复兴岛国际创新创业集聚区",
+        "type": "user-document"
+      },
+      {
+        "title": "区政府实施方案",
+        "url": "https://www.shyp.gov.cn/zhengwu/qfb-zfwj/2026/42/1432.html"
+      },
+      {
+        "title": "规划资源指导意见",
+        "url": "https://ghzyj.sh.gov.cn/zcwj/zhl/20251217/b69d96a09fb4445fbe23f041a6316f44.html"
+      },
+      {
+        "title": "产业空间更新_灵感地图_Word版.docx · 老厂房 → 共享研发与中试孵化载体",
+        "type": "user-document"
+      }
+    ],
+    "copy_provenance": {
+      "type": "user-document",
+      "title": "产业空间更新_灵感地图_Word版.docx",
+      "updated": "2026-12-04"
+    }
+  },
+  {
+    "id": "yangming",
+    "name": "无锡扬名空天产业园",
+    "en": "YANGMING AEROSPACE INDUSTRIAL PARK",
+    "location": "中国 · 无锡扬名",
+    "category": "城市",
+    "theme": "连片整备",
+    "summary": "自然资源部《盘活存量土地和低效用地典型案例2026版》将其作为“规划引领片区统筹、空间重构园区提质”的案例。项目通过片区规划统筹和土地连片整备，优化传统工业区布局，腾出集中连片土地，形成产业协同、空间共享、生态融合的发展格局，并吸引空天产业链主企业集聚。",
+    "title": "按链主需求整备地块",
+    "facts": [
+      [
+        "所在地区",
+        "中国 · 无锡扬名"
+      ],
+      [
+        "研究重点",
+        "连片整备"
+      ],
+      [
+        "重点对象",
+        "空天产业链 / 连片整备"
+      ]
+    ],
+    "gallery": [
+      {
+        "asset": "assets/industry-word-20261204/figure-02.webp",
+        "caption": "无锡现代产业园建筑群，原稿用作扬名片区的空间示意",
+        "kind": "参考照片",
+        "originLabel": "产业空间更新_灵感地图_Word版.docx · 03｜扬名空天产业园产业升级",
+        "credit": "原稿未注明作者",
+        "license": "原稿未注明转载许可",
+        "modification": "保留完整画面，等比转为 WebP",
+        "ai_label": "原稿未标注 AI 生成",
+        "size": [
+          1440,
+          810
+        ],
+        "file": "figure-02.webp"
+      }
+    ],
+    "sources": [
+      {
+        "title": "产业空间更新_灵感地图_Word版.docx · 扬名空天产业园产业升级",
+        "type": "user-document"
+      },
+      {
+        "title": "自然资源部2026版典型案例（转载）",
+        "url": "https://www.hunan.gov.cn/zqt/zcsd/202610/t20261014_34080655.html"
+      },
+      {
+        "title": "产业园建筑项目资料",
+        "url": "https://www.cscec.com/zgjz_new/xwzx_new/zqydt_new/202410/3820454.html"
+      },
+      {
+        "title": "产业空间更新_灵感地图.html · 从零散地块到产业街坊：片区级资源统筹",
+        "type": "user-document"
+      }
+    ],
+    "copy_provenance": {
+      "type": "user-document",
+      "title": "产业空间更新_灵感地图_Word版.docx",
+      "updated": "2026-12-04"
+    }
+  },
+  {
+    "id": "hanggang",
+    "name": "杭州杭钢半山基地",
+    "en": "HANGGANG BANSHAN BASE",
+    "location": "中国 · 杭州半山",
+    "category": "城市",
+    "theme": "连片整备",
+    "summary": "杭钢半山基地通过适配存量盘活修编详细规划单元规划，合理核定片区内项目规划指标，推动国有企业存量土地连片盘活与跨宗地整合。自然资源部2026版典型案例披露，项目投资超过百亿元，新增产业空间超过23万平方米，亩均产值提升至2500万元。",
+    "title": "在规划单元内统筹指标",
+    "facts": [
+      [
+        "所在地区",
+        "中国 · 杭州半山"
+      ],
+      [
+        "研究重点",
+        "连片整备"
+      ],
+      [
+        "重点对象",
+        "跨宗地整合 / 详规单元"
+      ]
+    ],
+    "gallery": [
+      {
+        "asset": "assets/industry-word-20261204/figure-03.webp",
+        "caption": "高炉、烟囱与保留的工业构筑物",
+        "kind": "工业遗存照片",
+        "originLabel": "产业空间更新_灵感地图_Word版.docx · 04｜杭钢半山基地转型发展",
+        "credit": "原稿未注明作者",
+        "license": "原稿未注明转载许可",
+        "modification": "保留完整画面，等比转为 WebP",
+        "ai_label": "原稿未标注 AI 生成",
+        "size": [
+          898,
+          522
+        ],
+        "file": "figure-03.webp"
+      }
+    ],
+    "sources": [
+      {
+        "title": "产业空间更新_灵感地图_Word版.docx · 杭钢半山基地转型发展",
+        "type": "user-document"
+      },
+      {
+        "title": "自然资源部2026版典型案例（转载）",
+        "url": "https://www.hunan.gov.cn/zqt/zcsd/202610/t20261014_34080655.html"
+      },
+      {
+        "title": "新华网：杭钢公园更新",
+        "url": "https://www.xinhuanet.com/ci/20260204/1af17b1c873643a285ebadd391eb3159/c.html"
+      },
+      {
+        "title": "产业空间更新_灵感地图.html · 从零散地块到产业街坊：片区级资源统筹",
+        "type": "user-document"
+      }
+    ],
+    "copy_provenance": {
+      "type": "user-document",
+      "title": "产业空间更新_灵感地图_Word版.docx",
+      "updated": "2026-12-04"
+    }
+  },
+  {
+    "id": "zhishang",
+    "name": "张江水泥厂 · 张江之尚",
+    "en": "ZHANGJIANG CEMENT PLANT",
+    "location": "中国 · 上海浦东",
+    "category": "城市",
+    "theme": "厂房再用",
+    "summary": "张江水泥厂原为工业用地，停产后通过上海地产集团与张江集团合作启动保护性更新。项目转型为研发总部通用类科研设计空间，总建筑面积约44万平方米，规划包括新建研发建筑和工业遗存更新建筑；原有联合储库、水泥筒仓、烟囱、窑尾塔等得到保留、加固和改造。",
+    "title": "把研发载体与筒仓分工",
+    "facts": [
+      [
+        "所在地区",
+        "中国 · 上海浦东"
+      ],
+      [
+        "研究重点",
+        "厂房再用"
+      ],
+      [
+        "重点对象",
+        "水泥筒仓 / 研发总部"
+      ]
+    ],
+    "gallery": [
+      {
+        "asset": "assets/industry-word-20261204/figure-04.webp",
+        "caption": "张江水泥厂场地与既有构筑物鸟瞰",
+        "kind": "场地资料照片",
+        "originLabel": "产业空间更新_灵感地图_Word版.docx · 05｜张江水泥厂更新项目（张江之尚）",
+        "credit": "原稿未注明作者",
+        "license": "原稿未注明转载许可",
+        "modification": "保留完整画面，等比转为 WebP",
+        "ai_label": "原稿未标注 AI 生成",
+        "size": [
+          950,
+          528
+        ],
+        "file": "figure-04.webp"
+      },
+      {
+        "asset": "assets/industry-word-20261204/figure-05.webp",
+        "caption": "筒仓之间的步行空间和水面",
+        "kind": "空间表现图",
+        "originLabel": "产业空间更新_灵感地图_Word版.docx · 05｜张江水泥厂更新项目（张江之尚）",
+        "credit": "原稿未注明作者",
+        "license": "原稿未注明转载许可",
+        "modification": "保留完整画面，等比转为 WebP",
+        "ai_label": "原稿未标注 AI 生成",
+        "size": [
+          1042,
+          710
+        ],
+        "file": "figure-05.webp"
+      }
+    ],
+    "sources": [
+      {
+        "title": "产业空间更新_灵感地图_Word版.docx · 张江水泥厂更新项目（张江之尚）",
+        "type": "user-document"
+      },
+      {
+        "title": "上海市规划资源局项目介绍",
+        "url": "https://ghzyj.sh.gov.cn/pd/20240204/6c7a26db65c347ecbc340417dc382f48.html"
+      },
+      {
+        "title": "国家典型案例材料",
+        "url": "https://www.gov.cn/zhengce/zhengceku/202408/P020240827353888638793.pdf#page=27"
+      },
+      {
+        "title": "产业空间更新_灵感地图.html · 研发总部 + 工业遗存 + 文体商业配套",
+        "type": "user-document"
+      }
+    ],
+    "copy_provenance": {
+      "type": "user-document",
+      "title": "产业空间更新_灵感地图_Word版.docx",
+      "updated": "2026-12-04"
+    }
+  },
+  {
+    "id": "tuas",
+    "name": "新加坡大士生物医药园",
+    "en": "TUAS BIOMEDICAL PARK",
+    "location": "新加坡 · 大士",
+    "category": "城市",
+    "theme": "跨区分工",
+    "summary": "新加坡生物医药产业形成了研发与制造相互支撑的空间分工：纬壹科技城聚集研究机构、企业实验室和创新平台，支撑药物发现、研发合作与技术转化；大士生物医药园则承载高标准制药、疫苗、生物制品和医疗科技制造。新加坡经济发展局资料显示，大士园区拥有专业化公用设施与成熟制造企业集群，能够支持企业建立和扩展生产能力。",
+    "title": "研发与制造分区选址",
+    "facts": [
+      [
+        "所在地区",
+        "新加坡 · 大士"
+      ],
+      [
+        "研究重点",
+        "跨区分工"
+      ],
+      [
+        "重点对象",
+        "生物医药制造 / 公用工程"
+      ]
+    ],
+    "gallery": [
+      {
+        "asset": "assets/tuas/industry-source.webp",
+        "caption": "JTC Space @ Tuas Biomedical Park 建筑入口",
+        "kind": "项目资料照片",
+        "originLabel": "JTC 项目资料",
+        "sourceUrl": "https://www.jtc.gov.sg/-/media/project/jtc-cx/corpweb/assets/find-space/jtc-space-tuas-biomedical-park/cover-jtc-space-tbp-1.jpg",
+        "credit": "JTC 发布；摄影者未注明",
+        "license": "来源未注明转载许可",
+        "modification": "保留完整画面，等比转为 WebP",
+        "ai_label": "来源未标注 AI 生成",
+        "size": [
+          1440,
+          672
+        ],
+        "file": "industry-source.webp"
+      }
+    ],
+    "sources": [
+      {
+        "title": "产业空间更新_灵感地图_Word版.docx · 纬壹研发、大士制造：生物医药创新链的跨区协作",
+        "type": "user-document"
+      },
+      {
+        "title": "新加坡经济发展局：生物医药产业",
+        "url": "https://www.edb.gov.sg/cn/our-industries/biotechnology-pharmaceuticals.html"
+      },
+      {
+        "title": "先进制造与产业园区",
+        "url": "https://www.edb.gov.sg/en/business-insights/insights/advanced-manufacturing-in-singapore-built-for-whats-next.html"
+      }
+    ],
+    "copy_provenance": {
+      "type": "user-document",
+      "title": "产业空间更新_灵感地图_Word版.docx",
+      "updated": "2026-12-04"
+    }
+  },
+  {
+    "id": "route128",
+    "name": "波士顿 Route 128 科技走廊",
+    "en": "ROUTE 128 TECHNOLOGY CORRIDOR",
+    "location": "美国 · 波士顿地区",
+    "category": "城市",
+    "theme": "跨区分工",
+    "summary": "波士顿128号公路沿线长期集聚高校、科研机构、电子与计算机企业及高技术研发设施，形成围绕区域交通廊道展开的创新产业带。与Kendall Square较为紧凑的城市型创新街区相比，128号公路更突出分布式园区、企业研发总部与区域交通可达性，高校人才和研究成果通过企业、创业团队及专业服务网络进入产业化环节。",
+    "title": "沿走廊识别不同节点",
+    "facts": [
+      [
+        "所在地区",
+        "美国 · 波士顿地区"
+      ],
+      [
+        "研究重点",
+        "跨区分工"
+      ],
+      [
+        "重点对象",
+        "区域创新廊道 / 高校知识转化"
+      ]
+    ],
+    "gallery": [
+      {
+        "asset": "assets/industry-word-20261204/figure-08.webp",
+        "caption": "波士顿高校、科研机构与企业的区域分布",
+        "kind": "区域关系示意图",
+        "originLabel": "产业空间更新_灵感地图_Word版.docx · 11｜Route 128：高校知识转化与分布式高技术产业集聚",
+        "credit": "原稿未注明作者",
+        "license": "原稿未注明转载许可",
+        "modification": "保留完整画面，等比转为 WebP",
+        "ai_label": "原稿未标注 AI 生成",
+        "size": [
+          807,
+          480
+        ],
+        "file": "figure-08.webp"
+      }
+    ],
+    "sources": [
+      {
+        "title": "产业空间更新_灵感地图_Word版.docx · Route 128：高校知识转化与分布式高技术产业集聚",
+        "type": "user-document"
+      },
+      {
+        "title": "Massachusetts Technology Collaborative",
+        "url": "https://www.mass.gov/orgs/massachusetts-technology-collaborative"
+      },
+      {
+        "title": "剑桥创新集群背景资料",
+        "url": "https://www.cambridgema.gov/cdd/economicopportunityanddevelopment/aboutcambridge/kendallsq"
+      }
+    ],
+    "copy_provenance": {
+      "type": "user-document",
+      "title": "产业空间更新_灵感地图_Word版.docx",
+      "updated": "2026-12-04"
+    }
+  },
+  {
+    "id": "strijp-s",
+    "name": "埃因霍温 Strijp-S",
+    "en": "STRIJP-S",
+    "location": "荷兰 · 埃因霍温",
+    "category": "城市",
+    "theme": "分期启用",
+    "summary": "Strijp-S是飞利浦原工业基地，城市与开发合作方通过分期更新，将曾经相对封闭的工业区转化为开放的创意与科技城区。保留厂房和实验室等具有识别度的工业建筑，并引入设计、媒体、创意产业、创业企业、文化活动、办公与居住等功能，使工业遗产成为创新生态的空间载体。",
+    "title": "先用旧厂房导入活动",
+    "facts": [
+      [
+        "所在地区",
+        "荷兰 · 埃因霍温"
+      ],
+      [
+        "研究重点",
+        "分期启用"
+      ],
+      [
+        "重点对象",
+        "工业遗产 / 分期开放"
+      ]
+    ],
+    "gallery": [
+      {
+        "asset": "assets/industry-word-20261204/figure-09.webp",
+        "caption": "滨水办公建筑及公共空间，原稿用于 Strijp-S 节点的空间参考",
+        "kind": "参考照片",
+        "originLabel": "产业空间更新_灵感地图_Word版.docx · 12｜Strijp-S：飞利浦旧工业基地转型为创意科技城区",
+        "credit": "原稿未注明作者",
+        "license": "原稿未注明转载许可",
+        "modification": "保留完整画面，等比转为 WebP",
+        "ai_label": "原稿未标注 AI 生成",
+        "size": [
+          908,
+          553
+        ],
+        "file": "figure-09.webp"
+      }
+    ],
+    "sources": [
+      {
+        "title": "产业空间更新_灵感地图_Word版.docx · Strijp-S：飞利浦旧工业基地转型为创意科技城区",
+        "type": "user-document"
+      },
+      {
+        "title": "Strijp-S官方历史介绍",
+        "url": "https://www.strijp-s.nl/en/history"
+      },
+      {
+        "title": "Brainport创新园区介绍",
+        "url": "https://brainporteindhoven.com/int/discover-brainport-eindhoven/innovation-campuses/strijp-district"
+      }
+    ],
+    "copy_provenance": {
+      "type": "user-document",
+      "title": "产业空间更新_灵感地图_Word版.docx",
+      "updated": "2026-12-04"
+    }
+  },
+  {
+    "id": "strijp-t",
+    "name": "埃因霍温 Strijp-T",
+    "en": "STRIJP-T",
+    "location": "荷兰 · 埃因霍温",
+    "category": "城市",
+    "theme": "厂房再用",
+    "summary": "Strijp-T同样源自飞利浦工业基地，更新后成为面向创新制造企业、研究机构和教育活动的产业园区。其定位更偏向技术应用和制造创新，通过企业入驻、研究合作与人才培养形成协作场景，并保留原工业建筑的结构特征和场地记忆。",
+    "title": "在旧厂房中保留生产",
+    "facts": [
+      [
+        "所在地区",
+        "荷兰 · 埃因霍温"
+      ],
+      [
+        "研究重点",
+        "厂房再用"
+      ],
+      [
+        "重点对象",
+        "创新制造 / 厂房再用"
+      ]
+    ],
+    "gallery": [
+      {
+        "asset": "assets/strijp-t/campus.webp",
+        "caption": "Strijp-T 园区的厂房屋顶、烟囱与更新建筑",
+        "kind": "项目资料照片",
+        "originLabel": "Brainport Eindhoven 项目资料",
+        "sourceUrl": "https://brainporteindhoven.com/fileadmin/_processed_/e/e/csm_Strijp_T_header_959fe101c1.jpg",
+        "credit": "Brainport Eindhoven 发布；摄影者未注明",
+        "license": "来源未注明转载许可",
+        "modification": "保留完整画面，等比转为 WebP",
+        "ai_label": "来源未标注 AI 生成",
+        "size": [
+          600,
+          401
+        ],
+        "file": "campus.webp"
+      },
+      {
+        "asset": "assets/strijp-t/industry-source.webp",
+        "caption": "Strijp-T 合作报道中的园区代表与区域合作方",
+        "kind": "项目资料照片",
+        "originLabel": "Brainport Eindhoven 项目资料",
+        "sourceUrl": "https://brainporteindhoven.com/en/in-depth/strijp-t-campus-innovation-and-collaboration-go-hand-in-hand-with-a-nod-to-history",
+        "credit": "Brainport Eindhoven 发布；摄影者未注明",
+        "license": "来源未注明转载许可",
+        "modification": "保留完整画面，等比转为 WebP",
+        "ai_label": "来源未标注 AI 生成",
+        "size": [
+          1440,
+          756
+        ],
+        "file": "industry-source.webp"
+      }
+    ],
+    "sources": [
+      {
+        "title": "产业空间更新_灵感地图.html · Strijp-T：创新制造企业、研究机构与教育协作",
+        "type": "user-document"
+      },
+      {
+        "title": "Brainport：Strijp-T产业协作案例",
+        "url": "https://brainporteindhoven.com/en/in-depth/strijp-t-campus-innovation-and-collaboration-go-hand-in-hand-with-a-nod-to-history"
+      }
+    ],
+    "copy_provenance": {
+      "type": "user-document",
+      "title": "产业空间更新_灵感地图.html",
+      "updated": "2026-12-04"
     }
   }
 ]

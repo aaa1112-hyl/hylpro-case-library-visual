@@ -5,7 +5,8 @@
       "records": [
         "map0",
         "map5"
-      ]
+      ],
+      "profile": "fuxing"
     },
     "one-north": {
       "name": "新加坡纬壹科技城",
@@ -20,27 +21,31 @@
       "records": [
         "map2",
         "map6"
-      ]
+      ],
+      "profile": "yangming"
     },
     "hanggang": {
       "name": "杭州杭钢半山基地",
       "records": [
         "map3",
         "map6"
-      ]
+      ],
+      "profile": "hanggang"
     },
     "zhishang": {
       "name": "张江水泥厂 · 张江之尚",
       "records": [
         "map4",
         "map7"
-      ]
+      ],
+      "profile": "zhishang"
     },
     "tuas": {
       "name": "新加坡大士生物医药园",
       "records": [
         "map8"
-      ]
+      ],
+      "profile": "tuas"
     },
     "kendall": {
       "name": "肯德尔创新区",
@@ -53,19 +58,22 @@
       "name": "波士顿 Route 128 科技走廊",
       "records": [
         "map10"
-      ]
+      ],
+      "profile": "route128"
     },
     "strijp-s": {
       "name": "埃因霍温 Strijp-S",
       "records": [
         "map11"
-      ]
+      ],
+      "profile": "strijp-s"
     },
     "strijp-t": {
       "name": "埃因霍温 Strijp-T",
       "records": [
         "map12"
-      ]
+      ],
+      "profile": "strijp-t"
     },
     "caojing": {
       "name": "漕泾水库村",

@@ -35,7 +35,7 @@ for c in drafts:
         p['character_count']=len(p['text'])
         p['han_character_count']=len(re.findall('[\u4e00-\u9fff]',p['text']))
         assert p['text'].strip(),(c['id'],i)
-        if c.get('presentation')!='document':
+        if c.get('presentation')!='document' and not c.get('profile_edition'):
             assert 100<=p['han_character_count']<=150,(c['id'],i)
             assert p['heading']=='项目概况与背景' if i==0 else bool(p['heading'].strip())
         else:

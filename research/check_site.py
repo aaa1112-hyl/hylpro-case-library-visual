@@ -398,7 +398,7 @@ class Audit:
         self.check(len(manifest) == len(assets["files"]) == image_count, "source_contract", "Expected one unique manifest record per selected image")
         for case in sources:
             chosen = assets["selection"][case["id"]]
-            self.check(len(chosen) in {3, 5, 7, 8, 10} and len(set(chosen)) == len(chosen), "source_contract", f"{case['id']}: expected 3, 5, 7, 8 or 10 distinct selected images")
+            self.check(len(chosen) in {1, 2, 3, 5, 7, 8, 9, 10} and len(set(chosen)) == len(chosen), "source_contract", f"{case['id']}: expected 1, 2, 3, 5, 7, 8, 9 or 10 distinct selected images")
             self.check(all(isinstance(n, int) and 1 <= n <= len(case["gallery"]) for n in chosen), "source_contract", f"{case['id']}: selected image index is outside gallery")
         selected_by_case = {c["id"]: [c["gallery"][i - 1] for i in assets["selection"][c["id"]]] for c in sources}
         selected_paths = [g["asset"] for selected in selected_by_case.values() for g in selected]

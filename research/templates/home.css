@@ -10,3 +10,6 @@
 .card-keywords{display:flex;flex-wrap:wrap;gap:6px 12px;margin-top:13px;padding-top:12px;border-top:1px solid var(--line);color:var(--muted);font-size:11px;line-height:1.6}.card-keywords span{white-space:nowrap}
 
 .lesson-entry{margin-top:24px;max-width:940px}.lesson-main{display:inline-block;color:#fff;font-size:18px;font-weight:700;text-decoration:underline;text-underline-offset:5px}.lesson-entry nav{display:flex;gap:6px 12px;flex-wrap:wrap;margin-top:11px}.lesson-entry nav a{padding:3px 0;color:#bec9c3;font-size:14px}.lesson-entry a:hover{color:#fff}
+
+.lesson-entry nav button{font:inherit;font-size:.85rem;color:inherit;background:transparent;border:1px solid currentColor;border-radius:2em;padding:.3em .85em;cursor:pointer}
+.lesson-entry nav button[aria-pressed=true]{background:#d8e8ec;color:#152428}
