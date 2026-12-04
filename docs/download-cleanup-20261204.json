@@ -143,6 +143,245 @@
       "path": "deliverables/taoxichuan-case-demo.html",
       "files": 1,
       "bytes": 1696980
+    },
+    {
+      "files": 0,
+      "bytes": null,
+      "path": "release\\compact-build"
+    },
+    {
+      "files": 34,
+      "bytes": 69532979.0,
+      "path": "release\\current-preview"
+    },
+    {
+      "files": 8,
+      "bytes": 1428427.0,
+      "path": "release\\frontend-d-draft"
+    },
+    {
+      "files": 177,
+      "bytes": 152608590.0,
+      "path": "release\\frontend-d-qa"
+    },
+    {
+      "files": 46,
+      "bytes": 39022978.0,
+      "path": "release\\frontend-v2-qa"
+    },
+    {
+      "files": 36,
+      "bytes": 11480326.0,
+      "path": "release\\key-paragraph-preview"
+    },
+    {
+      "files": 23,
+      "bytes": 15097700.0,
+      "path": "release\\plate-native"
+    },
+    {
+      "files": 39,
+      "bytes": 82146674.0,
+      "path": "release\\plate-qa"
+    },
+    {
+      "files": 8,
+      "bytes": 90778063.0,
+      "path": "release\\plate-ui"
+    },
+    {
+      "files": 39,
+      "bytes": 28646427.0,
+      "path": "release\\ppt-deep-blue-qa"
+    },
+    {
+      "files": 2,
+      "bytes": 99410.0,
+      "path": "release\\ppt-qa"
+    },
+    {
+      "files": 1,
+      "bytes": 1726.0,
+      "path": "release\\anonymous-access-20261127.json"
+    },
+    {
+      "files": 1,
+      "bytes": 16179.0,
+      "path": "release\\baseline-copy.json"
+    },
+    {
+      "files": 1,
+      "bytes": 3002.0,
+      "path": "release\\check_downloads-key-paragraphs.json"
+    },
+    {
+      "files": 1,
+      "bytes": 1269.0,
+      "path": "release\\check_private_deployment.py"
+    },
+    {
+      "files": 1,
+      "bytes": 30092.0,
+      "path": "release\\check_site-key-paragraphs.json"
+    },
+    {
+      "files": 1,
+      "bytes": 4230.0,
+      "path": "release\\check-current.cjs"
+    },
+    {
+      "files": 1,
+      "bytes": 4535.0,
+      "path": "release\\check-download-ui.cjs"
+    },
+    {
+      "files": 1,
+      "bytes": 3065.0,
+      "path": "release\\cleanup_test_downloads.ps1"
+    },
+    {
+      "files": 1,
+      "bytes": 2645.0,
+      "path": "release\\cleanup-plan.json"
+    },
+    {
+      "files": 1,
+      "bytes": 33131.0,
+      "path": "release\\current-checks.json"
+    },
+    {
+      "files": 1,
+      "bytes": 61921790.0,
+      "path": "release\\downloads-before-option-d.zip"
+    },
+    {
+      "files": 1,
+      "bytes": 64517.0,
+      "path": "release\\editorial-mobile.png"
+    },
+    {
+      "files": 1,
+      "bytes": 651.0,
+      "path": "release\\editorial-preview-server.py"
+    },
+    {
+      "files": 1,
+      "bytes": 17552.0,
+      "path": "release\\final-tags.json"
+    },
+    {
+      "files": 1,
+      "bytes": 332826.0,
+      "path": "release\\home-points-desktop.png"
+    },
+    {
+      "files": 1,
+      "bytes": 50363.0,
+      "path": "release\\home-points-mobile.png"
+    },
+    {
+      "files": 1,
+      "bytes": 232.0,
+      "path": "release\\placeholder.zip"
+    },
+    {
+      "files": 1,
+      "bytes": 341509.0,
+      "path": "release\\plate-content.json"
+    },
+    {
+      "files": 1,
+      "bytes": 0.0,
+      "path": "release\\preview-server.stderr.log"
+    },
+    {
+      "files": 1,
+      "bytes": 0.0,
+      "path": "release\\preview-server.stdout.log"
+    },
+    {
+      "files": 1,
+      "bytes": 621.0,
+      "path": "release\\serve_d_qa.py"
+    },
+    {
+      "files": 1,
+      "bytes": 4111.0,
+      "path": "release\\six_tag_browser_qa.js"
+    },
+    {
+      "files": 1,
+      "bytes": 716.0,
+      "path": "release\\temp-download-copies.json"
+    },
+    {
+      "files": 1,
+      "bytes": 1634.0,
+      "path": "release\\verify_live_archive.py"
+    },
+    {
+      "files": 1,
+      "bytes": 10361.0,
+      "path": "release\\verify_live_files.js"
+    },
+    {
+      "path": "release/site",
+      "files": 122,
+      "bytes": 110921147.0
+    },
+    {
+      "path": "release/local-preview.json",
+      "files": 1,
+      "bytes": 179.0
+    },
+    {
+      "path": "release/preview-server.stderr.log",
+      "files": 1,
+      "bytes": 4279.0
+    },
+    {
+      "path": "release/preview-server.stdout.log",
+      "files": 1,
+      "bytes": 0.0
+    },
+    {
+      "path": "docs/download-browser-qa.json",
+      "files": 1,
+      "bytes": 1333.0
+    },
+    {
+      "path": "docs/download-integrity-qa.json",
+      "files": 1,
+      "bytes": 1416.0
+    },
+    {
+      "path": "docs/download-layout-qa.json",
+      "files": 1,
+      "bytes": 167.0
+    },
+    {
+      "path": "docs/download-v2-conversion-qa.json",
+      "files": 1,
+      "bytes": 5839.0
+    },
+    {
+      "path": "release/live-download.zip",
+      "files": 1,
+      "bytes": 87471128.0
+    },
+    {
+      "path": "research/__pycache__",
+      "files": 2,
+      "bytes": 36412.0
+    },
+    {
+      "path": "C:/Users/HYL/.codex/tools/playwright-mcp/artifacts/sessions/9be1beadc37b23d4f4be7e60b7105916/案例资料-16案.zip",
+      "files": 1,
+      "bytes": 87471128
     }
-  ]
+  ],
+  "total_removed_bytes": 1515198563.0,
+  "total_removed_files": 1085,
+  "final_release_matches_source": true,
+  "protected_sources_unchanged": true
 }

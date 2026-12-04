@@ -65,4 +65,3 @@ python scripts/build_release.py
 `downloads/` 与页面同步生成并纳入发布包，不需下载时调用在线服务。网站下载功能通过同源 HTTP(S) 读取文件；直接双击本地 `index.html` 仍可浏览，下载功能请从网站或本地 HTTP 服务使用。导出的 HTML 自身可直接双击离线打开。
 
 正式下载文件只保留在 downloads/；本次 Demo、旧版导出和测试包验收后清理。当前发布状态见 docs/deployment-status.md。
-

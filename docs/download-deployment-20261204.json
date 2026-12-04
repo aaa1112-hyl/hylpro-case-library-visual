@@ -1,0 +1,1190 @@
+{
+  "deployment": "7b810833-d92d-47b7-bc8e-08989e771ff9",
+  "status": "passed",
+  "files": [
+    {
+      "path": "assets/caojing/opc-20261201-01.jpeg",
+      "status": 200,
+      "bytes": 140467,
+      "sha256": "18466a433441fb987f989b203ea181dacd4ae0f8af86c78433205f9142d35f07",
+      "match": true
+    },
+    {
+      "path": "assets/caojing/opc-20261201-02.png",
+      "status": 200,
+      "bytes": 1432511,
+      "sha256": "b10e8c74b2da9eb090ca663a8b4d5e99f0aaa8fa94ab598d3022df368674365f",
+      "match": true
+    },
+    {
+      "path": "assets/caojing/opc-20261201-03.png",
+      "status": 200,
+      "bytes": 118997,
+      "sha256": "123bffc327600579a839b032671d2bd727bc6d2840a250d1ae60699b799e2820",
+      "match": true
+    },
+    {
+      "path": "assets/caojing/opc-20261201-04.png",
+      "status": 200,
+      "bytes": 740821,
+      "sha256": "886000fb94e555a9031ed425703be4069c0a1caf0da551ab2c8d158b3e636db0",
+      "match": true
+    },
+    {
+      "path": "assets/caojing/opc-20261201-05.jpeg",
+      "status": 200,
+      "bytes": 86425,
+      "sha256": "f85609fb2356ea5eec4bdd737627397280aef261d18229befd2ef4ffa48f5f98",
+      "match": true
+    },
+    {
+      "path": "assets/caojing/opc-20261201-06.jpeg",
+      "status": 200,
+      "bytes": 112437,
+      "sha256": "f311d6eeb8c24539b05741e8770b631f3456e645de83cc87b44a6f1689e9e698",
+      "match": true
+    },
+    {
+      "path": "assets/caojing/opc-20261201-07.jpeg",
+      "status": 200,
+      "bytes": 160720,
+      "sha256": "13665522432314c0c929bde8ca6bd8d6bebd91789087a844690128f6aae1b456",
+      "match": true
+    },
+    {
+      "path": "assets/caojing/opc-20261201-08.png",
+      "status": 200,
+      "bytes": 710810,
+      "sha256": "b518104db7b4ef814494b8895d8ea6af9b8986d4fd6f5aa15446130ca466119b",
+      "match": true
+    },
+    {
+      "path": "assets/caojing/opc-20261201-09.jpeg",
+      "status": 200,
+      "bytes": 175107,
+      "sha256": "70813a4792c8f9c30e7fd586c95884c494300cc99b923bc444b03dc1e97175e2",
+      "match": true
+    },
+    {
+      "path": "assets/caojing/opc-20261201-10.png",
+      "status": 200,
+      "bytes": 1787265,
+      "sha256": "005030157fc37a1f7d0a71210f284dc8ce09062ab518cc769aa33cf0074c1305",
+      "match": true
+    },
+    {
+      "path": "assets/htce/figure-1.webp",
+      "status": 200,
+      "bytes": 225708,
+      "sha256": "db3e881a3e53ef87e7320a40ad550b490c47c1572b66ddbe5f1a7021e7876b7b",
+      "match": true
+    },
+    {
+      "path": "assets/htce/figure-2.webp",
+      "status": 200,
+      "bytes": 188842,
+      "sha256": "3131f58a6229e529f00cf061f184b7a1993cf8d977eee000e4a12bdbef9fd8e0",
+      "match": true
+    },
+    {
+      "path": "assets/htce/figure-3.webp",
+      "status": 200,
+      "bytes": 184204,
+      "sha256": "9010c2641cf6038986857aa8485d9bba6add5035e879e00d9330ac5ef696165c",
+      "match": true
+    },
+    {
+      "path": "assets/htce/figure-4.webp",
+      "status": 200,
+      "bytes": 212192,
+      "sha256": "787c15364fcd8fa5d2d3e3f74c5d90f5b216920a0de729aac5d5301dc6ca7c17",
+      "match": true
+    },
+    {
+      "path": "assets/htce/figure-5.webp",
+      "status": 200,
+      "bytes": 102852,
+      "sha256": "858f0c8356290053dd9a01c2dcb6d39425f3d4d891cbbac4c220056c5590eb48",
+      "match": true
+    },
+    {
+      "path": "assets/htce/figure-6.webp",
+      "status": 200,
+      "bytes": 248970,
+      "sha256": "71fbb7df3ca758304e30a3fc2db62e71837b35ab3d812e6b2ab4cd2324bfe5f5",
+      "match": true
+    },
+    {
+      "path": "assets/htce/figure-7.webp",
+      "status": 200,
+      "bytes": 432946,
+      "sha256": "1c8fd87511f5cbac2df49137b1db9e8a3f050970b29479ce9d72c36ff8566638",
+      "match": true
+    },
+    {
+      "path": "assets/industry-word-20261204/figure-01.webp",
+      "status": 200,
+      "bytes": 111818,
+      "sha256": "d0ef42c3028bb8e0be83d38da4d3a8157c11576fb046ade3449f3f9f5b9fa562",
+      "match": true
+    },
+    {
+      "path": "assets/industry-word-20261204/figure-02.webp",
+      "status": 200,
+      "bytes": 342830,
+      "sha256": "d7a9b3b8d440bee60c91a267cc423340c0796e0ec7611a490afa95956e171427",
+      "match": true
+    },
+    {
+      "path": "assets/industry-word-20261204/figure-03.webp",
+      "status": 200,
+      "bytes": 67078,
+      "sha256": "a532d26d31a7a4086ebb0b1a27525ae7963656ffa6e8fef99882a620207a11aa",
+      "match": true
+    },
+    {
+      "path": "assets/industry-word-20261204/figure-04.webp",
+      "status": 200,
+      "bytes": 108964,
+      "sha256": "23b5a98b6aa542372724d6e3c29fb10774c2d49ac57d2f3cfd7edcdd6544c418",
+      "match": true
+    },
+    {
+      "path": "assets/industry-word-20261204/figure-05.webp",
+      "status": 200,
+      "bytes": 77872,
+      "sha256": "1e4c71118af35fac2dceaaf6f33cda5fe9886476d10eca9d957ed2e760e92cf7",
+      "match": true
+    },
+    {
+      "path": "assets/industry-word-20261204/figure-06.webp",
+      "status": 200,
+      "bytes": 164516,
+      "sha256": "aa454ac5977942352d8729baa0a3c17adb6a50a9c6d2fda1c24fae59df6e46da",
+      "match": true
+    },
+    {
+      "path": "assets/industry-word-20261204/figure-07.webp",
+      "status": 200,
+      "bytes": 56520,
+      "sha256": "5e3a9c88c10eb3f771457f9b620979e6eae60aa1b5fe3cbb64addf5059fc2023",
+      "match": true
+    },
+    {
+      "path": "assets/industry-word-20261204/figure-08.webp",
+      "status": 200,
+      "bytes": 91966,
+      "sha256": "1f7904dbab0ef2b28cf4803b85f644b4ec638a08cff2e782c7314ee7d7ef51a7",
+      "match": true
+    },
+    {
+      "path": "assets/industry-word-20261204/figure-09.webp",
+      "status": 200,
+      "bytes": 75734,
+      "sha256": "b4b1c95045fc10d398982582476b271ab46018c4469c5c4ed98bd037c32ee176",
+      "match": true
+    },
+    {
+      "path": "assets/jianghai/figure-1.webp",
+      "status": 200,
+      "bytes": 233318,
+      "sha256": "29a945b785a2c206e44b8939af0bbf893ec15d1470f82b85186a8ea6284282d8",
+      "match": true
+    },
+    {
+      "path": "assets/jianghai/figure-2.webp",
+      "status": 200,
+      "bytes": 78042,
+      "sha256": "1a5652b84a895bed7636d3805b573fcbe88366368b8a7598f3e6fe651a3842ec",
+      "match": true
+    },
+    {
+      "path": "assets/jianghai/figure-3.webp",
+      "status": 200,
+      "bytes": 174578,
+      "sha256": "8d020efc0754a96c6eb7aa76d6dfc3ac5fa0e99c75f5ce238cf7a585a06d909c",
+      "match": true
+    },
+    {
+      "path": "assets/kendall/figure-1.webp",
+      "status": 200,
+      "bytes": 154426,
+      "sha256": "0a1ef9cc368e5676f70609080fa59dec4884205196a33890dd0b303305db676d",
+      "match": true
+    },
+    {
+      "path": "assets/kendall/figure-2.webp",
+      "status": 200,
+      "bytes": 68306,
+      "sha256": "96a0358b7f090f2473e813e69b8e0c7b4a6702351faf06eb3640b4feb10aa315",
+      "match": true
+    },
+    {
+      "path": "assets/kendall/figure-3.webp",
+      "status": 200,
+      "bytes": 94344,
+      "sha256": "3b810067d026ece61e32440642729c0236ae93c1671acd97eea5462745572362",
+      "match": true
+    },
+    {
+      "path": "assets/kendall/figure-4.webp",
+      "status": 200,
+      "bytes": 93036,
+      "sha256": "249e5b11a5700d8c56842b789694c0afbba866206a00a5a71983c7c303983554",
+      "match": true
+    },
+    {
+      "path": "assets/kendall/figure-5.webp",
+      "status": 200,
+      "bytes": 104958,
+      "sha256": "0bafc67aa7da3c81a9895d1db503d98ce1f9f5eecadb3defc6eb82b81c43de82",
+      "match": true
+    },
+    {
+      "path": "assets/kendall/figure-6.webp",
+      "status": 200,
+      "bytes": 186974,
+      "sha256": "1a0dd5b16a63ddf3a5e2b695dac690ba900a8729876b816dd2a563a9343b584c",
+      "match": true
+    },
+    {
+      "path": "assets/kendall/figure-7.webp",
+      "status": 200,
+      "bytes": 407908,
+      "sha256": "511413cf6cf528b9ca228bd4854f0ef4500c9614c466e99222697ea54ca95393",
+      "match": true
+    },
+    {
+      "path": "assets/kendall/industry-source.webp",
+      "status": 200,
+      "bytes": 71970,
+      "sha256": "1404c68234b8a18c99ed9dd89b4fd0d9e185a9f0f7f870cf65e4a5c9ba4c3a43",
+      "match": true
+    },
+    {
+      "path": "assets/kunshan-chain/figure-1.png",
+      "status": 200,
+      "bytes": 863690,
+      "sha256": "8473250e41f2f38393ae668f89af12505833c29a665789fa81d2683f85772d1f",
+      "match": true
+    },
+    {
+      "path": "assets/kunshan-chain/figure-2.jpeg",
+      "status": 200,
+      "bytes": 150853,
+      "sha256": "aef884c249ecb14914688a8a8e61b82877d74d29937747f1691c2f4fba103854",
+      "match": true
+    },
+    {
+      "path": "assets/kunshan-chain/figure-3.jpeg",
+      "status": 200,
+      "bytes": 105163,
+      "sha256": "f02295ee221e9a7c23712d3fb549bed9200e6dd15de5c65bdd49f86e53633111",
+      "match": true
+    },
+    {
+      "path": "assets/kunshan-chain/figure-4.jpg",
+      "status": 200,
+      "bytes": 81195,
+      "sha256": "f36418df5bff97adc0f991bbc166ccbe83434bbfd203608f685cb75733b10b32",
+      "match": true
+    },
+    {
+      "path": "assets/kunshan-chain/figure-5.png",
+      "status": 200,
+      "bytes": 539456,
+      "sha256": "efbf7c554cf283d74c35f3a60bb23b600776316c4e5a24171065ec69a17df833",
+      "match": true
+    },
+    {
+      "path": "assets/kunshan-chain/figure-6.png",
+      "status": 200,
+      "bytes": 550561,
+      "sha256": "18a57dec783ceb9757b2518974bfb29c391b2da8bc589867e4683bd5dc165022",
+      "match": true
+    },
+    {
+      "path": "assets/kunshan-chain/figure-7.png",
+      "status": 200,
+      "bytes": 1586849,
+      "sha256": "adb96517123799f5758890a10a23e71390aa29fa48c0fcf391456d5ac7ad2e44",
+      "match": true
+    },
+    {
+      "path": "assets/one-north/figure-1.webp",
+      "status": 200,
+      "bytes": 61070,
+      "sha256": "5291df9715fa13c254cb23be5dc3c1b6ad9950001ab70b70df4c90a54a9052ba",
+      "match": true
+    },
+    {
+      "path": "assets/one-north/figure-2.webp",
+      "status": 200,
+      "bytes": 41822,
+      "sha256": "149190084fd7a9d17938c540e016d26b674de596769583c8ae1498225d0e24ab",
+      "match": true
+    },
+    {
+      "path": "assets/one-north/figure-3.webp",
+      "status": 200,
+      "bytes": 172936,
+      "sha256": "35170c86f5e13e374da82135b6e196cff34fe05b77a7cabbac7edf523c23f405",
+      "match": true
+    },
+    {
+      "path": "assets/one-north/figure-4.webp",
+      "status": 200,
+      "bytes": 119244,
+      "sha256": "2ad19b147492ae17a37c7b6248703c15a3a4a9897d76ade0a24fb4326f454c65",
+      "match": true
+    },
+    {
+      "path": "assets/one-north/figure-5.webp",
+      "status": 200,
+      "bytes": 104996,
+      "sha256": "86e55481aad7845af21a81104afc9eb3415543ddf45a08a894cc8607d23c8e42",
+      "match": true
+    },
+    {
+      "path": "assets/one-north/figure-6.webp",
+      "status": 200,
+      "bytes": 185560,
+      "sha256": "952a47e69488d05b46ffbb5cfb8a14f6a697857ea791511c506a34f3143ce814",
+      "match": true
+    },
+    {
+      "path": "assets/one-north/figure-7.webp",
+      "status": 200,
+      "bytes": 357804,
+      "sha256": "89bb13fa946608135b73e34c8b512721a0f5b07b471d3d4de78b3d32564580d3",
+      "match": true
+    },
+    {
+      "path": "assets/strijp-t/campus.webp",
+      "status": 200,
+      "bytes": 54408,
+      "sha256": "6962e65b4a46e8640399d91c93c2bfb73fefe13a2b23fb1a422a74163a3c3222",
+      "match": true
+    },
+    {
+      "path": "assets/strijp-t/industry-source.webp",
+      "status": 200,
+      "bytes": 128906,
+      "sha256": "3f713027b415814be7b04ef7f0cd9222affc28a0e43dd532274b51718fe6a376",
+      "match": true
+    },
+    {
+      "path": "assets/taoxichuan/figure-1.webp",
+      "status": 200,
+      "bytes": 99560,
+      "sha256": "2900866f9a28a1302eb498662550efa2428d5d206875aafc0aaf4f8b9138b72b",
+      "match": true
+    },
+    {
+      "path": "assets/taoxichuan/figure-2.webp",
+      "status": 200,
+      "bytes": 78152,
+      "sha256": "b736b1efd20b94efcd006d715184b260bebcb510d31246f17951e16d6e5ba332",
+      "match": true
+    },
+    {
+      "path": "assets/taoxichuan/figure-3.webp",
+      "status": 200,
+      "bytes": 188174,
+      "sha256": "7a81b939482da50fed04bed02ca648da94682194fb67977a37515d3480a00f57",
+      "match": true
+    },
+    {
+      "path": "assets/taoxichuan/figure-4.webp",
+      "status": 200,
+      "bytes": 194658,
+      "sha256": "deeb1fb2116e226eb2595871942eba023814c679fd082af1017c35cd8304708e",
+      "match": true
+    },
+    {
+      "path": "assets/taoxichuan/figure-5.webp",
+      "status": 200,
+      "bytes": 160420,
+      "sha256": "d17fb2581062735798a9cc97c7e4a665d3272a2ac835a4ec640cc9d64be2c07e",
+      "match": true
+    },
+    {
+      "path": "assets/taoxichuan/figure-6.webp",
+      "status": 200,
+      "bytes": 165202,
+      "sha256": "4193386e0448a2074855dfee7adb59a6d3013887cc7969ebe96035c221fa88ca",
+      "match": true
+    },
+    {
+      "path": "assets/taoxichuan/figure-7.webp",
+      "status": 200,
+      "bytes": 354350,
+      "sha256": "3fa1ea6622f71287d422107923ddc4cbe315ff27a3ce4c80874faf63f6a7764c",
+      "match": true
+    },
+    {
+      "path": "assets/tuas/industry-source.webp",
+      "status": 200,
+      "bytes": 112458,
+      "sha256": "a65037be242fd68424402b981985d5dd2b4d00eef4e4b74c533047b32a8b09f6",
+      "match": true
+    },
+    {
+      "path": "assets/xinfeng/opc-20261201-11.jpeg",
+      "status": 200,
+      "bytes": 295069,
+      "sha256": "8060fa5587ef857563d9b53e5f9bf83b0882186c9e473239220061688a6998ce",
+      "match": true
+    },
+    {
+      "path": "assets/xinfeng/opc-20261201-12.jpeg",
+      "status": 200,
+      "bytes": 219097,
+      "sha256": "72e7f3e8b529769be832f518afde51f6cecfd06b5ebb01b91a23963c74e34f4e",
+      "match": true
+    },
+    {
+      "path": "assets/xinfeng/opc-20261201-13.jpeg",
+      "status": 200,
+      "bytes": 130024,
+      "sha256": "9b1f702b7490f6489f376f803283b85f87a3af2a7330316489909a94cea2dda4",
+      "match": true
+    },
+    {
+      "path": "assets/xinfeng/opc-20261201-14.jpeg",
+      "status": 200,
+      "bytes": 101806,
+      "sha256": "22555bb506ad563b6621cf52a8c3df2c2fd651d6dc877a46040c0a10663c440d",
+      "match": true
+    },
+    {
+      "path": "assets/xinfeng/opc-20261201-15.jpeg",
+      "status": 200,
+      "bytes": 172527,
+      "sha256": "582b1ffe68123091759107eabe99c85ecb9d269b25cf1c01114ee81e59cf56f2",
+      "match": true
+    },
+    {
+      "path": "assets/xinfeng/opc-20261201-16.jpeg",
+      "status": 200,
+      "bytes": 269535,
+      "sha256": "c83980f8654fb87210db85e3e7f37889200ad746c68c4e49ecbb1dc1698e0724",
+      "match": true
+    },
+    {
+      "path": "assets/xinfeng/opc-20261201-17.jpeg",
+      "status": 200,
+      "bytes": 203408,
+      "sha256": "f15f594a56db94d3d97493227cd9ffe83cba57513875b45a5b1acfa6d49fc575",
+      "match": true
+    },
+    {
+      "path": "assets/xinfeng/opc-20261201-18.jpeg",
+      "status": 200,
+      "bytes": 38596,
+      "sha256": "ba1c112b51cdae4da0fa8bfe54f96152d9e5364ea3d09ec0005e9403ad70f77c",
+      "match": true
+    },
+    {
+      "path": "cases/caojing.html",
+      "status": 200,
+      "bytes": 71482,
+      "sha256": "d6fdba8c4805baf3fda00418485fae4f40839b7aa851e00dba03f0bd70721a11",
+      "match": true
+    },
+    {
+      "path": "cases/fuxing.html",
+      "status": 200,
+      "bytes": 52279,
+      "sha256": "9c5de99a7dc84de3b3e244e90882d4e02f6b6c132fbd706b590f6b985c2788fe",
+      "match": true
+    },
+    {
+      "path": "cases/hanggang.html",
+      "status": 200,
+      "bytes": 52117,
+      "sha256": "08a9c206ec116fb52bd0fa2f2ece9365979141034a6251d6caae05e3c232e201",
+      "match": true
+    },
+    {
+      "path": "cases/htce.html",
+      "status": 200,
+      "bytes": 82068,
+      "sha256": "ee3269fdb8a7721b7c4c1d69fcf1e4fd47a12dc49b58c4fd30188d8bfe5ee776",
+      "match": true
+    },
+    {
+      "path": "cases/jianghai.html",
+      "status": 200,
+      "bytes": 59892,
+      "sha256": "747d9543a669c9b125d7e616eb947c9e25fb76fa95cee6f38952f421fff80b42",
+      "match": true
+    },
+    {
+      "path": "cases/kendall.html",
+      "status": 200,
+      "bytes": 67612,
+      "sha256": "48b6f3533b0b9823d491948cccacdeb60e874ca724427f22f39b38400acc74ce",
+      "match": true
+    },
+    {
+      "path": "cases/kunshan-chain.html",
+      "status": 200,
+      "bytes": 69823,
+      "sha256": "4f12ac3ca3c192d75c179494146f76475b6cec734871bdf7f98eb73fbc31f5e4",
+      "match": true
+    },
+    {
+      "path": "cases/one-north.html",
+      "status": 200,
+      "bytes": 70298,
+      "sha256": "5a752aaa97ee70d1c20910309f72b56c18396e291ca65062406a76e94202a2fb",
+      "match": true
+    },
+    {
+      "path": "cases/route128.html",
+      "status": 200,
+      "bytes": 52207,
+      "sha256": "6b25ef0aa932ed72f50817d44cdbcd128559f82722d359a24520563e19c09854",
+      "match": true
+    },
+    {
+      "path": "cases/strijp-s.html",
+      "status": 200,
+      "bytes": 52232,
+      "sha256": "e657367c88d46ce7ad8766fbecd6eaa1d5c8085505ba81cd1b7fffedae2a6004",
+      "match": true
+    },
+    {
+      "path": "cases/strijp-t.html",
+      "status": 200,
+      "bytes": 54103,
+      "sha256": "51f026da423c3da03b28b75ce438c0009d8b931e806ab7da55ca5c0864c71308",
+      "match": true
+    },
+    {
+      "path": "cases/taoxichuan.html",
+      "status": 200,
+      "bytes": 66092,
+      "sha256": "3052631ff179e029bdaab29b571f4ddcf8cde2195fe1fc2f3db3c3c43337048c",
+      "match": true
+    },
+    {
+      "path": "cases/tuas.html",
+      "status": 200,
+      "bytes": 52383,
+      "sha256": "07e3c5c11fbb13a49674a2640abdfe3d05d52d9839b46d5b9d3d1ac688261eac",
+      "match": true
+    },
+    {
+      "path": "cases/xinfeng.html",
+      "status": 200,
+      "bytes": 64875,
+      "sha256": "f0212afb9601f22b230f26bf0a7dba6cdaf379dd4d0c19f9b125ac2a96c8fa3a",
+      "match": true
+    },
+    {
+      "path": "cases/yangming.html",
+      "status": 200,
+      "bytes": 52262,
+      "sha256": "f48cfeed7f9bb9d9932acc59c75d5bca3cce29697d22b4b9e2a14fbada33d14b",
+      "match": true
+    },
+    {
+      "path": "cases/zhishang.html",
+      "status": 200,
+      "bytes": 54058,
+      "sha256": "cb4672d63050357907fd0e17ec888bc11a92cb09a746074f1bee0c19ed5c6433",
+      "match": true
+    },
+    {
+      "path": "downloads/caojing.html",
+      "status": 200,
+      "bytes": 5988943,
+      "sha256": "7944013eccbda4b1ebd577049670f5afc7397cfc910decb0e2e5d897a509645b",
+      "match": true
+    },
+    {
+      "path": "downloads/caojing.pptx",
+      "status": 200,
+      "bytes": 7110635,
+      "sha256": "5165b8b062fceef6588e6491f4846957be0d7e1202427d24535c33ab0b6875ff",
+      "match": true
+    },
+    {
+      "path": "downloads/fuxing.html",
+      "status": 200,
+      "bytes": 233032,
+      "sha256": "9edc9ee24b1ae8b607b3fc8fe143ae66df6f8d30e55b6b4d7661de423c5e11c1",
+      "match": true
+    },
+    {
+      "path": "downloads/fuxing.pptx",
+      "status": 200,
+      "bytes": 1052632,
+      "sha256": "b59ef1a97b9bb4afb00827ed728d9cbb8a79fa2aff6ec47b6db58074851d83db",
+      "match": true
+    },
+    {
+      "path": "downloads/hanggang.html",
+      "status": 200,
+      "bytes": 101178,
+      "sha256": "dd7949611f41fe66d6e99bcfe654ea4bbefadbfe649a8b0550440fe64e9e9b41",
+      "match": true
+    },
+    {
+      "path": "downloads/hanggang.pptx",
+      "status": 200,
+      "bytes": 501334,
+      "sha256": "89bc1c93feb509bd32d0773703e516f6014e440a01dd6560a30b299dbc93852f",
+      "match": true
+    },
+    {
+      "path": "downloads/htce.html",
+      "status": 200,
+      "bytes": 2146942,
+      "sha256": "923ae7c77466a5d34c151e3174bd894282ad41002438ebe10bcbb1329cebca0d",
+      "match": true
+    },
+    {
+      "path": "downloads/htce.pptx",
+      "status": 200,
+      "bytes": 10639532,
+      "sha256": "c0384cabea6fa9d58b221dc81554fdfa8dbf7d1bff3cd337c5b355d94257c28f",
+      "match": true
+    },
+    {
+      "path": "downloads/jianghai.html",
+      "status": 200,
+      "bytes": 661295,
+      "sha256": "e4631f542eaa2aeb582cd1a5e93dfc37322d1de31b9d3103670fea0ebb07af33",
+      "match": true
+    },
+    {
+      "path": "downloads/jianghai.pptx",
+      "status": 200,
+      "bytes": 3649344,
+      "sha256": "4f3aea3014bfe573d107b8c9c3fad48dc1e9ab3ce5e81c918cf7206c2268e4e0",
+      "match": true
+    },
+    {
+      "path": "downloads/kendall.html",
+      "status": 200,
+      "bytes": 1505229,
+      "sha256": "0dcc0c3ffdf8498cc241c82ccf4dbddacdde3e9b4cb7109488094c92391fd4d3",
+      "match": true
+    },
+    {
+      "path": "downloads/kendall.pptx",
+      "status": 200,
+      "bytes": 7805748,
+      "sha256": "ebddb7501e83581cee3204f169497de3e0e67ff76bdb0201a17097d781af3f04",
+      "match": true
+    },
+    {
+      "path": "downloads/kunshan-chain.html",
+      "status": 200,
+      "bytes": 5192903,
+      "sha256": "4994c2616150b2c55b1d62dc90aba751057d53714774d6b68138563d1b45ea1d",
+      "match": true
+    },
+    {
+      "path": "downloads/kunshan-chain.pptx",
+      "status": 200,
+      "bytes": 5889089,
+      "sha256": "0c1b70df18e4ef1277be853baa8e9b211b7f33d1cf2c4e599d33736b377e1eea",
+      "match": true
+    },
+    {
+      "path": "downloads/lessons.html",
+      "status": 200,
+      "bytes": 2340806,
+      "sha256": "dfed17c15c7f1b7c46de82f2c4e3fde5644f58c2a7aa00929608b9c44d4f561c",
+      "match": true
+    },
+    {
+      "path": "downloads/manifest.json",
+      "status": 200,
+      "bytes": 10318,
+      "sha256": "ee1db0eb6bd7d742555619cb4ca40049267a89b5d44baaabaa821d2f40f700dd",
+      "match": true
+    },
+    {
+      "path": "downloads/one-north.html",
+      "status": 200,
+      "bytes": 1078496,
+      "sha256": "419dcfa09242e4e9e1948fd1685fb722d99f88f2e64b88c79878cd5bd00be8dd",
+      "match": true
+    },
+    {
+      "path": "downloads/one-north.pptx",
+      "status": 200,
+      "bytes": 5474830,
+      "sha256": "430ea3ad09f5ba97a4537bea3fea2aa19be319557c0604bd99869e2375ad47c1",
+      "match": true
+    },
+    {
+      "path": "downloads/route128.html",
+      "status": 200,
+      "bytes": 133837,
+      "sha256": "87c62a9a21a11c18b603740a698b8c1ea0b09ba33ed84dc062a628af90874a0b",
+      "match": true
+    },
+    {
+      "path": "downloads/route128.pptx",
+      "status": 200,
+      "bytes": 530734,
+      "sha256": "e00008f6b8d6e236c8c0034a7d5b30af01c8c833167abf4d4758be00e4849b4b",
+      "match": true
+    },
+    {
+      "path": "downloads/strijp-s.html",
+      "status": 200,
+      "bytes": 113141,
+      "sha256": "7d38219e8d953b539a634bc0700390109c2f9051553157986d3027fd06df297e",
+      "match": true
+    },
+    {
+      "path": "downloads/strijp-s.pptx",
+      "status": 200,
+      "bytes": 589691,
+      "sha256": "f044c5b64cf33ae2ccb1c1fd19ab03e77d2ecae11aee65b430a9059c020fb12b",
+      "match": true
+    },
+    {
+      "path": "downloads/strijp-t.html",
+      "status": 200,
+      "bytes": 255218,
+      "sha256": "934416e6b6f43b72a87e75995de7e531d7d2bdf537231fd8aa1a9f59db391b31",
+      "match": true
+    },
+    {
+      "path": "downloads/strijp-t.pptx",
+      "status": 200,
+      "bytes": 1530050,
+      "sha256": "97899a8c5edd67a9aeb7e0de1d71024fb32132bce13c39e7b80133e87a54dc2b",
+      "match": true
+    },
+    {
+      "path": "downloads/taoxichuan.html",
+      "status": 200,
+      "bytes": 1673338,
+      "sha256": "2dc89a6672dd098663a1678fcb5eb3d3c059729ff3cd6955fa7858a5abc7e1d0",
+      "match": true
+    },
+    {
+      "path": "downloads/taoxichuan.pptx",
+      "status": 200,
+      "bytes": 8564189,
+      "sha256": "90be44117f1679466c518befb53eedd2962e7758a3622f12dd747943896260a4",
+      "match": true
+    },
+    {
+      "path": "downloads/tuas.html",
+      "status": 200,
+      "bytes": 160902,
+      "sha256": "f4949ff06631db8eda77a670b94c73790e4fe84ef911fd7fb14f03b4c029b963",
+      "match": true
+    },
+    {
+      "path": "downloads/tuas.pptx",
+      "status": 200,
+      "bytes": 1004910,
+      "sha256": "a69f2d7d80fa4739a9b0cb01954c40516ad09a95968c2524b3cee850465ea883",
+      "match": true
+    },
+    {
+      "path": "downloads/xinfeng.html",
+      "status": 200,
+      "bytes": 1635683,
+      "sha256": "4824ec08b632713023969712638bfde531a2190e3d0253c0e8f2041503da4a94",
+      "match": true
+    },
+    {
+      "path": "downloads/xinfeng.pptx",
+      "status": 200,
+      "bytes": 7981170,
+      "sha256": "53eeeaf3f63628f5b0fdb55dd7645e09254001be98b5bf194be0caec128df077",
+      "match": true
+    },
+    {
+      "path": "downloads/yangming.html",
+      "status": 200,
+      "bytes": 468960,
+      "sha256": "3fae956c870de1ea7274d17cc32b8b73de9dbba9b5482ab0f64b6ba493f06c47",
+      "match": true
+    },
+    {
+      "path": "downloads/yangming.pptx",
+      "status": 200,
+      "bytes": 2104017,
+      "sha256": "737d714a9cc984a35e094fb9f0208caa3f03e691be299807a3e565961aba811e",
+      "match": true
+    },
+    {
+      "path": "downloads/zhishang.html",
+      "status": 200,
+      "bytes": 260146,
+      "sha256": "e2b5b5dcfe3f5cc1c0637ba88bbc566f14930917600455518ed36cf9b7fca25f",
+      "match": true
+    },
+    {
+      "path": "downloads/zhishang.pptx",
+      "status": 200,
+      "bytes": 1429730,
+      "sha256": "717e2efb7f4cbc9524d14e6543bf0f11f8cc50c55e2f983d42e8606c26f92636",
+      "match": true
+    },
+    {
+      "path": "index.html",
+      "status": 200,
+      "bytes": 71674,
+      "sha256": "9e874d4f996e001b5ba6b251a28e9176439cc6cf6b355b3cf727b51f44e5a42f",
+      "match": true
+    },
+    {
+      "path": "lessons.html",
+      "status": 200,
+      "bytes": 2341983,
+      "sha256": "1e76f37f1dcc15d482f9cee1468f6fce00d3ac0c9f36019b9bd5ced207398317",
+      "match": true
+    }
+  ],
+  "production": {
+    "success": true,
+    "canonical": {
+      "id": "7b810833-d92d-47b7-bc8e-08989e771ff9",
+      "status": {
+        "name": "deploy",
+        "started_on": null,
+        "ended_on": "2026-12-04T15:08:53.852118Z",
+        "status": "success"
+      },
+      "url": "https://7b810833.hylpro-case-library-visual.pages.dev"
+    },
+    "latest": {
+      "id": "7b810833-d92d-47b7-bc8e-08989e771ff9",
+      "status": {
+        "name": "deploy",
+        "started_on": null,
+        "ended_on": "2026-12-04T15:08:53.852118Z",
+        "status": "success"
+      }
+    }
+  },
+  "privacy": [
+    {
+      "url": "https://visual-library.hylpro.com/",
+      "status": 302,
+      "accessRedirect": true
+    },
+    {
+      "url": "https://visual-library.hylpro.com/cases/htce.html",
+      "status": 302,
+      "accessRedirect": true
+    },
+    {
+      "url": "https://visual-library.hylpro.com/downloads/htce.html",
+      "status": 302,
+      "accessRedirect": true
+    },
+    {
+      "url": "https://visual-library.hylpro.com/downloads/htce.pptx",
+      "status": 302,
+      "accessRedirect": true
+    },
+    {
+      "url": "https://hylpro-case-library-visual.pages.dev/",
+      "status": 302,
+      "accessRedirect": true
+    },
+    {
+      "url": "https://hylpro-case-library-visual.pages.dev/cases/htce.html",
+      "status": 302,
+      "accessRedirect": true
+    },
+    {
+      "url": "https://hylpro-case-library-visual.pages.dev/downloads/htce.html",
+      "status": 302,
+      "accessRedirect": true
+    },
+    {
+      "url": "https://hylpro-case-library-visual.pages.dev/downloads/htce.pptx",
+      "status": 302,
+      "accessRedirect": true
+    },
+    {
+      "url": "https://7b810833.hylpro-case-library-visual.pages.dev/",
+      "status": 302,
+      "accessRedirect": true
+    },
+    {
+      "url": "https://7b810833.hylpro-case-library-visual.pages.dev/cases/htce.html",
+      "status": 302,
+      "accessRedirect": true
+    },
+    {
+      "url": "https://7b810833.hylpro-case-library-visual.pages.dev/downloads/htce.html",
+      "status": 302,
+      "accessRedirect": true
+    },
+    {
+      "url": "https://7b810833.hylpro-case-library-visual.pages.dev/downloads/htce.pptx",
+      "status": 302,
+      "accessRedirect": true
+    }
+  ],
+  "release": {
+    "file_count": 122,
+    "html_count": 35,
+    "image_count": 69,
+    "total_bytes": 110921147,
+    "largest_file_bytes": 10639532,
+    "zip_bytes": 103619322,
+    "zip_sha256": "2cd4ca86ab6f0f79c7e7acaedde158f3acfac11b6f621eaf5d6540b499e3889c",
+    "csp_script_hash_count": 3,
+    "csp_style_hash_count": 20,
+    "case_copy_sha256": "30db42d83260138ba2d817740592437badab4698f33d35cea929cb0351da9bea",
+    "selected_assets_sha256": "649b7cbfa7e922b7e33f01bad71ecd152c37ba3fa11a50f843eb0f1c900e87e4",
+    "checks": {
+      "local_links_checked": 953,
+      "external_reference_links_preserved": 201,
+      "data_image_links": 113,
+      "referenced_image_files": 69
+    }
+  },
+  "live_zip": {
+    "status": "passed",
+    "members": [
+      {
+        "name": "陶溪川.html",
+        "case": "taoxichuan",
+        "format": "html",
+        "size": 1673338,
+        "sha256": "2dc89a6672dd098663a1678fcb5eb3d3c059729ff3cd6955fa7858a5abc7e1d0"
+      },
+      {
+        "name": "陶溪川.pptx",
+        "case": "taoxichuan",
+        "format": "pptx",
+        "size": 8564189,
+        "sha256": "90be44117f1679466c518befb53eedd2962e7758a3622f12dd747943896260a4"
+      },
+      {
+        "name": "肯德尔创新区.html",
+        "case": "kendall",
+        "format": "html",
+        "size": 1505229,
+        "sha256": "0dcc0c3ffdf8498cc241c82ccf4dbddacdde3e9b4cb7109488094c92391fd4d3"
+      },
+      {
+        "name": "肯德尔创新区.pptx",
+        "case": "kendall",
+        "format": "pptx",
+        "size": 7805748,
+        "sha256": "ebddb7501e83581cee3204f169497de3e0e67ff76bdb0201a17097d781af3f04"
+      },
+      {
+        "name": "埃因霍温高科技园区.html",
+        "case": "htce",
+        "format": "html",
+        "size": 2146942,
+        "sha256": "923ae7c77466a5d34c151e3174bd894282ad41002438ebe10bcbb1329cebca0d"
+      },
+      {
+        "name": "埃因霍温高科技园区.pptx",
+        "case": "htce",
+        "format": "pptx",
+        "size": 10639532,
+        "sha256": "c0384cabea6fa9d58b221dc81554fdfa8dbf7d1bff3cd337c5b355d94257c28f"
+      },
+      {
+        "name": "新加坡纬壹科技城.html",
+        "case": "one-north",
+        "format": "html",
+        "size": 1078496,
+        "sha256": "419dcfa09242e4e9e1948fd1685fb722d99f88f2e64b88c79878cd5bd00be8dd"
+      },
+      {
+        "name": "新加坡纬壹科技城.pptx",
+        "case": "one-north",
+        "format": "pptx",
+        "size": 5474830,
+        "sha256": "430ea3ad09f5ba97a4537bea3fea2aa19be319557c0604bd99869e2375ad47c1"
+      },
+      {
+        "name": "漕泾数字游民国际村.html",
+        "case": "caojing",
+        "format": "html",
+        "size": 5988943,
+        "sha256": "7944013eccbda4b1ebd577049670f5afc7397cfc910decb0e2e5d897a509645b"
+      },
+      {
+        "name": "漕泾数字游民国际村.pptx",
+        "case": "caojing",
+        "format": "pptx",
+        "size": 7110635,
+        "sha256": "5165b8b062fceef6588e6491f4846957be0d7e1202427d24535c33ab0b6875ff"
+      },
+      {
+        "name": "张江新丰村.html",
+        "case": "xinfeng",
+        "format": "html",
+        "size": 1635683,
+        "sha256": "4824ec08b632713023969712638bfde531a2190e3d0253c0e8f2041503da4a94"
+      },
+      {
+        "name": "张江新丰村.pptx",
+        "case": "xinfeng",
+        "format": "pptx",
+        "size": 7981170,
+        "sha256": "53eeeaf3f63628f5b0fdb55dd7645e09254001be98b5bf194be0caec128df077"
+      },
+      {
+        "name": "南桥江海村.html",
+        "case": "jianghai",
+        "format": "html",
+        "size": 661295,
+        "sha256": "e4631f542eaa2aeb582cd1a5e93dfc37322d1de31b9d3103670fea0ebb07af33"
+      },
+      {
+        "name": "南桥江海村.pptx",
+        "case": "jianghai",
+        "format": "pptx",
+        "size": 3649344,
+        "sha256": "4f3aea3014bfe573d107b8c9c3fad48dc1e9ab3ce5e81c918cf7206c2268e4e0"
+      },
+      {
+        "name": "昆山之链.html",
+        "case": "kunshan-chain",
+        "format": "html",
+        "size": 5192903,
+        "sha256": "4994c2616150b2c55b1d62dc90aba751057d53714774d6b68138563d1b45ea1d"
+      },
+      {
+        "name": "昆山之链.pptx",
+        "case": "kunshan-chain",
+        "format": "pptx",
+        "size": 5889089,
+        "sha256": "0c1b70df18e4ef1277be853baa8e9b211b7f33d1cf2c4e599d33736b377e1eea"
+      },
+      {
+        "name": "复兴岛国际创新创业集聚区.html",
+        "case": "fuxing",
+        "format": "html",
+        "size": 233032,
+        "sha256": "9edc9ee24b1ae8b607b3fc8fe143ae66df6f8d30e55b6b4d7661de423c5e11c1"
+      },
+      {
+        "name": "复兴岛国际创新创业集聚区.pptx",
+        "case": "fuxing",
+        "format": "pptx",
+        "size": 1052632,
+        "sha256": "b59ef1a97b9bb4afb00827ed728d9cbb8a79fa2aff6ec47b6db58074851d83db"
+      },
+      {
+        "name": "无锡扬名空天产业园.html",
+        "case": "yangming",
+        "format": "html",
+        "size": 468960,
+        "sha256": "3fae956c870de1ea7274d17cc32b8b73de9dbba9b5482ab0f64b6ba493f06c47"
+      },
+      {
+        "name": "无锡扬名空天产业园.pptx",
+        "case": "yangming",
+        "format": "pptx",
+        "size": 2104017,
+        "sha256": "737d714a9cc984a35e094fb9f0208caa3f03e691be299807a3e565961aba811e"
+      },
+      {
+        "name": "杭州杭钢半山基地.html",
+        "case": "hanggang",
+        "format": "html",
+        "size": 101178,
+        "sha256": "dd7949611f41fe66d6e99bcfe654ea4bbefadbfe649a8b0550440fe64e9e9b41"
+      },
+      {
+        "name": "杭州杭钢半山基地.pptx",
+        "case": "hanggang",
+        "format": "pptx",
+        "size": 501334,
+        "sha256": "89bc1c93feb509bd32d0773703e516f6014e440a01dd6560a30b299dbc93852f"
+      },
+      {
+        "name": "张江水泥厂 · 张江之尚.html",
+        "case": "zhishang",
+        "format": "html",
+        "size": 260146,
+        "sha256": "e2b5b5dcfe3f5cc1c0637ba88bbc566f14930917600455518ed36cf9b7fca25f"
+      },
+      {
+        "name": "张江水泥厂 · 张江之尚.pptx",
+        "case": "zhishang",
+        "format": "pptx",
+        "size": 1429730,
+        "sha256": "717e2efb7f4cbc9524d14e6543bf0f11f8cc50c55e2f983d42e8606c26f92636"
+      },
+      {
+        "name": "新加坡大士生物医药园.html",
+        "case": "tuas",
+        "format": "html",
+        "size": 160902,
+        "sha256": "f4949ff06631db8eda77a670b94c73790e4fe84ef911fd7fb14f03b4c029b963"
+      },
+      {
+        "name": "新加坡大士生物医药园.pptx",
+        "case": "tuas",
+        "format": "pptx",
+        "size": 1004910,
+        "sha256": "a69f2d7d80fa4739a9b0cb01954c40516ad09a95968c2524b3cee850465ea883"
+      },
+      {
+        "name": "波士顿 Route 128 科技走廊.html",
+        "case": "route128",
+        "format": "html",
+        "size": 133837,
+        "sha256": "87c62a9a21a11c18b603740a698b8c1ea0b09ba33ed84dc062a628af90874a0b"
+      },
+      {
+        "name": "波士顿 Route 128 科技走廊.pptx",
+        "case": "route128",
+        "format": "pptx",
+        "size": 530734,
+        "sha256": "e00008f6b8d6e236c8c0034a7d5b30af01c8c833167abf4d4758be00e4849b4b"
+      },
+      {
+        "name": "埃因霍温 Strijp-S.html",
+        "case": "strijp-s",
+        "format": "html",
+        "size": 113141,
+        "sha256": "7d38219e8d953b539a634bc0700390109c2f9051553157986d3027fd06df297e"
+      },
+      {
+        "name": "埃因霍温 Strijp-S.pptx",
+        "case": "strijp-s",
+        "format": "pptx",
+        "size": 589691,
+        "sha256": "f044c5b64cf33ae2ccb1c1fd19ab03e77d2ecae11aee65b430a9059c020fb12b"
+      },
+      {
+        "name": "埃因霍温 Strijp-T.html",
+        "case": "strijp-t",
+        "format": "html",
+        "size": 255218,
+        "sha256": "934416e6b6f43b72a87e75995de7e531d7d2bdf537231fd8aa1a9f59db391b31"
+      },
+      {
+        "name": "埃因霍温 Strijp-T.pptx",
+        "case": "strijp-t",
+        "format": "pptx",
+        "size": 1530050,
+        "sha256": "97899a8c5edd67a9aeb7e0de1d71024fb32132bce13c39e7b80133e87a54dc2b"
+      }
+    ],
+    "sha256": "73b00a756bb4268d60442a593c7058c7d2e1ead8ef7630306df8be0224677400"
+  },
+  "homepage": {
+    "cases": 16,
+    "desktop_overflow": false
+  }
+}
