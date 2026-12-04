@@ -21,6 +21,15 @@ def link(url, label):
     return f'<a href="{escape(url, quote=True)}">{escape(label)}</a>'
 
 
+def document_figure(image):
+    data = base64.b64encode((ROOT / image["asset"]).read_bytes()).decode("ascii")
+    caption = escape(image["caption"])
+    credit = " · ".join(image[k] for k in ("kind", "source", "node", "credit", "license", "ai_label", "processing"))
+    return (f'<figure class="document-figure"><img loading="lazy" src="data:image/webp;base64,{data}" alt="{caption}">'
+            f'<figcaption>{caption}</figcaption><details class="credits"><summary>图片来源与许可</summary>'
+            f'{escape(credit)}</details></figure>')
+
+
 def figure(case, number):
     img = case["gallery"][number - 1]
     with Image.open(ROOT / img["asset"]) as original:
@@ -40,6 +49,7 @@ def main():
     points = read("lesson-points.json")
     sources = read("lesson-sources.json")
     projects, records = sources["projects"], sources["records"]
+    illustrations = {key: document_figure(image) for key, image in sources["figures"].items()}
     profiles = {p["id"]: p for p in read("source-cases.json")}
     sections, archives, point_nav, case_nav = [], [], [], []
     crosslinks = {slug: [] for slug in projects}
@@ -52,10 +62,12 @@ def main():
             assert ref in projects[slug]["records"], (slug, ref)
             record = records[ref]
             paragraph = record["body"][ex["paragraph"]]
+            photos = record.get("figures", [])
+            preview = illustrations[photos[0]] if photos else ""
             examples.append(
                 '<article class="example"><h3>' + escape(projects[slug]["name"]) + '</h3>'
                 '<h4>' + escape(ex["heading"]) + '</h4><blockquote>' + escape(paragraph) +
-                '</blockquote><p class="byline">' + escape(record["attribution"]) + '</p>' +
+                '</blockquote><p class="byline">' + escape(record["attribution"]) + '</p>' + preview +
                 link("#case-" + slug, "查看项目文案与相关借鉴点 →") + '</article>')
             crosslinks[slug].append(link("#" + ident, point["short"]))
         photo = ""
@@ -77,11 +89,21 @@ def main():
             refs = [link(url, label) for label, url in rec["links"]]
             if rec.get("image"):
                 label, url = rec["image"]
-                refs.append(link(url, "原材料配图 · " + label))
+                refs.append(link(url, "HTML 原稿所附图片链接 · " + label))
+            extras = ""
+            if rec.get("focus"):
+                extras = '<p class="focus">' + escape(rec["focus"]) + '</p><p class="byline">关键词：' + escape("、".join(rec["keywords"])) + '</p>'
+            photos = "".join(illustrations[fid] for fid in rec.get("figures", []))
+            if rec.get("image_note"):
+                photos += '<p class="byline">' + escape(rec["image_note"]) + " " + link("#case-one-north", "查看对应图解") + '</p>'
             readings.append('<article class="reading"><p class="byline">' + escape(rec["attribution"]) +
-                            '</p><h3>' + escape(rec["title"]) + '</h3>' +
+                            '</p><h3>' + escape(rec["title"]) + '</h3>' + extras + photos +
                             "".join('<p>' + escape(s) + '</p>' for s in rec["body"]) +
                             '<div class="refs">' + "".join(refs) + '</div></article>')
+        if slug == "fuxing":
+            policies = "".join('<h4>' + escape(p["title"]) + '</h4><blockquote>' + escape(p["text"]) +
+                               '</blockquote>' + link(p["url"], p["label"]) for p in sources["policy_extracts"])
+            readings.append('<details class="reading"><summary>Word 所附政策摘录与出处</summary>' + policies + '</details>')
         profile = link("cases/" + slug + ".html", "打开项目图集和原有详页 →") if project.get("profile") else ""
         archives.append(f'<section id="case-{slug}" class="panel archive" tabindex="-1"><p class="section-type">项目文案</p>'
                         f'<h2>{escape(name)}</h2><nav class="tags" aria-label="本案借鉴点">' +

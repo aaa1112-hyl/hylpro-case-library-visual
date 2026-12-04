@@ -487,3 +487,59 @@
 ## 设计参考
 
 官方预览图沿用初始选型资料，仅用于设计参考，不作为案例照片。新增公开源码取样、固定 commit、SHA256 和上游许可证见 [设计参考取样](design-reference-extraction.md)。
+
+## 小案例库产业专题 · Word 新增配图
+
+### Fusionopolis One 双塔及低层裙房
+
+- 来源：产业空间更新_灵感地图_Word版.docx，02｜Fusionopolis One：研发办公、生活服务与轨道交通垂直复合（word/media/image1.png）
+- 建筑照片 · 原稿未注明作者 · 原稿未注明转载许可 · 原稿未标注 AI 生成
+- 保留完整画面，等比转为 WebP。[查看配图](../assets/industry-word-20261204/figure-01.webp)
+
+### 无锡现代产业园建筑群，原稿用作扬名片区的空间示意
+
+- 来源：产业空间更新_灵感地图_Word版.docx，03｜扬名空天产业园产业升级（word/media/image2.jpeg）
+- 参考照片 · 原稿未注明作者 · 原稿未注明转载许可 · 原稿未标注 AI 生成
+- 保留完整画面，等比转为 WebP。[查看配图](../assets/industry-word-20261204/figure-02.webp)
+
+### 高炉、烟囱与保留的工业构筑物
+
+- 来源：产业空间更新_灵感地图_Word版.docx，04｜杭钢半山基地转型发展（word/media/image3.png）
+- 工业遗存照片 · 原稿未注明作者 · 原稿未注明转载许可 · 原稿未标注 AI 生成
+- 保留完整画面，等比转为 WebP。[查看配图](../assets/industry-word-20261204/figure-03.webp)
+
+### 张江水泥厂场地与既有构筑物鸟瞰
+
+- 来源：产业空间更新_灵感地图_Word版.docx，05｜张江水泥厂更新项目（张江之尚）（word/media/image4.png）
+- 场地资料照片 · 原稿未注明作者 · 原稿未注明转载许可 · 原稿未标注 AI 生成
+- 保留完整画面，等比转为 WebP。[查看配图](../assets/industry-word-20261204/figure-04.webp)
+
+### 筒仓之间的步行空间和水面
+
+- 来源：产业空间更新_灵感地图_Word版.docx，05｜张江水泥厂更新项目（张江之尚）（word/media/image5.png）
+- 空间表现图 · 原稿未注明作者 · 原稿未注明转载许可 · 原稿未标注 AI 生成
+- 保留完整画面，等比转为 WebP。[查看配图](../assets/industry-word-20261204/figure-05.webp)
+
+### 复兴岛滨水工业场地、厂房与码头吊机
+
+- 来源：产业空间更新_灵感地图_Word版.docx，06｜老厂房 → 共享研发与中试孵化载体（word/media/image6.png）
+- 场地资料照片 · 原稿未注明作者 · 原稿未注明转载许可 · 原稿未标注 AI 生成
+- 保留完整画面，等比转为 WebP。[查看配图](../assets/industry-word-20261204/figure-06.webp)
+
+### Fusionopolis One 垂直社区：纬壹地铁站、研发空间、会议室、公寓和公共服务
+
+- 来源：产业空间更新_灵感地图_Word版.docx，09｜纬壹研发、大士制造：生物医药创新链的跨区协作（word/media/image7.png）
+- 功能分析图 · 原稿未注明作者 · 原稿未注明转载许可 · 原稿未标注 AI 生成
+- 保留完整画面，等比转为 WebP。[查看配图](../assets/industry-word-20261204/figure-07.webp)
+
+### 波士顿高校、科研机构与企业的区域分布
+
+- 来源：产业空间更新_灵感地图_Word版.docx，11｜Route 128：高校知识转化与分布式高技术产业集聚（word/media/image8.png）
+- 区域关系示意图 · 原稿未注明作者 · 原稿未注明转载许可 · 原稿未标注 AI 生成
+- 保留完整画面，等比转为 WebP。[查看配图](../assets/industry-word-20261204/figure-08.webp)
+
+### 滨水办公建筑及公共空间，原稿用于 Strijp-S 节点的空间参考
+
+- 来源：产业空间更新_灵感地图_Word版.docx，12｜Strijp-S：飞利浦旧工业基地转型为创意科技城区（word/media/image9.png）
+- 参考照片 · 原稿未注明作者 · 原稿未注明转载许可 · 原稿未标注 AI 生成
+- 保留完整画面，等比转为 WebP。[查看配图](../assets/industry-word-20261204/figure-09.webp)

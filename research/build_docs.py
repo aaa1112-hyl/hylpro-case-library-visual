@@ -71,6 +71,11 @@ for case in cases:
 credits += ['## 设计参考', '', '官方预览图沿用初始选型资料，仅用于设计参考，不作为案例照片。新增公开源码取样、固定 commit、SHA256 和上游许可证见 [设计参考取样](design-reference-extraction.md)。', '']
 points = json.loads((ROOT / 'research/lesson-points.json').read_text(encoding='utf-8'))
 catalogue = json.loads((ROOT / 'research/lesson-sources.json').read_text(encoding='utf-8'))
+credits += ['## 小案例库产业专题 · Word 新增配图', '']
+for image in catalogue['figures'].values():
+    credits += ['### ' + image['caption'], '', f"- 来源：{image['source']}，{image['node']}（{image['member']}）",
+                f"- {image['kind']} · {image['credit']} · {image['license']} · {image['ai_label']}",
+                f"- {image['processing']}。[查看配图](../{image['asset']})", '']
 lines += ['## 小案例库 · 按借鉴点对照', '', '[阅读完整图文与项目原文](../lessons.html)', '']
 for point in points:
     lines += ['### ' + point['title'], '', point['method'], '']
